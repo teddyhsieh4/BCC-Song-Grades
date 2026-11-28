@@ -76,9 +76,9 @@ It calls for thanks with a grateful heart, names the Holy One, and gives the rea
 | Resurrection | No | |
 | Reign / session | No | |
 | Repentance | No | |
-| Lordship | Implied | "What the Lord has done for us." |
+| Lordship | No | |
 | Present intercession | No | |
-| Justification / imputed righteousness | Implied | "Let the poor say I am rich, because of what the Lord has done." The word justified is not used. |
+| Justification / imputed righteousness | No | |
 
 ---
 
@@ -104,7 +104,7 @@ No. "He's given Jesus Christ, His Son" cannot be moved to another gift. "Give th
 
 ## Theological Accuracy and Biblical Fidelity: 4
 
-"Give thanks to the Holy One" agrees with the call to thank the Lord in 1 Chronicles 16:34 and Psalm 107:1. "He's given Jesus Christ, His Son" agrees with John 3:16, God gave his only Son, and with Romans 8:32, he did not spare his own Son. "Let the weak say I am strong" stands near Joel 3:10, "let the weak say, I am a hero," and near 2 Corinthians 12:10, when I am weak, then I am strong. "Let the poor say I am rich" stands near 2 Corinthians 8:9, our Lord Jesus Christ, though he was rich, became poor, so that by his poverty we might become rich. The song uses the weak and the poor and the gift of the Son. It does not sing the poverty of the cross that 2 Corinthians 8:9 names. The score stays at 4 because the gift of the Son is explicit and the manner of the gift is left to the rest of the service.
+"Give thanks to the Holy One" agrees with the call to thank the Lord in 1 Chronicles 16:34 and Psalm 107:1. "He's given Jesus Christ, His Son" agrees with John 3:16, God gave his only Son, and with Romans 8:32, he did not spare his own Son. "Let the weak say I am strong" stands near Joel 3:10, where the ESV reads "let the weak say, 'I am a warrior,'" and near 2 Corinthians 12:10, when I am weak, then I am strong. The song says "I am strong." Joel 3:10 says "I am a warrior." "Let the poor say I am rich" stands near 2 Corinthians 8:9, our Lord Jesus Christ, though he was rich, became poor, so that by his poverty we might become rich. The song uses the weak and the poor and the gift of the Son. It does not sing the poverty of the cross that 2 Corinthians 8:9 names. The score stays at 4 because the gift of the Son is explicit and the manner of the gift is left to the rest of the service.
 
 ---
 

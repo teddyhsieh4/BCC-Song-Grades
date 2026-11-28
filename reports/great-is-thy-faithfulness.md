@@ -76,7 +76,7 @@ It opens on the Father's faithfulness, the absence of any shadow of turning, the
 | Resurrection | No | |
 | Reign / session | No | |
 | Repentance | No | |
-| Lordship | Implied | "Great is Thy faithfulness, Lord, unto me." |
+| Lordship | No | |
 | Present intercession | No | |
 | Justification / imputed righteousness | Implied | "Pardon for sin and a peace that endureth." The word justified is not used. |
 
@@ -90,7 +90,7 @@ It opens on the Father's faithfulness, the absence of any shadow of turning, the
 
 ## Could another worshiper sing this unchanged?
 
-The first two stanzas can. Faithfulness, no shadow of turning, seedtime and harvest, and new mercies can be sung by a worshiper of one God who does not confess Jesus. "Pardon for sin and a peace that endureth" asks for a God who forgives. It still does not name the Son. A worshiper who will not have pardon has to stop at the third stanza. The seasons will not stop him.
+The first two stanzas can. Faithfulness, no shadow of turning, seedtime and harvest, and new mercies can be sung by a worshiper of one God who does not confess Jesus. "Pardon for sin and a peace that endureth" asks for a God who forgives. It still does not name the Son. A worshiper who will not have pardon has to stop at the third stanza. The seasons will not stop that worshiper.
 
 ---
 

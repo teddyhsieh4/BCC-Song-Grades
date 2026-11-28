@@ -38,7 +38,7 @@ Feature it at Christmas, and sing the bridge. The church has logged it 3 times a
 | Theological Accuracy and Biblical Fidelity | 5 |
 | Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
-| Description of God’s Character | 5 |
+| Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
 
 Rubric version v1. Grade date 2026-11-28.
@@ -59,7 +59,7 @@ It calls the unfaithful, the weak, and the unstable, then the barren and those w
 
 ## Lines you cannot cut
 
-"He's the Lamb who was given / Slain for our pardon / His promise is peace / For those who believe" is the stanza the grade depends on, with "Christ is born for you" and "Come, He is the offering." "O come, guilty and hiding ones / There is no need to run" belongs with them. If the band keeps "know you are not alone" and drops the Lamb and the offering, the welcome has no pardon under it. No line is false. The bridge is the one a Christmas sing-through can hurry past.
+"He's the Lamb who was given / Slain for our pardon / His promise is peace / For those who believe" is the bridge the grade depends on, with "Christ is born for you" and "Come, He is the offering." "O come, guilty and hiding ones / There is no need to run" belongs with them. If the band keeps "know you are not alone" and drops the Lamb and the offering, the welcome has no pardon under it. No line is false. The bridge is the one a Christmas sing-through can hurry past.
 
 ---
 
@@ -70,7 +70,7 @@ It calls the unfaithful, the weak, and the unstable, then the barren and those w
 | Incarnation | Yes | "Christ is born for you." |
 | Our sin named | Yes | "Unfaithful," "guilty and hiding ones," "bitter and broken." |
 | Substitution stated | Yes | "Slain for our pardon." "He is the offering." |
-| Wrath or curse | Implied | Pardon and a slaying. The cup of wrath is not described. |
+| Wrath or curse | No | |
 | Cross | Implied | The Lamb slain. The word cross is not used. |
 | Burial | No | |
 | Resurrection | No | |
@@ -120,9 +120,9 @@ Christ is born for the unfaithful. He is the Lamb slain for pardon. Peace is pro
 
 ---
 
-## Description of God’s Character: 5
+## Description of God’s Character: 4
 
-He does not leave the unfaithful alone. He gives a Lamb. He pardons by a slaying. He promises peace to those who believe. His love is perfect, and it is tasted by the bitter and the broken. He himself is the offering for the one who has nothing. Justice is the pardon that required a Lamb. Mercy is the call to the guilty to stop running. The portrait is the God who comes near with a sacrifice.
+He does not leave the unfaithful alone. He gives a Lamb. He pardons by a slaying. He promises peace to those who believe. His love is perfect, and it is tasted by the bitter and the broken. He himself is the offering for the one who has nothing. Mercy is the call to the guilty to stop running. The portrait is the God who comes near with a sacrifice. Holiness and wrath are unnamed. The score is 4.
 
 ---
 

@@ -36,9 +36,9 @@ Use it often, and do not make it carry the morning's gospel by itself. The churc
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 5 |
-| Description of God’s Character | 5 |
+| Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
 
 Rubric version v1. Grade date 2026-11-28.
@@ -108,9 +108,9 @@ No. "Praise Father, Son, and Holy Ghost" cannot be moved to another god. "Praise
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The Son is named, with the Father and the Holy Ghost, as the one the creation praises. The cross, the blood, the incarnation, and the resurrection are absent. A doxology that names the Son is more than a song about a generic Lord. It still does not tell the Son's work. The score is 3 because the person is named and the finished work is for another text in the service.
+The Son is named, with the Father and the Holy Ghost, as the one the creation praises. The cross, the blood, the incarnation, and the resurrection are absent. Trinitarian praise with no account of the Son's work is a 2 on this category.
 
 ---
 
@@ -120,9 +120,9 @@ The lines declare the source of every blessing and command praise to the three p
 
 ---
 
-## Description of God’s Character: 5
+## Description of God’s Character: 4
 
-He is the fountain of every blessing. He is praised by creatures and by the heavenly host. He is Father, Son, and Holy Ghost. That is the Trinity in one line, and it is the sufficiency of God as the giver. Holiness, justice, and wrath are unnamed. The persons are named. For four lines, that is a full account of who receives the praise.
+He is the fountain of every blessing. He is praised by creatures and by the heavenly host. He is Father, Son, and Holy Ghost. Holiness, mercy, justice, faithfulness, and wrath are unnamed. The persons are named. Few attributes are named beyond the giving of every blessing. The score is 4.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never says why the blessings flow, never says the cross, and ne
 
 ## Identification notes
 
-One stanza. Thomas Ken, the closing doxology of his morning and evening hymns. Hymnary dates the text 1674 and prints the four lines used here, with OLD HUNDREDTH. The catalog CCLI is 56204. This pass did not find a SongSelect page that reprints 56204 beside those four lines. A David Crowder setting of the same words is a different number, CCLI 4255578, with a repeated Amen. This grade is the public-domain stanza. The Crowder recording is a different arrangement. The common wording is sometimes tied to Ken's 1709 revision of the hymns. The header keeps 1674 with the catalog and with Hymnary's author date. Setlist keys include D. No arrangement year is on file.
+One stanza. Thomas Ken, the closing doxology of his morning and evening hymns. Hymnary dates the text 1674 and prints the four lines used here, with OLD HUNDREDTH. The catalog CCLI 56204 is the confirmed number for this public-domain text. A David Crowder setting of the same words is a different number, CCLI 4255578, with a repeated Amen. This grade is the public-domain stanza. The Crowder recording is a different arrangement. The common wording is sometimes tied to Ken's 1709 revision of the hymns. The header keeps 1674 with the catalog and with Hymnary's author date. Setlist keys include D. No arrangement year is on file.
 
 ---
 

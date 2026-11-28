@@ -35,8 +35,8 @@ Use it when the sermon is the resurrection, and do not let the chorus replace th
 
 | Category | Score |
 |---|---|
-| Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Theological Accuracy and Biblical Fidelity | 4 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -74,7 +74,7 @@ It opens on the greatest day, death beaten, the singer rescued, and the shout th
 | Cross | Yes | "The empty cross." |
 | Burial | Implied | "The empty grave." The burial is the grave now empty. |
 | Resurrection | Yes | "Jesus is alive." "Death is beaten." "The empty grave." |
-| Reign / session | Implied | "You have won the day." |
+| Reign / session | No | |
 | Repentance | No | |
 | Lordship | No | |
 | Present intercession | No | |
@@ -102,15 +102,15 @@ No. "Jesus is alive," "the empty cross, the empty grave," and "You washed my sin
 
 ---
 
-## Theological Accuracy and Biblical Fidelity: 5
+## Theological Accuracy and Biblical Fidelity: 4
 
-"Death is beaten" and "Jesus is alive" agree with 1 Corinthians 15:54-57, death swallowed up, and with the Easter confession. "The empty cross, the empty grave" agrees with Luke 24:1-6, the body gone and the word that he is risen. "You washed my sin away" agrees with Revelation 1:5, freed from sins, and with the washing of pardon. "You have rescued me" is that freedom in the singer's mouth. "When I stand in that place, free at last, meeting face to face" stands near 1 Corinthians 13:12, then face to face, and near Revelation 21:4, pain ended. "I am Yours, Jesus, You are mine" is the belonging the gospel gives. The empty grave, the washed sin, and the living Jesus can be tied to those texts.
+"Death is beaten" and "Jesus is alive" agree with 1 Corinthians 15:54-57, death swallowed up, and with the Easter confession. "The empty cross, the empty grave" agrees with Luke 24:1-6, the body gone and the word that he is risen. "You washed my sin away" agrees with Revelation 1:5, freed from sins, and with the washing of pardon. "You have rescued me" is that freedom in the singer's mouth. "When I stand in that place, free at last, meeting face to face" stands near 1 Corinthians 13:12, then face to face, and near Revelation 21:4, pain ended. "I am Yours, Jesus, You are mine" is the belonging the gospel gives. The empty grave, the washed sin, and the living Jesus can be tied to those texts. The song does not describe a death, the blood, or a substitution. The score stays at 4.
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is alive. Death is beaten. The cross and the grave are empty. Sin is washed away. He has rescued the singer and won the day. The meeting face to face is still ahead. Wrath is not named, and the manner of the death is the empty cross rather than a description of the suffering. The resurrection and the washing are explicit. That is a strong Easter text, with the chorus answering in the singer's change.
+Jesus is alive. Death is beaten. The cross and the grave are empty. Sin is washed away. He has rescued the singer and won the day. The meeting face to face is still ahead. The resurrection and the washing are in the song. The lyric says "the empty cross." It does not describe a death, the blood, or a substitution. The score is 4.
 
 ---
 
@@ -148,7 +148,7 @@ The congregation never says that wrath was borne, never describes the suffering 
 
 - **When it serves the sermon.** Easter, 1 Corinthians 15, or Luke 24, with the empty grave sung and not only the chorus.
 - **Gaps the rest of the hour must cover.** The wrath and the cost of the death, if the sermon is propitiation. Pair it with *Hallelujah, What a Savior* (logged 6 times) or *Glories of Calvary* when that song is in the same service.
-- **Diet sentence.** Once in this window, it would add an empty cross, an empty grave, Jesus alive, and sin washed away. One use has not yet made that a habit. It is worth singing at Easter until the verse is known.
+- **Diet sentence.** Once in this window, it adds an empty cross, an empty grave, Jesus alive, and sin washed away.
 - **What not to do.** Do not loop "I'll never be the same" and drop "the empty grave." Do not treat the happy day as a feeling with no resurrection under it.
 
 ---

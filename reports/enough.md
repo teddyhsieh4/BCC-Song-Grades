@@ -25,9 +25,27 @@ All of God is more than enough for the singer, for every thirst and every need. 
 
 ## Overall recommendation
 
-Acceptable with notes
+Weak
 
-Use it sparingly, and do not let the chorus become the whole song. The church has logged it 3 times across at least three years (2023, 2024, 2025). "You're my sacrifice of greatest price" and "You're my coming King" have to stay. The chorus, "All of You is more than enough for all of me," is the singer's satisfaction. It never says the cross. Jesus is not named. Sing the sacrifice line, and let another song tell the death.
+Do not feature it. The church has logged it 3 times across at least three years (2023, 2024, 2025). "You're my sacrifice of greatest price" is the line that has to stay if the song is sung at all. That one line does not carry the lyric. The chorus, "All of You is more than enough for all of me," is the singer's satisfaction. Jesus is not named. Another worshiper can sing the chorus unchanged. Keep it off the list, or sing only a short pass after a song that has already named the cross.
+
+---
+
+## Alternative song suggestions
+
+The lyric is reaching for a God who is enough, and for a sacrifice and a coming King. Three of these the church already sings. One is not in the catalog.
+
+**Already sung**
+
+**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). Logged 11 times across at least four years (2023, 2024, 2025, 2026). Christ is the sinner's only hope, from the cross to the life he gives.
+
+**Jesus, Your Mercy** (Bob Kauflin / Jordan Kauflin / Nathan Stiff, Sovereign Grace, CCLI 7138116). Logged 14 times across at least four years (2023, 2024, 2025, 2026). Mercy is Jesus' mercy, and the song names the cross.
+
+**In Christ Alone** (Keith Getty / Stuart Townend, Getty, CCLI 3350395). Logged 8 times across at least four years (2023, 2024, 2025, 2026). The hope is Christ alone, and the song tells the cross, the wrath he bore, and the resurrection.
+
+**Not yet logged**
+
+**Christ Is Mine Forevermore** (Jonny Robinson / Rich Thompson, CityAlight, CCLI 7036096). Not in the catalog. The heart's treasure is Christ, who paid for every failing, and the life is Christ's.
 
 ---
 
@@ -36,7 +54,7 @@ Use it sparingly, and do not let the chorus become the whole song. The church ha
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -69,14 +87,14 @@ The chorus says that all of God is more than enough for every thirst and need, t
 |---|---|---|
 | Incarnation | No | |
 | Our sin named | No | |
-| Substitution stated | Implied | "Sacrifice of greatest price." The exchange is not spelled out. |
+| Substitution stated | Implied | "Sacrifice of greatest price." |
 | Wrath or curse | No | |
-| Cross | Implied | The sacrifice. The word cross is not used. |
+| Cross | Implied | "Sacrifice of greatest price." |
 | Burial | No | |
 | Resurrection | No | |
-| Reign / session | Implied | "You're my coming King." |
+| Reign / session | No | |
 | Repentance | No | |
-| Lordship | Implied | "Coming King." |
+| Lordship | No | |
 | Present intercession | No | |
 | Justification / imputed righteousness | No | |
 
@@ -108,9 +126,9 @@ The chorus can. "All of You is more than enough for all of me" and "you satisfy 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The second verse names a sacrifice of greatest price and a coming King. That is more than a title. The name Jesus, the cross, the blood, and the resurrection are absent. The chorus never returns to the sacrifice. It returns to enough, thirst, and love that satisfies. The finished work is one line. The song's length is the singer's supply.
+"You're my sacrifice of greatest price" is one line. "You're my coming King" is a title. Jesus is not named. The cross, the blood, and the resurrection are absent. That sacrifice line does not carry this category. The chorus returns to enough, thirst, and a love that satisfies. The score is 2.
 
 ---
 
@@ -155,10 +173,10 @@ The congregation never names Jesus, never says the word cross, and never says th
 
 ## Identification notes
 
-One song. Chris Tomlin and Louie Giglio, 2002, matching the catalog writers and year. Word to Worship prints CCLI 3599479. The catalog prints 3594726. This check could not attach 3594726 to this lyric. The header uses 3599479. The text graded is the chorus of thirst and need, the verse of supply and reward, the verse of sacrifice and coming King, and the bridge "more than all I want." A spoken introduction on one Passion recording names Jesus and the cross. That speech is not part of the lyric graded here. Setlist keys include E and F. No arrangement year is on file.
+One song. Chris Tomlin and Louie Giglio, 2002, matching the catalog writers and year. Word to Worship prints CCLI 3599479. The catalog prints 3594726. This check could not attach 3594726 to this lyric. The header uses 3599479. The text graded is the chorus of thirst and need, the verse of supply and reward, the verse of sacrifice and coming King, and the bridge "more than all I want." Setlist keys include E and F. No arrangement year is on file.
 
 ---
 
 ## Why this overall label
 
-One verse calls God the sacrifice of greatest price and the coming King. The chorus and the bridge say he is more than enough for the singer's thirst, need, and love. Jesus is not named. With the sacrifice line kept, and with the death sung somewhere else, the church can use this sparingly.
+The chorus says God is more than enough for the singer's thirst. One verse adds a sacrifice of greatest price and a coming King. That line does not carry a gospel. Jesus is not named, and another worshiper can sing the chorus unchanged. The label is Weak.

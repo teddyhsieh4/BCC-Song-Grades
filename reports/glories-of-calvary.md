@@ -73,10 +73,10 @@ It begins with a call to behold the cross and to explore grace that came at a co
 | Wrath or curse | Yes | "Holy wrath has been removed." |
 | Cross | Yes | "Behold the wondrous cross." "The glories of Calvary." |
 | Burial | No | |
-| Resurrection | Yes | "The Risen Lamb." "The triumph of Your wounds." |
-| Reign / session | Implied | Saints above rejoicing, and the tag's "sing worthy." The lyric does not say he is seated. |
+| Resurrection | Yes | "The Risen Lamb." |
+| Reign / session | No | |
 | Repentance | No | |
-| Lordship | Implied | "Lord, You're calling me." "Lord, how I long." |
+| Lordship | No | |
 | Present intercession | No | |
 | Justification / imputed righteousness | Implied | Wrath removed and sinners finding joy. The word justified is not used. |
 

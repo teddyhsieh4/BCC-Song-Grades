@@ -86,7 +86,7 @@ It starts with the Lord of water, earth, and sky, and with glory to the Lord on 
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | No | |
-| Our sin named | Implied | "When I stumble in the darkness." The sin is not named. |
+| Our sin named | No | |
 | Substitution stated | No | |
 | Wrath or curse | No | |
 | Cross | No | |

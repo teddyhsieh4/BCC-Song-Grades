@@ -1820,19 +1820,28 @@
   {
     "id": "come-all-ye-unfaithful",
     "title": "Come All Ye Unfaithful",
-    "writers": "Bob Kauflin / Lisa Clow (Sovereign Grace)",
+    "writers": "Bob Kauflin / Lisa Clow",
     "year": "2020",
-    "ccli": "7162276",
+    "ccli": "7160115",
     "family": "Sovereign Grace",
     "confidence": "High",
     "timesLogged": 3,
     "yearsSeen": "2023, 2025",
     "variants": "Come All Ye Unfaithful; O Come all Ye unfaithful; O come all ye unfaithful - D",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Published title \"O Come, All You Unfaithful.\" Bob Kauflin and Lisa Clow, Sovereign Grace, 2020. CCLI 7160115. Catalog 7162276 did not attach to this lyric.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2020\u20132025",
-    "report": null
+    "report": "reports/come-all-ye-unfaithful.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "come-behold-the-wondrous-mystery",
@@ -1865,17 +1874,26 @@
     "title": "Come Let Us Worship and Bow Down",
     "writers": "Dave Doherty",
     "year": "1980",
-    "ccli": "26856",
+    "ccli": "27329",
     "family": "Chorus",
     "confidence": "High",
     "timesLogged": 1,
     "yearsSeen": "2024",
     "variants": "Come let us worship and bow down",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Dave Doherty, 1980, Maranatha Praise. CCLI 27329. Catalog 26856 did not attach to this lyric. Psalm 95:6-7.",
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/come-let-us-worship-and-bow-down.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "come-praise-and-glorify",
@@ -1940,28 +1958,46 @@
     "timesLogged": 1,
     "yearsSeen": "2024",
     "variants": "Doxology (D)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Thomas Ken, 1674. Public-domain doxology, usual tune OLD HUNDREDTH. CCLI 56204 is the confirmed number for this text. A David Crowder setting is CCLI 4255578, a different arrangement.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/doxology-praise-god-from-whom-all-blessings-flow.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "enough",
     "title": "Enough",
     "writers": "Chris Tomlin / Louie Giglio",
     "year": "2002",
-    "ccli": "3594726",
+    "ccli": "3599479",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 3,
     "yearsSeen": "2023, 2024, 2025",
     "variants": "Enough (E); Enough; Enough (F)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Chris Tomlin and Louie Giglio, 2002. CCLI 3599479. Catalog 3594726 did not attach to this lyric.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/enough.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "everlasting-god",
@@ -1991,19 +2027,28 @@
   {
     "id": "forever-grateful",
     "title": "Forever Grateful",
-    "writers": "Mark Altrogge (Sovereign Grace)",
+    "writers": "Mark Altrogge",
     "year": "1985",
-    "ccli": "29685",
+    "ccli": "24047",
     "family": "Sovereign Grace",
     "confidence": "High",
     "timesLogged": 2,
     "yearsSeen": "2025, 2026",
     "variants": "Forever Grateful",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Mark Altrogge. Published title often \"I'm Forever Grateful.\" Chart line: \"You clothed Yourself with frail humanity.\" Year 1985. A 1986 copyright appears on the Hymnary line. CCLI 24047. Catalog 29685 did not attach to this lyric.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/forever-grateful.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "from-everlasting-psalm-90",
@@ -2042,28 +2087,46 @@
     "timesLogged": 1,
     "yearsSeen": "2026",
     "variants": "Give Thanks",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Henry Smith, 1978, Integrity's Hosanna Music, CCLI 20285. Thanks for Jesus Christ his Son. Joel 3:10 ESV reads \"let the weak say, 'I am a warrior.'\" The song says \"I am strong.\"",
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/give-thanks.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "glories-of-calvary",
     "title": "Glories of Calvary",
-    "writers": "Steve Cook / Vikki Cook (Sovereign Grace)",
-    "year": "2007",
-    "ccli": "4882911",
+    "writers": "Steve Cook / Vikki Cook",
+    "year": "2003",
+    "ccli": "4522940",
     "family": "Sovereign Grace",
     "confidence": "High",
     "timesLogged": 5,
     "yearsSeen": "2023, 2024, 2025, 2026",
     "variants": "Glories of Calvary; Glories of Calvary (E); Glories of Calvary - E",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Published title \"The Glories of Calvary.\" Steve Cook and Vikki Cook, Sovereign Grace Worship, 2003. CCLI 4522940. Catalog year 2007 and CCLI 4882911 did not attach to this lyric. A later tag is also credited to Devon Kauflin and Jonatan Barahona.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/glories-of-calvary.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "glorious-christ",
@@ -2096,17 +2159,26 @@
     "title": "God of Wonders",
     "writers": "Marc Byrd / Steve Hindalong",
     "year": "2000",
-    "ccli": "3118758",
+    "ccli": "3118757",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 2,
     "yearsSeen": "2023, 2025",
     "variants": "God of Wonders; God of wonders - D",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Marc Byrd and Steve Hindalong, 2000. CCLI 3118757. Catalog 3118758 did not attach to this lyric.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/god-of-wonders.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "great-is-thy-faithfulness",
@@ -2119,11 +2191,20 @@
     "timesLogged": 5,
     "yearsSeen": "2023, 2024, 2025",
     "variants": "Great is Thy Faithfulness; Great is thy faithfulness; Great is Thy Faithfulness (A); Great is thy faithfulness (C)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Thomas O. Chisholm and William M. Runyan, 1923, renewed 1951, Hope Publishing Company, CCLI 18723.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/great-is-thy-faithfulness.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "hallelujah-what-a-savior",
@@ -2162,11 +2243,20 @@
     "timesLogged": 1,
     "yearsSeen": "2025",
     "variants": "Happy Day",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Tim Hughes and Ben Cantelon, 2006, Thankyou Music, CCLI 4847027. Empty cross and empty grave. The lyric does not describe a death, the blood, or a substitution.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/happy-day.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "hark-the-herald-angels-sing",

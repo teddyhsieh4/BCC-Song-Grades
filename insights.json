@@ -1,11 +1,11 @@
 {
   "asOf": "28 Nov 2026",
-  "uniqueSongs": 194,
-  "highConfidence": 194,
+  "uniqueSongs": 195,
+  "highConfidence": 195,
   "graded": 143,
-  "notGraded": 51,
-  "setlistMentionsRaw": 965,
-  "timesLoggedSum": 965,
+  "notGraded": 52,
+  "setlistMentionsRaw": 966,
+  "timesLoggedSum": 966,
   "families": [
     {
       "name": "Modern",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Hymn",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Sovereign Grace",
@@ -55,7 +55,7 @@
   "eras": [
     {
       "name": "Before 1900 (hymns)",
-      "count": 30
+      "count": 31
     },
     {
       "name": "1900–1989",
@@ -127,7 +127,7 @@
     }
   ],
   "loggedGraded": 821,
-  "loggedNotGraded": 144,
+  "loggedNotGraded": 145,
   "mostLogged": [
     {
       "title": "King Forevermore (God the Uncreated One)",

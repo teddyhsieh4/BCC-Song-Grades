@@ -3567,6 +3567,23 @@
     "rubricVersion": "v1"
   },
   {
+    "id": "nothing-but-the-blood-hymn",
+    "title": "Nothing but the Blood (hymn)",
+    "writers": "Robert Lowry",
+    "year": "1876",
+    "ccli": "",
+    "family": "Hymn",
+    "confidence": "High",
+    "timesLogged": 1,
+    "yearsSeen": "2026",
+    "variants": "Nothing But The Blood (hymn)",
+    "notes": "Robert Lowry's hymn (1876, public domain), distinct from the Matt Redman setting (nothing-but-the-blood-what-can-wash-away-my-sin). Sept 13, 2026: planned and replaced by I Surrender All. CCLI not yet confirmed in SongSelect.",
+    "status": "not-graded",
+    "recommendation": null,
+    "era": "Before 1900 (hymns)",
+    "report": null
+  },
+  {
     "id": "nothing-but-the-blood-what-can-wash-away-my-sin",
     "title": "Nothing but the Blood (What Can Wash Away My Sin)",
     "writers": "Matt Redman (after Robert Lowry)",
@@ -3577,7 +3594,7 @@
     "timesLogged": 3,
     "yearsSeen": "2024, 2026",
     "variants": "Nothing But the Blood (what can wash away my sin); Nothing but the blood (What can wash away my sin); Nothing But the Blood (what can wash away my sin) (A)",
-    "notes": "BCC has only used the Matt Redman setting (Facedown, 2004), never the standalone Robert Lowry hymn. The chorus echoes Lowry\u2019s first line. Grade CCLI 4329411, not hymn CCLI 21332.",
+    "notes": "Matt Redman setting (Facedown, 2004). The chorus echoes Robert Lowry's hymn. The Lowry hymn is a separate row (nothing-but-the-blood-hymn); do not merge them. Grade CCLI 4329411.",
     "status": "not-graded",
     "recommendation": null,
     "era": "2000\u20132009",

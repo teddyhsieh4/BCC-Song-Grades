@@ -106,7 +106,7 @@ Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker /
 ## Identification reminders
 
 - Dataset artists are the source of truth for related fields.
-- *Nothing But the Blood* in this catalog is the Matt Redman setting (CCLI 4329411), not the Lowry hymn.
+- *Nothing But the Blood* has two catalog rows: the Matt Redman setting (CCLI 4329411) and the Robert Lowry hymn (1876). Keep them separate.
 - *He Is Worthy* (Nathan Stiff / David Zimmer, SGM, CCLI 7138112) is distinct from *Is He Worthy* (Peterson).
 - Create in Me a Clean Heart is CCLI 96927 (Bannister), not Keith Green’s 12996.
 - Make Us a Prayer is CCLI 855388 (Rita Springer / Vineyard).

@@ -1,6 +1,6 @@
 # How Great Is Our God
 
-**Source:** published Chris Tomlin / Ed Cash / Jesse Reeves text (2004), first line "The splendor of a King." Lyrics read 28 Nov 2026. CCLI 4348399 is the number in RUBRIC.md and on the catalog row. Copyright 2004, worshiptogether.com songs / sixsteps Music, admin. by Capitol CMG Publishing. The grade covers the two verses, chorus, and "Name above all names" bridge. Some arrangements add a *How Great Thou Art* chorus, noted under Identification.
+**Source:** published Chris Tomlin / Ed Cash / Jesse Reeves text (2004), first line "The splendor of a King." Lyrics read 28 Nov 2026. CCLI 4348399 is the number in RUBRIC.md and on the catalog row. Copyright 2004, worshiptogether.com songs / sixsteps Music, admin. by Capitol CMG Publishing. The grade covers the two verses, chorus, and "Name above all names" bridge, as the church sings it.
 
 - **Slug:** how-great-is-our-god
 - **Catalog ID:** how-great-is-our-god
@@ -171,7 +171,7 @@ The congregation never names sin, the cross, the blood, the resurrection, God's 
 
 ## Identification notes
 
-One song. Chris Tomlin, Ed Cash, and Jesse Reeves, 2004, from Tomlin's *Arriving*. CCLI 4348399 matches the catalog and RUBRIC.md. Some live arrangements, including Tomlin's own, add the chorus of *How Great Thou Art* as a bridge. If the church's chart does that, the added lines are graded under *How Great Thou Art* and do not change this label. Keys on file include A. No arrangement year is on file.
+One song. Chris Tomlin, Ed Cash, and Jesse Reeves, 2004, from Tomlin's *Arriving*. CCLI 4348399 matches the catalog and RUBRIC.md. Some live arrangements, including Tomlin's own, add the chorus of *How Great Thou Art* as a bridge. The church does not sing it that way, and this grade covers the song alone. Keys on file include A. No arrangement year is on file.
 
 ---
 

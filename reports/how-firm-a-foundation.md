@@ -1,19 +1,19 @@
 # How Firm a Foundation
 
-**Source:** public-domain text from John Rippon's *A Selection of Hymns* (1787), attributed to "K." Text read 28 Nov 2026 on Hymnary and Wikipedia's transcription of the 1787 printing. The grade covers the five stanzas most hymnals print: the foundation, "Fear not," the deep waters, the fiery trials, and "The soul that on Jesus." The CCLI number could not be confirmed in this check; see Identification.
+**Source:** public-domain text from John Rippon's *A Selection of Hymns* (1787), attributed to "K." Text read 28 Nov 2026 on Hymnary and Wikipedia's transcription of the 1787 printing. The church sings Enfield's arrangement from *Resolved Music, Vol. 2* (2011, Resolved Music). The grade covers the five stanzas most hymnals print: the foundation, "Fear not," the deep waters, the fiery trials, and "The soul that on Jesus." The CCLI number for the Enfield arrangement could not be confirmed in this check; see Identification.
 
 - **Slug:** how-firm-a-foundation
 - **Catalog ID:** how-firm-a-foundation
 - **Writers:** Rippon's Selection ('K')
 - **Year written:** 1787
-- **Arrangement year:** not on file
+- **Arrangement year:** 2011 (Enfield, *Resolved Music, Vol. 2*)
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
 - **CCLI:** 107816 (catalog number, not confirmed in this check)
 - **Times logged (2023–Sept 2026):** 3
 - **Years seen:** 2024, 2025, 2026 (at least three years in this window)
 - **Setlist variants:** How firm a foundation; How Firm a Foundation
-- **Publishers / association:** public domain.
+- **Publishers / association:** text public domain; Enfield arrangement released by Resolved Music (2011).
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never names the cross, the blood, the resurrection, or the sin 
 
 ## Identification notes
 
-One hymn. The text first appeared in John Rippon's *Selection* (1787) under "K," possibly Richard Keen. Hymnals vary in the number of stanzas. Some include "E'en down to old age all My people shall prove." Wording varies slightly ("My gracious, omnipotent hand" or "My righteous, omnipotent hand"). The church's chart will show which stanzas and wording it uses. Common tunes are FOUNDATION and ADESTE FIDELES. The catalog lists CCLI 107816. This check did not find a SongSelect listing for that number. Other listings for the hymn show other numbers tied to particular arrangements. The CCLI should be checked in SongSelect before publishing.
+One hymn. The text first appeared in John Rippon's *Selection* (1787) under "K," possibly Richard Keen. Hymnals vary in the number of stanzas. Some include "E'en down to old age all My people shall prove." Wording varies slightly ("My gracious, omnipotent hand" or "My righteous, omnipotent hand"). The church sings Enfield's arrangement, track 9 on *Resolved Music, Vol. 2: The Enfield Hymn Sessions* (2011, Resolved Music). That album is from the Resolved conference. This check could not find a published lead sheet for the arrangement, so the stanza list above is the standard one, and the chart should confirm which stanzas Enfield sets. The catalog lists CCLI 107816. This check did not find a SongSelect listing for that number, and arrangements of this hymn carry their own numbers. The CCLI should be taken from the church's chart or SongSelect before publishing.
 
 ---
 

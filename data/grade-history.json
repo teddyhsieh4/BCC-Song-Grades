@@ -1832,5 +1832,145 @@
       "congregationalUsefulness": 3
     },
     "note": "Official grade. Song batch 15. Opening of Psalm 121 and a prayer for help. No Christ or psalm promises."
+  },
+  {
+    "id": "i-stand-in-awe",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 16. God's wisdom, love, and holiness; verse 2 names the Son crushed for sin. Verse 2 must stay. No resurrection."
+  },
+  {
+    "id": "i-surrender-all",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "note": "Official grade. Song batch 16. Band chart has three verses (key of C, no bridge). A vow of surrender with no cross or sin named; assurance tied to feeling."
+  },
+  {
+    "id": "i-will-sing-the-wondrous-story",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 16. Testimony of Christ who left glory for the cross, seeks, keeps, and brings home. Stanza 1 must stay. No resurrection."
+  },
+  {
+    "id": "id-rather-have-jesus",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 16. Christ preferred over riches and fame, with little on why He is worth more. Only gospel reference is His nail-pierced hand."
+  },
+  {
+    "id": "in-his-time",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "note": "Official grade. Song batch 16. One line of Ecclesiastes 3:11 turned into a personal prayer. Christ is not named."
+  },
+  {
+    "id": "indescribable",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 16. God's power in creation from Job 38 and Psalm 147. Never moves to Christ."
+  },
+  {
+    "id": "is-he-worthy",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 16. Shane & Shane arrangement is used in this church. Revelation 5 in call and response: the Lamb who died to ransom, conquered the grave, and made a people from every nation."
+  },
+  {
+    "id": "it-is-well-with-my-soul",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 16. Church sings \"Though Satan should buffet.\" Peace in sorrow grounded in Christ's blood and sin nailed to the cross; stanzas 2 and 3 must stay."
+  },
+  {
+    "id": "jesus-messiah",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 16. 2 Corinthians 5:21, the cross, the Supper, and the torn veil. Verse 1 must stay. No resurrection."
+  },
+  {
+    "id": "jesus-paid-it-all",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 16. The Hall / Grape hymn, not the Passion version (CCLI 4689508). Grace without merit, Christ's full payment, and the believer complete in Him."
   }
 ]

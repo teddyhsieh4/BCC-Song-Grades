@@ -2865,11 +2865,20 @@
     "timesLogged": 3,
     "yearsSeen": "2023, 2024, 2026",
     "variants": "I Stand in Awe; I Stand in Awe (G); I Stand in Awe (A)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "God's wisdom, love, and holiness; verse 2 names the Son crushed for sin. Verse 2 must stay. No resurrection.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/i-stand-in-awe.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-surrender-all",
@@ -2882,11 +2891,20 @@
     "timesLogged": 2,
     "yearsSeen": "2026",
     "variants": "I surrender all replaced; I surrender all",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Band chart has three verses (key of C, no bridge). A vow of surrender with no cross or sin named; assurance tied to feeling.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/i-surrender-all.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-will-glory-in-my-redeemer",
@@ -2950,11 +2968,20 @@
     "timesLogged": 1,
     "yearsSeen": "2023",
     "variants": "I will sing the wonderous story",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Testimony of Christ who left glory for the cross, seeks, keeps, and brings home. Stanza 1 must stay. No resurrection.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/i-will-sing-the-wondrous-story.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-will-trust-my-savior-jesus",
@@ -2992,11 +3019,20 @@
     "timesLogged": 1,
     "yearsSeen": "2025",
     "variants": "I'd Rather have Jesus",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Christ preferred over riches and fame, with little on why He is worth more. Only gospel reference is His nail-pierced hand.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/id-rather-have-jesus.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "in-christ-alone",
@@ -3034,11 +3070,20 @@
     "timesLogged": 2,
     "yearsSeen": "2023, 2025",
     "variants": "In His Time; In his time (D)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "One line of Ecclesiastes 3:11 turned into a personal prayer. Christ is not named.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/in-his-time.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "indescribable",
@@ -3051,11 +3096,20 @@
     "timesLogged": 1,
     "yearsSeen": "2026",
     "variants": "Indescribable",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "God's power in creation from Job 38 and Psalm 147. Never moves to Christ.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/indescribable.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "is-he-worthy",
@@ -3068,11 +3122,20 @@
     "timesLogged": 5,
     "yearsSeen": "2025, 2026",
     "variants": "Is he worthy; Is He worthy; Is He Worthy - A; Is He Worthy?; Is He Worthy",
-    "notes": "Shane & Shane arrangement is used in this church. Project gold-standard example.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Shane & Shane arrangement is used in this church. Revelation 5 in call and response: the Lamb who died to ransom, conquered the grave, and made a people from every nation.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/is-he-worthy.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "it-is-well-with-my-soul",
@@ -3085,11 +3148,20 @@
     "timesLogged": 4,
     "yearsSeen": "2023, 2024, 2025, 2026",
     "variants": "It is Well With My Soul; It is Well with My Soul; It is well - A; It is Well",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Church sings \"Though Satan should buffet.\" Peace in sorrow grounded in Christ's blood and sin nailed to the cross; stanzas 2 and 3 must stay.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/it-is-well-with-my-soul.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "it-was-finished-upon-that-cross",
@@ -3154,11 +3226,20 @@
     "timesLogged": 4,
     "yearsSeen": "2023, 2024, 2025",
     "variants": "Jesus Messiah; Jesus Messiah (F)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "2 Corinthians 5:21, the cross, the Supper, and the torn veil. Verse 1 must stay. No resurrection.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/jesus-messiah.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "jesus-paid-it-all",
@@ -3171,11 +3252,20 @@
     "timesLogged": 3,
     "yearsSeen": "2024, 2025, 2026",
     "variants": "Jesus paid it all; Jesus Paid it all; Jesus Paid it All",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "The Hall / Grape hymn, not the Passion version (CCLI 4689508). Grace without merit, Christ's full payment, and the believer complete in Him.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/jesus-paid-it-all.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "jesus-thank-you",

@@ -2269,11 +2269,20 @@
     "timesLogged": 2,
     "yearsSeen": "2023, 2025",
     "variants": "Hark the Herald Angels; Hark, the Herald Angels Sing (Replacing Because he lives)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Wesley's carol: the incarnate Deity, God and sinners reconciled, born to give second birth. The cross is not named.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/hark-the-herald-angels-sing.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "he-is-our-god",
@@ -2311,11 +2320,20 @@
     "timesLogged": 1,
     "yearsSeen": "2025",
     "variants": "He knows my name",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "God made, knows, and keeps the singer. Jesus, sin, and the cross are not named.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/he-knows-my-name.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 2
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "he-will-be",
@@ -2371,19 +2389,28 @@
   {
     "id": "he-will-keep-you-psalm-121",
     "title": "He Will Keep You (Psalm 121)",
-    "writers": "Bob Kauflin / Peter Stinzen (Sovereign Grace)",
+    "writers": "Bob Kauflin / David Zimmer (Sovereign Grace)",
     "year": "2021",
-    "ccli": "7163932",
+    "ccli": "7190364",
     "family": "Sovereign Grace",
     "confidence": "High",
     "timesLogged": 5,
     "yearsSeen": "2024",
     "variants": "He Will Keep You (F); He will keep you (Psalm 121) - F; He Will Keep You (Psalm 121) (E)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "A close setting of Psalm 121 with God's sovereignty over the believer's days. Christ is not named.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2020\u20132025",
-    "report": null
+    "report": "reports/he-will-keep-you-psalm-121.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "here-i-am-to-worship",
@@ -2468,17 +2495,26 @@
     "title": "Holy and Anointed One",
     "writers": "John Barnett (Vineyard)",
     "year": "1988",
-    "ccli": "19516",
+    "ccli": "164361",
     "family": "Vineyard",
     "confidence": "High",
     "timesLogged": 1,
     "yearsSeen": "2026",
     "variants": "Holy and anointed one",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Jesus as holy, anointed, risen, and exalted; His Word a lamp. No cross; ends on the singer's love.",
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/holy-and-anointed-one.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "holy-holy-holy",
@@ -2509,19 +2545,28 @@
   {
     "id": "holy-holy-holy-vineyard",
     "title": "Holy Holy Holy (Vineyard)",
-    "writers": "John Chisum / Gary Sadler (Vineyard)",
-    "year": "1995",
-    "ccli": "1643611",
+    "writers": "Larry Hampton (Vineyard)",
+    "year": "1994",
+    "ccli": "1413860",
     "family": "Vineyard",
     "confidence": "High",
     "timesLogged": 2,
     "yearsSeen": "2025, 2026",
     "variants": "Holy Holy Holy - Vineyard; Holy Holy Holy (Vineyard) (E)",
-    "notes": "Vineyard setting; setlists mark this separately from the hymn.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Vineyard setting; setlists mark this separately from the hymn. Larry Hampton, 1994. The trisagion and Revelation 5 doxology given to the Lamb. The song never says He was slain.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/holy-holy-holy-vineyard.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "holy-is-the-lord",
@@ -2534,11 +2579,20 @@
     "timesLogged": 1,
     "yearsSeen": "2023",
     "variants": "Holy is the Lord - F# or G",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Isaiah 6:3 and Nehemiah 8:10 in a corporate voice; the rest describes the singing. Christ is not named.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/holy-is-the-lord.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "hosanna-praise-is-rising",
@@ -2577,11 +2631,20 @@
     "timesLogged": 3,
     "yearsSeen": "2024, 2025, 2026",
     "variants": "How firm a foundation; How Firm a Foundation",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Enfield arrangement (2011, Resolved Music). Scripture's sufficiency, God's purpose in trials, and the keeping of those who flee to Jesus. The cross is not named.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/how-firm-a-foundation.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "how-great-is-our-god",
@@ -2594,11 +2657,20 @@
     "timesLogged": 3,
     "yearsSeen": "2024, 2026",
     "variants": "How Great is Our God; How great is our God; How Great is our God (A)",
-    "notes": "Project calibration example of Weak.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Project calibration example of Weak. Rubric calibration Weak. True fragments of majesty and the Trinity; the Lion and the Lamb named without His work.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/how-great-is-our-god.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "how-great-thou-art",
@@ -2611,11 +2683,20 @@
     "timesLogged": 5,
     "yearsSeen": "2023, 2024, 2025, 2026",
     "variants": "How Great Thou Art; How Great Thou Art (Fast); How great thou art (A); How Great Thou Art (A)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Creation, the cross (God, His Son not sparing), and Christ's return. Stanza 3 must stay.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "1900\u20131989",
-    "report": null
+    "report": "reports/how-great-thou-art.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "how-great-you-are",
@@ -2648,17 +2729,26 @@
     "title": "How High and How Wide",
     "writers": "Mark Altrogge (Sovereign Grace)",
     "year": "1990",
-    "ccli": "301157",
+    "ccli": "435313",
     "family": "Sovereign Grace",
     "confidence": "High",
     "timesLogged": 1,
     "yearsSeen": "2023",
     "variants": "How High and How Wide (F)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Adoption, joint heirs with the Son, mercy to those who should have known wrath, Ephesians 3 love. The cross is not named.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/how-high-and-how-wide.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "humble-king",
@@ -2691,17 +2781,26 @@
     "title": "I Lift My Eyes Up (Psalm 121)",
     "writers": "Brian Doerksen",
     "year": "1990",
-    "ccli": "443531",
+    "ccli": "317936",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 1,
     "yearsSeen": "2023",
     "variants": "I lift my eyes up (A)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Psalm 121:1-2 and a personal prayer for rescue. Christ, the rescue, and the psalm's promises are not sung.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/i-lift-my-eyes-up-psalm-121.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-11-28",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-offer-my-life",

@@ -2,8 +2,8 @@
   "asOf": "28 Nov 2026",
   "uniqueSongs": 194,
   "highConfidence": 194,
-  "graded": 132,
-  "notGraded": 62,
+  "graded": 143,
+  "notGraded": 51,
   "setlistMentionsRaw": 965,
   "timesLoggedSum": 965,
   "families": [
@@ -85,19 +85,19 @@
   "recommendations": [
     {
       "name": "Excellent / Prefer",
-      "count": 52
+      "count": 54
     },
     {
       "name": "Strong",
-      "count": 25
+      "count": 28
     },
     {
       "name": "Acceptable with notes",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Weak",
-      "count": 26
+      "count": 31
     },
     {
       "name": "Avoid",
@@ -107,27 +107,27 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 384
+      "count": 391
     },
     {
       "name": "Strong",
-      "count": 168
+      "count": 177
     },
     {
       "name": "Acceptable with notes",
-      "count": 117
+      "count": 118
     },
     {
       "name": "Weak",
-      "count": 103
+      "count": 111
     },
     {
       "name": "Avoid",
       "count": 24
     }
   ],
-  "loggedGraded": 796,
-  "loggedNotGraded": 169,
+  "loggedGraded": 821,
+  "loggedNotGraded": 144,
   "mostLogged": [
     {
       "title": "King Forevermore (God the Uncreated One)",

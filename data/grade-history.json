@@ -1678,5 +1678,159 @@
       "congregationalUsefulness": 4
     },
     "note": "Official grade. Song batch 14. Empty cross, empty grave, Jesus alive, sin washed. No death, blood, or substitution described."
+  },
+  {
+    "id": "hark-the-herald-angels-sing",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 15. Incarnation, reconciliation, new birth, risen Sun of Righteousness. Cross not named."
+  },
+  {
+    "id": "he-knows-my-name",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 2
+    },
+    "note": "Official grade. Song batch 15. God's knowledge and care of the singer. No Christ, sin, or cross."
+  },
+  {
+    "id": "he-will-keep-you-psalm-121",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 15. Faithful Psalm 121 setting. Christ not named."
+  },
+  {
+    "id": "holy-and-anointed-one",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 15. Christ's titles, resurrection, Word as lamp. No cross; singular love confession."
+  },
+  {
+    "id": "holy-holy-holy-vineyard",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 15. Holy Lamb of God worshiped with the angels. No cross or reason for His worth."
+  },
+  {
+    "id": "holy-is-the-lord",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 15. Isaiah 6:3 chorus; verses about the room's singing. No Christ."
+  },
+  {
+    "id": "how-firm-a-foundation",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 15. Sufficiency of the Word, providence in trials, perseverance. Jesus named as refuge; no cross."
+  },
+  {
+    "id": "how-great-is-our-god",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 15. Calibration Weak. Majesty, Trinity named once, Lamb without the cross."
+  },
+  {
+    "id": "how-great-thou-art",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 15. Creation to cross to second coming; substitution in stanza 3."
+  },
+  {
+    "id": "how-high-and-how-wide",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 15. Adoption and mercy instead of wrath. Cross not named."
+  },
+  {
+    "id": "i-lift-my-eyes-up-psalm-121",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 15. Opening of Psalm 121 and a prayer for help. No Christ or psalm promises."
   }
 ]

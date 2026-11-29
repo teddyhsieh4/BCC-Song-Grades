@@ -78,7 +78,7 @@ An export from the Sheet must not overwrite grade fields. A grade must not inven
 
 ## Data rules
 
-- Identification lives in `songs.json` (194 rows, High confidence as of Sept 2026).
+- Identification lives in `songs.json` (195 rows, High confidence as of Sept 2026).
 - Give every song a permanent `id` that is not its title. Do not rename slugs once links exist.
 - Repertoire membership can be `active`, `retired`, or `not-in-repertoire` on `repertoireStatus` when that field is present. Grade progress uses `status`: `not-graded` or `graded`. Do not delete a row to retire a song.
 - Grade fields (label, five scores, report path, `rubricVersion`, `gradeDate`) live only on the song row in `songs.json`. There is no separate grades file.

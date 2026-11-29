@@ -155,7 +155,7 @@ The congregation never names the resurrection, God's wrath, the Spirit, repentan
 
 ## Identification notes
 
-One hymn. Most hymnals print four stanzas; Spafford's original had more, including one beginning "But, Lord, 'tis for Thee, for Thy coming we wait." Some hymnals change "Though Satan should buffet" to "Though evil should tempt me." The chord sheet would show which wording the church sings. One setlist key is A. CCLI 25376 is the catalog number and needs a SongSelect check.
+One hymn. Most hymnals print four stanzas; Spafford's original had more, including one beginning "But, Lord, 'tis for Thee, for Thy coming we wait." Some hymnals change "Though Satan should buffet" to "Though evil should tempt me." The church sings "Though Satan should buffet." One setlist key is A. CCLI 25376 is the catalog number and needs a SongSelect check.
 
 ---
 

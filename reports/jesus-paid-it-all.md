@@ -1,6 +1,6 @@
 # Jesus Paid It All
 
-**Source:** published public-domain text of Elvina M. Hall's hymn (1865), from Hymnary.org and the *Baptist Hymnal* (1991). Lyrics read 28 Nov 2026. The grade covers Hall's four stanzas and John Grape's refrain. A modern version by Alex Nifong (Passion, CCLI 4689508) adds a bridge; this report grades the hymn. CCLI 22331 is the catalog number and was not confirmed in this pass.
+**Source:** published public-domain text of Elvina M. Hall's hymn (1865), from Hymnary.org and the *Baptist Hymnal* (1991). Lyrics read 28 Nov 2026. The grade covers Hall's four stanzas and John Grape's refrain. The church sings the hymn. A modern version by Alex Nifong (Passion, CCLI 4689508) adds a bridge and is not the setting graded here. CCLI 22331 is the catalog number and was not confirmed in this pass.
 
 - **Slug:** jesus-paid-it-all
 - **Catalog ID:** jesus-paid-it-all
@@ -149,13 +149,13 @@ The congregation never names the resurrection, God's wrath, the Father or the Sp
 - **When it serves the sermon.** Isaiah 1:18, Romans 3:21–26, Romans 7:18–25, Ephesians 2:1–10, Colossians 2:9–14, Revelation 7:9–17, Good Friday, and the Lord's Supper.
 - **Gaps the rest of the hour must cover.** The resurrection. Pair it with *Christ Our Hope in Life and Death* or *Behold Our God*.
 - **Diet sentence.** Three logs in at least three years. It adds grace without merit and Christ's full payment. It never adds the empty tomb.
-- **What not to do.** Do not cut stanza 3. If the band uses the Passion version, do not let its added bridge replace Hall's stanzas.
+- **What not to do.** Do not cut stanza 3. Do not swap in the Passion version's bridge for Hall's stanzas.
 
 ---
 
 ## Identification notes
 
-Two settings share this title. The catalog row (Elvina Hall / John T. Grape, CCLI 22331) is the public-domain hymn. Alex Nifong's 2006 version for Passion (CCLI 4689508) keeps Hall's stanzas and adds a bridge praising the One who paid the debt and was raised from the dead. If the band's chord sheet has that bridge, the catalog row should change to the Nifong setting. Keys are not on file. CCLI 22331 needs a SongSelect check.
+Two settings share this title. The catalog row (Elvina Hall / John T. Grape, CCLI 22331) is the public-domain hymn. Alex Nifong's 2006 version for Passion (CCLI 4689508) keeps Hall's stanzas and adds a bridge praising the One who paid the debt and was raised from the dead. The church sings the hymn, so the catalog row stands. Keys are not on file. CCLI 22331 needs a SongSelect check.
 
 ---
 

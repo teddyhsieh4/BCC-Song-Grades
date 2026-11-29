@@ -173,7 +173,7 @@ The congregation never confesses sin, the cross, the resurrection, God's holines
 
 ## Identification notes
 
-One hymn. The band's chord sheet has three verses: the common first and second stanzas and the "Make me, Savior, wholly Thine" stanza. It leaves out the "Fill me with Thy love and power" stanza and the "sacred flame" stanza found in early printings. The chart is in C at tempo 74 and has no added bridge, so it is the hymn and not the Don Moen setting (CCLI 7111468). Both logs are in 2026: on July 5 it replaced *I Will Trust My Savior Jesus*, and on September 13 the setlist reads "I surrender all replaced..." without naming the song it replaced. CCLI 23189 is the catalog number and needs a SongSelect check.
+One hymn. The band's chord sheet has three verses: the common first and second stanzas and the "Make me, Savior, wholly Thine" stanza. It leaves out the "Fill me with Thy love and power" stanza and the "sacred flame" stanza found in early printings. The chart is in C at tempo 74 and has no added bridge, so it is the hymn and not the Don Moen setting (CCLI 7111468). Both logs are in 2026: on July 5 it replaced *I Will Trust My Savior Jesus*, and on September 13 it replaced *Nothing But the Blood* (the hymn). CCLI 23189 is the catalog number and needs a SongSelect check.
 
 ---
 

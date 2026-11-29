@@ -1538,5 +1538,145 @@
       "congregationalUsefulness": 3
     },
     "note": "Official grade. Song batch 13. A potter-and-clay prayer. Jesus is unnamed. Alternative song suggestions included."
+  },
+  {
+    "id": "come-all-ye-unfaithful",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 14. Christ born for the unfaithful, the Lamb slain for pardon. Published title O Come, All You Unfaithful. CCLI 7162276 -> 7160115."
+  },
+  {
+    "id": "come-let-us-worship-and-bow-down",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 14. Psalm 95:6-7. Jesus is unnamed. CCLI 26856 -> 27329."
+  },
+  {
+    "id": "doxology-praise-god-from-whom-all-blessings-flow",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 14. Trinitarian praise. No gospel work. CCLI 56204 confirmed."
+  },
+  {
+    "id": "enough",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 14. One sacrifice line does not carry the chorus of enough. Jesus is unnamed. Alternative song suggestions included. CCLI 3594726 -> 3599479."
+  },
+  {
+    "id": "forever-grateful",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 14. Clothed with frail humanity, grateful for the cross, seek and save the lost. Year 1985. CCLI 29685 -> 24047."
+  },
+  {
+    "id": "give-thanks",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 14. Thanks for Jesus Christ his Son. The cross is not told. Joel 3:10 ESV says \"I am a warrior.\" The song says \"I am strong.\""
+  },
+  {
+    "id": "glories-of-calvary",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 14. Jesus died for the singer, wrath removed, the risen Lamb. Year 2007 -> 2003. CCLI 4882911 -> 4522940."
+  },
+  {
+    "id": "god-of-wonders",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 14. Holy Creator. Jesus is unnamed. Alternative song suggestions included. CCLI 3118758 -> 3118757."
+  },
+  {
+    "id": "great-is-thy-faithfulness",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 14. The Father's unchanging faithfulness and pardon for sin. The Son is not named."
+  },
+  {
+    "id": "happy-day",
+    "date": "2026-11-28",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 14. Empty cross, empty grave, Jesus alive, sin washed. No death, blood, or substitution described."
   }
 ]

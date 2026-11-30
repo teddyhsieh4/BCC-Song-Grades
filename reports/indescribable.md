@@ -45,7 +45,7 @@ The lyric is reaching for God's greatness shown in creation. Three of these the 
 
 **Not yet logged**
 
-**I Sing the Mighty Power of God** (Isaac Watts, Hymn; public domain, CCLI not checked). The power that made the mountains, seas, and skies, with God's wisdom and goodness seen in every creature and His providence over all.
+**I Sing the Mighty Power of God** (Isaac Watts, Hymn, CCLI 29097). The power that made the mountains, seas, and skies, with God's wisdom and goodness seen in every creature and His providence over all.
 
 ---
 

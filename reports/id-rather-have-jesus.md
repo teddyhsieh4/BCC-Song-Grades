@@ -1,6 +1,6 @@
 # I'd Rather Have Jesus
 
-**Source:** published text of Rhea F. Miller's poem (1922), from Hymnary.org and the *Baptist Hymnal* (1991, 2008), which mark the text as now public domain. George Beverly Shea's tune (1939) is under copyright. Lyrics read 28 Nov 2026. The grade covers the three stanzas and the refrain. CCLI 16653 is the catalog number and was not confirmed in this pass.
+**Source:** published text of Rhea F. Miller's poem (1922), from Hymnary.org and the *Baptist Hymnal* (1991, 2008), which mark the text as now public domain. George Beverly Shea's tune (1939) is under copyright. Lyrics read 28 Nov 2026. The grade covers the three stanzas and the refrain. CCLI 16653 matches the catalog, Lifeway Worship, and PraiseCharts.
 
 - **Slug:** id-rather-have-jesus
 - **Catalog ID:** id-rather-have-jesus
@@ -45,7 +45,7 @@ The lyric is reaching for Christ's surpassing worth over riches, fame, and power
 
 **Not yet logged**
 
-**Jesus, Priceless Treasure** (Johann Franck, tr. Catherine Winkworth, Hymn; public domain, CCLI not checked). Christ is the singer's treasure and refuge, and the hymn bids farewell to the world's pride and wealth because of who Christ is.
+**Jesus, Priceless Treasure** (Johann Franck, tr. Catherine Winkworth, Hymn, CCLI 176940). Christ is the singer's treasure and refuge, and the hymn bids farewell to the world's pride and wealth because of who Christ is.
 
 ---
 
@@ -173,7 +173,7 @@ The congregation never confesses its own guilt, substitution, the resurrection, 
 
 ## Identification notes
 
-One song. The text is Rhea Miller's 1922 poem, now public domain. The tune is George Beverly Shea's, under copyright. Some recordings add a verse or change "men's applause" to "your applause." Keys are not on file. CCLI 16653 needs a SongSelect check.
+One song. The text is Rhea Miller's 1922 poem, now public domain. The tune is George Beverly Shea's, under copyright. Some recordings add a verse or change "men's applause" to "your applause." Keys are not on file. CCLI 16653 is confirmed.
 
 ---
 

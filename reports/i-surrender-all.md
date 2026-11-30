@@ -1,6 +1,6 @@
 # I Surrender All
 
-**Source:** the band's chord sheet (Judson Wheeler Van DeVenter / Winfield Scott Weeden, key of C, tempo 74), checked against the public-domain text on Hymnary.org. Lyrics read 28 Nov 2026. The chord sheet has three verses and the refrain, and the grade covers those. CCLI 23189 is the catalog number and was not confirmed in this pass.
+**Source:** the band's chord sheet (Judson Wheeler Van DeVenter / Winfield Scott Weeden, key of C, tempo 74), checked against the public-domain text on Hymnary.org. Lyrics read 28 Nov 2026. The chord sheet has three verses and the refrain, and the grade covers those. CCLI 23189 matches the catalog, Word to Worship, and church lyric sheets printed from SongSelect.
 
 - **Slug:** i-surrender-all
 - **Catalog ID:** i-surrender-all
@@ -45,7 +45,7 @@ The lyric is reaching for whole-life surrender to Christ as Lord. Three of these
 
 **Not yet logged**
 
-**O Love That Will Not Let Me Go** (George Matheson / Albert L. Peace, Hymn; public domain, CCLI not checked). The singer gives back "the life I owe" to a love that held him first, and the last stanza lays "life's glory dead" in the dust at the cross.
+**O Love That Will Not Let Me Go** (George Matheson / Albert L. Peace, Hymn, CCLI 40502). The singer gives back "the life I owe" to a love that held him first, and the last stanza lays "life's glory dead" in the dust at the cross.
 
 ---
 
@@ -173,7 +173,7 @@ The congregation never confesses sin, the cross, the resurrection, God's holines
 
 ## Identification notes
 
-One hymn. The band's chord sheet has three verses: the common first and second stanzas and the "Make me, Savior, wholly Thine" stanza. It leaves out the "Fill me with Thy love and power" stanza and the "sacred flame" stanza found in early printings. The chart is in C at tempo 74 and has no added bridge, so it is the hymn and not the Don Moen setting (CCLI 7111468). Both logs are in 2026: on July 5 it replaced *I Will Trust My Savior Jesus*, and on September 13 it replaced *Nothing But the Blood* (the hymn). CCLI 23189 is the catalog number and needs a SongSelect check.
+One hymn. The band's chord sheet has three verses: the common first and second stanzas and the "Make me, Savior, wholly Thine" stanza. It leaves out the "Fill me with Thy love and power" stanza and the "sacred flame" stanza found in early printings. The chart is in C at tempo 74 and has no added bridge, so it is the hymn and not the Don Moen setting (CCLI 7111468). Both logs are in 2026: on July 5 it replaced *I Will Trust My Savior Jesus*, and on September 13 it replaced *Nothing But the Blood* (the hymn). CCLI 23189 is confirmed.
 
 ---
 

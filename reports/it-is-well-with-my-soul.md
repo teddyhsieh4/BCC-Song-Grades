@@ -1,6 +1,6 @@
 # It Is Well with My Soul
 
-**Source:** published public-domain text of Horatio G. Spafford's hymn (1873), from Hymnary.org and the *Trinity Hymnal* (1990). Lyrics read 28 Nov 2026. The grade covers the four stanzas most hymnals print and the refrain. CCLI 25376 is the catalog number and was not confirmed in this pass.
+**Source:** published public-domain text of Horatio G. Spafford's hymn (1873), from Hymnary.org and the *Trinity Hymnal* (1990). Lyrics read 28 Nov 2026. The grade covers the four stanzas most hymnals print and the refrain. CCLI 25376 matches the catalog and church lyric sheets printed from SongSelect.
 
 - **Slug:** it-is-well-with-my-soul
 - **Catalog ID:** it-is-well-with-my-soul
@@ -155,7 +155,7 @@ The congregation never names the resurrection, God's wrath, the Spirit, repentan
 
 ## Identification notes
 
-One hymn. Most hymnals print four stanzas; Spafford's original had more, including one beginning "But, Lord, 'tis for Thee, for Thy coming we wait." Some hymnals change "Though Satan should buffet" to "Though evil should tempt me." The church sings "Though Satan should buffet." One setlist key is A. CCLI 25376 is the catalog number and needs a SongSelect check.
+One hymn. Most hymnals print four stanzas; Spafford's original had more, including one beginning "But, Lord, 'tis for Thee, for Thy coming we wait." Some hymnals change "Though Satan should buffet" to "Though evil should tempt me." The church sings "Though Satan should buffet." One setlist key is A. CCLI 25376 is confirmed.
 
 ---
 

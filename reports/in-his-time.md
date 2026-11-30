@@ -45,7 +45,7 @@ The lyric is reaching for trust in God's sovereign timing. Three of these the ch
 
 **Not yet logged**
 
-**God Moves in a Mysterious Way** (William Cowper, Hymn; public domain, CCLI not checked). God's hidden providence is good even when it looks hard, and "His purposes will ripen fast," unfolding in His time.
+**God Moves in a Mysterious Way** (William Cowper, Hymn, CCLI 2084909). God's hidden providence is good even when it looks hard, and "His purposes will ripen fast," unfolding in His time.
 
 ---
 

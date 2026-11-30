@@ -155,7 +155,7 @@ The congregation never names sin as guilt, the resurrection, Christ's reign, God
 
 ## Identification notes
 
-One hymn. Hymnals vary slightly in stanza 2: some print "Threw His loving arms around me, / Drew me back into His way," and others "Raised me up and gently led me / Back into the narrow way." The setlist spelling "wonderous" is a typo. Keys are not on file. CCLI 29418 needs a SongSelect check. The numbers found online for this title belong to newer arrangements or could not be tied to the Rowley / Bilhorn hymn.
+One hymn. The church sings the original Rowley / Bilhorn hymn. Hymnals vary slightly in stanza 2: some print "Threw His loving arms around me, / Drew me back into His way," and others "Raised me up and gently led me / Back into the narrow way." The setlist spelling "wonderous" is a typo. Keys are not on file. CCLI 29418 needs a SongSelect check. The numbers found online for this title belong to newer arrangements or could not be tied to the Rowley / Bilhorn hymn.
 
 ---
 

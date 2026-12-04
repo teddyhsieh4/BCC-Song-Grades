@@ -36,7 +36,7 @@ Use it regularly to confess the eternal reign of the Ancient of Days and the com
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -110,9 +110,9 @@ Mostly yes. Any theist who believes in one eternal King could sing the first two
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 3
 
-The Saviour King and the final face to face are named, and the reign and the coming are clear. The cross and the blood are not, which is why this is a 4.
+The Saviour King, the reign, and the coming face to face are named. The cross, the death, and substitution are not. The score is 3.
 
 ---
 

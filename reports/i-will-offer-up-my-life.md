@@ -36,7 +36,7 @@ Use it sparingly, and only when the rest of the set has already named the gospel
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -73,12 +73,12 @@ The second verse (“You deserve my every breath for You've paid the great cost 
 | Wrath or curse | No | |
 | Cross | Yes | “death on a cross” |
 | Burial | No | |
-| Resurrection | Implied | opened gates, beckoned in |
+| Resurrection | No | |
 | Reign / session | Implied | loving King |
 | Repentance | Implied | broken heart, surrender |
 | Lordship | Yes | King, Lord |
 | Present intercession | No | |
-| Justification / imputed righteousness | Implied | shame away, sin defeated |
+| Justification / imputed righteousness | No | |
 
 ---
 
@@ -104,13 +104,13 @@ Not the whole song. The second verse needs the one who died on a cross and defea
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-“Giving up Your life to death, even death on a cross” is Philippians 2:8. “You took all my shame away, there defeated my sin” and “opened up the gates of heaven” fit the gospel. The lines are true and thin: the song names substitution, propitiation, and the resurrection less clearly than it names the offering of the heart.
+“Giving up Your life to death, even death on a cross” is Philippians 2:8. “You took all my shame away, there defeated my sin” and “opened up the gates of heaven” fit the gospel. The lines are true and thin. The offering of the heart takes more lines than the cross. The opened gates name access, and the resurrection is not named.
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus is Friend, King, and Savior, and the second verse names His death on a cross and the defeat of sin. Substitution is implied. The blood, imputed righteousness, and the empty tomb are absent, and most of the song is about the thankful heart’s response.
+"Even death on a cross" and "You've paid the great cost" state the death. "There defeated my sin" names the sin. "Opened up the gates of heaven" and "took all my shame away" give the result. Most of the song is the singer's thanks. The score is 5.
 
 ---
 
@@ -140,7 +140,7 @@ The second verse is reverent. The opening is more intimate, centered on the sing
 
 ## What the congregation never says
 
-The congregation never names the Spirit, never states substitution beyond the cost paid, and only implies the resurrection in the opened gates. It never speaks as “we.” When the sermon needs propitiation, pair it with Jesus Thank You, whose chorus states it.
+The congregation never names the Spirit or the resurrection. Substitution goes no further than the cost paid. The opened gates are access. It never speaks as “we.” When the sermon needs propitiation, pair it with Jesus Thank You, whose chorus states it.
 
 ---
 

@@ -36,7 +36,7 @@ Feature it, and sing every verse. The fourth verse is the one that must stay: it
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -110,9 +110,9 @@ Not the whole song. A vague theist could sing the earlier verses about God’s p
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-The fourth verse names the cross, our sin as scorn, and the blood that ransomed. That joins the song’s praise of Christ’s wisdom to His saving work, as 1 Corinthians 1 does.
+The fourth verse says "Your blood has ransomed us" and "Once in foolishness we scorned You." The scorn names the sin. The result stops at the ransom. The score is 4.
 
 ---
 

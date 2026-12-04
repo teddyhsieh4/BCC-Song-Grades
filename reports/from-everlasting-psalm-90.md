@@ -36,7 +36,7 @@ Use it regularly when the sermon or the service calls the congregation to face t
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -110,9 +110,9 @@ Yes. Any theist who believes in an everlasting God who rules history could sing 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ, the cross, and the resurrection are not named. “By Your grace You’re making all things new” looks ahead to the new creation, but the lyric does not say who secured that grace. The song exalts the everlasting God of Psalm 90 without preaching the finished work, so it stays at 3.
+Christ is never named. "By Your grace You're making all things new" looks ahead, and the lyric does not say who secured that grace. The score is 2.
 
 ---
 

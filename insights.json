@@ -1,5 +1,5 @@
 {
-  "asOf": "3 Dec 2026",
+  "asOf": "4 Dec 2026",
   "uniqueSongs": 195,
   "highConfidence": 195,
   "graded": 164,
@@ -85,19 +85,19 @@
   "recommendations": [
     {
       "name": "Excellent / Prefer",
-      "count": 58
+      "count": 55
     },
     {
       "name": "Strong",
-      "count": 35
+      "count": 39
     },
     {
       "name": "Acceptable with notes",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Weak",
-      "count": 39
+      "count": 37
     },
     {
       "name": "Avoid",
@@ -107,19 +107,19 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 408
+      "count": 388
     },
     {
       "name": "Strong",
-      "count": 192
+      "count": 209
     },
     {
       "name": "Acceptable with notes",
-      "count": 121
+      "count": 128
     },
     {
       "name": "Weak",
-      "count": 131
+      "count": 127
     },
     {
       "name": "Avoid",
@@ -169,7 +169,7 @@
       "id": "jesus-your-mercy",
       "timesLogged": 14,
       "writers": "Bob Kauflin / Jordan Kauflin / Nathan Stiff (Sovereign Grace)",
-      "recommendation": "Excellent / Prefer"
+      "recommendation": "Strong"
     },
     {
       "title": "Behold Him",
@@ -225,7 +225,7 @@
       "id": "all-things",
       "timesLogged": 10,
       "writers": "Nathan Stiff / David Zimmer (Sovereign Grace)",
-      "recommendation": "Strong"
+      "recommendation": "Acceptable with notes"
     },
     {
       "title": "As the Deer",

@@ -92,7 +92,7 @@ No single line is false.
 | Repentance | Yes, as turning of life | From the hell-bound race to “Yours alone”; “live so all might see” |
 | Lordship | Yes | “Now, Lord, I would be Yours alone”; “use my ransomed life in any way You choose” |
 | Present intercession | No | |
-| Justification / imputed righteousness | Implied | Grace after wrath borne. The word is not used. |
+| Justification / imputed righteousness | No | |
 
 ---
 

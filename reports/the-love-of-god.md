@@ -36,7 +36,7 @@ Feature it, and keep the first stanza: it is where God gives His Son to win the 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -110,9 +110,9 @@ No. A vague theist could not sing “God gave His Son to win” the guilty pair 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-The first stanza names the Son given to win the guilty, the reconciliation of the erring child, and the pardon of sin. The love is shown by what it did.
+"God gave His Son to win" the guilty pair states the gift and its purpose. "Pardoned from his sin" names the sin and the pardon. The death, the blood, and the word cross are not used. The score is 4.
 
 ---
 

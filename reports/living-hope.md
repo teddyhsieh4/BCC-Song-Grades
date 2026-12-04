@@ -58,7 +58,7 @@ The lyric is reaching for a chasm closed by the cross, and for a living hope in 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -148,11 +148,9 @@ The main claims are sound. The category is a 4 because the verb is “wear,” w
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The lyric tells a gospel story. The sinner cannot cross the distance. The Son comes down, takes sin and shame, and the cross is where forgiveness is spoken. The body is buried and raised. Jesus is named as the hope, and the lyric gives His works along with His titles.
-
-Substitution is implied and never stated. Wrath is not named. The chorus says “You have broken every chain / there’s salvation in Your name.” That is true (Acts 4:12), but thinner than verse 2, which already named the cross. The category is a 4 for that reason.
+"To wear my sin and bear my shame" states the death and names the sin. "The cross has spoken, I am forgiven" names the cross and the forgiveness. The body is buried and raised. The score is 5.
 
 ---
 

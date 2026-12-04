@@ -36,7 +36,7 @@ Use it regularly, especially with sermons on discipleship and suffering. The chu
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God's Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -112,9 +112,9 @@ The theology of the hymn is the theology of Romans 8 set as a disciple's prayer.
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Christ is the one the singer follows and the treasure he keeps when he loses all else. "Thou from hence my all shalt be" makes Christ supreme. But the gospel is told in one line, "What a Savior died to win thee," and the hymn says nothing of substitution, resurrection, or His reign. A believer singing it knows what that line means. The hymn itself does not explain it. That is a 3.
+"What a Savior died to win thee" states the death once. The cross the singer takes through the rest of the hymn is the disciple's cross. The score is 4.
 
 ---
 

@@ -36,7 +36,7 @@ Feature it freely. The church has logged it 4 times across at least four years (
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No, as long as stanzas 2 and 3 are sung. "Christ ... has shed His own blood for 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Christ's blood shed for a helpless sinner, sin nailed to the cross in full, and Christ's return are all stated. The cross is the reason the singer's soul is well. The resurrection is not named, so the score is 4.
+Stanza 2 says Christ "has shed His own blood for my soul." Stanza 3 says the sin "is nailed to the cross, and I bear it no more." The sin is named, and the pardon is that the singer bears it no more. The resurrection is not named. The score is 5.
 
 ---
 

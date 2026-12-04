@@ -19,7 +19,7 @@
 
 ## Thesis
 
-God the Father is greatly faithful. There is no shadow of turning with him. He does not change. His compassions do not fail. As he has been, he will be. Morning by morning the singer sees new mercies. All the singer has needed, his hand has provided. Summer and winter, sun, moon, and stars join the witness to his faithfulness, mercy, and love. There is pardon for sin, a peace that endures, his presence to cheer and to guide, strength for today, and hope for tomorrow.
+God the Father is greatly faithful. There is no shadow of turning with Him. He does not change. His compassions do not fail. As He has been, He will be. Morning by morning the singer sees new mercies. All the singer has needed, His hand has provided. Summer and winter, sun, moon, and stars join the witness to His faithfulness, mercy, and love. There is pardon for sin, a peace that endures, His presence to cheer and to guide, strength for today, and hope for tomorrow.
 
 ---
 
@@ -36,7 +36,7 @@ Use it regularly, and sing the third stanza. The church has logged it 5 times ac
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -47,7 +47,7 @@ Rubric version v1. Grade date 2026-11-28.
 
 ## Voice and addressee
 
-The hymn speaks to God. "Thy faithfulness," "O God my Father," "with Thee," "Thy compassions," "Lord, unto me." "Morning by morning new mercies I see" and "all I have needed Thy hand hath provided" are the singer inside that address. The seasons and the stars are called as witnesses. The church sings to the Father about his own constancy.
+The hymn speaks to God. "Thy faithfulness," "O God my Father," "with Thee," "Thy compassions," "Lord, unto me." "Morning by morning new mercies I see" and "all I have needed Thy hand hath provided" are the singer inside that address. The seasons and the stars are called as witnesses. The church sings to the Father about His own constancy.
 
 ---
 
@@ -108,9 +108,9 @@ The first two stanzas can. Faithfulness, no shadow of turning, seedtime and harv
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The Father is named. Pardon for sin and an enduring peace are in the third stanza. That is a gospel word, and it is brief. The Son is not named. The cross, the blood, and the resurrection are absent. The faithfulness, the mercies, and the seasons fill the rest of the hymn. The score is 3 because the pardon is real and the Son's work is left for another song.
+Christ is never named. Pardon for sin is in the third stanza, and it is the Father's pardon. The cross, the blood, and the resurrection are absent. The score is 2.
 
 ---
 
@@ -161,4 +161,4 @@ One hymn. Thomas O. Chisholm wrote the text. William M. Runyan wrote the tune. 1
 
 ## Why this overall label
 
-The hymn says the Father does not change, that his mercies are new every morning, and that there is pardon for sin and a peace that endures. The seasons witness to that faithfulness. The Son is not named. With the pardon stanza kept, the church can use this regularly.
+The hymn says the Father does not change, that His mercies are new every morning, and that there is pardon for sin and a peace that endures. The seasons witness to that faithfulness. The Son is not named. With the pardon stanza kept, the church can use this regularly.

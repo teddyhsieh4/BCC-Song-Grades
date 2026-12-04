@@ -36,7 +36,7 @@ Use it regularly. The church has logged it 6 times across at least four years of
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 2 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God's Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -112,9 +112,9 @@ Every stanza is Scripture set in order, and "God in three Persons" states the ch
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 2
+## Christ-Exalting and Gospel-Saturated: 3
 
-Christ is not named, and the cross is not in the hymn. The Son is present only as one of the "three Persons." The hymn names sin and shows that sinful man cannot see God, then leaves the question of how a sinner can draw near. The hymn was written to teach the doctrine of God, and it does that well. But this category asks about the person and work of Christ, and a song that leaves them out entirely is a serious omission under the rubric. That is the 2.
+"God in three Persons, blessed Trinity" names the Trinity. The hymn tells no work of the Son. "Though the eye of sinful man Thy glory may not see" names sin and the distance, and the hymn does not say how a sinner draws near. The score is 3.
 
 ---
 

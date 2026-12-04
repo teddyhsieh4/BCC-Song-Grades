@@ -54,7 +54,7 @@ The lyric is reaching for praise to God's name from every nation and His soverei
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -126,9 +126,9 @@ Yes. A Jewish or Muslim worshiper could sing every line. "Lord Most High" is a t
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-The song never names Christ and refers to nothing He has done. Psalm 47 and Psalm 97 point forward to a King the New Testament names, and this song stays on the near side of that naming.
+The song never names Christ and refers to nothing He has done. The score is 2.
 
 ---
 

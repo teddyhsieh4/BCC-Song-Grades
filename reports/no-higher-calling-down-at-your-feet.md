@@ -52,7 +52,7 @@ The lyric is reaching for worship as bowing before God's throne in humility and 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God's Character | 2 |
 | Congregational Usefulness and Clarity | 2 |
@@ -126,9 +126,9 @@ It is a 3 because the song is a few true phrases and does not unfold any of them
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is not named, and there is no gospel. The song speaks of mercy in one word and never says where mercy comes from. A congregation could sing it every week and never confess Christ.
+Christ is never named. The song speaks of mercy in one word and never says where mercy comes from. The score is 2.
 
 ---
 

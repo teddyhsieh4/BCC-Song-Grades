@@ -36,7 +36,7 @@ Use it regularly when the service is on grace, and keep Newton's stanzas with th
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ The song carries Newton's stanzas. "Amazing grace, how sweet the sound / That sa
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 5
 
-Newton's stanzas carry a wretch saved by grace. The chorus names the ransom: "My God, my Savior has ransomed me," and "His mercy reigns." The chorus does not name the cross, the blood, or Jesus. Mercy ruling and a Savior who ransoms are as far as the finished work goes in this setting. The score is 3.
+Newton's stanzas name the singer as "a wretch like me." The chorus says "My God, my Savior has ransomed me" and "My chains are gone, I've been set free." Savior is the name the chorus uses. The cross, the blood, and the name Jesus are not in this setting. The ransom, the wretch, and the chains taken away are. The score is 5.
 
 ---
 

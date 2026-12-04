@@ -1,6 +1,6 @@
 # How Great Is Our God
 
-**Source:** published Chris Tomlin / Ed Cash / Jesse Reeves text (2004), first line "The splendor of a King." Lyrics read 28 Nov 2026. CCLI 4348399 is the number in RUBRIC.md and on the catalog row. Copyright 2004, worshiptogether.com songs / sixsteps Music, admin. by Capitol CMG Publishing. The grade covers the two verses, chorus, and "Name above all names" bridge, as the church sings it.
+**Source:** published Chris Tomlin / Ed Cash / Jesse Reeves text (2004), first line "The splendor of a King." Lyrics read 28 Nov 2026. CCLI 4348399 matches the published SongSelect and publisher listings for worshiptogether.com songs / sixsteps Music, admin. by Capitol CMG Publishing, copyright 2004. The grade covers the two verses, chorus, and "Name above all names" bridge, as the church sings it.
 
 - **Slug:** how-great-is-our-god
 - **Catalog ID:** how-great-is-our-god
@@ -25,25 +25,9 @@ God is a King clothed in splendor and light, eternal, holding time in His hands,
 
 ## Overall recommendation
 
-Weak
+Acceptable with notes
 
-Do not feature it. The church has logged it 3 times across at least two years (2024, 2026). This song is the rubric's calibration example of Weak, and this report gives the reasons in terms of the lyric. Verse 2 is the stanza to keep if it is sung, because it names the Trinity and "the Lion and the Lamb." The chorus is a call to sing that says only that God is great. Christ is named by two titles and His work is not told. If it is used, sing it once, short, after a reading that has already named what God has done.
-
----
-
-## Alternative song suggestions
-
-The lyric is reaching for God's majesty, His eternity, the Trinity, and a call to praise His greatness. Two of these the church has already sung, and one is not in the catalog.
-
-**Already sung**
-
-**How Great You Are** (Joel Sczebel / Pat Sczebel, Sovereign Grace, CCLI 6271677). God is great as Creator, great in the Son who was crushed for our rebellion and rose, and great in the King who will return. The chorus is the same words as this song's title, with reasons.
-
-**Behold Our God** (Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge, Sovereign Grace, CCLI 5937510). The God who measures the oceans and needs no counsel is the one who came to die, so majesty and the cross are in one song.
-
-**Not yet logged**
-
-**Praise, My Soul, the King of Heaven** (Henry F. Lyte, hymn, CCLI 800443). A paraphrase of Psalm 103 that praises the King for ransoming, healing, restoring, and forgiving.
+Use it sparingly, after a reading that has already named what God has done. The church has logged it 3 times across at least two years (2024, 2026). Verse 2 is the stanza to keep, because it names the Trinity and "the Lion and the Lamb." The chorus is a call to sing that says only that God is great. Christ is named by two titles, and His work is not told.
 
 ---
 
@@ -52,7 +36,7 @@ The lyric is reaching for God's majesty, His eternity, the Trinity, and a call t
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 2 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -124,9 +108,9 @@ A vague theist could sing verse 1, the chorus, and the bridge unchanged. Verse 2
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 2
+## Christ-Exalting and Gospel-Saturated: 3
 
-Christ is named only by title. "The Lion and the Lamb" and "name above all names" are both Christ titles, and neither is attached to the cross, the resurrection, or His mediation. There is no sin and no salvation. A congregation could sing this without learning that the Lamb died.
+"Father, Spirit, Son" names the Trinity, and "the Lion and the Lamb" names Christ by title. The song tells no work of the Son. The score is 3.
 
 ---
 
@@ -171,10 +155,10 @@ The congregation never names sin, the cross, the blood, the resurrection, God's 
 
 ## Identification notes
 
-One song. Chris Tomlin, Ed Cash, and Jesse Reeves, 2004, from Tomlin's *Arriving*. CCLI 4348399 matches the catalog and RUBRIC.md. Some live arrangements, including Tomlin's own, add the chorus of *How Great Thou Art* as a bridge. The church does not sing it that way, and this grade covers the song alone. Keys on file include A. No arrangement year is on file.
+One song. Chris Tomlin, Ed Cash, and Jesse Reeves, 2004, from Tomlin's *Arriving*. CCLI 4348399 matches the catalog and the published SongSelect listing. Some live arrangements, including Tomlin's own, add the chorus of *How Great Thou Art* as a bridge. The church does not sing it that way, and this grade covers the song alone. Keys on file include A. No arrangement year is on file.
 
 ---
 
 ## Why this overall label
 
-The song strings together true phrases about God's majesty and names the Trinity and the Lion and the Lamb once. It never says what the Lamb did, and its chorus is a call to sing with no content beyond "great." It is the calibration song for Weak in this rubric for those reasons.
+The song names the Trinity in "Father, Spirit, Son" and calls Christ the Lion and the Lamb. It never says what the Lamb did. The chorus is a call to sing that God is great. With verse 2 kept, and with the work of Christ sung somewhere else in the hour, the church can use this now and then.

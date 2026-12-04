@@ -36,7 +36,7 @@ Use it when the sermon is Philippians 2 or Isaiah 53, and sing verse 1. The chur
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -73,7 +73,7 @@ It begins with the incarnation and the cross, then the exaltation and the name. 
 | Wrath or curse | No | |
 | Cross | Yes | “as You hung upon the cross.” |
 | Burial | No | |
-| Resurrection | Implied | “the risen King.” The rising is not narrated. |
+| Resurrection | Yes | “the risen King” |
 | Reign / session | Yes | Exaltation “to the highest place,” and rival thrones falling before “the Lord of all.” No “right hand.” |
 | Repentance | No | |
 | Lordship | Yes | “Every tongue confess that You are Lord,” “King of Kings.” |
@@ -106,13 +106,13 @@ No. “In very nature God,” “hung upon the cross,” and “Lord Jesus our G
 
 “You came to us a man in very nature God” confesses Philippians 2:6-8. The ESV says he was “in the form of God” and was “born in the likeness of men.” The song’s “very nature” is the same confession of deity and humanity in a different wording. “Pierced for our iniquities as You hung upon the cross” joins Isaiah 53:5, “he was pierced for our transgressions” and “crushed for our iniquities,” with the cross. “But God exalted You to the highest place” is Philippians 2:9, “God has highly exalted him.”
 
-“And gave to You the right to bear the name above all names” is that same verse. God “bestowed on him the name that is above every name.” The right to bear the name is the gift. “At the name of Jesus we should bow / Every tongue confess that You are Lord” is Philippians 2:10-11. “When You come in glory” is the return. “The risen King” assumes the resurrection and does not tell it. “Rival thrones will fall before the Lord of all” is the future reign, in the register of Philippians 2:10-11 and Revelation 19:16.
+“And gave to You the right to bear the name above all names” is that same verse. God “bestowed on him the name that is above every name.” The right to bear the name is the gift. “At the name of Jesus we should bow / Every tongue confess that You are Lord” is Philippians 2:10-11. “When You come in glory” is the return. “The risen King” names the resurrection. “Rival thrones will fall before the Lord of all” is the future reign, in the register of Philippians 2:10-11 and Revelation 19:16.
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Christ is the one who came, was pierced, was exalted, will be confessed, and will come again. The cross is explicit, and the iniquities are ours. The resurrection is the phrase “risen King,” not an account of the third day. Burial, wrath, and the empty tomb are unnamed. The finished work is in the song. It is not as fully told as Philippians 2 and 1 Corinthians 15 tell it. That is a 4.
+"Pierced for our iniquities" and "hung upon the cross" state the death and name the sin. "The risen King" names the resurrection. Burial, wrath, and the empty tomb are unnamed. The score is 5.
 
 ---
 
@@ -165,4 +165,4 @@ A PraiseCharts entry under the same CCLI and the same album title shows differen
 
 ## Why this overall label
 
-Verse 1 sings the incarnation, the cross, and our iniquities, and the song goes on to the exaltation, the name God bestowed, the confession, and the coming reign. The resurrection is assumed in “risen King.” The church can use this regularly when the verses are actually sung.
+Verse 1 sings the incarnation, the cross, and our iniquities, and the song goes on to the exaltation, the name God bestowed, the confession, and the coming reign. The lyric names him “the risen King.” The church can use this regularly when the verses are actually sung.

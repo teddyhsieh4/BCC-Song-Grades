@@ -36,7 +36,7 @@ Use it regularly. It is a faithful setting of Psalm 103 that names God forgiving
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -110,9 +110,9 @@ No. A vague theist would have to change God forgiving all iniquities and removin
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 2
 
-The Lord forgives all iniquity and removes our sins as far as east is from west. The score is 4 and not 5 because the Son, the cross, and the resurrection are not named. It is 4 and not 3 because forgiveness and the removal of sin are stated plainly.
+Christ is never named. The Lord forgives all iniquity and removes sins as far as the east is from the west. The Son, the cross, and the resurrection are not in the lyric. The score is 2.
 
 ---
 

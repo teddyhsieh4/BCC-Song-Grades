@@ -39,7 +39,7 @@ The lyric is reaching for Christ's surpassing worth over riches, fame, and power
 
 **Knowing You (All I Once Held Dear)** (Graham Kendrick, CCLI 1045238). Philippians 3 sung nearly line by line: the singer counts all things loss to gain Christ, be found in Him, and share His sufferings and resurrection.
 
-**My Worth Is Not in What I Own** (Keith Getty / Kristyn Getty / Graham Kendrick, Getty, CCLI 7023232). The singer sets wealth, skill, and beauty against the cross and finds worth in the blood of Christ.
+**My Worth Is Not in What I Own** (Keith Getty / Kristyn Getty / Graham Kendrick, Getty, CCLI 7024758). The singer sets wealth, skill, and beauty against the cross and finds worth in the blood of Christ.
 
 **All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). The singer's need is answered by Christ bearing wrath in the singer's place, so the choice of Christ rests on what Christ has done.
 

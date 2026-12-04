@@ -25,25 +25,9 @@ The Father is the singer’s portion, hope, and delight. Jesus is the singer’s
 
 ## Overall recommendation
 
-Weak
+Acceptable with notes
 
-Do not feature it. It appears once in this window, in 2026. Father, Jesus, and Spirit are each named, which is the song’s one clear gift. The Son is “so pure and so kind,” with no death and no resurrection. The refrain is “I love You, my delight.” “I need Your presence day and night” asks for the Spirit as nearness. If it is used, sing all three stanzas, and let another song preach the cross. The names alone are not a reason to feature it.
-
----
-
-## Alternative song suggestions
-
-The lyric is reaching for delight in the Triune God, and for Jesus as the treasure. Two of these the church already sings. One is not in the catalog.
-
-**Already sung**
-
-**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). Logged 11 times across at least four years (2023, 2024, 2025, 2026). Christ is the treasure, and the lyric says why: he suffered in the singer’s place.
-
-**I Will Glory in My Redeemer** (Steve Cook / Vikki Cook, Sovereign Grace, CCLI 3337435). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The glory is in the Redeemer whose blood ransomed the singer.
-
-**Not yet logged**
-
-**Come, Thou Almighty King** (anonymous, about 1757, hymn, public domain). Not in the catalog. No SongSelect number was confirmed in this check. It addresses Father, Son, and Spirit, and asks the Spirit to rule in the people.
+Use it now and then, and sing all three stanzas. It appears once in this window, in 2026. Father, Jesus, and Spirit are each named. The Son is "so pure and so kind," with no death and no resurrection. The refrain is "I love You, my delight." Let another song preach the cross.
 
 ---
 
@@ -52,7 +36,7 @@ The lyric is reaching for delight in the Triune God, and for Jesus as the treasu
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 2 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -124,9 +108,9 @@ Not the whole song. “Jesus, You are my treasure” and “Spirit, You are my c
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 2
+## Christ-Exalting and Gospel-Saturated: 3
 
-Jesus is named as treasure, pure and kind. That is the whole Christology of the song. There is no incarnation, no cross, no resurrection, and no priestly work. The Father’s stanza and the Spirit’s stanza do not supply it. A treasure who is pure and kind, with no death and no resurrection, stays at 2.
+A stanza each names the Father, Jesus, and the Spirit. Jesus is "so pure and so kind." The song tells no death and no resurrection. The score is 3.
 
 ---
 
@@ -177,4 +161,4 @@ Andy Park, Vineyard, CCLI 72161. Evangeliums.net lists that number with the firs
 
 ## Why this overall label
 
-The song speaks to the Father, to Jesus, and to the Spirit by name. The words for the Son are purity and kindness, and the words for the Spirit are comfort and presence. The line the church repeats is “I love You.” That is too thin to feature.
+The song speaks to the Father, to Jesus, and to the Spirit by name. The words for the Son are purity and kindness, and the words for the Spirit are comfort and presence. The line the church repeats is "I love You." With the three names kept, and with the cross sung somewhere else in the hour, the church can use this now and then.

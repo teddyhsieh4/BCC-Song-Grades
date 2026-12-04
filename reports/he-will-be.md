@@ -25,9 +25,9 @@ God has been and will be faithful to His word, gracious to the one who doubts an
 
 ## Overall recommendation
 
-Strong
+Acceptable with notes
 
-Use it regularly on the faithfulness of God or the Exodus pattern of redemption. Keep the third verse and the bridge, because they are where redemption is named. It is Strong and not higher because Christ and the cross are never named. The church has sung it 8 times across at least two years of the 2023–2026 window.
+Use it now and then on the faithfulness of God or the Exodus pattern of redemption. Keep the third verse and the bridge, because they are where redemption is named. Christ and the cross are never named. The church has sung it 8 times across at least two years of the 2023–2026 window.
 
 ---
 
@@ -36,7 +36,7 @@ Use it regularly on the faithfulness of God or the Exodus pattern of redemption.
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ Mostly not. A vague theist could sing the first two verses and the choruses. The
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Redemption is stated (“He has redeemed,” “merciful redeemer”), but through the Exodus picture. Christ, the cross, the blood, and the resurrection are not named, which is why this is a 3.
+Christ is never named. "He has redeemed" and "merciful redeemer" speak in Exodus terms. The cross, the blood, and the resurrection are not named. The score is 2.
 
 ---
 
@@ -161,4 +161,4 @@ This is one song. Catalog CCLI 7253277 matches CityAlight published sources. Var
 
 ## Why this overall label
 
-The song confesses God’s faithfulness to His word and His redemption of His people, in lines that tie to Scripture. It is Strong because Christ and the cross are not named.
+The song confesses God's faithfulness to His word and His redemption of His people in Exodus terms. Christ is never named. With the cross sung somewhere else in the hour, the church can use this now and then.

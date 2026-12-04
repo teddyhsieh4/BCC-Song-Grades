@@ -25,9 +25,9 @@ The singer is forgiven because the King was forsaken, accepted because the King 
 
 ## Overall recommendation
 
-Strong
+Excellent / Prefer
 
-Use it regularly, and keep the verse, because it names the exchange: forgiven because He was forsaken, accepted because He was condemned, alive because He died and rose. The chorus and bridge then declare the King and the joy of honoring Him. The church has sung it 8 times across at least four years of the 2023–2026 window.
+Feature it, and keep the verse, because it names the exchange: forgiven because He was forsaken, accepted because He was condemned, alive because He died and rose. The chorus and bridge then declare the King and the joy of honoring Him. The church has sung it 8 times across at least four years of the 2023–2026 window.
 
 ---
 
@@ -163,4 +163,4 @@ One song. Text and music by Billy J. Foote, 1996. CCLI 2456623. Variants are key
 
 ## Why this overall label
 
-The verse names the exchange, the death and resurrection, and the Spirit within in Scripture’s own terms. It is Strong. Use it regularly and keep the verse.
+The verse names the exchange, the death and resurrection, and the Spirit within in Scripture’s own terms. Feature it, and keep the verse.

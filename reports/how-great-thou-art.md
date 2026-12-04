@@ -36,7 +36,7 @@ Feature it freely. The church has logged it 5 times across at least four years (
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No, as long as stanza 3 is sung. "God, His Son not sparing, / Sent Him to die" a
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The cross, substitution, and Christ's return are all in the lyric, and the hymn presents the cross as the greater wonder than creation. The resurrection is not named, and Christ appears only in the last two stanzas. With stanza 3 in place, the score is 4.
+Stanza 3 says that on the cross "He bled and died to take away my sin." The sin is named, and the taking away of that sin is the result. The resurrection is not named. With stanza 3 in place, the score is 5.
 
 ---
 

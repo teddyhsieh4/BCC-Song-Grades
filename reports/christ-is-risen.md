@@ -58,7 +58,7 @@ The lyric is reaching for grace that finds a wretch, for Christ risen from the g
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -134,9 +134,9 @@ No. “Christ is risen from the grave,” “the God who died came back to life,
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Christ died and is risen from the grave. A wretch is saved. A prodigal comes home. A sinner is called a saint. The people are delivered and redeemed. The scars remain on the one who lives. The word cross is absent, and wrath is absent. The death and the rising are explicit, which keeps this out of the range of a title-only song. The blood and the bearing of sin are not spelled out. The finished work is the death and the resurrection, sung clearly, with the cost left in the scars and in Newton’s wretch.
+"The God who died came back to life" states the death and the resurrection. "Saved a wretch" names the sinner. The lyric also says the people are delivered and redeemed, and that the scars remain on the one who lives. The word cross is absent, and wrath is absent. The score is 5.
 
 ---
 

@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The unfaithful, the weak, the barren, the bitter, and the guilty are called to come. They are not alone. Christ is born for them. He is the Lamb given and slain for pardon, and his promise is peace for those who believe. The one who has nothing is told that Christ himself is the offering.
+The unfaithful, the weak, the barren, the bitter, and the guilty are called to come. They are not alone. Christ is born for them. He is the Lamb given and slain for pardon, and His promise is peace for those who believe. The one who has nothing is told that Christ Himself is the offering.
 
 ---
 
@@ -53,7 +53,7 @@ The song speaks to the congregation and to the unfaithful: "O come," "come know 
 
 ## How the text moves
 
-It calls the unfaithful, the weak, and the unstable, then the barren and those weary of praying. The chorus answers with the birth: Christ is born for you. Later stanzas call the bitter, the broken, the guilty, and the hiding, and tell them there is no need to run. The bridge names the Lamb, the slaying, the pardon, and peace for those who believe. The last call is to the one who has nothing: he is the offering. The invitation gets its ground in the bridge. Without that bridge the song is a welcome.
+It calls the unfaithful, the weak, and the unstable, then the barren and those weary of praying. The chorus answers with the birth: Christ is born for you. Later stanzas call the bitter, the broken, the guilty, and the hiding, and tell them there is no need to run. The bridge names the Lamb, the slaying, the pardon, and peace for those who believe. The last call is to the one who has nothing: He is the offering. The invitation gets its ground in the bridge. Without that bridge the song is a welcome.
 
 ---
 
@@ -122,7 +122,7 @@ Christ is born for the unfaithful. He is the Lamb slain for pardon. Peace is pro
 
 ## Description of God’s Character: 4
 
-He does not leave the unfaithful alone. He gives a Lamb. He pardons by a slaying. He promises peace to those who believe. His love is perfect, and it is tasted by the bitter and the broken. He himself is the offering for the one who has nothing. Mercy is the call to the guilty to stop running. The portrait is the God who comes near with a sacrifice. Holiness and wrath are unnamed. The score is 4.
+He does not leave the unfaithful alone. He gives a Lamb. He pardons by a slaying. He promises peace to those who believe. His love is perfect, and it is tasted by the bitter and the broken. He Himself is the offering for the one who has nothing. Mercy is the call to the guilty to stop running. The portrait is the God who comes near with a sacrifice. Holiness and wrath are unnamed. The score is 4.
 
 ---
 

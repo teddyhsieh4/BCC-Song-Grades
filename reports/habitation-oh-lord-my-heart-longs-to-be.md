@@ -36,7 +36,7 @@ Sing it only with the lines that name Jesus, the shed blood, and the price. It a
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -110,9 +110,9 @@ The opening could be sung by someone who wants God to feel at home in the heart 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is named as the way, the truth, and the life, and as King, Lord, Prince of Peace, and Redeemer. “Shed blood,” “saved my soul,” and “paid the price” point to a redemption. The word cross is not in the lyric, and the lines do not say that he died for sins. The resurrection is not there. Titles with an implied price, and with the saving act left unstated, are a 3.
+"By Your shed blood, the Great Redeemer / You saved my soul, You paid the price" states the blood and the price. Sin is not named. The word cross is not in the lyric, and the resurrection is not there. The score is 4.
 
 ---
 

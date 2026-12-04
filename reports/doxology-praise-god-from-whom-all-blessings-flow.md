@@ -19,7 +19,7 @@
 
 ## Thesis
 
-All blessings flow from God, so every creature below and the heavenly host above are told to praise him. The praise is aimed at the Father, the Son, and the Holy Ghost.
+All blessings flow from God, so every creature below and the heavenly host above are told to praise Him. The praise is aimed at the Father, the Son, and the Holy Ghost.
 
 ---
 
@@ -36,7 +36,7 @@ Use it often, and do not make it carry the morning's gospel by itself. The churc
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 2 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -53,7 +53,7 @@ There is no "I." The lines command praise: creatures here below, and the heavenl
 
 ## How the text moves
 
-It starts with God as the source of every blessing and calls every creature to praise him. It then lifts the praise above the earth to the heavenly host. The last line names the ones who receive that praise: Father, Son, and Holy Ghost. Four lines, and the Amen. Nothing after the names tells a work of the Son. The blessing and the three persons are the whole text.
+It starts with God as the source of every blessing and calls every creature to praise Him. It then lifts the praise above the earth to the heavenly host. The last line names the ones who receive that praise: Father, Son, and Holy Ghost. Four lines, and the Amen. Nothing after the names tells a work of the Son. The blessing and the three persons are the whole text.
 
 ---
 
@@ -84,7 +84,7 @@ It starts with God as the source of every blessing and calls every creature to p
 
 ## Persons of the Trinity named
 
-The Father, the Son, and the Holy Ghost are named in one line. "Praise God, from whom all blessings flow" and "praise Him" are the same God, and the last line says who he is. All three persons are in the text. No work of any person is told.
+The Father, the Son, and the Holy Ghost are named in one line. "Praise God, from whom all blessings flow" and "praise Him" are the same God, and the last line says who He is. All three persons are in the text. No work of any person is told.
 
 ---
 
@@ -108,9 +108,9 @@ No. "Praise Father, Son, and Holy Ghost" cannot be moved to another god. "Praise
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 2
+## Christ-Exalting and Gospel-Saturated: 3
 
-The Son is named, with the Father and the Holy Ghost, as the one the creation praises. The cross, the blood, the incarnation, and the resurrection are absent. Trinitarian praise with no account of the Son's work gives a 2.
+"Praise Father, Son, and Holy Ghost" names the Trinity. The four lines tell no work of the Son. The score is 3.
 
 ---
 

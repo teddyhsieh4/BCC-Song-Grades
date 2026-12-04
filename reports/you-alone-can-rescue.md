@@ -36,7 +36,7 @@ Use it now and then. The church has logged it 7 times across at least four years
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God's Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -112,9 +112,9 @@ Nothing in the lyric is wrong, and the stress on God's sole agency in salvation 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The song is about salvation, and it gives God all the credit. That is its strength. But Christ is present only by implication in "You came down to find us." He is never named, His death is never sung, and the way across the "great divide" is never explained. A congregation could sing this every week and never confess that the rescue happened at a cross. Under the rubric, a song that points to Christ without the cross is a 3.
+Jesus is never named. "You came down to find us" says that God came down. The death is not sung, and the way across the divide is not explained. The score is 2.
 
 ---
 

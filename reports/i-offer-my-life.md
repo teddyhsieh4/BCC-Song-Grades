@@ -52,7 +52,7 @@ The lyric is reaching for consecration: handing over a whole life, including the
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God's Character | 2 |
 | Congregational Usefulness and Clarity | 2 |
@@ -128,9 +128,9 @@ The score stays at 3 because each of those texts comes with a ground the song dr
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ does not appear in this song. His name is absent, no title points to Him, and nothing He did is mentioned. The rubric puts titles without the finished work at 2–3; this lyric has neither the titles nor the work. A prayer addressed to the Father can still rest on the Son's work. This lyric gives no sign that it does. In a church that wants the gospel in the people's mouths every week, that is the most serious gap a lyric can have.
+Christ is never named. No title points to Him, and nothing He did is mentioned. The score is 2.
 
 ---
 

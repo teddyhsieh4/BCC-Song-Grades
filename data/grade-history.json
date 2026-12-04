@@ -2126,5 +2126,887 @@
       "congregationalUsefulness": 4
     },
     "note": "Official grade. Song batch 17. Matt Redman setting. Hebrews 10 and 12: Christ's blood as advocate and our bold access, sung as 'we'."
+  },
+  {
+    "id": "hark-the-herald-angels-sing",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Excellent / Prefer -> Strong. Christ-Exalting 4 -> 3. Scores 5/3/5/4/5. Resurrection inventory Yes -> No."
+  },
+  {
+    "id": "you-are-my-king-amazing-love",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Strong -> Excellent / Prefer. Christ-Exalting stays 5. Scores 5/5/4/4/5."
+  },
+  {
+    "id": "amazing-grace-my-chains-are-gone",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 5. Scores now 4/5/4/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "at-the-cross-love-ran-red",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/3/3/4. Label Acceptable with notes -> Strong."
+  },
+  {
+    "id": "christ-is-risen",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Avoid",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/3/3/4. Label unchanged: Avoid."
+  },
+  {
+    "id": "god-and-god-alone",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/4/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "hail-to-the-king",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/4/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "he-is-worthy",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 5/5/5/5/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "how-great-thou-art",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 5/5/4/4/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "i-stand-in-awe",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/4/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "i-will-offer-up-my-life",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 5,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 5. Scores now 3/5/2/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "it-is-well-with-my-soul",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 5/5/4/4/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "jesus-messiah",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/4/3/4. Label unchanged: Strong."
+  },
+  {
+    "id": "jesus-paid-it-all",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 5/5/4/3/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "living-hope",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Avoid",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/3/3/4. Label unchanged: Avoid."
+  },
+  {
+    "id": "my-jesus-i-love-thee",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/3/3/4. Label unchanged: Strong."
+  },
+  {
+    "id": "my-savior-my-god",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/3/3/3. Label unchanged: Strong."
+  },
+  {
+    "id": "nothing-but-the-blood-hymn",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 5/5/4/2/4. Label unchanged: Strong."
+  },
+  {
+    "id": "nothing-but-the-blood-what-can-wash-away-my-sin",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/4/3/4. Label unchanged: Strong."
+  },
+  {
+    "id": "o-great-god",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 5/5/4/4/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "sacrifice-of-love",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 5. Scores now 4/5/3/3/4. Label unchanged: Strong."
+  },
+  {
+    "id": "habitation-oh-lord-my-heart-longs-to-be",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/3/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "here-i-am-to-worship",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 4/4/3/3/3. Label Acceptable with notes -> Strong."
+  },
+  {
+    "id": "i-will-trust-my-savior-jesus",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/2/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "in-remembrance-of-me-do-this-in-remembrance",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/4/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "jesus-i-my-cross-have-taken",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 5/4/3/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "jesus-lord-of-heaven",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/3/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "jesus-youre-the-sweetest-name-of-all",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/2/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "offering",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 4/4/3/3/3. Label Acceptable with notes -> Strong."
+  },
+  {
+    "id": "once-again",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/2/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "son-of-god",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 4,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 4. Scores now 3/4/2/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "doxology-praise-god-from-whom-all-blessings-flow",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 2 -> 3. Scores now 5/3/5/4/5. Label unchanged: Strong."
+  },
+  {
+    "id": "holy-holy-holy",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 2 -> 3. Scores now 5/3/5/5/5. Label unchanged: Strong."
+  },
+  {
+    "id": "how-great-is-our-god",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 2 -> 3. Scores now 3/3/3/3/3. Label Weak -> Acceptable with notes."
+  },
+  {
+    "id": "my-delight",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 2 -> 3. Scores now 3/3/2/3/3. Label Weak -> Acceptable with notes."
+  },
+  {
+    "id": "10-000-reasons-bless-the-lord",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 2
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/3/3/2. Label unchanged: Weak."
+  },
+  {
+    "id": "he-knows-my-name",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 2
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/2/3/2. Label unchanged: Weak."
+  },
+  {
+    "id": "i-offer-my-life",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/2/2/2. Label unchanged: Weak."
+  },
+  {
+    "id": "in-his-time",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/2/2/2. Label unchanged: Weak."
+  },
+  {
+    "id": "indescribable",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/4/3/3. Label unchanged: Weak."
+  },
+  {
+    "id": "let-everything-that-has-breath",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/3/2/3. Label unchanged: Weak."
+  },
+  {
+    "id": "lord-most-high",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/4/3/3. Label unchanged: Weak."
+  },
+  {
+    "id": "no-higher-calling-down-at-your-feet",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 1 -> 2. Scores now 3/2/2/2/2. Label unchanged: Weak."
+  },
+  {
+    "id": "all-hail-the-power-of-jesus-name",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/5/4/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "christ-our-wisdom",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/5/5/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "come-thou-fount-of-every-blessing",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/4/4/5. Label Excellent / Prefer -> Strong."
+  },
+  {
+    "id": "i-stand-amazed-how-marvelous",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/4/5/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "jesus-your-mercy",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/4/4/5. Label Excellent / Prefer -> Strong."
+  },
+  {
+    "id": "the-lord-is-my-salvation",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/4/5/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "the-love-of-god",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/5/4/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "the-solid-rock-my-hope-is-built",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 5 -> 4. Scores now 5/4/5/5/5. Label unchanged: Excellent / Prefer."
+  },
+  {
+    "id": "ancient-of-days",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 3. Scores now 4/3/5/5/5. Label unchanged: Strong."
+  },
+  {
+    "id": "happy-day",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 3. Scores now 4/3/3/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "knowing-you-all-i-once-held-dear",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 3. Scores now 4/3/3/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "speak-o-lord",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 3. Scores now 5/3/5/4/5. Label Excellent / Prefer -> Strong."
+  },
+  {
+    "id": "all-things",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 2. Scores now 4/2/4/4/4. Label Strong -> Acceptable with notes."
+  },
+  {
+    "id": "bless-the-lord-o-my-soul-psalm-103-sovereign-grace",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 4 -> 2. Scores now 5/2/4/4/5. Label unchanged: Strong."
+  },
+  {
+    "id": "from-everlasting-psalm-90",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 2. Scores now 5/2/5/4/4. Label unchanged: Strong."
+  },
+  {
+    "id": "great-is-thy-faithfulness",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 2. Scores now 5/2/4/5/5. Label unchanged: Strong."
+  },
+  {
+    "id": "he-will-be",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 2. Scores now 4/2/4/4/5. Label Strong -> Acceptable with notes."
+  },
+  {
+    "id": "you-alone-can-rescue",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE recalibration Dec 4. Christ-Exalting 3 -> 2. Scores now 4/2/4/3/4. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "come-thou-fount-of-every-blessing",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. The band sings the closing stanza that begins \"O that day when freed from sinning,\" and that stanza states the result. Christ-Exalting 4 -> 5. Scores now 5/5/4/4/5. Label Strong -> Excellent / Prefer."
+  },
+  {
+    "id": "my-worth-is-not-in-what-i-own",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. Label Excellent / Prefer -> Strong. Scores unchanged at 5/4/4/3/5. A lower Character score should not sit above the 5/4/4/4/5 songs ruled Strong."
   }
 ]

@@ -25,9 +25,9 @@ The church asks the Lord to speak through His Word so that His truth takes root,
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-Feature it freely when the sermon turns on the written Word, the sufficiency of Scripture, or how God forms His church through ordinary means. The church has sung it 7 times across at least four years of the 2023–2026 window.
+Use it regularly when the sermon turns on the written Word, the sufficiency of Scripture, or how God forms His church through ordinary means. The church has sung it 7 times across at least four years of the 2023–2026 window.
 
 ---
 
@@ -36,7 +36,7 @@ Feature it freely when the sermon turns on the written Word, the sufficiency of 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No. A vague theist could not sing about “the food of Your Holy Word” and “
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 3
 
-Christ is named once, as the light seen in His people’s good deeds (Matthew 5:16). The song exalts the Lord who speaks, but it does not state the cross, substitution, or the resurrection, which is why this is a 4.
+Christ is named once, as the light seen in His people's good deeds. The song does not state the cross, the death, or substitution. The score is 3.
 
 ---
 
@@ -161,4 +161,4 @@ This is one song. Catalog CCLI 4615235 matches published sources. Variants on fi
 
 ## Why this overall label
 
-The song is a corporate prayer for the Word to be planted deep, to shape the church into Christ’s likeness, and to fill the earth with God’s glory. Each petition ties to a text, and its one gap is the finished work.
+The song is a corporate prayer for the Word to be planted deep, to shape the church into Christ's likeness, and to fill the earth with God's glory. Christ is named once, as the light in His people's good deeds. The cross, the death, and substitution are not stated. Use it regularly when the Word is the sermon.

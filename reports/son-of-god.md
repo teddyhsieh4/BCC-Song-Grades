@@ -36,7 +36,7 @@ Use it now and then, once the service has already said the cross in plain words.
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -110,9 +110,9 @@ Someone who will not say the name of Jesus can still sing the first verse. “Sh
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-The lamb, the blood, and freedom are the finished work in a short form. “Broken” is the suffering. “Redeemer of my soul” and “Come again and lead Your people home” give the song a future. The word cross is absent. Resurrection is absent. Sin is assumed in “forgiven” and never spoken. A lamb and blood keep the song from being only a list of titles. The work is still one verse, set beside an altar of love and a chorus about being overcome.
+"Precious lamb, our freedom's in Your blood" and "broken on the altar of love" state a sacrifice. The singer answers as one forgiven. Sin is never spoken. The word cross is absent, and the resurrection is absent. The score is 4.
 
 ---
 

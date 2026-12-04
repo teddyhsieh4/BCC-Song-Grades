@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The Lord of all creation, of water, earth, and sky, has the heavens as his tabernacle. He is the God of wonders beyond our galaxy, holy, and the universe declares his majesty. He is Lord of heaven and earth. Early in the morning the singer celebrates the light. In the darkness the singer calls his name. A later pass asks the precious Lord to reveal his heart and the Father to hold the singer.
+The Lord of all creation, of water, earth, and sky, has the heavens as His tabernacle. He is the God of wonders beyond our galaxy, holy, and the universe declares His majesty. He is Lord of heaven and earth. Early in the morning the singer celebrates the light. In the darkness the singer calls the Lord's name. A later pass asks the precious Lord to reveal His heart and the Father to hold the singer.
 
 ---
 
@@ -33,19 +33,19 @@ Do not feature it. The church has logged it 2 times across at least two years (2
 
 ## Alternative song suggestions
 
-The lyric is reaching for the God of creation, his holiness, and a majesty the universe declares. Three of these the church has already sung. One is not in the catalog.
+The lyric is reaching for the God of creation, His holiness, and a majesty the universe declares. Three of these the church has already sung. One is not in the catalog.
 
 **Already sung**
 
 **Only a Holy God** (Michael Farren / Dustin Smith / Jonny Robinson / Rich Thompson, CityAlight, CCLI 7073332). Logged 8 times across at least four years (2023, 2024, 2025, 2026). The song asks who else commands the hosts of heaven, and holiness is the answer.
 
-**Behold Our God** (Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge, Sovereign Grace, CCLI 5937510). Logged 10 times across at least four years (2023, 2024, 2025, 2026). There is none like the God enthroned, and the church is told to behold him.
+**Behold Our God** (Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge, Sovereign Grace, CCLI 5937510). Logged 10 times across at least four years (2023, 2024, 2025, 2026). There is none like the God enthroned, and the church is told to behold Him.
 
 **How Great Thou Art** (Stuart K. Hine, hymn, CCLI 14181). Logged 5 times across at least four years (2023, 2024, 2025, 2026). The worlds, the woods, the cross, and the coming are in the hymn. It is in the catalog and not yet graded.
 
 **Not yet logged**
 
-**Immortal, Invisible, God Only Wise** (Walter Chalmers Smith, hymn, CCLI 124466). Not in the catalog. The Lord is immortal and only wise, and the church blesses his great name in light inaccessible.
+**Immortal, Invisible, God Only Wise** (Walter Chalmers Smith, hymn, CCLI 124466). Not in the catalog. The Lord is immortal and only wise, and the church blesses His great name in light inaccessible.
 
 ---
 
@@ -65,13 +65,13 @@ Rubric version v1. Grade date 2026-11-28.
 
 ## Voice and addressee
 
-The first verse speaks about the Lord of creation and then to him: "The heavens are Your tabernacle." The chorus addresses him: "You are holy," "Your majesty." The second verse is the singer: "I will celebrate the light," "I will call Your name." A later chorus asks "reveal Your heart to me" and "Father, hold me." The holiness is his. The holding is the singer's request.
+The first verse speaks about the Lord of creation and then to Him: "The heavens are Your tabernacle." The chorus addresses Him: "You are holy," "Your majesty." The second verse is the singer: "I will celebrate the light," "I will call Your name." A later chorus asks "reveal Your heart to me" and "Father, hold me." The holiness is His. The holding is the singer's request.
 
 ---
 
 ## How the text moves
 
-It starts with the Lord of water, earth, and sky, and with glory to the Lord on high. The chorus calls him God of wonders beyond our galaxy, holy, and says the universe declares his majesty, then names him Lord of heaven and earth. The next verse is morning light and stumbling in the darkness, calling his name by night. The chorus returns and adds the precious Lord, the revealed heart, and the Father who holds. Hallelujahs to the Lord of heaven and earth may close it. The first chorus is creation and holiness. The second pass is the singer held.
+It starts with the Lord of water, earth, and sky, and with glory to the Lord on high. The chorus calls Him God of wonders beyond our galaxy, holy, and says the universe declares His majesty, then names Him Lord of heaven and earth. The next verse is morning light and stumbling in the darkness, calling the Lord's name by night. The chorus returns and adds the precious Lord, the revealed heart, and the Father who holds. Hallelujahs to the Lord of heaven and earth may close it. The first chorus is creation and holiness. The second pass is the singer held.
 
 ---
 
@@ -122,7 +122,7 @@ Yes. "Lord of all creation," "You are holy," "the universe declares Your majesty
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-"The heavens are Your tabernacle" stands near Psalm 19:1, the heavens declare the glory of God, and near Isaiah 40:22, he stretches out the heavens. "The universe declares Your majesty" is that declaration in the song's words. "You are holy, holy" agrees with Isaiah 6:3 in a shortened form. The song does not sing the rest of the seraphim's word, and it does not say why the Lord is holy. "Lord of heaven and earth" agrees with Acts 17:24, the God who made the world. "When I stumble in the darkness I will call Your name" is the singer's resolve. "Beyond our galaxy" and "reveal Your heart to me" are the song's own pictures. The creation lines can be tied to texts in part. The score stays at 3 because the song praises size and holiness and does not unfold a passage.
+"The heavens are Your tabernacle" stands near Psalm 19:1, the heavens declare the glory of God, and near Isaiah 40:22, He stretches out the heavens. "The universe declares Your majesty" is that declaration in the song's words. "You are holy, holy" agrees with Isaiah 6:3 in a shortened form. The song does not sing the rest of the seraphim's word, and it does not say why the Lord is holy. "Lord of heaven and earth" agrees with Acts 17:24, the God who made the world. "When I stumble in the darkness I will call Your name" is the singer's resolve. "Beyond our galaxy" and "reveal Your heart to me" are the song's own pictures. The creation lines can be tied to texts in part. The score stays at 3 because the song praises size and holiness and does not unfold a passage.
 
 ---
 
@@ -140,13 +140,13 @@ Jesus is not named. The cross, the blood, and the resurrection are absent. The F
 
 ## Description of God’s Character: 3
 
-He is Lord of creation, of water, earth, and sky. The heavens are his tabernacle. He is holy. His majesty is declared by the universe. He is Lord of heaven and earth. He is Father, and he is asked to hold the singer and to reveal his heart. Holiness is named. Justice, wrath, and the love that acts in the Son are unnamed. The portrait is a holy Creator who is also near enough to hold.
+He is Lord of creation, of water, earth, and sky. The heavens are His tabernacle. He is holy. His majesty is declared by the universe. He is Lord of heaven and earth. He is Father, and He is asked to hold the singer and to reveal His heart. Holiness is named. Justice, wrath, and the love that acts in the Son are unnamed. The portrait is a holy Creator who is also near enough to hold.
 
 ---
 
 ## Congregational Usefulness and Clarity: 3
 
-Two logs across at least two years means it is occasional. The chorus is easy. A congregation can learn that God is holy and that the creation declares his majesty. They cannot learn the Son. "Beyond our galaxy" will be remembered as scale. "Father, hold me" will be remembered as comfort. The holiness line is the one worth keeping, and only after Scripture has named the Holy One as the God of the gospel.
+Two logs across at least two years means it is occasional. The chorus is easy. A congregation can learn that God is holy and that the creation declares His majesty. They cannot learn the Son. "Beyond our galaxy" will be remembered as scale. "Father, hold me" will be remembered as comfort. The holiness line is the one worth keeping, and only after Scripture has named the Holy One as the God of the gospel.
 
 ---
 
@@ -179,4 +179,4 @@ One song. Marc Byrd and Steve Hindalong, 2000, from the City on a Hill project. 
 
 ## Why this overall label
 
-The song says the Lord of creation is holy and that the universe declares his majesty, and it asks the Father to hold the singer and to reveal his heart. No line is false. Jesus is not named, and another worshiper could sing the song unchanged. The label is Weak.
+The song says the Lord of creation is holy and that the universe declares His majesty, and it asks the Father to hold the singer and to reveal His heart. No line is false. Jesus is not named, and another worshiper could sing the song unchanged. The label is Weak.

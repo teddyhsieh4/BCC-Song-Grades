@@ -36,7 +36,7 @@ Use it when the service is on the uniqueness of God and the name of Jesus, and s
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -73,7 +73,7 @@ It starts with one church, one faith, one anthem, then one cross, one grace, and
 | Wrath or curse | No | |
 | Cross | Yes | “One cross, one grace, one name that saves.” |
 | Burial | No | |
-| Resurrection | No | “Who else can raise us from the grave?” The line raises the church. |
+| Resurrection | Partly | “Who else can raise us from the grave?” The rising in the line is the church’s. |
 | Reign / session | Yes | “You are forever seated on Your throne.” “Every knee will bow down.” |
 | Repentance | No | |
 | Lordship | Yes | The name that saves, the throne, every knee. |
@@ -110,9 +110,9 @@ No. “One cross, one grace, one name that saves,” “wash our sin away,” �
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The song names the cross and the saving name. “One cross, one grace, one name that saves” and “Jesus, all praise to You belongs” put that name on Jesus. “Who else can wash our sin away” says sin is washed. The song never states substitution. The blood and a death in the sinner’s place are absent from the lyric. “Who else can raise us from the grave” raises the church. The verses confess one cross and one saving name, and they leave the exchange unsaid.
+"One cross, one grace, one name that saves" names the cross. "Who else can wash our sin away?" names sin and a cleansing. The cross is named. The death is not described. The score is 5.
 
 ---
 

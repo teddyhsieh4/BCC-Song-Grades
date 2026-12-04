@@ -36,7 +36,7 @@ Feature it. The church has logged it 3 times across at least three years (2023, 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No. "Crown Him Lord of all," "ye ransomed from the fall," and "The God incarnate
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is the one crowned Lord of all. He ransoms from the fall and saves by grace. He is God incarnate and man divine, the heir of David, the Stem of Jesse. Sinners are pointed to the gall. The word cross is absent, and the resurrection is absent. The ransom, the incarnation, and the passion are in the stanzas. That is the finished work sung as a coronation.
+"Ye ransomed from the fall" states a ransom. Sin sits in "the fall" and in "the wormwood and the gall," and the sins are not listed. The word cross is absent, and the resurrection is absent. The score is 4.
 
 ---
 

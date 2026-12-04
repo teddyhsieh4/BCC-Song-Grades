@@ -25,9 +25,9 @@ There is a place where mercy reigns and grace runs deep, and the love the singer
 
 ## Overall recommendation
 
-Acceptable with notes
+Strong
 
-Use it sparingly, and only when the sermon has already set the cross in plain words. The church has logged it once, in 2025. "Where Your love ran red and my sin washed white" and "Here You saved my life" have to stay. "I surrender my life" and "I'm in awe of You" share the chorus with that washing. Love running red is the picture of the blood. The resurrection and a fuller account of the exchange belong in the rest of the hour.
+Use it regularly, and keep the chorus lines that put the singer at the cross. The church has logged it once, in 2025. "Where Your love ran red and my sin washed white" and "Here You saved my life" have to stay. "I surrender my life" and "I'm in awe of You" share the chorus with that washing. Love running red is the picture of the blood. The resurrection belongs in the rest of the hour.
 
 ---
 
@@ -36,7 +36,7 @@ Use it sparingly, and only when the sermon has already set the cross in plain wo
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ No. "At the cross," "my sin washed white," and "I owe all to You, Jesus" cannot 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus is named. The cross is named. Sin is washed white there, shame loses its power, and Jesus saved the singer's life. Peace with God and forgiveness are located at that place. The blood is in the phrase "love ran red." Wrath is absent, and the resurrection is absent. The finished work is the cross that washes and saves, sung in the chorus, with the cost left in the color of the love.
+The chorus names the cross, the singer's sin, and what that death did. "Where Your love ran red and my sin washed white" puts the sin at the cross, and "love ran red" is the blood. The same chorus locates peace with God and forgiveness there, and "Here You saved my life" says the result. The resurrection is not in the lyric. The score is 5.
 
 ---
 
@@ -161,4 +161,4 @@ One song. The five writers and the year 2014 match the catalog. Integrity Worshi
 
 ## Why this overall label
 
-The chorus puts the singer at the cross, says love ran red and sin washed white, and says Jesus saved the singer's life. Surrender and awe take as many words as the washing. With the washing kept, and with the resurrection sung somewhere else in the hour, the church can use this now and then.
+The chorus says "Where Your love ran red and my sin washed white" and "Here You saved my life," and it names peace with God and forgiveness. Surrender and awe share the chorus with that washing. With the washing kept, the church can use this regularly, and let another song sing the resurrection.

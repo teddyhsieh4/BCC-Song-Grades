@@ -95,7 +95,7 @@
     "report": "reports/habitation-oh-lord-my-heart-longs-to-be.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -121,7 +121,7 @@
     "report": "reports/hail-to-the-king.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -147,7 +147,7 @@
     "report": "reports/he-is-worthy.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 5,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -174,7 +174,7 @@
     "gradeDate": "2026-10-28",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -224,7 +224,7 @@
     "report": "reports/jesus-youre-the-sweetest-name-of-all.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -297,12 +297,12 @@
     "variants": "My delight",
     "notes": "Confirmed Andy Park Vineyard setting, CCLI 72161. Year corrected from 1993 to 1987 (likely; Evangeliums.net). Spirit stanza is part of the text.",
     "status": "graded",
-    "recommendation": "Weak",
+    "recommendation": "Acceptable with notes",
     "era": "1900\u20131989",
     "report": "reports/my-delight.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 2,
+      "christExalting": 3,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -380,7 +380,7 @@
     "report": "reports/sacrifice-of-love.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -406,7 +406,7 @@
     "report": "reports/son-of-god.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -531,12 +531,12 @@
     "variants": "All Things; All Things (C); All Things (D)",
     "notes": "2024 SGM Stiff/Zimmer is the song this church has been logging since 2024. Older 1998 Altrogge SGM title shares the name but does not fit the usage window.",
     "status": "graded",
-    "recommendation": "Strong",
+    "recommendation": "Acceptable with notes",
     "era": "2020\u20132025",
     "report": "reports/all-things.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -692,7 +692,7 @@
     "report": "reports/christ-is-risen.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -822,7 +822,7 @@
     "report": "reports/god-and-god-alone.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -1056,7 +1056,7 @@
     "report": "reports/jesus-lord-of-heaven.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -1108,7 +1108,7 @@
     "report": "reports/the-love-of-god.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -1160,7 +1160,7 @@
     "report": "reports/10-000-reasons-bless-the-lord.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 2
@@ -1264,7 +1264,7 @@
     "report": "reports/all-hail-the-power-of-jesus-name.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -1342,7 +1342,7 @@
     "report": "reports/amazing-grace-my-chains-are-gone.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -1368,7 +1368,7 @@
     "report": "reports/ancient-of-days.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 3,
       "objectivity": 5,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -1467,12 +1467,12 @@
     "variants": "At the cross (love ran red)",
     "notes": "Chris Tomlin, Ed Cash, Matt Armstrong, Jonas Myrin, and Matt Redman, 2014. CCLI 7017786. Catalog 7017785 did not attach to this lyric. Use this row when the setlist said \"love ran red.\"",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Strong",
     "era": "2010\u20132019",
     "report": "reports/at-the-cross-love-ran-red.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -1601,7 +1601,7 @@
     "report": "reports/bless-the-lord-o-my-soul-psalm-103-sovereign-grace.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -1757,7 +1757,7 @@
     "report": "reports/christ-our-wisdom.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 5,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -1965,7 +1965,7 @@
     "report": "reports/doxology-praise-god-from-whom-all-blessings-flow.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 2,
+      "christExalting": 3,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -2068,7 +2068,7 @@
     "report": "reports/from-everlasting-psalm-90.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -2198,7 +2198,7 @@
     "report": "reports/great-is-thy-faithfulness.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -2250,7 +2250,7 @@
     "report": "reports/happy-day.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 3,
       "objectivity": 3,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -2271,12 +2271,12 @@
     "variants": "Hark the Herald Angels; Hark, the Herald Angels Sing (Replacing Because he lives)",
     "notes": "Wesley's carol: the incarnate Deity, God and sinners reconciled, born to give second birth. The cross is not named.",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
     "report": "reports/hark-the-herald-angels-sing.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 3,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -2327,7 +2327,7 @@
     "report": "reports/he-knows-my-name.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 2
@@ -2348,13 +2348,13 @@
     "variants": "He will be; He Will Be; He Will Be - A; He Will Be (Bb)",
     "notes": "Fits 2025\u20132026 appearance pattern.",
     "status": "graded",
-    "recommendation": "Strong",
+    "recommendation": "Acceptable with notes",
     "era": "2020\u20132025",
     "report": "reports/he-will-be.md",
     "gradeDate": "2026-10-28",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -2425,12 +2425,12 @@
     "variants": "Here I Am to Worship; Here I Am to Worship - E; Here I am to worship - E; Here I Am to Worship (E); Here I am to worship (D)",
     "notes": "",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
     "report": "reports/here-i-am-to-worship.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -2534,7 +2534,7 @@
     "report": "reports/holy-holy-holy.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 2,
+      "christExalting": 3,
       "objectivity": 5,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -2659,12 +2659,12 @@
     "variants": "How Great is Our God; How great is our God; How Great is our God (A)",
     "notes": "Project calibration example of Weak. Rubric calibration Weak. True fragments of majesty and the Trinity; the Lion and the Lamb named without His work.",
     "status": "graded",
-    "recommendation": "Weak",
+    "recommendation": "Acceptable with notes",
     "era": "2000\u20132009",
     "report": "reports/how-great-is-our-god.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 2,
+      "christExalting": 3,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -2690,7 +2690,7 @@
     "report": "reports/how-great-thou-art.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -2820,7 +2820,7 @@
     "report": "reports/i-offer-my-life.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 2,
       "godsCharacter": 2,
       "congregationalUsefulness": 2
@@ -2846,7 +2846,7 @@
     "report": "reports/i-stand-amazed-how-marvelous.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 4,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -2872,7 +2872,7 @@
     "report": "reports/i-stand-in-awe.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -2951,7 +2951,7 @@
     "gradeDate": "2026-10-28",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 5,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -3002,7 +3002,7 @@
     "gradeDate": "2026-10-28",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -3077,7 +3077,7 @@
     "report": "reports/in-his-time.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 2,
       "godsCharacter": 2,
       "congregationalUsefulness": 2
@@ -3103,7 +3103,7 @@
     "report": "reports/indescribable.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -3155,7 +3155,7 @@
     "report": "reports/it-is-well-with-my-soul.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -3207,7 +3207,7 @@
     "report": "reports/jesus-i-my-cross-have-taken.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 3,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -3233,7 +3233,7 @@
     "report": "reports/jesus-messiah.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -3259,7 +3259,7 @@
     "report": "reports/jesus-paid-it-all.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 5
@@ -3332,12 +3332,12 @@
     "variants": "Jesus, your mercy; Jesus Your Mercy; Jesus, Your Mercy; Jesus, Your Mercy (Ab); Jesus your mercy; Jesus Your Mercy (A); Jesus Your Mercy (Bb); Jesus Your Mercy (G)",
     "notes": "Official SGM / SongSelect CCLI 7138116. Catalog had 7132960. Same lyric, same writers.",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "2010\u20132019",
     "report": "reports/jesus-your-mercy.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -3416,7 +3416,7 @@
     "report": "reports/knowing-you-all-i-once-held-dear.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 3,
       "objectivity": 3,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
@@ -3442,7 +3442,7 @@
     "report": "reports/let-everything-that-has-breath.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 2,
       "congregationalUsefulness": 3
@@ -3520,7 +3520,7 @@
     "report": "reports/living-hope.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -3573,7 +3573,7 @@
     "report": "reports/lord-most-high.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -3599,7 +3599,7 @@
     "report": "reports/my-jesus-i-love-thee.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -3651,7 +3651,7 @@
     "report": "reports/my-savior-my-god.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -3698,7 +3698,7 @@
     "variants": "My worth is not in what I own; My Worth is Not in What I Own; My Worth is Not in What I Own (C)",
     "notes": "",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "2010\u20132019",
     "report": "reports/my-worth-is-not-in-what-i-own.md",
     "scores": {
@@ -3729,7 +3729,7 @@
     "report": "reports/no-higher-calling-down-at-your-feet.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 1,
+      "christExalting": 2,
       "objectivity": 2,
       "godsCharacter": 2,
       "congregationalUsefulness": 2
@@ -3755,7 +3755,7 @@
     "report": "reports/nothing-but-the-blood-hymn.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 2,
       "congregationalUsefulness": 4
@@ -3781,7 +3781,7 @@
     "report": "reports/nothing-but-the-blood-what-can-wash-away-my-sin.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -3876,7 +3876,7 @@
     "report": "reports/o-great-god.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 5,
       "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -3923,12 +3923,12 @@
     "variants": "Offering; Offering (Christmas); Offering (Christmas) (E); Offering (Paul Baloche) - E; Christmas \"Offering\"; Offering (E)",
     "notes": "Christmas setlists use the Christmas version of the same song (same CCLI 3956562). Distinct from the separate \"Christmas Offering\" listing, CCLI 7005509.",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
     "report": "reports/offering.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -3971,7 +3971,7 @@
     "report": "reports/once-again.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 4,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
@@ -4146,12 +4146,12 @@
     "variants": "Speak O Lord; Speak O Lord (A); Speak O Lord (B)",
     "notes": "",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
     "report": "reports/speak-o-lord.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 3,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -4220,7 +4220,7 @@
     "report": "reports/the-lord-is-my-salvation.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 4,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -4297,7 +4297,7 @@
     "report": "reports/the-solid-rock-my-hope-is-built.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 5,
+      "christExalting": 4,
       "objectivity": 5,
       "godsCharacter": 5,
       "congregationalUsefulness": 5
@@ -4613,7 +4613,7 @@
     "report": "reports/you-alone-can-rescue.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
@@ -4668,7 +4668,7 @@
     "variants": "You are my king (amazing love); You are my King (Amazing Grace); You are my King; You are My King (D); You are my King (D); You are my king - D",
     "notes": "",
     "status": "graded",
-    "recommendation": "Strong",
+    "recommendation": "Excellent / Prefer",
     "era": "1990\u20131999",
     "report": "reports/you-are-my-king-amazing-love.md",
     "scores": {

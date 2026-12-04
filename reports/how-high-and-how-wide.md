@@ -5,7 +5,7 @@
 - **Slug:** how-high-and-how-wide
 - **Catalog ID:** how-high-and-how-wide
 - **Writers:** Mark Altrogge (Sovereign Grace)
-- **Year written:** 1990 (catalog year; published listings give 1990 to 1992)
+- **Year written:** 1990
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
 - **Era:** 1990–1999
@@ -155,7 +155,7 @@ The congregation never names the cross, the blood, the resurrection, or the Spir
 
 ## Identification notes
 
-One song. The catalog lists CCLI 301157. Sovereign Grace's own lyric sheet, the Integrity Music song page, and PraiseCharts give CCLI 435313. This check could not attach 301157 to this lyric. The header uses 435313. Published copyright years vary from 1990 to 1992. Sovereign Grace's current page says 1992. The catalog year is 1990. Some listings title it *How High and How Wide (No Eye Has Seen)*. Keys on file include F. No arrangement year is on file.
+One song. Sovereign Grace's own lyric sheet, the Integrity Music song page, and PraiseCharts give CCLI 435313. The catalog listed CCLI 301157. The catalog row now carries 435313. Published copyright years vary from 1990 to 1992. Sovereign Grace's current page says 1992. The catalog year is 1990. Some listings title it *How High and How Wide (No Eye Has Seen)*. Keys on file include F. No arrangement year is on file.
 
 ---
 

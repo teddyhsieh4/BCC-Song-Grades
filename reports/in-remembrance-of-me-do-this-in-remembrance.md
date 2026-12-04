@@ -37,7 +37,7 @@ Use it only at the Lord’s Table, after Scripture has named the gospel clearly.
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -109,9 +109,9 @@ Mostly not, once the institution words are sung. A vague theist could sing the i
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Christ gives His body, is the Son of God who died, and pours out His love. Substitution is implied in “given for you” and “died for you.” The cross, the work of the blood, the empty tomb, and imputed righteousness are not in the sung text.
+"This is my body given for you" and "the Son of God who died for you" state the death as for the church. Forgiveness sits in the table the song remembers. Sin is not named. The score is 4.
 
 ---
 

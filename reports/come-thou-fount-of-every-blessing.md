@@ -1,6 +1,6 @@
 # Come Thou Fount of Every Blessing
 
-**Source:** Standard hymn text (Robert Robinson, 1758). Read 22 Oct 2026.
+**Source:** Robert Robinson, 1758. The modern wording of the closing stanza was read on The Cyber Hymnal #1016 at Hymnary.org. C. Michael Hawn, "History of Hymns: Come, thou Fount of every blessing" (UMC Discipleship Ministries), quotes the same stanza from the 1759 Angel-Alley collection. The grade covers the three commonly sung stanzas and the closing stanza.
 
 - **Slug:** come-thou-fount-of-every-blessing
 - **Catalog ID:** come-thou-fount-of-every-blessing
@@ -19,7 +19,7 @@
 
 ## Thesis
 
-Jesus sought the singer when he was a stranger, wandering from the fold of God. To rescue him from danger, Jesus interposed His precious blood. The singer is prone to wander, yet asks that grace bind the wandering heart and seal it for the courts above.
+Jesus sought the singer when he was a stranger, wandering from the fold of God. To rescue him from danger, Jesus interposed His precious blood. The singer is prone to wander, yet asks that grace bind the wandering heart and seal it for the courts above. The closing stanza looks to the day when the singer is freed from sinning, clothed in blood washed linen, and carried to endless day.
 
 ---
 
@@ -27,7 +27,7 @@ Jesus sought the singer when he was a stranger, wandering from the fold of God. 
 
 Excellent / Prefer
 
-Feature it, and keep the full text. The second stanza is the one that must stay: Jesus sought the singer as a stranger and “Interposed His precious blood.” The church has sung it 9 times across at least four years of the 2023–2026 window.
+Feature it, and keep the full text, including the closing stanza. The second stanza must stay: Jesus sought the singer as a stranger and “Interposed His precious blood.” The closing stanza must stay too: “O that day when freed from sinning” and “Clothèd then in blood washed linen.” The church has sung it 9 times across at least four years of the 2023–2026 window.
 
 ---
 
@@ -53,7 +53,7 @@ First-person singular, addressing God and naming Jesus. It is testimony of what 
 
 ## How the text moves
 
-The first stanza asks God to tune the heart to sing His grace. The second remembers how far His help has brought the singer, and how Jesus rescued him by His blood. The third confesses the heart’s tendency to wander and asks God to seal it for heaven.
+The first stanza asks God to tune the heart to sing His grace. The second remembers how far His help has brought the singer, and how Jesus rescued him by His blood. The third confesses the heart’s tendency to wander and asks God to seal it for heaven. The closing stanza asks for the day of freedom from sinning, the sight of His face, and the blood washed linen.
 
 ---
 
@@ -61,7 +61,9 @@ The first stanza asks God to tune the heart to sing His grace. The second rememb
 
 “Jesus sought me when a stranger, / Wandering from the fold of God; / He, to rescue me from danger, / Interposed His precious blood.”
 
-The rest of the hymn rests on that stanza. Without it, the hymn is praise and a prayer for help with no rescue named.
+“O that day when freed from sinning, / I shall see Thy lovely face; / Clothèd then in blood washed linen / How I'll sing Thy sovereign grace; / Come, my Lord, no longer tarry, / Take my ransomed soul away; / Send thine angels now to carry / Me to realms of endless day.”
+
+The blood stanza names the rescue. The closing stanza names the day the singer is freed from sinning and clothed in blood washed linen. Without the blood stanza, the hymn is praise and a prayer with no rescue named.
 
 ---
 
@@ -70,17 +72,17 @@ The rest of the hymn rests on that stanza. Without it, the hymn is praise and a 
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | No | |
-| Our sin named | Yes | stranger, wandering from the fold, prone to wander |
+| Our sin named | Yes | stranger, wandering from the fold, prone to wander, freed from sinning |
 | Substitution stated | Yes | interposed His precious blood |
 | Wrath or curse | Implied | danger |
 | Cross | Yes | precious blood |
 | Burial | No | |
-| Resurrection | No | |
+| Resurrection | No | “I shall see Thy lovely face” looks ahead to seeing Him. The empty tomb is not named. |
 | Reign / session | Implied | courts above |
 | Repentance | Implied | take and seal my heart |
 | Lordship | Yes | Jesus |
 | Present intercession | No | |
-| Justification / imputed righteousness | Implied | interposed blood, redeeming love |
+| Justification / imputed righteousness | Implied | interposed blood, redeeming love, clothed then in blood washed linen |
 
 ---
 
@@ -112,7 +114,7 @@ No. A vague theist could not sing “Jesus sought me when a stranger” or “In
 
 ## Christ-Exalting and Gospel-Saturated: 5
 
-The second stanza says Jesus sought the singer while he was lost and put His own blood between the singer and danger. That is substitution in the hymn’s own picture, and it is tied to Jesus by name.
+The second stanza says Jesus sought the singer and “Interposed His precious blood.” The singer is a stranger, wandering, and prone to wander. The closing stanza says “freed from sinning” and “Clothèd then in blood washed linen,” and it asks the Lord to “Take my ransomed soul away” to “realms of endless day.” The empty tomb is not named. The score is 5.
 
 ---
 
@@ -150,17 +152,17 @@ The congregation never names the Spirit or the resurrection. When the sermon nee
 
 - **When it serves the sermon.** Luke 15, Romans 5, 1 Peter 1, 1 Samuel 7, or any text on the seeking Savior, the blood that rescues, or the believer’s ongoing need of grace.
 - **Gaps the rest of the hour must cover.** The resurrection, and the Spirit, if the service has not named them.
-- **Diet sentence.** Adds an honest confession of a wandering heart, answered by the blood. It does not add the empty tomb.
-- **What not to do.** Do not drop the second stanza, and do not sing the first and third alone.
+- **Diet sentence.** Adds an honest confession of a wandering heart, answered by the blood, and a closing hope of being freed from sinning and clothed in blood washed linen. It does not add the empty tomb.
+- **What not to do.** Do not drop the second stanza or the closing stanza, and do not sing the first and third alone.
 
 ---
 
 ## Identification notes
 
-This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public domain. Variants on file are key differences or modern arrangements only.
+This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public domain. Variants on file are key differences or modern arrangements only. Theodore confirmed on 4 Dec 2026 that the band sings the version that includes the closing stanza, “O that day when freed from sinning.” The grade covers that stanza with the three commonly sung stanzas.
 
 ---
 
 ## Why this overall label
 
-The hymn names Jesus seeking the lost singer and interposing His blood to rescue him, then turns that into an honest prayer for a heart prone to wander. Each line ties to a text.
+The second stanza states the blood that rescued a wandering sinner. The closing stanza states the result: freed from sinning, clothed in blood washed linen, and carried to endless day. Feature it, and keep both stanzas.

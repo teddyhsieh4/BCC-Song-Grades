@@ -4,8 +4,8 @@
 
 - **Slug:** he-will-keep-you-psalm-121
 - **Catalog ID:** he-will-keep-you-psalm-121
-- **Writers:** Bob Kauflin / David Zimmer
-- **Year written:** 2021 (copyright year on the printed score; the Sovereign Grace page shows 2022)
+- **Writers:** Bob Kauflin / David Zimmer (Sovereign Grace)
+- **Year written:** 2021
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
 - **Era:** 2020–2025
@@ -155,7 +155,7 @@ The congregation never names Jesus, sin, the cross, or the resurrection, and it 
 
 ## Identification notes
 
-One song. The catalog row lists Bob Kauflin / Peter Stinzen and CCLI 7163932. The Sovereign Grace song page, PraiseCharts, Hymnary, and a published score all list Bob Kauflin and David Zimmer, and Sovereign Grace and PraiseCharts give CCLI 7190364. That number is in sequence with the other songs from the same album already in the catalog (*From Everlasting* 7190362, *My Soul Will Wait* 7190363). This check could not attach 7163932 or Peter Stinzen to this song. The header uses Kauflin / Zimmer and 7190364. The catalog year is 2021; the printed score shows 2021 and the Sovereign Grace page shows 2022. Keys on file are E and F. No arrangement year is on file.
+One song. The Sovereign Grace song page, PraiseCharts, Hymnary, and a published score all list Bob Kauflin and David Zimmer, and Sovereign Grace and PraiseCharts give CCLI 7190364. That number is in sequence with the other songs from the same album already in the catalog (*From Everlasting* 7190362, *My Soul Will Wait* 7190363). The catalog listed Bob Kauflin / Peter Stinzen and CCLI 7163932. The catalog row now carries Bob Kauflin / David Zimmer (Sovereign Grace) and 7190364. The catalog year is 2021. The printed score shows 2021 and the Sovereign Grace page shows 2022. Keys on file are E and F. No arrangement year is on file.
 
 ---
 

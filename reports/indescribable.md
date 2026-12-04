@@ -54,7 +54,7 @@ The lyric is reaching for God's greatness shown in creation. Three of these the 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -126,9 +126,9 @@ Yes. A Jew or a Muslim could sing every line. A vague theist could sing it on a 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is not named, and the song never turns to redemption. There is no sin, no cross, no resurrection. With the gospel absent, the score is 1.
+Christ is never named, and the song never turns to redemption. There is no sin, no cross, and no resurrection. The score is 2.
 
 ---
 

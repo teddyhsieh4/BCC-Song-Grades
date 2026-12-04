@@ -25,9 +25,9 @@ God pursued and chose the singer before the world existed, redeems the cold hear
 
 ## Overall recommendation
 
-Strong
+Acceptable with notes
 
-Use it regularly when the sermon calls the congregation to rest in God’s electing love and the providence of Romans 8:28. Keep the first verse, which names the cold heart, God’s pursuit, and His choice to redeem before the world began. Without it the chorus is true but thin. When the service has not named the cross, pair it with a song that does. The church has sung it 10 times across at least three years of the 2023–2026 window.
+Use it now and then when the sermon calls the congregation to rest in God's electing love and the providence of Romans 8:28. Keep the first verse, which names the cold heart, God's pursuit, and His choice to redeem before the world began. Without it the chorus is true and thin. When the service has not named the cross, pair it with a song that does. The church has sung it 10 times across at least three years of the 2023–2026 window.
 
 ---
 
@@ -36,7 +36,7 @@ Use it regularly when the sermon calls the congregation to rest in God’s elect
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -110,9 +110,9 @@ Partly. Anyone who believes in a purposeful god could sing the chorus. The first
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ and the cross are not named. “Chosen to redeem” and “You pursued me” point to God’s electing love. The lyric stops short of the finished work, so the score is 3.
+Christ is never named. "Chosen to redeem" is God's act, and "You pursued me" is that same pursuit. The score is 2.
 
 ---
 
@@ -163,4 +163,4 @@ One song. Distinct from the older Mark Altrogge “All Things” (CCLI 2898645).
 
 ## Why this overall label
 
-The lyric names election before the world, God’s pursuit of a cold heart, and His working of all things for His glory and our good. That is enough for regular use. It is Strong and not Excellent / Prefer because neither the cross nor the name of Jesus appears.
+The lyric names election before the world, God's pursuit of a cold heart, and His working of all things for His glory and our good. Christ is never named. "Chosen to redeem" is God's act. With a song beside it that names the cross, the church can use this now and then.

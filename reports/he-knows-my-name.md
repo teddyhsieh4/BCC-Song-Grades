@@ -54,7 +54,7 @@ The lyric is reaching for God's personal knowledge of His people and the Father'
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 2 |
@@ -126,9 +126,9 @@ Yes. Any theist who believes in a personal Creator could sing every line. "He ca
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is absent. There is no sin, no cross, no resurrection, and no Mediator. "He calls me His own" is the only line near the gospel, and the song gives no ground for it. A congregation could sing this every week and never learn that the Father's welcome comes through the Son.
+Christ is never named. There is no sin, no cross, and no resurrection. "He calls me His own" is the line nearest a welcome, and the song gives no ground for it. The score is 2.
 
 ---
 

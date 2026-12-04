@@ -1,0 +1,81 @@
+# Christ-Exalting rulings
+
+Standing reference for the Christ-Exalting and Gospel-Saturated score in `RUBRIC.md`. Teddy gave these rulings on 4 Dec 2026. They apply to every published report and every new grade.
+
+Suggested path in the repo: `data/ce-rulings.md`. A short pointer can be added under the Christ-Exalting line in `RUBRIC.md`.
+
+## CE 4
+
+CE 4 requires the cross or substitution to be stated in a lyric line. That requirement is a floor and a cap. A song that states the cross, the death, or substitution in a line receives at least 4. A song that does not is capped at 3, except as the purpose ruling below provides.
+
+These lines count as a stated cross or substitution:
+
+- Death or substitution words: died, slain, crucified, pierced, bore our sin, paid a debt, or took away sin.
+- Blood, when it is tied to sin, pardon, ransom, or cost.
+- A sacrifice for sin.
+- A debt or price paid by someone other than the singer.
+- The words ransomed or purchased. Those words always count as substitution, because the word itself implies the cost. A song that uses either word receives at least CE 4, even when the means are unnamed.
+- Giving, sending, or offering the Son earns CE 4 when the same sentence or the same stanza states a purpose that is salvation from sin: rescue, freedom, pardon, cleansing, reconciliation, adoption, or winning the guilty. Purposes such as showing love, giving life, bringing peace, or being with us do not count. The Son's birth or incarnation with a purpose attached, for example "born that man no more may die," does not count, because this rule covers giving, sending, or offering, and a birth is covered by the incarnation rules. This route gives CE 4 at most. CE 5 still needs the cross, blood, a debt, or a ransom or purchase word, plus our sin, plus a result.
+
+## CE 5
+
+CE 5 requires all three of these:
+
+1. A stated cross or substitution, in the sense set out above for CE 4. Giving the Son for a stated purpose is not enough for this first requirement.
+2. Our sin or judgment named. The lyric uses a word such as sin, guilt, condemned, wretch, curse, or judgment. Follow the report's gospel inventory when it marks Yes, and check the quoted line when it marks Implied.
+3. A result beyond the act itself, or the resurrection. Results include pardon, cleansing, justification, adoption, reconciliation or access, and new life.
+
+"Ransomed" or "saved" names the act. It is not, by itself, the result. The result has to be a stated benefit beyond that act.
+
+## Caps at 3
+
+These stay at or below CE 3:
+
+- Lamb or Savior used only as a title. "Lamb slain" or "Lamb who died" counts as a stated death.
+- The cross as something to follow, an empty cross, or a nail-pierced hand, when the death is not told.
+- The resurrection without the cross or substitution.
+- The Son sent or given with no stated purpose.
+
+Title-only and incarnation-only songs stay at 2 or 3, unless a rule above raises them.
+
+## Christ never named, and the Trinity
+
+A song that never names Christ scores CE 2. Christ is named when the lyric uses Jesus, Christ, the Son, or a title such as Lamb, Savior, Redeemer, or King for the one whose work the song sings. The exception: a song with no name or title for Christ still counts his work when it states the cross, his blood, his death, a ransom or purchase word, or a debt paid, as the way the singer is saved from sin. Such a song is scored by the normal ladder, and its CE is 4 at most, because the singer cannot yet sing who did it. His Mercy Is More is the example of that exception and stays CE 4. A song that names the Trinity and tells no work of the Son receives CE 3.
+
+Amazing Grace (My Chains Are Gone) says "my God, my Savior has ransomed me," so Christ is named by title, and its CE 5 ruling is untouched. The cap of 4 applies only when there is no name or title.
+
+## Labels
+
+Bethel songs stay Avoid, whatever their scores.
+
+Same scores receive the same label, unless a written reason says otherwise and Teddy has approved it. After scores are set, re-check every five-score set, leaving out Bethel Avoid songs. If two labels remain in one set, flag the split for Teddy. Do not move a label to resolve a split until he approves it.
+
+The score set 5/4/4/4/5 is Strong. Teddy gave that ruling on 4 Dec 2026.
+
+Use the following formula only as a consistency check. It flags a mismatch for review. It does not set the official label. Never change a label to match the formula unless Teddy has approved that change.
+
+Leave out Bethel Avoid songs, then apply these tests in order. The first test that fits is the formula's suggested label:
+
+1. Weak: TA is 3 or lower and CE is 2 or lower.
+2. Excellent / Prefer: TA is 5, CE is 4 or 5, and twice CE plus Obj plus Char plus Use comes to 22 or more.
+3. Strong: twice TA plus CE plus Char comes to 15 or more.
+4. Acceptable with notes: everything else.
+
+When a new five-score set has no published match, flag it for review. Do not take the label automatically from the nearest score sets.
+
+## 4 Dec 2026 applications
+
+- His Mercy Is More stays CE 4, scores 5/4/5/4/5, Excellent.
+- The Love of God is CE 4, because "God gave His Son to win" the guilty states a purpose. The death is not named, so the score is 4. Scores 5/4/5/4/5, Excellent.
+- God Is for Us stays CE 4, because "gave His son to free us" states a purpose. Scores 5/4/4/4/5, Strong. The published Strong label stays.
+- Come Thou Fount of Every Blessing is CE 5, scores 5/5/4/4/5, Excellent. Teddy first moved it to CE 4 and Strong with Jesus, Your Mercy, so the set 5/4/4/4/5 would stay consistent. He then confirmed that the band sings the closing stanza that begins "O that day when freed from sinning." That stanza states the result, so CE returns to 5 and the label returns to Excellent, in line with the other songs at 5/5/4/4/5.
+- Jesus, Your Mercy stays CE 4, scores 5/4/4/4/5, Strong. Mercy is named. A result beyond that mercy is not stated.
+- My Worth Is Not in What I Own stays 5/4/4/3/5 and moves from Excellent to Strong. The scores do not change. Teddy approved the relabel on 4 Dec 2026, because this song should not sit above the 5/4/4/4/5 songs he ruled Strong.
+- Hark! The Herald Angels Sing stays CE 3, scores 5/3/5/4/5, Strong. "Born that man no more may die" is a birth with a purpose, and it does not earn CE 4 under the purpose rule.
+- Only a Holy God stays CE 4, because verse 4 names the rescue from failure and the invitation to call Him Father together with "offer His only Son." Scores 5/4/5/5/5, Excellent.
+- The Father's Love stays CE 4, because the Father would "send His only Son / To come and rescue us." Scores 5/4/5/5/5, Excellent.
+- Give Thanks stays CE 3. "He's given Jesus Christ, His Son" names the gift and does not say what the gift is for.
+- Hail to the King, I Stand in Awe, God and God Alone, and Amazing Grace (My Chains Are Gone) rise to CE 5 at 4/5/4/4/4. No published song had that exact set. All four are Strong.
+- How Great Thou Art, It Is Well with My Soul, and O Great God rise to CE 5 at 5/5/4/4/5 and are Excellent. These results replace the earlier 4 Dec call that kept them at CE 4 and relabeled them Strong.
+- At the Cross (Love Ran Red) rises to CE 5 at 4/5/3/3/4 and becomes Strong. The Acceptable reason sentence is withdrawn.
+- You Are My King (Amazing Love) stays CE 5 at 5/5/4/4/5 and becomes Excellent, because every other song at that set is Excellent.

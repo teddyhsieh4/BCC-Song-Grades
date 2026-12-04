@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The church is called to worship, to bow, and to kneel before the Lord, our God, our Maker. He is our God. The singers are the people of his pasture and the sheep of his hand.
+The church is called to worship, to bow, and to kneel before the Lord, our God, our Maker. He is our God. The singers are the people of His pasture and the sheep of His hand.
 
 ---
 
@@ -53,7 +53,7 @@ The chorus is a plural call: "Come, let us worship and bow down." The verse spea
 
 ## How the text moves
 
-It calls the church to bow and to kneel, and it names the one before whom they kneel: the Lord, our God, our Maker. The call repeats. The verse gives the reason: he is our God, and the singers are the people of his pasture and the sheep of his hand. A tag repeats "just the sheep of His hand." The song does not go on to the rest of Psalm 95. The call and the pasture are the whole text.
+It calls the church to bow and to kneel, and it names the one before whom they kneel: the Lord, our God, our Maker. The call repeats. The verse gives the reason: He is our God, and the singers are the people of His pasture and the sheep of His hand. A tag repeats "just the sheep of His hand." The song does not go on to the rest of Psalm 95. The call and the pasture are the whole text.
 
 ---
 
@@ -84,7 +84,7 @@ It calls the church to bow and to kneel, and it names the one before whom they k
 
 ## Persons of the Trinity named
 
-"The Lord, our God, our Maker" is the name. Father, Son, and Spirit are unnamed. The pasture and the hand are his. The song does not say the Maker is the Son.
+"The Lord, our God, our Maker" is the name. Father, Son, and Spirit are unnamed. The pasture and the hand are His. The song does not say the Maker is the Son.
 
 ---
 
@@ -98,7 +98,7 @@ Yes. "Let us kneel before the Lord, our God, our Maker" and "the sheep of His ha
 
 - **Unbiblical:** none.
 - **Non-biblical:** none. The lines are the psalm.
-- **Thin:** "Just the sheep of His hand." The pasture line has already said the church belongs to him. The tag repeats the hand and adds nothing further from the psalm.
+- **Thin:** "Just the sheep of His hand." The pasture line has already said the church belongs to Him. The tag repeats the hand and adds nothing further from the psalm.
 
 ---
 
@@ -128,7 +128,7 @@ He is the Lord, our God, and our Maker. He has a pasture and a hand, and the chu
 
 ## Congregational Usefulness and Clarity: 3
 
-One log, in 2024, means it is rare here. The words are the psalm and they are easy to repeat. A congregation can learn to bow before the Maker and to call itself his sheep. They cannot learn the Son, and they cannot learn the warning in the rest of Psalm 95. "Just the sheep of His hand" will stick if it is looped. The Maker line is the one worth keeping, after the psalm has been read.
+One log, in 2024, means it is rare here. The words are the psalm and they are easy to repeat. A congregation can learn to bow before the Maker and to call itself His sheep. They cannot learn the Son, and they cannot learn the warning in the rest of Psalm 95. "Just the sheep of His hand" will stick if it is looped. The Maker line is the one worth keeping, after the psalm has been read.
 
 ---
 
@@ -155,10 +155,10 @@ The congregation never names Jesus, never says that the Maker's hand was pierced
 
 ## Identification notes
 
-One chorus. Dave Doherty, 1980. Word to Worship, Hymnary, and the SongSelect path for this title print CCLI 27329. The catalog prints 26856. This check could not attach 26856 to this lyric. The header uses 27329. The text graded is the call to bow and kneel, the Maker, the pasture, and the sheep of his hand, including the tag "just the sheep of His hand." Publisher listings say Maranatha Praise, 1980. No arrangement year is on file. The setlist variant does not print a key.
+One chorus. Dave Doherty, 1980. Word to Worship, Hymnary, and the SongSelect path for this title print CCLI 27329. The catalog prints 26856. This check could not attach 26856 to this lyric. The header uses 27329. The text graded is the call to bow and kneel, the Maker, the pasture, and the sheep of His hand, including the tag "just the sheep of His hand." Publisher listings say Maranatha Praise, 1980. No arrangement year is on file. The setlist variant does not print a key.
 
 ---
 
 ## Why this overall label
 
-The chorus quotes Psalm 95:6-7: kneel before the Lord our Maker, for we are the sheep of his hand. No line is false. Jesus is not named, and the psalm's warning is outside the song. With the reading already in the service, the church can use this rarely.
+The chorus quotes Psalm 95:6-7: kneel before the Lord our Maker, for we are the sheep of His hand. No line is false. Jesus is not named, and the psalm's warning is outside the song. With the reading already in the service, the church can use this rarely.

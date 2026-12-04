@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The singer lifts his eyes to the mountains and asks where help comes from. Help comes from the Maker of heaven and earth. The chorus says the singer needs the Lord, who is his only hope and only prayer, and that he will wait for the Lord to come, rescue him, and give him life. The song takes the first two verses of Psalm 121 and turns them into a personal prayer for rescue.
+The singer looks up to the mountains and asks where help comes from. Help comes from the Maker of heaven and earth. The chorus says the singer needs the Lord, the singer's only hope and only prayer, and that the singer will wait for the Lord to come to the rescue and give life. The song takes the first two verses of Psalm 121 and turns them into a personal prayer for rescue.
 
 ---
 
@@ -69,7 +69,7 @@ The singer speaks in the first person singular and addresses the Lord: "My help 
 
 ## How the text moves
 
-The verse asks where help comes from and answers that it comes from the Maker of heaven and earth. The chorus turns to the singer's need: the Lord is his only hope and only prayer, and he will wait for rescue and life. The verse and chorus repeat. The song does not go on to the rest of Psalm 121.
+The verse asks where help comes from and answers that it comes from the Maker of heaven and earth. The chorus turns to the singer's need: the Lord is the singer's only hope and only prayer, and the singer will wait for rescue and life. The verse and chorus repeat. The song does not go on to the rest of Psalm 121.
 
 ---
 

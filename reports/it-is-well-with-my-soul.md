@@ -47,7 +47,7 @@ Rubric version v1. Grade date 2026-11-28.
 
 ## Voice and addressee
 
-The singer speaks in the first person about his own soul. Stanza 1 addresses God ("Thou hast taught me to say"), stanza 3 addresses the singer's own soul ("praise the Lord, O my soul"), and stanza 4 prays to the Lord. Each singer confesses for himself, as in the psalms.
+The singer speaks in the first person about the singer's own soul. Stanza 1 addresses God ("Thou hast taught me to say"), stanza 3 addresses the singer's own soul ("praise the Lord, O my soul"), and stanza 4 prays to the Lord. Each singer makes the confession personally, as in the psalms.
 
 ---
 
@@ -116,7 +116,7 @@ Christ's blood shed for a helpless sinner, sin nailed to the cross in full, and 
 
 ## Objectivity vs. Subjectivity: 4
 
-The refrain is the singer's confession about his own soul, and stanza 1 begins with his circumstances. Every stanza after that answers with an objective fact: Christ's blood, sin on the cross, the Lord's descent. "Thou hast taught me to say" makes even the refrain something God has taught. The singular voice and the personal frame keep it at 4.
+The refrain is the singer's confession about the singer's own soul, and stanza 1 begins with the singer's circumstances. Every stanza after that answers with an objective fact: Christ's blood, sin on the cross, the Lord's descent. "Thou hast taught me to say" makes even the refrain something God has taught. The singular voice and the personal frame keep it at 4.
 
 ---
 
@@ -128,7 +128,7 @@ God is sovereign over the singer's lot, the teacher of contentment, merciful to 
 
 ## Congregational Usefulness and Clarity: 5
 
-The congregation knows it well, and four logs in four years show it is a steady part of the church's singing. The room learns that peace in sorrow rests on sin forgiven at the cross and the hope of Christ's return. It is especially useful at funerals, in seasons of loss, and after sermons on suffering. The singular voice suits the hymn, since each singer must be able to say it of his own soul.
+The congregation knows it well, and four logs in four years show it is a steady part of the church's singing. The room learns that peace in sorrow rests on sin forgiven at the cross and the hope of Christ's return. It is especially useful at funerals, in seasons of loss, and after sermons on suffering. The singular voice suits the hymn, since each singer must be able to say it in the first person.
 
 ---
 

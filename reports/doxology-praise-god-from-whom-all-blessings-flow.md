@@ -110,7 +110,7 @@ No. "Praise Father, Son, and Holy Ghost" cannot be moved to another god. "Praise
 
 ## Christ-Exalting and Gospel-Saturated: 2
 
-The Son is named, with the Father and the Holy Ghost, as the one the creation praises. The cross, the blood, the incarnation, and the resurrection are absent. Trinitarian praise with no account of the Son's work is a 2 on this category.
+The Son is named, with the Father and the Holy Ghost, as the one the creation praises. The cross, the blood, the incarnation, and the resurrection are absent. Trinitarian praise with no account of the Son's work gives a 2.
 
 ---
 

@@ -128,7 +128,7 @@ Not the chorus. "Holy, holy, holy is the Lamb of God" requires the singer to wor
 
 ## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is worshiped as the holy Lamb, and that is the song's strength. "Lamb of God" is a title, and the song does not attach it to the cross, the blood, the ransom, or the resurrection. There is no sin and no salvation in the lyric. The score follows the rubric's rule for a Christ title without His work.
+Christ is worshiped as the holy Lamb, and that is the song's strength. "Lamb of God" is a title, and the song does not attach it to the cross, the blood, the ransom, or the resurrection. There is no sin and no salvation in the lyric. A title for Christ with none of His work gives a 2.
 
 ---
 

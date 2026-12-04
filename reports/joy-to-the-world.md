@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The Lord has come as King and Savior, so heaven, earth, and every heart should receive Him with joy, and He rules the nations in truth, grace, righteousness, and love. The added chorus turns to the singer's own joy, which no tongue can tell and which never lets him go.
+The Lord has come as King and Savior, so heaven, earth, and every heart should receive Him with joy, and He rules the nations in truth, grace, righteousness, and love. The added chorus turns to the singer's own joy, which no tongue can tell and which never lets the singer go.
 
 ---
 

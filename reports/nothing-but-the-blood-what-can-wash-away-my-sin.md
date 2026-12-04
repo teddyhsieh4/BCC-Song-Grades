@@ -53,7 +53,7 @@ The verses address Jesus directly ("Your blood," "Your cross"), first as "me" an
 
 ## How the text moves
 
-Verse 1 says Christ's blood speaks for the singer and defends him. The chorus asks Lowry's questions in the plural and answers with the blood, ending with "welcomed in as the friends of God" and "King Jesus." Verse 2 turns to the cross, which shows the Father's heart, and to the bold approach the blood makes possible. The bridge repeats "It's the blood," and the tag thanks Him for it.
+Verse 1 says Christ's blood speaks for the singer and stands in the singer's defense. The chorus asks Lowry's questions in the plural and answers with the blood, ending with "welcomed as the friends of God" and "King Jesus." Verse 2 turns to the cross, which shows the Father's heart, and to the bold approach the blood makes possible. The bridge repeats "It's the blood," and the tag thanks Him for it.
 
 ---
 
@@ -104,7 +104,7 @@ No. "Nothing but the blood of Jesus" and "Your cross testifies in grace" stop an
 
 ## Theological Accuracy and Biblical Fidelity: 4
 
-"Your blood speaks a better word" is Hebrews 12:24. "Speaks righteousness for me / And stands in my defense" fits 1 John 2:1 and Romans 8:33–34, where Christ is our advocate and no charge can stand. "Your cross testifies in grace / Tells the Father's heart to make a way for us" is Romans 5:8 and John 3:16. "Now boldly we approach / Not earthly confidence / It's only by Your blood" is Hebrews 10:19 and 4:16. "What can wash us pure as snow" is Isaiah 1:18 and 1 John 1:7. "Welcomed in as the friends of God" is John 15:15 and Romans 5:10–11. The verses use Hebrews carefully. Verse 1 changes the comparison in Hebrews 12:24, and the bridge is repetition, so the score is 4.
+"Your blood speaks a better word" is Hebrews 12:24. "Speaks righteousness for me / And stands in my defense" fits 1 John 2:1 and Romans 8:33–34, where Christ is our advocate and no charge can stand. "Your cross testifies in grace / Tells the Father's heart to make a way for us" is Romans 5:8 and John 3:16. "Now boldly we approach / Not earthly confidence / It's only by Your blood" is Hebrews 10:19 and 4:16. "What can wash us pure as snow" is Isaiah 1:18 and 1 John 1:7. "Welcomed as the friends of God" is John 15:15 and Romans 5:10–11. The verses use Hebrews carefully. Verse 1 changes the comparison in Hebrews 12:24, and the bridge is repetition, so the score is 4.
 
 ---
 

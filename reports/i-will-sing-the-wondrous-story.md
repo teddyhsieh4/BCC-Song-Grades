@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The singer resolves to tell the story "of the Christ who died for me," who left "His home in glory / For the cross of Calvary." Then he tells his own part in it: he was a lost sheep that Christ found, a bruised and fearful sinner Christ healed and freed, a pilgrim Christ still leads, and a dying man Christ will carry home. The refrain looks ahead to singing the same story with the saints by the crystal sea.
+The singer resolves to tell the story "of the Christ who died for me," who left "His home in glory / For the cross of Calvary." Then the singer tells a personal part in it: a lost sheep that Christ found, a bruised and fearful sinner Christ healed and freed, a pilgrim Christ still leads, and a dying man Christ will carry home. The refrain looks ahead to singing the same story with the saints by the crystal sea.
 
 ---
 

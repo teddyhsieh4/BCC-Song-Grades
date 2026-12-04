@@ -71,7 +71,7 @@ The song is addressed to God as "You." The singers are "we" in "awestruck we fal
 
 ## How the text moves
 
-Verse 1 surveys creation from heights to depths and from autumn to spring. Verse 2 turns to the questions of Job 38: who directs the lightning, who has seen the storehouses of snow. The choruses gather the verses into titles for God. Chorus 2 changes the second half to God seeing the singer's heart and loving him the same. The song never turns from creation to redemption.
+Verse 1 surveys creation from heights to depths and from autumn to spring. Verse 2 turns to the questions of Job 38: who directs the lightning, who has seen the storehouses of snow. The choruses gather the verses into titles for God. Chorus 2 changes the second half to God seeing the singer's heart and loving the singer the same. The song never turns from creation to redemption.
 
 ---
 
@@ -128,7 +128,7 @@ Yes. A Jew or a Muslim could sing every line. A vague theist could sing it on a 
 
 ## Christ-Exalting and Gospel-Saturated: 1
 
-Christ is not named, and the song never turns to redemption. There is no sin, no cross, no resurrection. The rubric gives a 1 when the gospel is absent.
+Christ is not named, and the song never turns to redemption. There is no sin, no cross, no resurrection. With the gospel absent, the score is 1.
 
 ---
 

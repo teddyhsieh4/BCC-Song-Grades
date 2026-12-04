@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The singer cannot fathom God's plan, but he knows that the One at God's right hand is his Savior, who left heaven to die for sinful man and now lives as King. The chorus answers that this Savior loves, lives, and is always God.
+The singer cannot fathom God's plan but knows that the One at God's right hand is the singer's own Savior, who left heaven to die for sinful man and now lives as King. The chorus answers that this Savior loves, lives, and is always God.
 
 ---
 
@@ -53,7 +53,7 @@ A single "I" speaks throughout. Greenwell's verses speak about Christ in the thi
 
 ## How the text moves
 
-Verse 1 admits the limits of the singer's understanding and rests on the One at God's right hand. Verse 2 says the singer takes Him at His word, that Christ died for sinners, and that he needs Him. The refrain lines marvel that He left His place on high to die for sinful man. Verse 3 resolves to draw strength from Him in life and death, and names Him as the King who once died. The chorus repeats after each verse.
+Verse 1 admits the limits of the singer's understanding and rests on the One at God's right hand. Verse 2 says the singer takes Him at His word, that Christ died for sinners, and that the singer needs Him. The refrain lines marvel that He left His place on high to die for sinful man. Verse 3 resolves to draw strength from Him in life and death, and names Him as the King who once died. The chorus repeats after each verse.
 
 ---
 

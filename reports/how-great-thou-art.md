@@ -47,7 +47,7 @@ Rubric version v1. Grade date 2026-11-28.
 
 ## Voice and addressee
 
-The verses are the singer speaking in the first person about what he sees and considers: "when I in awesome wonder consider." The refrain addresses God directly: "My God, how great Thou art." The singular voice is the voice of the psalms. The congregation sings it together, and each singer confesses it for himself.
+The verses are the singer speaking in the first person about what the singer sees and considers: "when I in awesome wonder consider." The refrain addresses God directly: "My God, how great Thou art." The singular voice is the voice of the psalms. The congregation sings it together, and each singer confesses it personally.
 
 ---
 

@@ -106,7 +106,7 @@ All three are named once, in "Father, Spirit, Son." The Son is also named by tit
 
 ## Could another worshiper sing this unchanged?
 
-A vague theist could sing verse 1, the chorus, and the bridge unchanged. Verse 2 would stop him at "Father, Spirit, Son" and possibly at "the Lamb." If the band drops verse 2, no line remains that requires the singer to be a Christian.
+A vague theist could sing verse 1, the chorus, and the bridge unchanged. Verse 2 would stop that singer at "Father, Spirit, Son" and possibly at "the Lamb." If the band drops verse 2, no line remains that requires the singer to be a Christian.
 
 ---
 

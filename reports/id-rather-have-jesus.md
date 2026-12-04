@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The singer weighs Jesus against silver and gold, houses and lands, applause and fame, and a kingdom of his own, and chooses Jesus every time. The one line about Christ's work is "led by His nail-pierced hand." The hymn says Christ is worth more than the world and that the singer prefers Him.
+The singer weighs Jesus against silver and gold, houses and lands, applause and fame, and a vast domain, and chooses Jesus every time. The one line about Christ's work is "led by His nail-pierced hand." The hymn says Christ is worth more than the world and that the singer prefers Him.
 
 ---
 
@@ -39,9 +39,9 @@ The lyric is reaching for Christ's surpassing worth over riches, fame, and power
 
 **Knowing You (All I Once Held Dear)** (Graham Kendrick, CCLI 1045238). Philippians 3 sung nearly line by line: the singer counts all things loss to gain Christ, be found in Him, and share His sufferings and resurrection.
 
-**My Worth Is Not in What I Own** (Keith Getty / Kristyn Getty / Graham Kendrick, Getty, CCLI 7023232). The singer sets wealth, skill, and beauty against the cross and finds his worth in the blood of Christ.
+**My Worth Is Not in What I Own** (Keith Getty / Kristyn Getty / Graham Kendrick, Getty, CCLI 7023232). The singer sets wealth, skill, and beauty against the cross and finds worth in the blood of Christ.
 
-**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). The singer's need is answered by Christ bearing wrath in his place, so the choice of Christ rests on what Christ has done.
+**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). The singer's need is answered by Christ bearing wrath in the singer's place, so the choice of Christ rests on what Christ has done.
 
 **Not yet logged**
 
@@ -134,7 +134,7 @@ Christ is the One chosen in every line, and "nail-pierced hand" points to the cr
 
 ## Objectivity vs. Subjectivity: 2
 
-"I'd rather" opens most lines. The hymn is a statement of the singer's preference, and a large one: rather Jesus than "anything / This world affords today." The rubric warns about present-tense vows of this size without gospel grounding, and many in the room cannot say this honestly every week.
+"I'd rather" opens most lines. The hymn is a statement of the singer's preference, and a large one: rather Jesus than "anything / This world affords today." A present-tense vow this large needs gospel grounding, and many in the room cannot say this honestly every week.
 
 ---
 
@@ -179,4 +179,4 @@ One song. The text is Rhea Miller's 1922 poem, now public domain. The tune is Ge
 
 ## Why this overall label
 
-The hymn's one idea is that Christ is worth more than the world, and that is true. Almost every line is the singer stating his preference, and the only reference to Christ's work is "His nail-pierced hand." Without the reasons Christ is worth more, the song depends on the singer's sincerity more than on what it teaches.
+The hymn's one idea is that Christ is worth more than the world, and that is true. Almost every line is the singer stating a preference, and the only reference to Christ's work is "His nail-pierced hand." Without the reasons Christ is worth more, the song depends on the singer's sincerity more than on what it teaches.

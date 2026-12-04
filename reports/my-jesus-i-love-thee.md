@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The singer loves Jesus because Jesus first loved him and bought his pardon on the cross. That love turns him from sin, lasts through life and death, and will go on in glory.
+The singer loves Jesus because Jesus first loved the singer and bought the singer's pardon on the cross. That love turns him from sin, lasts through life and death, and will go on in glory.
 
 ---
 

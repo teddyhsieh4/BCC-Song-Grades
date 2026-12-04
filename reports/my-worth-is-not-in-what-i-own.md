@@ -1,6 +1,6 @@
 # My Worth Is Not in What I Own
 
-**Source:** published text of the Getty / Kendrick hymn (2014), as listed on PraiseCharts and Hymnary.org. Lyrics read 3 Dec 2026. The grade covers the five stanzas and the refrain.
+**Source:** published text of the Getty / Kendrick hymn (2014), as listed on PraiseCharts and Hymnary.org. Lyrics read 3 Dec 2026. Theodore confirmed the band sings all five stanzas. The grade covers all five and the refrain.
 
 - **Slug:** my-worth-is-not-in-what-i-own
 - **Catalog ID:** my-worth-is-not-in-what-i-own
@@ -27,7 +27,7 @@ A believer's worth is not found in possessions, strength, skill, reputation, you
 
 Excellent / Prefer
 
-The church has logged it 5 times across at least four years (2023–2026). Feature it freely. Every stanza should be sung if time allows, and the last stanza must stay, because "Two wonders here that I confess / My worth and my unworthiness / My value fixed, my ransom paid" is where the hymn's argument lands. The label rests on a hymn that takes a question every member asks, what makes me worth anything, and answers it with the cross in every stanza.
+The church has logged it 5 times across at least four years (2023–2026). Feature it freely. The band sings all five stanzas, and the last stanza must stay, because "Two wonders here that I confess / My worth and my unworthiness / My value fixed, my ransom paid" is where the hymn's argument lands. The label rests on a hymn that takes a question every member asks, what makes me worth anything, and answers it with the cross in every stanza.
 
 ---
 

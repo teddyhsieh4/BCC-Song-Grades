@@ -1,6 +1,6 @@
 # Nothing but the Blood (hymn)
 
-**Source:** Robert Lowry's hymn (1876), as printed on Hymnary.org and in standard hymnals. Text read 3 Dec 2026. CCLI 21332 was confirmed by Theodore in SongSelect. Lowry wrote six stanzas, and many hymnals print four. Theodore confirmed the band usually sings the first three, so the grade covers stanzas 1 to 3 and the refrain. The notes say what stanzas 4 to 6 would add.
+**Source:** Robert Lowry's hymn (1876), as printed on Hymnary.org and in standard hymnals. Text read 3 Dec 2026. CCLI 21332 was confirmed by Theodore in SongSelect. Lowry wrote six stanzas, and many hymnals print four. Theodore confirmed the band usually sings the first four, so the grade covers stanzas 1 to 4 and the refrain.
 
 - **Slug:** nothing-but-the-blood-hymn
 - **Catalog ID:** nothing-but-the-blood-hymn
@@ -19,7 +19,7 @@
 
 ## Thesis
 
-Only the blood of Jesus can wash away sin, make the sinner whole, pardon, cleanse, and atone. No good work of the sinner's own counts toward it.
+Only the blood of Jesus can wash away sin, make the sinner whole, pardon, cleanse, and atone. No good work of the sinner's own counts, so Christ's blood is all his hope, peace, and righteousness.
 
 ---
 
@@ -27,7 +27,7 @@ Only the blood of Jesus can wash away sin, make the sinner whole, pardon, cleans
 
 Strong
 
-The catalog shows one log, in 2026, when the hymn was planned and then replaced. It deserves a real place in the rotation. The band usually sings the first three stanzas. Stanza 3 must stay, because "Nothing can for sin atone / Naught of good that I have done" is where the hymn shuts out every other hope. The label rests on a hymn that says one thing with great clarity: salvation is by Christ's blood alone, apart from works. It falls short of Prefer because it is narrow. It says nothing about who God is, and it does not mention the resurrection.
+The catalog shows one log, in 2026, when the hymn was planned and then replaced. It deserves a real place in the rotation. The band usually sings the first four stanzas. Stanza 3 must stay, because "Nothing can for sin atone / Naught of good that I have done" is where the hymn shuts out every other hope. The label rests on a hymn that says one thing with great clarity: salvation is by Christ's blood alone, apart from works. It falls short of Prefer because it is narrow. It says nothing about who God is, and it does not mention the resurrection.
 
 ---
 
@@ -53,13 +53,13 @@ A single "I" asks and answers questions about his own sin. No one is addressed. 
 
 ## How the text moves
 
-Stanza 1 asks what can wash away sin and make the sinner whole. Stanza 2 says the blood is his pardon and his cleansing. Stanza 3 rules out every work of his own. The refrain after each stanza says the flow is precious and there is no other fount. In the three stanzas the band sings, the hymn stops at that denial of merit.
+Stanza 1 asks what can wash away sin and make the sinner whole. Stanza 2 says the blood is his pardon and his cleansing. Stanza 3 rules out every work of his own. Stanza 4 calls the blood all his hope, peace, and righteousness. The refrain after each stanza says the flow is precious and there is no other fount.
 
 ---
 
 ## Lines you cannot cut
 
-Stanza 3 is the stanza the grade depends on. "Nothing can for sin atone / Naught of good that I have done" states that the sinner's works add nothing to Christ's blood. If the band drops it, the hymn still says the blood cleanses, but it loses its denial of merit. Stanza 4, which the band does not usually sing, is worth adding when time allows. "This is all my hope and peace / This is all my righteousness" is the hymn's only line about Christ's righteousness given to the sinner. No line is a problem.
+Stanza 3 is the stanza the grade depends on. "Nothing can for sin atone / Naught of good that I have done" states that the sinner's works add nothing to Christ's blood. If the band drops it, the hymn still says the blood cleanses, but it loses its denial of merit. Stanza 4's "This is all my hope and peace / This is all my righteousness" should stay with it, since it is the hymn's only line about Christ's righteousness given to the sinner. No line is a problem.
 
 ---
 
@@ -78,7 +78,7 @@ Stanza 3 is the stanza the grade depends on. "Nothing can for sin atone / Naught
 | Repentance | No | |
 | Lordship | No | |
 | Present intercession | No | |
-| Justification / imputed righteousness | Implied | "For my pardon this I see" is forgiveness by His blood. Stanza 4's "This is all my righteousness" would make it explicit, but the band does not usually sing it |
+| Justification / imputed righteousness | Yes | "This is all my righteousness"; "For my pardon this I see" |
 
 ---
 
@@ -104,19 +104,19 @@ No. "Nothing but the blood of Jesus" is in every stanza. A moralist would stop a
 
 ## Theological Accuracy and Biblical Fidelity: 5
 
-"What can wash away my sin?" is answered by 1 John 1:7 and Revelation 1:5, where Christ's blood cleanses us from all sin and frees us from our sins. "Oh! precious is the flow / That makes me white as snow" is Isaiah 1:18 and 1 Peter 1:19. "For my pardon this I see" is Ephesians 1:7. "Nothing can for sin atone" is Hebrews 9:22 and 10:4. "Naught of good that I have done" is Titus 3:5 and Ephesians 2:8–9. The three stanzas are short, and each takes a text in its plain sense and keeps it. That is a 5.
+"What can wash away my sin?" is answered by 1 John 1:7 and Revelation 1:5, where Christ's blood cleanses us from all sin and frees us from our sins. "Oh! precious is the flow / That makes me white as snow" is Isaiah 1:18 and 1 Peter 1:19. "For my pardon this I see" is Ephesians 1:7. "Nothing can for sin atone" is Hebrews 9:22 and 10:4. "Naught of good that I have done" is Titus 3:5 and Ephesians 2:8–9. "This is all my righteousness" is Philippians 3:9. The four stanzas are short, and each takes a text in its plain sense and keeps it. That is a 5.
 
 ---
 
 ## Christ-Exalting and Gospel-Saturated: 4
 
-The hymn is about Christ's atoning blood from beginning to end, and it states pardon, cleansing, and atonement by that blood alone. It does not name the cross itself, the resurrection, or Christ's reign. It says as plainly as any hymn can that salvation is by Christ's blood and not by works. Its narrowness keeps the score at 4.
+The hymn is about Christ's atoning blood from beginning to end, and it states pardon, cleansing, atonement, and righteousness by that blood alone. It does not name the cross itself, the resurrection, or Christ's reign. It says as plainly as any hymn can that salvation is by Christ's blood and not by works. Its narrowness keeps the score at 4.
 
 ---
 
 ## Objectivity vs. Subjectivity: 4
 
-The hymn is in the first person, but each "my" is attached to an objective claim: my sin, my pardon, my cleansing, all by His blood. The singer reports no feelings at all. The questions and answers are doctrine, sung personally.
+The hymn is in the first person, but each "my" is attached to an objective claim: my sin, my pardon, my righteousness, all by His blood. The singer reports no feelings at all. The questions and answers are doctrine, sung personally.
 
 ---
 
@@ -128,7 +128,7 @@ The hymn says almost nothing about God Himself. Christ's blood is precious and s
 
 ## Congregational Usefulness and Clarity: 4
 
-The question-and-answer form is easy to learn and hard to forget, and children can sing it. A congregation learns that its sin needs cleansing, that its own works cannot do it, and that Christ's blood alone atones. The voice is singular, and the repeated refrain gives little room for more content, which keeps the score at 4.
+The question-and-answer form is easy to learn and hard to forget, and children can sing it. A congregation learns that its sin needs cleansing, that its own works cannot do it, and that Christ's blood is its only righteousness. The voice is singular, and the repeated refrain gives little room for more content, which keeps the score at 4.
 
 ---
 
@@ -161,4 +161,4 @@ This is Robert Lowry's 1876 hymn, words and music, and it is in the public domai
 
 ## Why this overall label
 
-The hymn asks one question and answers it with Scripture in three short stanzas: only Christ's blood pardons, cleanses, and atones, and no work of ours adds to it. It is narrow and says almost nothing about God's attributes, so it is Strong.
+The hymn asks one question and answers it with Scripture in four short stanzas: only Christ's blood pardons, cleanses, atones, and counts as righteousness, and no work of ours adds to it. It is narrow and says almost nothing about God's attributes, so it is Strong.

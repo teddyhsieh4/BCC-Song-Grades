@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
-- **CCLI:** 27805
+- **CCLI:** 27817
 - **Times logged (2023–Sept 2026):** 1
 - **Years seen:** 2023 (one year in this window)
 - **Setlist variants:** My Jesus I Love Thee
@@ -155,7 +155,7 @@ The congregation never sings the resurrection, Christ's reign or intercession, G
 
 ## Identification notes
 
-One text and one tune in common use. Hymnary.org notes that the text first appeared anonymously in 1862, and later sources credit William R. Featherston. The catalog's year is 1864. The catalog lists CCLI 27805 for the plain hymn. It could not be confirmed this pass. SongSelect blocks automated lookups, and Hymnary.org and PraiseCharts list only numbers for modern arrangements (Tommy Walker's with an added chorus, CCLI 7048631; Shane & Shane's with an added tag, CCLI 7160190). Neither is the plain hymn, so the catalog number stands until it is checked in SongSelect. The *Baptist Hymnal* (2008) ends stanza 4 with "And singing Thy praises, before Thee I'll bow" in place of "I'll sing with the glittering crown on my brow." This report quotes the older line. Both say the same thing. No arrangement year is on file.
+One text and one tune in common use. Hymnary.org notes that the text first appeared anonymously in 1862, and later sources credit William R. Featherston. The catalog's year is 1864. The catalog listed CCLI 27805. Theodore confirmed CCLI 27817 for the plain hymn in SongSelect, and the catalog row now carries 27817. Modern arrangements carry their own numbers (Tommy Walker's with an added chorus, CCLI 7048631; Shane & Shane's with an added tag, CCLI 7160190). The *Baptist Hymnal* (2008) ends stanza 4 with "And singing Thy praises, before Thee I'll bow" in place of "I'll sing with the glittering crown on my brow." This report quotes the older line. Both say the same thing. No arrangement year is on file.
 
 ---
 

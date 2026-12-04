@@ -155,7 +155,7 @@ The congregation never sings the blood, God's wrath or holiness, repentance, jus
 
 ## Identification notes
 
-One song. The catalog credits "Dorothy Greenwell" and gives 1878 for the hymn. The poet is usually named Dora Greenwell, and Wikipedia dates her poem to 1873. The catalog lists CCLI 4592265. PraiseCharts lists CCLI 4592255, © 2005 Bridge Building Music, for every arrangement of this title. Under the project's rule, the catalog row should change to 4592255. No arrangement year is on file.
+One song. The catalog credits "Dorothy Greenwell" and gives 1878 for the hymn. The poet is usually named Dora Greenwell, and Wikipedia dates her poem to 1873. The catalog listed CCLI 4592265. PraiseCharts lists CCLI 4592255, © 2005 Bridge Building Music, for every arrangement of this title, and the catalog row now carries 4592255. No arrangement year is on file.
 
 ---
 

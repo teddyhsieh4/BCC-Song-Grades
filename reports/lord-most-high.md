@@ -173,7 +173,7 @@ The congregation never sings Christ, the cross, sin, the resurrection, God's hol
 
 ## Identification notes
 
-One song, popularized by Integrity's Hosanna! Music recordings. The catalog lists CCLI 1867864. Hymnary.org and PraiseCharts list CCLI 2037688, © 1996 Integrity's Hosanna! Music. Under the project's rule, the catalog row should change to 2037688. One setlist key is E, which is the published key. No arrangement year is on file.
+One song, popularized by Integrity's Hosanna! Music recordings. The catalog listed CCLI 1867864. Hymnary.org and PraiseCharts list CCLI 2037688, © 1996 Integrity's Hosanna! Music, and the catalog row now carries 2037688. One setlist key is E, which is the published key. No arrangement year is on file.
 
 ---
 

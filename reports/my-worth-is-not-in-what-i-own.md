@@ -155,7 +155,7 @@ The congregation never sings the resurrection, Christ's reign or intercession, G
 
 ## Identification notes
 
-One song. The catalog lists CCLI 7023232. PraiseCharts and Worship Together list CCLI 7024758, © 2014 Getty Music Publishing and Make Way Music, for every arrangement of this title. Under the project's rule, the catalog row should change to 7024758. Some arrangements carry the subtitle "(At the Cross)." One setlist key is C, which is the published key. No arrangement year is on file.
+One song. The catalog listed CCLI 7023232. PraiseCharts and Worship Together list CCLI 7024758, © 2014 Getty Music Publishing and Make Way Music, for every arrangement of this title, and the catalog row now carries 7024758. Some arrangements carry the subtitle "(At the Cross)." One setlist key is C, which is the published key. No arrangement year is on file.
 
 ---
 

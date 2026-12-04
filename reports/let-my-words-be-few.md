@@ -41,7 +41,7 @@ The lyric is reaching for reverent awe before God and love for Jesus. Three of t
 
 **Holy, Holy, Holy** (Reginald Heber / John B. Dykes, Hymn, CCLI 1156). Logged 6 times across at least four years. Isaiah 6 and Revelation 4 sung in full: the holiness of the triune God, before whom the saints cast down their crowns.
 
-**My Jesus, I Love Thee** (William R. Featherston / Adoniram J. Gordon, Hymn, CCLI 27805). Logged once, in 2023. It says "I love Thee" as plainly as this song does, and then gives the reason: He first loved me and purchased my pardon on Calvary's tree.
+**My Jesus, I Love Thee** (William R. Featherston / Adoniram J. Gordon, Hymn, CCLI 27817). Logged once, in 2023. It says "I love Thee" as plainly as this song does, and then gives the reason: He first loved me and purchased my pardon on Calvary's tree.
 
 **Not yet logged**
 
@@ -173,7 +173,7 @@ The congregation never sings sin, the cross, the resurrection, God's holiness or
 
 ## Identification notes
 
-One song, from Matt Redman's *The Father's Song* (2000). The catalog lists CCLI 3070063. PraiseCharts lists CCLI 3040980 for every arrangement of this title (Redman, Phillips Craig & Dean, Shane & Shane), with © 2000 Thankyou Music. Under the project's rule, the catalog row should change to 3040980. One setlist note gives the key as F# or G. No arrangement year is on file.
+One song, from Matt Redman's *The Father's Song* (2000). The catalog listed CCLI 3070063. PraiseCharts lists CCLI 3040980 for every arrangement of this title (Redman, Phillips Craig & Dean, Shane & Shane), with © 2000 Thankyou Music, and the catalog row now carries 3040980. One setlist note gives the key as F# or G. No arrangement year is on file.
 
 ---
 

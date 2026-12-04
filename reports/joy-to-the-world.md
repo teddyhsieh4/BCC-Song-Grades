@@ -162,7 +162,7 @@ The congregation never sings the name of Jesus, sin, the curse, the cross, the b
 
 ## Identification notes
 
-The catalog row lists the plain hymn (Watts / Mason, CCLI 24025). Theodore confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row's CCLI, writers, and arrangement year should change to match when this grade is published.
+The catalog row once listed the plain hymn (Watts / Mason, CCLI 24025). Theodore confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row now carries the Tomlin setting's CCLI and writers, with the setting noted.
 
 ---
 

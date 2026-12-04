@@ -74,6 +74,8 @@ Use the full range. Do not inflate.
 - **Weak** popular, generically true, low rigor; do not feature. At most a brief filler after the Scripture reading. *How Great Is Our God* (Tomlin / Cash / Reeves, CCLI 4348399) is the calibration example of Weak: true fragments, thin gospel, impressionistic light/darkness line, seeker-shaped hook.
 - **Avoid** red-flag theology or banned-ministry association
 
+Label consistency rules (same scores get the same label, the consistency-check formula, and flagging score sets with no precedent) are in `data/ce-rulings.md`.
+
 If a song thrives mainly because it is easy, emotional, and broadly theistic, cap it at Weak or low Acceptable.
 
 ## Alternative song suggestions

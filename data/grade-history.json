@@ -1972,5 +1972,159 @@
       "congregationalUsefulness": 5
     },
     "note": "Official grade. Song batch 16. The Hall / Grape hymn, not the Passion version (CCLI 4689508). Grace without merit, Christ's full payment, and the believer complete in Him."
+  },
+  {
+    "id": "jesus-theres-no-one-like-you",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 17. Praises Jesus' mercy to sinners and His worth without the cross, blood, or resurrection; most of its length is the singers' love."
+  },
+  {
+    "id": "joy-to-the-world",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 17. Chris Tomlin setting (CCLI 5607039). Watts stanzas on Christ's reign remain; the curse stanza is dropped and the added chorus is about the singer's joy."
+  },
+  {
+    "id": "let-everything-that-has-breath",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 17. Psalm 150:6 call to praise with no Christ and no act of God named."
+  },
+  {
+    "id": "let-my-words-be-few",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 2
+    },
+    "note": "Official grade. Song batch 17. One verse from Ecclesiastes 5:2, then a repeated romantic line of love for Jesus with no account of His work."
+  },
+  {
+    "id": "lord-i-need-you",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 17. Grace greater than sin and Christ as righteousness, with no cross named; mostly the singer's need."
+  },
+  {
+    "id": "lord-most-high",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 1,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 17. Psalm phrases calling the nations to praise God Most High; Christ never named."
+  },
+  {
+    "id": "my-jesus-i-love-thee",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 17. All four stanzas. Love for Christ grounded in His first love and pardon bought at Calvary, with sin renounced."
+  },
+  {
+    "id": "my-savior-my-god",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 17. Greenwell verses state incarnation, death for sinners, present reign, and Christ's deity; Shust chorus is casual."
+  },
+  {
+    "id": "my-worth-is-not-in-what-i-own",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 17. All five stanzas. Human worth answered at the cross in every stanza: wounds, blood, ransom, worth and unworthiness."
+  },
+  {
+    "id": "nothing-but-the-blood-hymn",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 17. Lowry hymn, first four stanzas. Atonement and righteousness by Christ's blood alone, apart from works; little on God's attributes."
+  },
+  {
+    "id": "nothing-but-the-blood-what-can-wash-away-my-sin",
+    "date": "2026-12-03",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 17. Matt Redman setting. Hebrews 10 and 12: Christ's blood as advocate and our bold access, sung as 'we'."
   }
 ]

@@ -51,7 +51,7 @@ First-person vow or desire lyrics are scored under Objectivity and Congregationa
 ## Five scores (1–5 each)
 
 1. **Theological Accuracy and Biblical Fidelity** (highest weight). Accurate to the whole counsel of Scripture? Read the lyric the way this church reads the Bible. A line that only sounds biblical is weaker than a line that can be tied to a text in its ordinary sense. Impressionistic or allegorical “Bible-ish” poetry does not earn a 4 or 5. Stacking generic true statements is not unfolding Scripture.
-2. **Christ-Exalting and Gospel-Saturated.** Focus on the person *and finished work* of Christ. Titles without the cross, substitution, resurrection, or mediation score 2–3, not 4–5.
+2. **Christ-Exalting and Gospel-Saturated.** Focus on the person *and finished work* of Christ. Titles without the cross, substitution, resurrection, or mediation score 2–3, not 4–5. Standing applications of this score are in `data/ce-rulings.md`.
 3. **Objectivity vs. Subjectivity.** Does the song declare truths about God and Christ, or is it mostly personal feeling?
 4. **Description of God’s Character.** Balanced attributes, or overweight on love and feelings while holiness, justice, and sovereignty drop out? “God is great / good / love” without specificity is thin.
 5. **Congregational Usefulness and Clarity.** Clear *and* doctrinally rich. Singability alone does not earn a 4 or 5.

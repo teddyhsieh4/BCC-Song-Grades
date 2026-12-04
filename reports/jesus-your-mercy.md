@@ -201,4 +201,4 @@ Catalog year written is 2017. The published copyright and *The Glorious Christ* 
 
 ## Why this overall label
 
-The chorus says He bore sin and took the singer's place when the singer stood condemned. Mercy is the result the song names. The resurrection is not named. Use it regularly, and keep the chorus and verse 1.
+The chorus says He bore sin and took the singer's place when the singer stood condemned. Mercy is named. A result beyond that mercy is not stated, and the resurrection is not named. Use it regularly, and keep the chorus and verse 1.

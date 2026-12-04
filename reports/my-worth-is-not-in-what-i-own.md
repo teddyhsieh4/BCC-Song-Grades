@@ -25,9 +25,9 @@ A believer's worth is not found in possessions, strength, skill, reputation, you
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-The church has logged it 5 times across at least four years (2023–2026). Feature it freely. The band sings all five stanzas, and the last stanza must stay, because "Two wonders here that I confess / My worth and my unworthiness / My value fixed, my ransom paid" is where the hymn's argument lands. The label rests on a hymn that takes a question every member asks, what makes me worth anything, and answers it with the cross in every stanza.
+The church has logged it 5 times across at least four years (2023–2026). Use it regularly. The band sings all five stanzas, and the last stanza must stay, because "Two wonders here that I confess / My worth and my unworthiness / My value fixed, my ransom paid" is where the hymn's argument lands. The label rests on a hymn that takes a question every member asks, what makes me worth anything, and answers it with the cross in every stanza.
 
 ---
 
@@ -161,4 +161,4 @@ One song. The catalog listed CCLI 7023232. PraiseCharts and Worship Together lis
 
 ## Why this overall label
 
-The hymn takes the question of human worth through possessions, success, beauty, and wisdom, and ends every stanza at the cross, where Christ's blood paid the ransom for someone unworthy. It teaches a doctrine and applies it in plain words. That makes it Excellent / Prefer.
+The hymn takes the question of human worth through possessions, success, beauty, and wisdom, and ends every stanza at the cross, where Christ's blood paid the ransom for someone unworthy. It teaches a doctrine and applies it in plain words. That makes it Strong.

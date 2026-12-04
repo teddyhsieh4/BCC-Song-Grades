@@ -73,7 +73,7 @@ It starts with one church, one faith, one anthem, then one cross, one grace, and
 | Wrath or curse | No | |
 | Cross | Yes | “One cross, one grace, one name that saves.” |
 | Burial | No | |
-| Resurrection | No | “Who else can raise us from the grave?” The line raises the church. |
+| Resurrection | Partly | “Who else can raise us from the grave?” The rising in the line is the church’s. |
 | Reign / session | Yes | “You are forever seated on Your throne.” “Every knee will bow down.” |
 | Repentance | No | |
 | Lordship | Yes | The name that saves, the throne, every knee. |

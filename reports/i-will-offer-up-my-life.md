@@ -73,12 +73,12 @@ The second verse (“You deserve my every breath for You've paid the great cost 
 | Wrath or curse | No | |
 | Cross | Yes | “death on a cross” |
 | Burial | No | |
-| Resurrection | Implied | opened gates, beckoned in |
+| Resurrection | No | |
 | Reign / session | Implied | loving King |
 | Repentance | Implied | broken heart, surrender |
 | Lordship | Yes | King, Lord |
 | Present intercession | No | |
-| Justification / imputed righteousness | Implied | shame away, sin defeated |
+| Justification / imputed righteousness | No | |
 
 ---
 
@@ -104,7 +104,7 @@ Not the whole song. The second verse needs the one who died on a cross and defea
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-“Giving up Your life to death, even death on a cross” is Philippians 2:8. “You took all my shame away, there defeated my sin” and “opened up the gates of heaven” fit the gospel. The lines are true and thin: the song names substitution, propitiation, and the resurrection less clearly than it names the offering of the heart.
+“Giving up Your life to death, even death on a cross” is Philippians 2:8. “You took all my shame away, there defeated my sin” and “opened up the gates of heaven” fit the gospel. The lines are true and thin. The offering of the heart takes more lines than the cross. The opened gates name access, and the resurrection is not named.
 
 ---
 
@@ -140,7 +140,7 @@ The second verse is reverent. The opening is more intimate, centered on the sing
 
 ## What the congregation never says
 
-The congregation never names the Spirit, never states substitution beyond the cost paid, and only implies the resurrection in the opened gates. It never speaks as “we.” When the sermon needs propitiation, pair it with Jesus Thank You, whose chorus states it.
+The congregation never names the Spirit or the resurrection. Substitution goes no further than the cost paid. The opened gates are access. It never speaks as “we.” When the sermon needs propitiation, pair it with Jesus Thank You, whose chorus states it.
 
 ---
 

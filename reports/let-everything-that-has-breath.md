@@ -54,7 +54,7 @@ The lyric is reaching for a call to all creation to praise God at all times. Thr
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 2 |
 | Congregational Usefulness and Clarity | 3 |
@@ -126,9 +126,9 @@ The chorus is Psalm 150:6. Verse 2's angels, creation, and nations are Psalm 148
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-The song never names Christ, and no line refers to His person or work. Psalm 150 can stand without the gospel because it sits in a canon that supplies the rest. A song sung by a gathered church under the new covenant has no such context unless the set provides it.
+The song never names Christ, and no line refers to His person or His work. The score is 2.
 
 ---
 

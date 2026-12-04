@@ -36,7 +36,7 @@ Use it when the sermon is Philippians 2 or Isaiah 53, and sing verse 1. The chur
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -110,9 +110,9 @@ No. “In very nature God,” “hung upon the cross,” and “Lord Jesus our G
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Christ is the one who came, was pierced, was exalted, will be confessed, and will come again. The cross is explicit, and the iniquities are ours. The resurrection is the phrase “risen King,” not an account of the third day. Burial, wrath, and the empty tomb are unnamed. The finished work is in the song. It is not as fully told as Philippians 2 and 1 Corinthians 15 tell it. That is a 4.
+"Pierced for our iniquities" and "hung upon the cross" state the death and name the sin. "Risen King" gives the exaltation. Burial, wrath, and the empty tomb are unnamed. The score is 5.
 
 ---
 

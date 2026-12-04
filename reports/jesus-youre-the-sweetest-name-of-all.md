@@ -36,7 +36,7 @@ Use it sparingly, and only with verse 2. It shows up once in this window, in 202
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -110,9 +110,9 @@ Verse 1 could be sung by someone who likes the name Jesus as comfort: he hears, 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is addressed by name, called the first and the last, and looked for as King. “You died and took away my shame” is the one gospel line. There is no cross, no blood, no burial, and no resurrection. Shame is removed. The singer is not told how. A death that takes shame away is more than a title, and it is less than the account Scripture gives. That is a 3.
+"You died and took away my shame" states the death. Sin is not named. There is no cross, no blood, and no resurrection. The score is 4.
 
 ---
 

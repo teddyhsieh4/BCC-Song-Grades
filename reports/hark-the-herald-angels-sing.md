@@ -110,7 +110,7 @@ No. "Hail the incarnate Deity" and "Christ, the everlasting Lord" would stop a J
 
 ## Christ-Exalting and Gospel-Saturated: 3
 
-Christ is the subject of every stanza. The score rests on the incarnation, on "God and sinners reconciled," and on "born that man no more may die." The Cross row is No. Substitution is only Implied. The score is 3.
+Christ is the subject of every stanza. "Veiled in flesh the Godhead see" states the incarnation. "God and sinners reconciled" and "born that man no more may die" state why He came. "Risen with healing in His wings" is the sun of righteousness in Malachi 4:2. The lyric does not state a death. The score is 3.
 
 ---
 

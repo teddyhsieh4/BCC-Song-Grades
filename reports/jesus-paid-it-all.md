@@ -36,7 +36,7 @@ Feature it freely. The church has logged it 3 times across at least three years 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No. "Jesus paid it all" and "the blood of Calvary's Lamb" stop any non-Christian
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Christ's payment, His blood, His death to save the singer's soul, His power to cleanse and renew, and the believer's completeness in Him are all stated. The hymn keeps all the credit with Christ: "Thy power, and Thine alone." The resurrection is not named, so the score is 4.
+"Jesus died my soul to save" and "the blood of Calvary's Lamb" state the death. "Sin had left a crimson stain, / He washed it white as snow" names the sin and the cleansing, and "I stand in Him complete" gives the standing that follows. The resurrection is not named. The score is 5.
 
 ---
 

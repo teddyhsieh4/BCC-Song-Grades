@@ -38,7 +38,7 @@ The church has sung it for at least four years (6 logs in the 2023–2026 snapsh
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -122,9 +122,9 @@ The lines use the ordinary sense of the emptying and the exaltation. The score s
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Christ is named as Jesus Christ who became nothing, was poured out to death, died on the cross, and is exalted as King. The cross is named. The blood, substitution, and the resurrection are not stated. Naming the cross and the pouring out without the fuller work is a 3.
+"The cross where You died" and the pouring out to death state the death. Sin is not named. The blood, a stated exchange, and the resurrection are not in the lyric. The score is 4.
 
 ---
 

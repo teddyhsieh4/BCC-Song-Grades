@@ -36,7 +36,7 @@ Use it sparingly, and do not let the chorus become the whole song. The church ha
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -110,9 +110,9 @@ No. “Jesus, Lord of heaven,” “the sacrifice You made,” and “My debt Yo
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is Lord of heaven. He gives grace, keeps his word, makes a sacrifice, and freely pays the singer’s debt. That is more than a title. The cross, the blood, the burial, and the resurrection are not named. Mercy is “beyond measure,” which fits the payment and then becomes the size of the love. The finished work is one stanza. The song’s length is the unbounded love.
+"The sacrifice You made" and "My debt You freely paid" state a debt paid by Jesus. Sin is not named. The word cross is not used, and the resurrection is not named. The score is 4.
 
 ---
 

@@ -25,9 +25,9 @@ The singer addresses the Light of the world who stepped down into darkness, open
 
 ## Overall recommendation
 
-Acceptable with notes
+Strong
 
-Use it occasionally, when the rest of the set supplies what it lacks. Keep the second verse and the bridge, which name the King who became poor for love’s sake and the cost of seeing the singer’s sin on the cross. The chorus is true but generic. The church has sung it 7 times across at least three years of the 2023–2026 window.
+Use it regularly, and keep the second verse and the bridge. They name the King who became poor for love's sake and the singer's sin on the cross. The chorus is a general call to be here to worship. The church has sung it 7 times across at least three years of the 2023–2026 window.
 
 ---
 
@@ -36,7 +36,7 @@ Use it occasionally, when the rest of the set supplies what it lacks. Keep the s
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -110,9 +110,9 @@ No. A vague theist could sing the chorus, but not a Creator who came to His own 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-The song names the incarnation, the cross, and the singer’s sin laid on it. It never names Jesus, the resurrection, or what the cross accomplished, which is why this is a 3. It is not a 2 because the cross and the singer’s sin are clearly there.
+"See my sin upon that cross" states the cross and names the sin. The lyric does not say what that cross accomplished. The resurrection is not named, and the name Jesus is not in the song. The score is 4.
 
 ---
 
@@ -163,4 +163,4 @@ One song. Text and music by Tim Hughes, 2000, from the album Here I Am to Worshi
 
 ## Why this overall label
 
-The verses and bridge name the incarnation and the cost of the singer’s sin at the cross, and every line is true. The generic chorus takes up most of the song and leaves out the resurrection and the name of Jesus. It is Acceptable with notes: use it occasionally and keep the second verse and bridge.
+The second verse and the bridge say "see my sin upon that cross." The chorus is a general call to worship, and the song never names Jesus or a result of that cross. With those lines kept, the church can use this regularly.

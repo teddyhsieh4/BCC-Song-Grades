@@ -36,7 +36,7 @@ The catalog shows one log, in 2026, when the hymn was planned and then replaced.
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 2 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ No. "Nothing but the blood of Jesus" is in every stanza. A moralist would stop a
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The hymn is about Christ's atoning blood from beginning to end, and it states pardon, cleansing, atonement, and righteousness by that blood alone. It does not name the cross itself, the resurrection, or Christ's reign. It says as plainly as any hymn can that salvation is by Christ's blood and not by works. Its narrowness keeps the score at 4.
+"What can wash away my sin?" is answered by "Nothing but the blood of Jesus." The sin is named, and the blood is tied to pardon, cleansing, and righteousness. The word cross is not used, and the resurrection is not named. The score is 5.
 
 ---
 

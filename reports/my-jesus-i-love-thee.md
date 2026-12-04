@@ -36,7 +36,7 @@ The church has logged it once, in 2023. It deserves more use than that. Sing all
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ No. "My Jesus" begins and ends every stanza, and "Calvary's tree" and "the thorn
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The hymn is about Christ throughout and names the cross, the crown of thorns, pardon bought by His death, and the turning from sin His love produces. It does not mention the resurrection, His reign, or the wrath He bore. It is richer in the cross than most songs of personal devotion.
+"Purchased my pardon on Calvary's tree" states the purchase, and "the follies of sin I resign" names the sin. The pardon is the result. The resurrection, His reign, and the wrath He bore are not mentioned. The score is 5.
 
 ---
 

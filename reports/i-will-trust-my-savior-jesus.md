@@ -36,7 +36,7 @@ Use it sparingly, and only when the rest of the set has already named the gospel
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -108,9 +108,9 @@ Not the whole song. The bridge needs “the One who died for me” and the compl
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is named as Saviour and as the One who died for me, and the bridge names the cross and the complete gift. Substitution is implied. The blood, imputed righteousness, and the empty tomb are absent, and most of the song is about the response of trust.
+The bridge says "on that cross" and "the One who died for me." The death is stated. Sin is not named. The blood and the empty tomb are absent, and most of the song is the vow to trust. The score is 4.
 
 ---
 

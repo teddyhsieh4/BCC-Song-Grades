@@ -25,9 +25,9 @@ The singer asks the great God of highest heaven to occupy the lowly heart, own i
 
 ## Overall recommendation
 
-Strong
+Excellent / Prefer
 
-Use it regularly, and keep verse 2: it names the singer’s former blindness, the Spirit giving life, the Word opened, and the gospel of the Son. Verse 1 grounds the prayer in the love that purchased the singer. The church has sung it 8 times across at least four years of the 2023–2026 window.
+Feature it, and keep verse 2: it names the singer’s former blindness, the Spirit giving life, the Word opened, and the gospel of the Son. Verse 1 grounds the prayer in the love that purchased the singer. The church has sung it 8 times across at least four years of the 2023–2026 window.
 
 ---
 
@@ -36,7 +36,7 @@ Use it regularly, and keep verse 2: it names the singer’s former blindness, th
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -110,9 +110,9 @@ No. A vague theist could not sing “Through the gospel of Your Son” or “You
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The Son is named through His gospel, and the purchase is named in verse 1. The cross and resurrection are not told in detail, which is why this is a 4. The gospel is still the reason for every request in the song.
+"You have loved and purchased me" states the purchase. "I was blinded by my sin" names the sin. "Then Your Spirit gave me life" gives new life "through the gospel of Your Son." The cross is not told line by line. The score is 5.
 
 ---
 
@@ -163,4 +163,4 @@ This is one song. Text and music by Bob Kauflin, 2006. CCLI 4804015. Sovereign G
 
 ## Why this overall label
 
-The song is a prayer for God to rule the heart, grounded in the Spirit’s gift of new life through the gospel of the Son. Each line ties to a text. Use it regularly, and keep verse 2.
+The song is a prayer for God to rule the heart, grounded in the Spirit’s gift of new life through the gospel of the Son. Each line ties to a text.

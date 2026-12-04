@@ -38,7 +38,7 @@ The church has sung it for at least four years (6 logs in the 2023–2026 snapsh
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -124,9 +124,9 @@ The lines use the ordinary sense of those texts.
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-Christ is named from the first line as Jesus the Nazarene. The garden prayer and the blood drops are named. The sins are made His own. The burden is borne to Calvary. He suffered and died alone. The work is not left as a title.
+"He bore the burden to Calvary" and "suffered and died alone," and the sins are made His own. No present result of that death is stated. The glory the singer looks for is still ahead, and the resurrection is not told. The score is 4.
 
 ---
 

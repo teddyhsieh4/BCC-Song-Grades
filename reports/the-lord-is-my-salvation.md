@@ -36,7 +36,7 @@ Feature it freely on the work of Christ, the security of the believer, or texts 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No. A vague theist could not sing “Glory be to God the Son” and “God the S
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-The chorus states that the debt is paid, and the fifth verse states that the Lord will raise His people from the grave. The cross is not named, but the finished work and the resurrection are at the center of the song.
+The chorus says "My debt is paid," and the fifth verse says "I will rise." The song never names sin or judgment. The debt is the hint of what was owed. The score is 4.
 
 ---
 

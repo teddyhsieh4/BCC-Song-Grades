@@ -25,11 +25,11 @@ Jesus’ mercy is the sinner’s only plea, only boast, only rest, and only joy,
 
 ## Overall recommendation
 
-**Excellent / Prefer**
+Strong
 
-Feature it. Sing all four verses. The chorus is the substitution stanza, and verse 1 leaves no room for self-righteousness: “The best of my works pierced Your hands and Your feet.” Keep both.
+Use it regularly. Sing all four verses. The chorus is the substitution stanza, and verse 1 leaves no room for self-righteousness: "The best of my works pierced Your hands and Your feet." Keep both.
 
-The church has already sung it for at least four years (14 logs in the 2023–2026 snapshot). This is a model mercy-and-substitution song for this room.
+The church has already sung it for at least four years (14 logs in the 2023–2026 snapshot).
 
 ---
 
@@ -38,7 +38,7 @@ The church has already sung it for at least four years (14 logs in the 2023–20
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -133,11 +133,9 @@ The lyric reads these texts in their ordinary sense.
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-Jesus is the subject of every verse. The chorus names the work: He bore sin, He took the place, the singer stood condemned. The hands and feet are the cross. “King” is lordship tied to that work.
-
-What is missing is the empty tomb and the word “wrath.” Those are real gaps for a full inventory, but this category is still a 5 because the finished work the rubric asks for is here in plain speech.
+The chorus says He bore the singer's sin and "Took my place when I stood condemned." The hands and feet are the cross. Mercy is named. A result beyond that mercy is not stated, and the resurrection is not named. The score is 4.
 
 ---
 
@@ -203,4 +201,4 @@ Catalog year written is 2017. The published copyright and *The Glorious Christ* 
 
 ## Why this overall label
 
-The hymn states substitution, guilt, and the end of works in sentences a congregation can sing. First-person voice and a mercy-weighted account keep two categories at 4. They do not lower the overall label.
+The chorus says He bore sin and took the singer's place when the singer stood condemned. Mercy is the result the song names. The resurrection is not named. Use it regularly, and keep the chorus and verse 1.

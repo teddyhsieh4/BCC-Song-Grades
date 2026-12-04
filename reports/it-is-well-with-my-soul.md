@@ -25,9 +25,9 @@ Whether peace or sorrow comes, the believer has been taught to say "It is well w
 
 ## Overall recommendation
 
-Strong
+Excellent / Prefer
 
-Use it regularly. The church has logged it 4 times across at least four years (2023, 2024, 2025, 2026). Stanzas 2 and 3 must never be cut, because they give the reason it is well: Christ's blood and sin nailed to the cross. Stanza 4 should stay for the hope of Christ's return. The label rests on a hymn that grounds the believer's peace in suffering on the finished work of Christ.
+Feature it freely. The church has logged it 4 times across at least four years (2023, 2024, 2025, 2026). Stanzas 2 and 3 must never be cut, because they give the reason it is well: Christ's blood and sin nailed to the cross. Stanza 4 should stay for the hope of Christ's return. The label rests on a hymn that grounds the believer's peace in suffering on the finished work of Christ.
 
 ---
 
@@ -36,7 +36,7 @@ Use it regularly. The church has logged it 4 times across at least four years (2
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No, as long as stanzas 2 and 3 are sung. "Christ ... has shed His own blood for 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Christ's blood shed for a helpless sinner, sin nailed to the cross in full, and Christ's return are all stated. The cross is the reason the singer's soul is well. The resurrection is not named, so the score is 4.
+Stanza 2 says Christ "has shed His own blood for my soul." Stanza 3 says the sin "is nailed to the cross, and I bear it no more." The sin is named, and the pardon is that the singer bears it no more. The resurrection is not named. The score is 5.
 
 ---
 
@@ -161,4 +161,4 @@ One hymn. Most hymnals print four stanzas; Spafford's original had more, includi
 
 ## Why this overall label
 
-The hymn lets the congregation confess peace in sorrow and grounds that peace in Christ's blood and sin nailed to the cross in full. It then looks ahead to Christ's return. Each stanza can be traced to a text, and the room knows and sings it well. Use it regularly, and keep stanzas 2 and 3.
+The hymn lets the congregation confess peace in sorrow and grounds that peace in Christ's blood and sin nailed to the cross in full. It then looks ahead to Christ's return. Each stanza can be traced to a text, and the room knows and sings it well.

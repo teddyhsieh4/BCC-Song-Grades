@@ -54,7 +54,7 @@ The lyric is reaching for trust in God's sovereign timing. Three of these the ch
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 2 |
 | Congregational Usefulness and Clarity | 2 |
@@ -126,9 +126,9 @@ Yes. A Jew could sing every line, since it quotes the Hebrew Scriptures and addr
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is not named, and nothing in the song points to Him. There is no sin, no cross, no resurrection. With the gospel absent and Christ never in view, the score is 1.
+Christ is never named. There is no sin, no cross, and no resurrection. The score is 2.
 
 ---
 

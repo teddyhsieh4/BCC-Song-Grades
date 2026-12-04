@@ -36,7 +36,7 @@ Use it regularly. The church has logged it 4 times across at least three years (
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ No. "He became sin, who knew no sin" and "carried the cross" stop any non-Christ
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The song names the exchange of sin and righteousness, the cross, the Supper, the torn veil, and Christ as ransom and rescue for sinners. That is a full account of the cross. The resurrection is missing, and so is any word about wrath, so the score is 4.
+"He became sin, who knew no sin, / That we might become His righteousness" states the exchange, and He "carried the cross." The result is that we become His righteousness. The resurrection is not named. The score is 5.
 
 ---
 

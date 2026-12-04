@@ -36,7 +36,7 @@ Use it at the Lord’s table or with a sermon on the blood, and sing both stanza
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -110,9 +110,9 @@ No. “The precious blood of Jesus,” “He bore the cross I should have had,�
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus is present as the one whose blood cleanses and whose name saves, and as the one who bore the singer’s cross. Guilt, shame, and sin are named. The cross and the ransom are explicit. Burial and resurrection are not. Wrath is not. A ransom for sin on the cross the singer should have borne is the finished work in short lines, without the empty tomb. That is a 4.
+"He bore the cross I should have had / A ransom for my sin" states the ransom and names the sin. Guilt and shame are named with it. His blood cleanses. Burial and the resurrection are not in the lyric. The score is 5.
 
 ---
 

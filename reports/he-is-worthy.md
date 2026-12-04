@@ -38,7 +38,7 @@ The church has already sung it for at least four years (14 logs in the 2023–20
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -132,13 +132,9 @@ The lyric reads these texts in their ordinary sense. The one compression is “c
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The hymn is about Jesus from the first line. Incarnation, the coming for rebels, the Lamb, Calvary, debt, resurrection, and reign are all in the people’s mouth. The Name is lifted after those works have been named.
-
-This category stays at 4 because the lyric never says substitution or wrath in those words. “Canceling our debt” is the right metaphor (Colossians 2), and a taught room will hear “for us.” The titles and the events are named. What those events did for the people singing is not said in plain words.
-
-Keep verse 3. Without it, this score drops.
+Verse 3 says He is the "Lamb who died," "canceling our debt at Calvary," and "rising from the grave to reign on high." The debt names what was owed, and the rising names the result. Keep verse 3. Without it the death, the debt, and the resurrection drop out of the singing. The score is 5.
 
 ---
 

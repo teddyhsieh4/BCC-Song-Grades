@@ -25,9 +25,9 @@ God is so holy and so bright that no one could stand before His throne, and the 
 
 ## Overall recommendation
 
-Acceptable with notes
+Strong
 
-Use it now and then, as a short response of worship once the set or the sermon has already preached the cross. The church has logged it 7 times across at least four years of the 2023–2026 window. The verse is the reason to sing it: "It's only by Your blood" gives a real ground for coming near a holy God, and that line puts it above a generic praise chorus. The song is one verse and a repeated chorus, though, and that one blood line is the whole of its gospel. It never names sin, the cross, or the resurrection, so it cannot be the place in the set where the gospel is told.
+Use it regularly as a short response of worship, and sing the verse. The church has logged it 7 times across at least four years of the 2023–2026 window. "It's only by Your blood" gives the ground for coming near a holy God. The song is one verse and a repeated chorus. Sin, a death told as a death, and the resurrection are for another song in the hour.
 
 ---
 
@@ -36,7 +36,7 @@ Use it now and then, as a short response of worship once the set or the sermon h
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God's Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -112,9 +112,9 @@ The score is 4 and not 5 because the song is short and the verse states each tru
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 4
 
-Christ is named and given the worship due to God, and His blood is the singer's only way into the presence of the holy God. That is more than titles alone, and it is the line that lifts the song above a 2. But the gospel in this lyric is one line long. There is no cross, no death named as a death, no sin borne, and no resurrection. "Your blood" tells the people that Christ's sacrifice opens the way, and the song moves straight to the singer's offering of praise without saying what that sacrifice accomplished. That fits a 3.
+"It's only by Your blood" stands with "No mortal man would dare / To stand before Your throne." The blood is the way a mortal comes near. The line is brief. Sin is not named as sin, and the resurrection is not named. The score is 4.
 
 ---
 
@@ -178,4 +178,4 @@ PraiseCharts files the standard and Christmas versions under the same CCLI 39565
 
 ## Why this overall label
 
-The verse gives the congregation a real reason to come before a holy God: the blood and mercy of Jesus. That one line, with the reverent picture of the throne, makes the song usable. The rest is a short chorus of worship, and the lyric never tells the story behind the blood, so it needs a set that has already sung the cross.
+The verse says "It's only by Your blood" and sets that blood before a throne "no mortal man would dare" to stand before. That is the ground for the praise. The chorus is the singer's offering, and the lyric never tells a death or names sin. With the blood line kept, the church can use this regularly.

@@ -25,9 +25,9 @@ Jesus sought the singer when he was a stranger, wandering from the fold of God. 
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-Feature it, and keep the full text. The second stanza is the one that must stay: Jesus sought the singer as a stranger and “Interposed His precious blood.” The church has sung it 9 times across at least four years of the 2023–2026 window.
+Use it regularly, and keep the full text. The second stanza is the one that must stay: Jesus sought the singer as a stranger and "Interposed His precious blood." The church has sung it 9 times across at least four years of the 2023–2026 window.
 
 ---
 
@@ -36,7 +36,7 @@ Feature it, and keep the full text. The second stanza is the one that must stay:
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -110,9 +110,9 @@ No. A vague theist could not sing “Jesus sought me when a stranger” or “In
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-The second stanza says Jesus sought the singer while he was lost and put His own blood between the singer and danger. That is substitution in the hymn’s own picture, and it is tied to Jesus by name.
+The second stanza says Jesus sought the singer and "Interposed His precious blood." Wandering is named. Pardon, justification, adoption, and the resurrection are not stated. The score is 4.
 
 ---
 
@@ -163,4 +163,4 @@ This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public
 
 ## Why this overall label
 
-The hymn names Jesus seeking the lost singer and interposing His blood to rescue him, then turns that into an honest prayer for a heart prone to wander. Each line ties to a text.
+The second stanza says Jesus sought the singer and interposed His precious blood. Wandering is named. Pardon, justification, adoption, and the resurrection are not stated. Use it regularly, and keep that stanza.

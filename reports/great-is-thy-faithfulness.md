@@ -36,7 +36,7 @@ Use it regularly, and sing the third stanza. The church has logged it 5 times ac
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ The first two stanzas can. Faithfulness, no shadow of turning, seedtime and harv
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The Father is named. Pardon for sin and an enduring peace are in the third stanza. That is a gospel word, and it is brief. The Son is not named. The cross, the blood, and the resurrection are absent. The faithfulness, the mercies, and the seasons fill the rest of the hymn. The score is 3 because the pardon is real and the Son's work is left for another song.
+Christ is never named. Pardon for sin is in the third stanza, and it is the Father's pardon. The cross, the blood, and the resurrection are absent. The score is 2.
 
 ---
 

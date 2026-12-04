@@ -38,7 +38,7 @@ The church has sung it for at least four years (6 logs in the 2023–2026 snapsh
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -122,9 +122,9 @@ The lines use the ordinary sense of Philippians 3. The score stays at 4 because 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 3
 
-Christ is named as Jesus, the all, the joy, and the righteousness. The risen life is named. The sufferings and the death are named as the place of knowing Him. The cross is not stated as substitution or the blood. The work is not left as a title. It is not stated at the length of a full passion hymn.
+The singer prays "to know You in Your sufferings" and to "become like you in your death," and the risen life is named. The death is the likeness the singer wants. The lyric does not say that Christ died for the church. The score is 3.
 
 ---
 

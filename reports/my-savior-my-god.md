@@ -36,7 +36,7 @@ The church has logged it twice, in 2023 and 2025. Use it regularly. Greenwell's 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -108,9 +108,9 @@ No. "Christ died to save me" and "come for sinful man to die" stop any non-Chris
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The song is about Christ from first line to last, and it names the incarnation, His death for sinners, His present life and kingship, and His deity. It does not name His blood, the wrath He bore, or the righteousness He gives. For a song in this register, that is a full account.
+"Come for sinful man to die" states the death and names sinful man. "He who lives to be my King / Once died to be my Savior" gives the life that follows the death. The blood and the wrath are not named. The score is 5.
 
 ---
 

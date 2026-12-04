@@ -36,7 +36,7 @@ The church has logged it 3 times across at least two years (2024, 2026). Use it 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ No. "Nothing but the blood of Jesus" and "Your cross testifies in grace" stop an
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The song names the blood, the cross, cleansing from sin, Christ's advocacy, our righteousness before God, access to the Father, reconciliation, and Christ as King. That is a full account of what the cross accomplishes. It does not name the resurrection or the wrath the blood turned away, which keeps it at 4.
+"Your cross testifies in grace," and His blood "speaks righteousness for me." The sin is in view in the washing the chorus asks for, and the result is righteousness. The resurrection is not named. The score is 5.
 
 ---
 

@@ -36,7 +36,7 @@ Use it often, and do not make it carry the morning's gospel by itself. The churc
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 2 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No. "Praise Father, Son, and Holy Ghost" cannot be moved to another god. "Praise
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 2
+## Christ-Exalting and Gospel-Saturated: 3
 
-The Son is named, with the Father and the Holy Ghost, as the one the creation praises. The cross, the blood, the incarnation, and the resurrection are absent. Trinitarian praise with no account of the Son's work gives a 2.
+"Praise Father, Son, and Holy Ghost" names the Trinity. The four lines tell no work of the Son. The score is 3.
 
 ---
 

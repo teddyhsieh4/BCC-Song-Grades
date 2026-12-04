@@ -36,7 +36,7 @@ Feature it, and keep every verse. The first verse names Jesus’ blood and right
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 5 |
+| Christ-Exalting and Gospel-Saturated | 4 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 5 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No. A vague theist or moralist could not sing “Than Jesus’ blood and righteo
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 5
+## Christ-Exalting and Gospel-Saturated: 4
 
-The hymn puts all hope on Christ’s blood and His righteousness, and refuses every other ground (“all other ground is sinking sand”). That is justification by faith alone, sung.
+"Jesus' blood and righteousness" is the ground of hope, and the singer is dressed in that righteousness. Sin is never named. "All other ground is sinking sand" names the refusal of every other ground. The score is 4.
 
 ---
 

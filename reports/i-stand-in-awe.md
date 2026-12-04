@@ -36,7 +36,7 @@ Use it regularly. The church has logged it 3 times across at least three years (
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ A vague theist could sing verse 1 and the chorus without difficulty. Verse 2 wou
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Verse 2 gives the Father's act, the Son's suffering, the singer's sin, and the purpose of access to God. That is more gospel than most songs this length. The resurrection is not in the lyric, and the cross is described without the word. The score is 4.
+"God crushed You for my sin" and "Lamb of God who died for me" state the death and name the sin. "Cut off that I might enter in" gives access to God. The word cross is not used. The score is 5.
 
 ---
 

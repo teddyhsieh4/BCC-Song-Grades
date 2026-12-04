@@ -89,15 +89,15 @@
     },
     {
       "name": "Strong",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Acceptable with notes",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Weak",
-      "count": 39
+      "count": 37
     },
     {
       "name": "Avoid",
@@ -107,19 +107,19 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 397
+      "count": 384
     },
     {
       "name": "Strong",
-      "count": 203
+      "count": 213
     },
     {
       "name": "Acceptable with notes",
-      "count": 121
+      "count": 128
     },
     {
       "name": "Weak",
-      "count": 131
+      "count": 127
     },
     {
       "name": "Avoid",
@@ -169,7 +169,7 @@
       "id": "jesus-your-mercy",
       "timesLogged": 14,
       "writers": "Bob Kauflin / Jordan Kauflin / Nathan Stiff (Sovereign Grace)",
-      "recommendation": "Excellent / Prefer"
+      "recommendation": "Strong"
     },
     {
       "title": "Behold Him",
@@ -225,7 +225,7 @@
       "id": "all-things",
       "timesLogged": 10,
       "writers": "Nathan Stiff / David Zimmer (Sovereign Grace)",
-      "recommendation": "Strong"
+      "recommendation": "Acceptable with notes"
     },
     {
       "title": "As the Deer",

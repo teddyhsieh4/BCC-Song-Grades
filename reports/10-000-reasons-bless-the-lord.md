@@ -52,7 +52,7 @@ The lyric is reaching for Psalm 103: a soul stirred to bless the Lord for His me
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 1 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God's Character | 3 |
 | Congregational Usefulness and Clarity | 2 |
@@ -128,9 +128,9 @@ The score is 3 because the song takes the psalm's opening and drops its argument
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 1
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is not in the song. There is no name, no title, no cross, no blood, no resurrection. Even the third verse's hope beyond death has no Christ in it. The song is a song of general praise to God. That is the reason for the 1.
+Christ is never named. There is no cross, no blood, and no resurrection. The third verse's hope beyond death has no Christ in it. The score is 2.
 
 ---
 

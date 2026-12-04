@@ -25,9 +25,9 @@ The singer considers the worlds God has made, the stars, the thunder, the woods 
 
 ## Overall recommendation
 
-Strong
+Excellent / Prefer
 
-Use it regularly. The church has logged it 5 times across at least four years (2023, 2024, 2025, 2026). Stanza 3 must never be cut. It holds "God, His Son not sparing, / Sent Him to die" and "He bled and died to take away my sin," and without it the hymn is a creation psalm. Stanza 4 should stay too, because it gives the hope of Christ's return. If the band needs to shorten it, drop stanza 2 (the woods and forest glades). The label rests on the turn from God's works in creation to His work at the cross.
+Feature it freely. The church has logged it 5 times across at least four years (2023, 2024, 2025, 2026). Stanza 3 must never be cut. It holds "God, His Son not sparing, / Sent Him to die" and "He bled and died to take away my sin," and without it the hymn is a creation psalm. Stanza 4 should stay too, because it gives the hope of Christ's return. If the band needs to shorten it, drop stanza 2 (the woods and forest glades). The label rests on the turn from God's works in creation to His work at the cross.
 
 ---
 
@@ -36,7 +36,7 @@ Use it regularly. The church has logged it 5 times across at least four years (2
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ No, as long as stanza 3 is sung. "God, His Son not sparing, / Sent Him to die" a
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The cross, substitution, and Christ's return are all in the lyric, and the hymn presents the cross as the greater wonder than creation. The resurrection is not named, and Christ appears only in the last two stanzas. With stanza 3 in place, the score is 4.
+Stanza 3 says that on the cross "He bled and died to take away my sin." The sin is named, and the taking away of that sin is the result. The resurrection is not named. With stanza 3 in place, the score is 5.
 
 ---
 
@@ -161,4 +161,4 @@ One hymn, with more than one English text in circulation. Stuart K. Hine's four-
 
 ## Why this overall label
 
-The hymn moves from God's works in creation to the gift of His Son at the cross and then to Christ's return, and each step can be traced to a text. Stanza 3 states substitution in plain words. The congregation knows it and sings it well. Use it regularly, and keep stanza 3.
+The hymn moves from God's works in creation to the gift of His Son at the cross and then to Christ's return, and each step can be traced to a text. Stanza 3 states substitution in plain words. The congregation knows it and sings it well, and it can be featured as long as stanza 3 stays.

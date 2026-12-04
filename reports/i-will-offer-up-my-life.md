@@ -36,7 +36,7 @@ Use it sparingly, and only when the rest of the set has already named the gospel
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
@@ -108,9 +108,9 @@ Not the whole song. The second verse needs the one who died on a cross and defea
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus is Friend, King, and Savior, and the second verse names His death on a cross and the defeat of sin. Substitution is implied. The blood, imputed righteousness, and the empty tomb are absent, and most of the song is about the thankful heart’s response.
+"Even death on a cross" and "You've paid the great cost" state the death. "There defeated my sin" names the sin. "Opened up the gates of heaven" and "took all my shame away" give the result. Most of the song is the singer's thanks. The score is 5.
 
 ---
 

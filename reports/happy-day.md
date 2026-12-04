@@ -36,7 +36,7 @@ Use it when the sermon is the resurrection, and do not let the chorus replace th
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
@@ -108,9 +108,9 @@ No. "Jesus is alive," "the empty cross, the empty grave," and "You washed my sin
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 3
 
-Jesus is alive. Death is beaten. The cross and the grave are empty. Sin is washed away. He has rescued the singer and won the day. The meeting face to face is still ahead. The resurrection and the washing are in the song. The lyric says "the empty cross." It does not describe a death, the blood, or a substitution. The score is 4.
+Jesus is alive, death is beaten, and the grave is empty. Sin is washed away. The lyric says "the empty cross." It does not describe a death, the blood, or a substitution. The score is 3.
 
 ---
 

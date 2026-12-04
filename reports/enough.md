@@ -128,7 +128,7 @@ The chorus can. "All of You is more than enough for all of me" and "you satisfy 
 
 ## Christ-Exalting and Gospel-Saturated: 2
 
-"You're my sacrifice of greatest price" is one line. "You're my coming King" is a title. Jesus is not named. The cross, the blood, and the resurrection are absent. That sacrifice line does not carry this category. The chorus returns to enough, thirst, and a love that satisfies. The score is 2.
+"You're my sacrifice of greatest price" is one line. "You're my coming King" is a title. Jesus is not named. The cross, the blood, and the resurrection are absent. One sacrifice line does not raise the score. The chorus returns to enough, thirst, and a love that satisfies. The score is 2.
 
 ---
 

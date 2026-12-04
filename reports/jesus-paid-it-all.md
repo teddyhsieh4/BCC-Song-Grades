@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The Savior tells the weak sinner to find in Him his "all in all." The sinner answers that only Christ's power can "change the leper's spots" and melt "the heart of stone," that he has "nothing good ... whereby Thy grace to claim," and that he will stand before the throne "in Him complete." The refrain gives the reason: "Jesus paid it all," and the crimson stain of sin is washed white as snow.
+The Savior tells the weak sinner to find in Him an "all in all." The sinner answers that only Christ's power can "change the leper's spots" and melt "the heart of stone," that the sinner has "nothing good ... whereby Thy grace to claim," and will stand before the throne "in Him complete." The refrain gives the reason: "Jesus paid it all," and the crimson stain of sin is washed white as snow.
 
 ---
 
@@ -53,7 +53,7 @@ Stanza 1 quotes the Savior speaking to the singer. Stanzas 2 and 3 are the singe
 
 ## How the text moves
 
-The hymn is a conversation. Christ speaks first and calls the weak to find their all in Him. The singer answers that only His power can cleanse and renew, and that he has nothing to offer. Stanza 4 moves to the last day, when the singer will stand complete in Christ and still say "Jesus died my soul to save." The refrain answers every stanza with the same payment.
+The hymn is a conversation. Christ speaks first and calls the weak to find their all in Him. The singer answers that only His power can cleanse and renew, and that the singer has nothing to offer. Stanza 4 moves to the last day, when the singer will stand complete in Christ and still say "Jesus died my soul to save." The refrain answers every stanza with the same payment.
 
 ---
 

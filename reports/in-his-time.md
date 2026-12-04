@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The chorus takes one line from Ecclesiastes 3:11, that God makes all things beautiful in His time, and turns it into a prayer. The singer asks the Lord to show him daily "that You do just what You say," and offers his life and songs to God. The chorus says God is faithful and His timing is good.
+The chorus takes one line from Ecclesiastes 3:11, that God makes all things beautiful in His time, and turns it into a prayer. The singer asks the Lord to show, every day, "that You do just what You say," and offers a life and its songs to God. The chorus says God is faithful and His timing is good.
 
 ---
 
@@ -39,7 +39,7 @@ The lyric is reaching for trust in God's sovereign timing. Three of these the ch
 
 **Great Is Thy Faithfulness** (Thomas O. Chisholm / William M. Runyan, Hymn, CCLI 18723). God's unchanging faithfulness through seasons and years, with pardon for sin and strength for today.
 
-**He Will Hold Me Fast** (Ada Habershon / Matt Merker, CCLI 7016161). The believer is kept through fear and weakness because Christ bought him with His blood and will not let him go.
+**He Will Hold Me Fast** (Ada Habershon / Matt Merker, CCLI 7016161). The believer is kept through fear and weakness because Christ bought the believer with His blood and will not let go.
 
 **My Soul Will Wait (Psalm 62)** (Keaton Bunting / Bob Kauflin, Sovereign Grace, CCLI 7190363). Waiting on God alone as rock and salvation, sung close to the psalm.
 
@@ -128,7 +128,7 @@ Yes. A Jew could sing every line, since it quotes the Hebrew Scriptures and addr
 
 ## Christ-Exalting and Gospel-Saturated: 1
 
-Christ is not named, and nothing in the song points to Him. There is no sin, no cross, no resurrection. The rubric gives a 1 when the gospel is absent and Christ is never in view.
+Christ is not named, and nothing in the song points to Him. There is no sin, no cross, no resurrection. With the gospel absent and Christ never in view, the score is 1.
 
 ---
 

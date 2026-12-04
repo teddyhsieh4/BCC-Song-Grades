@@ -37,15 +37,15 @@ The lyric is reaching for whole-life surrender to Christ as Lord. Three of these
 
 **Already sung**
 
-**When I Survey the Wondrous Cross** (Isaac Watts / Lowell Mason, Hymn, CCLI 27893). The singer counts his gain as loss at the cross, and the last stanza answers "Love so amazing, so divine" with "my soul, my life, my all."
+**When I Survey the Wondrous Cross** (Isaac Watts / Lowell Mason, Hymn, CCLI 27893). The singer counts every gain as loss at the cross, and the last stanza answers "Love so amazing, so divine" with "my soul, my life, my all."
 
-**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). The singer tells how he was lost in sin, how Christ bore the Father's wrath in his place, and then asks to be "Yours alone," confessing that the strength to obey "could never come from me."
+**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). The singer tells of being lost in sin and of Christ bearing the Father's wrath in the singer's place, and then asks to be "Yours alone," confessing that the strength to obey "could never come from me."
 
 **Yet Not I but Through Christ in Me** (Jonny Robinson / Rich Thompson / Michael Farren, CityAlight, CCLI 7121852). A life given to Christ is sung as the work of grace in the believer, and the singer's boast is moved to Christ alone.
 
 **Not yet logged**
 
-**O Love That Will Not Let Me Go** (George Matheson / Albert L. Peace, Hymn, CCLI 40502). The singer gives back "the life I owe" to a love that held him first, and the last stanza lays "life's glory dead" in the dust at the cross.
+**O Love That Will Not Let Me Go** (George Matheson / Albert L. Peace, Hymn, CCLI 40502). The singer gives back "the life I owe" to a love that held the singer first, and the last stanza lays "life's glory dead" in the dust at the cross.
 
 ---
 
@@ -134,7 +134,7 @@ Christ is named and called "blessed Savior," and the hymn is sung to Him as Lord
 
 ## Objectivity vs. Subjectivity: 2
 
-The hymn is a vow from first line to last. "I surrender all" and "I will ever love and trust Him" are the singer's promises, and the one request in verse 3 asks for a feeling. The rubric warns about present-tense vows of this size without gospel grounding. Sung in a room of a thousand people, "I surrender all" is a claim many cannot make honestly that morning, and the hymn gives them nothing about Christ to stand on.
+The hymn is a vow from first line to last. "I surrender all" and "I will ever love and trust Him" are the singer's promises, and the one request in verse 3 asks for a feeling. A present-tense vow this large needs gospel grounding. Sung in a room of a thousand people, "I surrender all" is a claim many cannot make honestly that morning, and the hymn gives them nothing about Christ to stand on.
 
 ---
 

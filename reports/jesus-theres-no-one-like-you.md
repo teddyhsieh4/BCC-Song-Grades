@@ -122,7 +122,7 @@ A vague theist could not sing it as written, because the name Jesus is in every 
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-"There's no one like You" is Psalm 86:8 applied to Jesus, and that application is correct, since the Son is God. "No words we could speak / To capture the depth of Your beauty" fits Psalm 27:4 and Psalm 145:3. "There is no sinner beyond / The infinite stretch of Your mercy" is true in the sense of 1 Timothy 1:15–16, where Paul calls himself the foremost sinner and a pattern of Christ's patience. Read in this room, it means no repentant sinner is too far gone. It does not mean everyone is saved, and nothing else in the song suggests that. The bridge echoes Psalm 73:25–26 and Philippians 3:8. Every line is true. The song links few of them to a text in their plain sense, and it never says why mercy can reach a sinner, so the score is 3.
+"There's no one like You" is Psalm 86:8 applied to Jesus, and that application is correct, since the Son is God. "There are no words we could speak / To capture the depth of Your beauty" fits Psalm 27:4 and Psalm 145:3. "There is no sinner beyond / The infinite stretch of Your mercy" is true in the sense of 1 Timothy 1:15–16, where Paul calls himself the foremost sinner and a pattern of Christ's patience. Read in this room, it means no repentant sinner is too far gone. It does not mean everyone is saved, and nothing else in the song suggests that. The bridge echoes Psalm 73:25–26 and Philippians 3:8. Every line is true. The song links few of them to a text in their plain sense, and it never says why mercy can reach a sinner, so the score is 3.
 
 ---
 

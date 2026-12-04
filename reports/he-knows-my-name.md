@@ -43,7 +43,7 @@ The lyric is reaching for God's personal knowledge of His people and the Father'
 
 **Not yet logged**
 
-**How Deep the Father's Love for Us** (Stuart Townend, modern hymn, CCLI 1558110). The Father's love is measured at the cross, and the singer confesses that his own sin held Christ there.
+**How Deep the Father's Love for Us** (Stuart Townend, modern hymn, CCLI 1558110). The Father's love is measured at the cross, and the singer confesses that it was the singer's own sin that held Christ there.
 
 **Still, My Soul, Be Still** (Keith Getty / Kristyn Getty / Stuart Townend, Getty, CCLI 5469284). The comfort of God at the singer's side in sorrow, held together with the shield of faith and the truth learned from the beginning.
 

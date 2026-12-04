@@ -67,7 +67,7 @@ Verse 1 is the verse the grade depends on. "He became sin, who knew no sin, / Th
 
 | Element | Present? | Where, if present |
 |---|---|---|
-| Incarnation | Yes | "Immanuel"; "He humbled Himself" |
+| Incarnation | Yes | "Emmanuel"; "He humbled Himself" |
 | Our sin named | Yes | "He became sin," "the rescue for sinners" |
 | Substitution stated | Yes | "He became sin, who knew no sin, / That we might become His righteousness" |
 | Wrath or curse | No | |
@@ -104,7 +104,7 @@ No. "He became sin, who knew no sin" and "carried the cross" stop any non-Christ
 
 ## Theological Accuracy and Biblical Fidelity: 4
 
-"He became sin, who knew no sin, / That we might become His righteousness" is 2 Corinthians 5:21. "He humbled Himself and carried the cross" is Philippians 2:8 and John 19:17. "His body the bread, His blood the wine, / Broken and poured out" is Luke 22:19–20. "The whole earth trembled and the veil was torn" is Matthew 27:51. "Name above all names" is Philippians 2:9, "Immanuel" is Matthew 1:23, and "the ransom" is Mark 10:45. "The Light of the world" is John 8:12. The verses use Scripture precisely. The chorus and bridge are titles and praise, so the score is 4.
+"He became sin, who knew no sin, / That we might become His righteousness" is 2 Corinthians 5:21. "He humbled Himself and carried the cross" is Philippians 2:8 and John 19:17. "His body the bread, His blood the wine, / Broken and poured out" is Luke 22:19–20. "The whole earth trembled and the veil was torn" is Matthew 27:51. "Name above all names" is Philippians 2:9, "Emmanuel" is Matthew 1:23, and "the ransom" is Mark 10:45. "The Light of the world" is John 8:12. The verses use Scripture precisely. The chorus and bridge are titles and praise, so the score is 4.
 
 ---
 

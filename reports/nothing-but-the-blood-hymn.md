@@ -19,7 +19,7 @@
 
 ## Thesis
 
-Only the blood of Jesus can wash away sin, make the sinner whole, pardon, cleanse, and atone. No good work of the sinner's own counts, so Christ's blood is all his hope, peace, and righteousness.
+Only the blood of Jesus can wash away sin, make the sinner whole, pardon, cleanse, and atone. No good work of the sinner's own counts, so Christ's blood is all the sinner's hope, peace, and righteousness.
 
 ---
 
@@ -47,7 +47,7 @@ Rubric version v1. Grade date 2026-12-03.
 
 ## Voice and addressee
 
-A single "I" asks and answers questions about his own sin. No one is addressed. The hymn is a catechism the singer recites to himself and to anyone listening.
+A single "I" asks and answers questions about his own sin. No one is addressed. The hymn is a catechism the singer recites to the singer's own heart and to anyone listening.
 
 ---
 

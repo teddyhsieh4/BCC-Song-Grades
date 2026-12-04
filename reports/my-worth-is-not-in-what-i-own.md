@@ -59,7 +59,7 @@ Each stanza names something people trust for their worth and sets it against the
 
 ## Lines you cannot cut
 
-The last stanza is the one the grade depends on. "My worth and my unworthiness" holds both halves of the truth: the sinner deserves nothing, and Christ paid for him. If the band drops it, the hymn still names the wounds and the blood, but it loses the confession of unworthiness that keeps "my worth" from sounding like self-esteem. No line is a problem.
+The last stanza is the one the grade depends on. "My worth and my unworthiness" holds both halves of the truth: the sinner deserves nothing, and Christ paid for that sinner. If the band drops it, the hymn still names the wounds and the blood, but it loses the confession of unworthiness that keeps "my worth" from sounding like self-esteem. No line is a problem.
 
 ---
 

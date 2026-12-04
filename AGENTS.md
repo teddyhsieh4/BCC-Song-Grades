@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Read this file first. Then read `RUBRIC.md` before writing or scoring any song. Before writing or revising a grade report, also read `skills/bcc-prose/SKILL.md`.
+Read this file first. Then read `RUBRIC.md` and `data/ce-rulings.md` before writing or scoring any song. Before writing or revising a grade report, also read `skills/bcc-prose/SKILL.md`.
 
 `CLAUDE.md` is one line pointing here. Other tools should do the same. Do not fork instructions into a second brief.
 
@@ -51,6 +51,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI |
 | `scripts/build-insights.js` | Rebuilds `insights.json` from `songs.json` |
 | `RUBRIC.md` | Binding grading standard for agents |
+| `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |
 | `README.md` | Short human intro |
 | `skills/bcc-prose/` | Prose cadence skill for agents |
 

@@ -2,8 +2,6 @@
 
 Standing reference for the Christ-Exalting and Gospel-Saturated score in `RUBRIC.md`. Teddy gave these rulings on 4 Dec 2026. They apply to every published report and every new grade.
 
-Suggested path in the repo: `data/ce-rulings.md`. A short pointer can be added under the Christ-Exalting line in `RUBRIC.md`.
-
 ## CE 4
 
 CE 4 requires the cross or substitution to be stated in a lyric line. That requirement is a floor and a cap. A song that states the cross, the death, or substitution in a line receives at least 4. A song that does not is capped at 3, except as the purpose ruling below provides.

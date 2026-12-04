@@ -161,4 +161,4 @@ One song. The five writers and the year 2014 match the catalog. Integrity Worshi
 
 ## Why this overall label
 
-The chorus puts the singer at the cross, says love ran red and sin washed white, and says Jesus saved the singer's life. Surrender and awe take as many words as the washing. With the washing kept, and with the resurrection sung somewhere else in the hour, the church can use this now and then.
+The chorus puts the singer at the cross, says love ran red and sin washed white, and says Jesus saved the singer's life. Surrender and awe take as many words as the washing. I Will Sing the Wondrous Story, My Jesus I Love Thee, and Sacrifice of Love carry these same scores by saying Christ died for the singer, purchased pardon on Calvary's tree, and bore the cross as a ransom, and this chorus says "Where Your love ran red and my sin washed white" and gives as many words to "I surrender my life" and "I'm in awe of You." With the washing kept, and with the resurrection sung somewhere else in the hour, the church can use this now and then.

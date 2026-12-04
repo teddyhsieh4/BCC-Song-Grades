@@ -4,7 +4,7 @@
 
 - **Slug:** nothing-but-the-blood-what-can-wash-away-my-sin
 - **Catalog ID:** nothing-but-the-blood-what-can-wash-away-my-sin
-- **Writers:** Matt Redman (chorus after Robert Lowry)
+- **Writers:** Matt Redman (after Robert Lowry)
 - **Year written:** 2004
 - **Arrangement year:** not on file
 - **Family:** Modern

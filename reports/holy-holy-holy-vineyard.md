@@ -173,7 +173,7 @@ The congregation never names sin, the cross, the blood, the resurrection, or the
 
 ## Identification notes
 
-One song, and a different song from Heber's hymn. The catalog row lists John Chisum / Gary Sadler, 1995, CCLI 1643611. The church's chord sheet gives CCLI 1413860, and PraiseCharts lists that number for Larry Hampton's *Holy Holy Holy* (1994, Mercy / Vineyard Publishing) from *The River Is Here*. The header uses Hampton, 1994, and 1413860. This check could not attach 1643611 or Chisum / Sadler to this lyric. Setlists mark the song "Vineyard" to separate it from the hymn. The key on file is E. No arrangement year is on file.
+One song, and a different song from Heber's hymn. The church's chord sheet gives CCLI 1413860, and PraiseCharts lists that number for Larry Hampton's *Holy Holy Holy* (1994, Mercy / Vineyard Publishing) from *The River Is Here*. The catalog listed John Chisum / Gary Sadler, 1995, and CCLI 1643611. The catalog row now carries Larry Hampton, 1994, and 1413860. Setlists mark the song "Vineyard" to separate it from the hymn. The key on file is E. No arrangement year is on file.
 
 ---
 

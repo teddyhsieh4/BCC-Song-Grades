@@ -4,8 +4,8 @@
 
 - **Slug:** my-jesus-i-love-thee
 - **Catalog ID:** my-jesus-i-love-thee
-- **Writers:** William R. Featherston (words) / Adoniram J. Gordon (tune GORDON)
-- **Year written:** 1864 (catalog); first printed 1862
+- **Writers:** William R. Featherston / Adoniram J. Gordon
+- **Year written:** 1864
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)

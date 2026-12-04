@@ -171,7 +171,7 @@ The congregation never names Jesus, sin, or the cross, and it never sings the pr
 
 ## Identification notes
 
-One song. Brian Doerksen, 1990, from the Vineyard *Refiner's Fire* and *Faithful One* recordings. The catalog lists CCLI 443531. PraiseCharts, a Vineyard UK chart, and other listings give CCLI 317936. This check could not attach 443531 to this lyric. The header uses 317936. Some listings title it *I Lift My Eyes Up (Psalm 121)* and others *I Lift My Eyes Up to the Mountains*. The key on file is A. No arrangement year is on file.
+One song. Brian Doerksen, 1990, from the Vineyard *Refiner's Fire* and *Faithful One* recordings. PraiseCharts, a Vineyard UK chart, and other listings give CCLI 317936. The catalog listed CCLI 443531. The catalog row now carries 317936. Some listings title it *I Lift My Eyes Up (Psalm 121)* and others *I Lift My Eyes Up to the Mountains*. The key on file is A. No arrangement year is on file.
 
 ---
 

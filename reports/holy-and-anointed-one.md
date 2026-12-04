@@ -155,7 +155,7 @@ The congregation never names sin, the cross, or the Father, and it never speaks 
 
 ## Identification notes
 
-One song. The catalog lists CCLI 19516. PraiseCharts, Hymnary, Integrity Music, and other listings all give CCLI 164361 for John Barnett's *Holy and Anointed One* (1988, Mercy / Vineyard Publishing). This check could not attach 19516 to this lyric. The header uses 164361. Some listings give the first line as "Jesus, Jesus." No arrangement year is on file.
+One song. PraiseCharts, Hymnary, Integrity Music, and other listings all give CCLI 164361 for John Barnett's *Holy and Anointed One* (1988, Mercy / Vineyard Publishing). The catalog listed CCLI 19516. The catalog row now carries 164361. Some listings give the first line as "Jesus, Jesus." No arrangement year is on file.
 
 ---
 

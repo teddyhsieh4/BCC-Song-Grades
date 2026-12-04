@@ -25,9 +25,9 @@ The singer considers the worlds God has made, the stars, the thunder, the woods 
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-Feature it freely. The church has logged it 5 times across at least four years (2023, 2024, 2025, 2026). Stanza 3 must never be cut. It holds "God, His Son not sparing, / Sent Him to die" and "He bled and died to take away my sin," and without it the hymn is a creation psalm. Stanza 4 should stay too, because it gives the hope of Christ's return. If the band needs to shorten it, drop stanza 2 (the woods and forest glades). The label rests on the turn from God's works in creation to His work at the cross.
+Use it regularly. The church has logged it 5 times across at least four years (2023, 2024, 2025, 2026). Stanza 3 must never be cut. It holds "God, His Son not sparing, / Sent Him to die" and "He bled and died to take away my sin," and without it the hymn is a creation psalm. Stanza 4 should stay too, because it gives the hope of Christ's return. If the band needs to shorten it, drop stanza 2 (the woods and forest glades). The label rests on the turn from God's works in creation to His work at the cross.
 
 ---
 
@@ -161,4 +161,4 @@ One hymn, with more than one English text in circulation. Stuart K. Hine's four-
 
 ## Why this overall label
 
-The hymn moves from God's works in creation to the gift of His Son at the cross and then to Christ's return, and each step can be traced to a text. Stanza 3 states substitution in plain words. The congregation knows it and sings it well, and it can be featured as long as stanza 3 stays.
+The hymn moves from God's works in creation to the gift of His Son at the cross and then to Christ's return, and each step can be traced to a text. Stanza 3 states substitution in plain words. The congregation knows it and sings it well. Use it regularly, and keep stanza 3.

@@ -4,7 +4,7 @@
 
 - **Slug:** my-savior-my-god
 - **Catalog ID:** my-savior-my-god
-- **Writers:** Aaron Shust / Dora Greenwell (catalog: Dorothy Greenwell)
+- **Writers:** Aaron Shust / Dorothy Greenwell
 - **Year written:** 2005
 - **Arrangement year:** not on file
 - **Family:** Modern

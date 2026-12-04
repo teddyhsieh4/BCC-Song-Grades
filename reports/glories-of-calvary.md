@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The Lord calls the singer to behold the cross and the grace that came at such a cost. Boundless love conquered boundless sin, and mercy's arms were opened. The heart sings the glories of Calvary and longs to sing of Jesus who died for the singer. Sinners find joy in the triumph of his wounds. By the Savior's blood, holy wrath has been removed. Saints below join saints above, rejoicing in the risen Lamb.
+The Lord calls the singer to behold the cross and the grace that came at such a cost. Boundless love conquered boundless sin, and mercy's arms were opened. The heart sings the glories of Calvary and longs to sing of Jesus who died for the singer. Sinners find joy in the triumph of His wounds. By the Savior's blood, holy wrath has been removed. Saints below join saints above, rejoicing in the risen Lamb.
 
 ---
 
@@ -53,7 +53,7 @@ First person, speaking to the Lord. "You're calling me," "Your boundless love," 
 
 ## How the text moves
 
-It begins with a call to behold the cross and to explore grace that came at a cost. Boundless love conquers boundless sin, and mercy's arms open. The chorus fills the heart with songs of Calvary and a longing to sing of Jesus who died for the singer, and asks to be taken deeper into those glories. The second verse is the triumph of the wounds, the blood that removes holy wrath, and the saints below joining the saints above in the risen Lamb. A tag, on the current Sovereign Grace text, sings worthy for all eternity because God has set his people free. The chorus is desire. The second verse is the doctrine the desire is for.
+It begins with a call to behold the cross and to explore grace that came at a cost. Boundless love conquers boundless sin, and mercy's arms open. The chorus fills the heart with songs of Calvary and a longing to sing of Jesus who died for the singer, and asks to be taken deeper into those glories. The second verse is the triumph of the wounds, the blood that removes holy wrath, and the saints below joining the saints above in the risen Lamb. A tag, on the current Sovereign Grace text, sings worthy for all eternity because God has set His people free. The chorus is desire. The second verse is the doctrine the desire is for.
 
 ---
 
@@ -110,7 +110,7 @@ No. "Behold the wondrous cross," "Jesus who died for me," and "holy wrath has be
 
 ## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus died for the singer. The cross is wondrous and costly. Boundless love conquered boundless sin. Holy wrath is removed by the Savior's blood. The Lamb is risen, and the saints rejoice in him. The incarnation is not told. The death, the wrath, the blood, and the resurrection are. That is a saturated account of Calvary.
+Jesus died for the singer. The cross is wondrous and costly. Boundless love conquered boundless sin. Holy wrath is removed by the Savior's blood. The Lamb is risen, and the saints rejoice in Him. The incarnation is not told. The death, the wrath, the blood, and the resurrection are. That is a saturated account of Calvary.
 
 ---
 
@@ -148,7 +148,7 @@ The congregation never says the incarnation, and never names the Spirit. The dea
 
 - **When it serves the sermon.** Romans 5, Galatians 6:14, or the cross and the resurrection together, with the second verse sung.
 - **Gaps the rest of the hour must cover.** Little, if both verses are sung. The manger is outside the song. Pair it with *Come Behold the Wondrous Mystery* (logged 7 times) when the service begins at the incarnation.
-- **Diet sentence.** Five times in at least four years, it adds the cross, Jesus dying for the singer, wrath removed by his blood, and the risen Lamb.
+- **Diet sentence.** Five times in at least four years, it adds the cross, Jesus dying for the singer, wrath removed by His blood, and the risen Lamb.
 - **What not to do.** Do not loop "take me deeper" and drop "holy wrath has been removed" and "the Risen Lamb."
 
 ---
@@ -161,4 +161,4 @@ One song. The published title is "The Glories of Calvary." Steve Cook and Vikki 
 
 ## Why this overall label
 
-The song calls the church to the cross, says Jesus died for the singer, says holy wrath was removed by his blood, and rejoices in the risen Lamb. The longing to go deeper is the chorus. The second verse tells what the depth contains. This is a text to feature.
+The song calls the church to the cross, says Jesus died for the singer, says holy wrath was removed by His blood, and rejoices in the risen Lamb. The longing to go deeper is the chorus. The second verse tells what the depth contains. This is a text to feature.

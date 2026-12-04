@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The church gives thanks with a grateful heart to the Holy One, because he has given Jesus Christ his Son. The weak are told to say they are strong, and the poor to say they are rich, because of what the Lord has done for them. Then the thanks returns.
+The church gives thanks with a grateful heart to the Holy One, because He has given Jesus Christ His Son. The weak are told to say they are strong, and the poor to say they are rich, because of what the Lord has done for them. Then the thanks returns.
 
 ---
 
@@ -27,7 +27,7 @@ The church gives thanks with a grateful heart to the Holy One, because he has gi
 
 Acceptable with notes
 
-Use it sparingly, as a short thanks after the gospel has already been told. The church has logged it once, in 2026. "Give thanks because He's given Jesus Christ, His Son" has to stay. "Let the weak say I am strong" and "let the poor say I am rich" need the line that follows, "because of what the Lord has done for us." The song never says what he did beyond giving his Son. Let another song say the cross.
+Use it sparingly, as a short thanks after the gospel has already been told. The church has logged it once, in 2026. "Give thanks because He's given Jesus Christ, His Son" has to stay. "Let the weak say I am strong" and "let the poor say I am rich" need the line that follows, "because of what the Lord has done for us." The song never says what He did beyond giving His Son. Let another song say the cross.
 
 ---
 
@@ -47,19 +47,19 @@ Rubric version v1. Grade date 2026-11-28.
 
 ## Voice and addressee
 
-The opening is a command: "Give thanks." The reason is about God: he has given Jesus Christ his Son. The chorus puts words in the mouth of the weak and the poor: "I am strong," "I am rich," "what the Lord has done for us." The church sings a call to thank the Holy One, and then a confession the weak are told to make.
+The opening is a command: "Give thanks." The reason is about God: He has given Jesus Christ His Son. The chorus puts words in the mouth of the weak and the poor: "I am strong," "I am rich," "what the Lord has done for us." The church sings a call to thank the Holy One, and then a confession the weak are told to make.
 
 ---
 
 ## How the text moves
 
-It calls for thanks with a grateful heart, names the Holy One, and gives the reason: he has given Jesus Christ his Son. The chorus turns to the weak and the poor and tells them what to say about themselves, and grounds that speech in what the Lord has done for us. The thanks may return as a coda. The gift of the Son is one line. The strong and the rich are the chorus. The song does not describe the cross.
+It calls for thanks with a grateful heart, names the Holy One, and gives the reason: He has given Jesus Christ His Son. The chorus turns to the weak and the poor and tells them what to say about themselves, and grounds that speech in what the Lord has done for us. The thanks may return as a coda. The gift of the Son is one line. The strong and the rich are the chorus. The song does not describe the cross.
 
 ---
 
 ## Lines you cannot cut
 
-"Give thanks because He's given Jesus Christ, His Son" is the line the grade depends on, with "Because of what the Lord has done for us." "Let the weak say I am strong, let the poor say I am rich" is the line the room will remember. If those words about the singer remain and the Son is dropped, the chorus is a claim to be strong and rich. No line is false. The Son is one clause, and a short cut can lose him.
+"Give thanks because He's given Jesus Christ, His Son" is the line the grade depends on, with "Because of what the Lord has done for us." "Let the weak say I am strong, let the poor say I am rich" is the line the room will remember. If those words about the singer remain and the Son is dropped, the chorus is a claim to be strong and rich. No line is false. The Son is one clause, and a short cut can lose Him.
 
 ---
 
@@ -84,7 +84,7 @@ It calls for thanks with a grateful heart, names the Holy One, and gives the rea
 
 ## Persons of the Trinity named
 
-The Holy One gives Jesus Christ his Son. The Son is named. The Spirit is unnamed. "The Lord" in the chorus is the one who has done something for us, and the verse has already said the gift is the Son.
+The Holy One gives Jesus Christ His Son. The Son is named. The Spirit is unnamed. "The Lord" in the chorus is the one who has done something for us, and the verse has already said the gift is the Son.
 
 ---
 
@@ -110,7 +110,7 @@ No. "He's given Jesus Christ, His Son" cannot be moved to another gift. "Give th
 
 ## Christ-Exalting and Gospel-Saturated: 3
 
-Jesus Christ the Son is named as the gift of the Holy One. That is more than a title. The cross, the blood, and the resurrection are absent. "What the Lord has done for us" points at a work and does not say it. The weak and the poor speak about their new strength and riches. The Son is the reason for thanks, in one line, and the song does not tell his death.
+Jesus Christ the Son is named as the gift of the Holy One. That is more than a title. The cross, the blood, and the resurrection are absent. "What the Lord has done for us" points at a work and does not say it. The weak and the poor speak about their new strength and riches. The Son is the reason for thanks, in one line, and the song does not tell His death.
 
 ---
 
@@ -122,13 +122,13 @@ Jesus Christ the Son is named as the gift of the Holy One. That is more than a t
 
 ## Description of God’s Character: 3
 
-He is the Holy One. He gives his Son. He is the Lord who has done something for the weak and the poor, so that they can speak of strength and riches. Holiness is the title Holy One. Love, justice, and wrath are unnamed. The giving of the Son is the act. The song does not describe the giver beyond that gift and that title.
+He is the Holy One. He gives His Son. He is the Lord who has done something for the weak and the poor, so that they can speak of strength and riches. Holiness is the title Holy One. Love, justice, and wrath are unnamed. The giving of the Son is the act. The song does not describe the giver beyond that gift and that title.
 
 ---
 
 ## Congregational Usefulness and Clarity: 4
 
-One log, in 2026, means it is rare in this window. The words are few and familiar to many churches. A congregation can learn to thank God for giving Jesus Christ his Son, and to locate the weak person's strength in what the Lord has done. They cannot learn the cross from this chorus. "I am strong" is the line that needs the Son sung in the same breath. The song is clear enough for a short thanks after the gospel has been preached.
+One log, in 2026, means it is rare in this window. The words are few and familiar to many churches. A congregation can learn to thank God for giving Jesus Christ His Son, and to locate the weak person's strength in what the Lord has done. They cannot learn the cross from this chorus. "I am strong" is the line that needs the Son sung in the same breath. The song is clear enough for a short thanks after the gospel has been preached.
 
 ---
 
@@ -140,7 +140,7 @@ The tone is bright and simple. The line that sets it is "Give thanks with a grat
 
 ## What the congregation never says
 
-The congregation never says how the Son was given, never says the cross, and never says that the riches of the poor are his righteousness.
+The congregation never says how the Son was given, never says the cross, and never says that the riches of the poor are His righteousness.
 
 ---
 
@@ -148,17 +148,17 @@ The congregation never says how the Son was given, never says the cross, and nev
 
 - **When it serves the sermon.** A short thanks after John 3:16 or 2 Corinthians 8:9, with the Son line actually sung.
 - **Gaps the rest of the hour must cover.** The cross. Pair it with *Hallelujah, What a Savior* (logged 6 times) or *Jesus, Your Mercy* (logged 14 times).
-- **Diet sentence.** Once in this window, it adds thanks to the Holy One for giving his Son, and a word for the weak and the poor. It never adds the death.
+- **Diet sentence.** Once in this window, it adds thanks to the Holy One for giving His Son, and a word for the weak and the poor. It never adds the death.
 - **What not to do.** Do not sing "I am strong" and "I am rich" and drop "Jesus Christ, His Son." Do not use the chorus as a self-esteem line.
 
 ---
 
 ## Identification notes
 
-One chorus. Henry Smith, 1978, CCLI 20285, matching the catalog and the Integrity Worship listing. Integrity's Hosanna Music holds the copyright. The text graded is the verse of the grateful heart, the Holy One, and Jesus Christ his Son, and the chorus in which the weak say they are strong and the poor say they are rich because of what the Lord has done. No arrangement year is on file. The setlist variant does not print a key.
+One chorus. Henry Smith, 1978, CCLI 20285, matching the catalog and the Integrity Worship listing. Integrity's Hosanna Music holds the copyright. The text graded is the verse of the grateful heart, the Holy One, and Jesus Christ His Son, and the chorus in which the weak say they are strong and the poor say they are rich because of what the Lord has done. No arrangement year is on file. The setlist variant does not print a key.
 
 ---
 
 ## Why this overall label
 
-The song tells the church to thank the Holy One because he has given Jesus Christ his Son, and it tells the weak and the poor to speak in light of what the Lord has done. The cross is for another song in the hour. With the Son line kept, the church can use this as a short thanks.
+The song tells the church to thank the Holy One because He has given Jesus Christ His Son, and it tells the weak and the poor to speak in light of what the Lord has done. The cross is for another song in the hour. With the Son line kept, the church can use this as a short thanks.

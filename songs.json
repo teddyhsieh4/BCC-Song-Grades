@@ -2271,12 +2271,12 @@
     "variants": "Hark the Herald Angels; Hark, the Herald Angels Sing (Replacing Because he lives)",
     "notes": "Wesley's carol: the incarnate Deity, God and sinners reconciled, born to give second birth. The cross is not named.",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
     "report": "reports/hark-the-herald-angels-sing.md",
     "scores": {
       "theologicalAccuracy": 5,
-      "christExalting": 4,
+      "christExalting": 3,
       "objectivity": 5,
       "godsCharacter": 4,
       "congregationalUsefulness": 5
@@ -2685,7 +2685,7 @@
     "variants": "How Great Thou Art; How Great Thou Art (Fast); How great thou art (A); How Great Thou Art (A)",
     "notes": "Creation, the cross (God, His Son not sparing), and Christ's return. Stanza 3 must stay.",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "1900\u20131989",
     "report": "reports/how-great-thou-art.md",
     "scores": {
@@ -3150,7 +3150,7 @@
     "variants": "It is Well With My Soul; It is Well with My Soul; It is well - A; It is Well",
     "notes": "Church sings \"Though Satan should buffet.\" Peace in sorrow grounded in Christ's blood and sin nailed to the cross; stanzas 2 and 3 must stay.",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
     "report": "reports/it-is-well-with-my-soul.md",
     "scores": {
@@ -3871,7 +3871,7 @@
     "variants": "O Great God; O Great God (B); O Great God (D); O Great God (C)",
     "notes": "",
     "status": "graded",
-    "recommendation": "Excellent / Prefer",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
     "report": "reports/o-great-god.md",
     "scores": {
@@ -4668,7 +4668,7 @@
     "variants": "You are my king (amazing love); You are my King (Amazing Grace); You are my King; You are My King (D); You are my King (D); You are my king - D",
     "notes": "",
     "status": "graded",
-    "recommendation": "Strong",
+    "recommendation": "Excellent / Prefer",
     "era": "1990\u20131999",
     "report": "reports/you-are-my-king-amazing-love.md",
     "scores": {

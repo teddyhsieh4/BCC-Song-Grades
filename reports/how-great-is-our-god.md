@@ -1,6 +1,6 @@
 # How Great Is Our God
 
-**Source:** published Chris Tomlin / Ed Cash / Jesse Reeves text (2004), first line "The splendor of a King." Lyrics read 28 Nov 2026. CCLI 4348399 is the number in RUBRIC.md and on the catalog row. Copyright 2004, worshiptogether.com songs / sixsteps Music, admin. by Capitol CMG Publishing. The grade covers the two verses, chorus, and "Name above all names" bridge, as the church sings it.
+**Source:** published Chris Tomlin / Ed Cash / Jesse Reeves text (2004), first line "The splendor of a King." Lyrics read 28 Nov 2026. CCLI 4348399 matches the published SongSelect and publisher listings for worshiptogether.com songs / sixsteps Music, admin. by Capitol CMG Publishing, copyright 2004. The grade covers the two verses, chorus, and "Name above all names" bridge, as the church sings it.
 
 - **Slug:** how-great-is-our-god
 - **Catalog ID:** how-great-is-our-god
@@ -27,7 +27,7 @@ God is a King clothed in splendor and light, eternal, holding time in His hands,
 
 Weak
 
-Do not feature it. The church has logged it 3 times across at least two years (2024, 2026). This song is the rubric's calibration example of Weak, and this report gives the reasons in terms of the lyric. Verse 2 is the stanza to keep if it is sung, because it names the Trinity and "the Lion and the Lamb." The chorus is a call to sing that says only that God is great. Christ is named by two titles and His work is not told. If it is used, sing it once, short, after a reading that has already named what God has done.
+Do not feature it. The church has logged it 3 times across at least two years (2024, 2026). Verse 2 is the stanza to keep if it is sung, because it names the Trinity and "the Lion and the Lamb." The chorus is a call to sing that says only that God is great. Christ is named by two titles and His work is not told. If it is used, sing it once, short, after a reading that has already named what God has done.
 
 ---
 
@@ -171,10 +171,10 @@ The congregation never names sin, the cross, the blood, the resurrection, God's 
 
 ## Identification notes
 
-One song. Chris Tomlin, Ed Cash, and Jesse Reeves, 2004, from Tomlin's *Arriving*. CCLI 4348399 matches the catalog and RUBRIC.md. Some live arrangements, including Tomlin's own, add the chorus of *How Great Thou Art* as a bridge. The church does not sing it that way, and this grade covers the song alone. Keys on file include A. No arrangement year is on file.
+One song. Chris Tomlin, Ed Cash, and Jesse Reeves, 2004, from Tomlin's *Arriving*. CCLI 4348399 matches the catalog and the published SongSelect listing. Some live arrangements, including Tomlin's own, add the chorus of *How Great Thou Art* as a bridge. The church does not sing it that way, and this grade covers the song alone. Keys on file include A. No arrangement year is on file.
 
 ---
 
 ## Why this overall label
 
-The song strings together true phrases about God's majesty and names the Trinity and the Lion and the Lamb once. It never says what the Lamb did, and its chorus is a call to sing with no content beyond "great." It is the calibration song for Weak in this rubric for those reasons.
+The song strings together true phrases about God's majesty and names the Trinity and the Lion and the Lamb once. It never says what the Lamb did, and its chorus is a call to sing with no content beyond "great."

@@ -19,7 +19,7 @@
 
 ## Thesis
 
-God did not wait for the singer to draw near. He clothed himself with frail humanity. He did not wait for the singer to cry out. He let the singer hear his voice calling. The singer is forever grateful for the cross, and for the God who came to seek and save the lost.
+God did not wait for the singer to draw near. He clothed Himself with frail humanity. He did not wait for the singer to cry out. He let the singer hear His voice calling. The singer is forever grateful for the cross, and for the God who came to seek and save the lost.
 
 ---
 
@@ -53,13 +53,13 @@ First person, speaking to God. "You did not wait for me," "You clothed Yourself,
 
 ## How the text moves
 
-It starts with God's initiative: he did not wait for the singer to draw near, and he took frail humanity. The same pattern follows: he did not wait for a cry, and he made his voice heard. The chorus thanks him, thanks him for the cross, and thanks him that he came to seek and save the lost. The verse may repeat. The song does not add a resurrection or a description of the death. The incarnation, the cross, and the seeking are the whole argument, and the chorus is gratitude for them.
+It starts with God's initiative: He did not wait for the singer to draw near, and He took frail humanity. The same pattern follows: He did not wait for a cry, and He made His voice heard. The chorus thanks Him, thanks Him for the cross, and thanks Him that He came to seek and save the lost. The verse may repeat. The song does not add a resurrection or a description of the death. The incarnation, the cross, and the seeking are the whole argument, and the chorus is gratitude for them.
 
 ---
 
 ## Lines you cannot cut
 
-"You clothed Yourself with frail humanity" and "I'm forever grateful for the cross" and "You came to seek and save the lost" are the lines the grade depends on. The verse begins from God's side: he did not wait for the singer to draw near. "I'm forever grateful to You" is the line a band can repeat without the rest. If the thanks remains and the humanity, the cross, and the lost are dropped, the song is a mood of gratitude. No line is false. The verse is short, and it is the one that has to be heard.
+"You clothed Yourself with frail humanity" and "I'm forever grateful for the cross" and "You came to seek and save the lost" are the lines the grade depends on. The verse begins from God's side: He did not wait for the singer to draw near. "I'm forever grateful to You" is the line a band can repeat without the rest. If the thanks remains and the humanity, the cross, and the lost are dropped, the song is a mood of gratitude. No line is false. The verse is short, and it is the one that has to be heard.
 
 ---
 
@@ -69,7 +69,7 @@ It starts with God's initiative: he did not wait for the singer to draw near, an
 |---|---|---|
 | Incarnation | Yes | "You clothed Yourself with frail humanity." |
 | Our sin named | Implied | "The lost." The singer's sin is not listed. |
-| Substitution stated | Implied | Grateful for the cross, and he came to save the lost. The exchange is not spelled out. |
+| Substitution stated | Implied | Grateful for the cross, and He came to save the lost. The exchange is not spelled out. |
 | Wrath or curse | No | |
 | Cross | Yes | "Forever grateful for the cross." |
 | Burial | No | |
@@ -84,7 +84,7 @@ It starts with God's initiative: he did not wait for the singer to draw near, an
 
 ## Persons of the Trinity named
 
-God is addressed as the one who clothed himself in humanity, who calls, who is thanked for the cross, and who came to seek and save the lost. The Father and the Spirit are unnamed. The incarnation and the cross make the "You" the Son, and the song does not say the name Jesus.
+God is addressed as the one who clothed Himself in humanity, who calls, who is thanked for the cross, and who came to seek and save the lost. The Father and the Spirit are unnamed. The incarnation and the cross make the "You" the Son, and the song does not say the name Jesus.
 
 ---
 
@@ -110,19 +110,19 @@ No. "Clothed Yourself with frail humanity," "grateful for the cross," and "seek 
 
 ## Christ-Exalting and Gospel-Saturated: 4
 
-He takes frail humanity. The singer thanks him for the cross. He came to seek and save the lost. The incarnation and the cross are named. A description of the death is absent. The blood and the resurrection are absent. The score is 4.
+He takes frail humanity. The singer thanks Him for the cross. He came to seek and save the lost. The incarnation and the cross are named. A description of the death is absent. The blood and the resurrection are absent. The score is 4.
 
 ---
 
 ## Objectivity vs. Subjectivity: 4
 
-"Clothed Yourself with frail humanity," "the cross," and "seek and save the lost" declare what God has done. "You did not wait for me," "You let me hear Your voice," and "I'm forever grateful" are that work landing on the singer, and the chorus is the thanks. The gratitude is the frame. The facts in the frame are his coming and his cross.
+"Clothed Yourself with frail humanity," "the cross," and "seek and save the lost" declare what God has done. "You did not wait for me," "You let me hear Your voice," and "I'm forever grateful" are that work landing on the singer, and the chorus is the thanks. The gratitude is the frame. The facts in the frame are His coming and His cross.
 
 ---
 
 ## Description of God’s Character: 4
 
-He seeks before the singer draws near. He clothes himself with frail humanity. He calls. He is the God of the cross. He comes to save the lost. Mercy is the not-waiting. The cross implies a real cost. Holiness, justice, and wrath are unnamed. The portrait is the God who comes and saves, told in a few strokes.
+He seeks before the singer draws near. He clothes Himself with frail humanity. He calls. He is the God of the cross. He comes to save the lost. Mercy is the not-waiting. The cross implies a real cost. Holiness, justice, and wrath are unnamed. The portrait is the God who comes and saves, told in a few strokes.
 
 ---
 
@@ -140,7 +140,7 @@ The tone is quiet thanks. The line that sets it is "I'm forever grateful for the
 
 ## What the congregation never says
 
-The congregation never says the name Jesus, never says that wrath was borne, and never says that he rose.
+The congregation never says the name Jesus, never says that wrath was borne, and never says that He rose.
 
 ---
 
@@ -155,10 +155,10 @@ The congregation never says the name Jesus, never says that wrath was borne, and
 
 ## Identification notes
 
-One song. Mark Altrogge. The lyric was read on a lyric page. The chart line is "You clothed Yourself with frail humanity." Hymnary prints CCLI 24047 and a 1986 copyright, People of Destiny International, and does not print the lyric. The catalog prints CCLI 29685. This check could not attach 29685 to this lyric. The header uses 24047. The catalog year is 1985, and the header keeps 1985. The 1986 date is the copyright on the Hymnary line. A lyric page says 1985, Sovereign Grace Praise. The published title is often "I'm Forever Grateful." The church's title is Forever Grateful. The text graded is the verse "You did not wait for me" and the chorus grateful for the cross and for seeking and saving the lost. No arrangement year is on file. The setlist variant does not print a key.
+Mark Altrogge wrote this song. The lyric was read on a lyric page, and the chart line is "You clothed Yourself with frail humanity." Hymnary prints CCLI 24047 and a 1986 copyright, People of Destiny International, and does not print the lyric. The catalog listed CCLI 29685. The catalog row now carries 24047. The year on the header is 1985, the year a lyric page gives for Sovereign Grace Praise. The 1986 date is the copyright on the Hymnary line. The published title is often "I'm Forever Grateful." The church's title is Forever Grateful. The text graded is the verse "You did not wait for me" and the chorus grateful for the cross and for seeking and saving the lost. No arrangement year is on file. The setlist variant does not print a key.
 
 ---
 
 ## Why this overall label
 
-God clothes himself with frail humanity, the singer thanks him for the cross, and he came to seek and save the lost. The name Jesus and the resurrection are for another song in the hour. With the verse sung, the church can use this regularly.
+God clothes Himself with frail humanity, the singer thanks Him for the cross, and He came to seek and save the lost. The name Jesus and the resurrection are for another song in the hour. With the verse sung, the church can use this regularly.

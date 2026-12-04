@@ -25,9 +25,9 @@ The singer asks the great God of highest heaven to occupy the lowly heart, own i
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-Feature it, and keep verse 2: it names the singer’s former blindness, the Spirit giving life, the Word opened, and the gospel of the Son. Verse 1 grounds the prayer in the love that purchased the singer. The church has sung it 8 times across at least four years of the 2023–2026 window.
+Use it regularly, and keep verse 2: it names the singer’s former blindness, the Spirit giving life, the Word opened, and the gospel of the Son. Verse 1 grounds the prayer in the love that purchased the singer. The church has sung it 8 times across at least four years of the 2023–2026 window.
 
 ---
 
@@ -163,4 +163,4 @@ This is one song. Text and music by Bob Kauflin, 2006. CCLI 4804015. Sovereign G
 
 ## Why this overall label
 
-The song is a prayer for God to rule the heart, grounded in the Spirit’s gift of new life through the gospel of the Son. Each line ties to a text.
+The song is a prayer for God to rule the heart, grounded in the Spirit’s gift of new life through the gospel of the Son. Each line ties to a text. Use it regularly, and keep verse 2.

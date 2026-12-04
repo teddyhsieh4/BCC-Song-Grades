@@ -2126,5 +2126,75 @@
       "congregationalUsefulness": 4
     },
     "note": "Official grade. Song batch 17. Matt Redman setting. Hebrews 10 and 12: Christ's blood as advocate and our bold access, sung as 'we'."
+  },
+  {
+    "id": "hark-the-herald-angels-sing",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. Label change. Excellent / Prefer -> Strong. Christ-Exalting 4 -> 3. Scores now 5/3/5/4/5, matching All Creatures of Our God and King. Resurrection inventory Yes -> No."
+  },
+  {
+    "id": "how-great-thou-art",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. Label change. Excellent / Prefer -> Strong. Scores unchanged at 5/4/4/4/5."
+  },
+  {
+    "id": "it-is-well-with-my-soul",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. Label change. Excellent / Prefer -> Strong. Scores unchanged at 5/4/4/4/5."
+  },
+  {
+    "id": "o-great-god",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. Label change. Excellent / Prefer -> Strong. Scores unchanged at 5/4/4/4/5."
+  },
+  {
+    "id": "you-are-my-king-amazing-love",
+    "date": "2026-12-04",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Teddy ruling Dec 4. Label change. Strong -> Excellent / Prefer. Scores unchanged at 5/5/4/4/5."
   }
 ]

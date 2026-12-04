@@ -4,7 +4,7 @@
 
 - **Slug:** nothing-but-the-blood-hymn
 - **Catalog ID:** nothing-but-the-blood-hymn
-- **Writers:** Robert Lowry (words and music)
+- **Writers:** Robert Lowry
 - **Year written:** 1876
 - **Arrangement year:** not on file
 - **Family:** Hymn

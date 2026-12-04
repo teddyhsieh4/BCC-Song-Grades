@@ -5,7 +5,7 @@
 - **Slug:** lord-i-need-you
 - **Catalog ID:** lord-i-need-you
 - **Writers:** Matt Maher / Daniel Carson / Christy Nockels / Jesse Reeves / Kristian Stanfill
-- **Year written:** 2011 (catalog); copyright 2010
+- **Year written:** 2011
 - **Arrangement year:** not on file
 - **Family:** Modern
 - **Era:** 2010–2019
@@ -13,7 +13,7 @@
 - **Times logged (2023–Sept 2026):** 1
 - **Years seen:** 2025 (one year in this window)
 - **Setlist variants:** Lord I need you
-- **Publishers / association:** worshiptogether.com songs / sixsteps Music / Thankyou Music / Valley of Songs Music / Sweater Weather Music (admin. Capitol CMG Publishing). Passion writers.
+- **Publishers / association:** worshiptogether.com songs / sixsteps Music / Thankyou Music / Valley of Songs Music / Sweater Weather Music (admin. Capitol CMG Publishing).
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings the cross, the blood, Christ's death or resurrectio
 
 ## Identification notes
 
-One song, made known by Matt Maher and the Passion conferences. Worship Together lists five writers, including Daniel Carson. PraiseCharts lists four and omits Carson. The catalog follows the five-writer credit. The published copyright is 2010, and the catalog's year is 2011. CCLI 5925687 matches the catalog and the published listings. No arrangement year is on file.
+One song, made known by Matt Maher and the Passion writers through the Passion conferences. Worship Together lists five writers, including Daniel Carson. PraiseCharts lists four and omits Carson. The catalog follows the five-writer credit. The published copyright is 2010, and the catalog's year is 2011. CCLI 5925687 matches the catalog and the published listings. No arrangement year is on file.
 
 ---
 

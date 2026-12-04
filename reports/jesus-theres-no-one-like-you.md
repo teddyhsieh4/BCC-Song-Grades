@@ -4,7 +4,7 @@
 
 - **Slug:** jesus-theres-no-one-like-you
 - **Catalog ID:** jesus-theres-no-one-like-you
-- **Writers:** Neil DeGraide / Brittany Born (Kauflin) / Jordan Kauflin / Grace Nixon
+- **Writers:** Neil DeGraide, Brittany Born, Jordan Kauflin, and Grace Nixon (Sovereign Grace)
 - **Year written:** 2017
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
@@ -13,7 +13,7 @@
 - **Times logged (2023–Sept 2026):** 5
 - **Years seen:** 2023, 2024, 2025, 2026 (at least four years in this window)
 - **Setlist variants:** Jesus There's No One Like You; Jesus There's No One Like You (E)
-- **Publishers / association:** Sovereign Grace Praise / Sovereign Grace Worship (admin. Integrity Music). Recorded on *Prayers of the Saints Live*.
+- **Publishers / association:** Sovereign Grace Praise / Sovereign Grace Worship (admin. Integrity Music).
 
 ---
 

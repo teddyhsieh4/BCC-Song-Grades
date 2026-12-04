@@ -25,9 +25,9 @@ Whether peace or sorrow comes, the believer has been taught to say "It is well w
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-Feature it freely. The church has logged it 4 times across at least four years (2023, 2024, 2025, 2026). Stanzas 2 and 3 must never be cut, because they give the reason it is well: Christ's blood and sin nailed to the cross. Stanza 4 should stay for the hope of Christ's return. The label rests on a hymn that grounds the believer's peace in suffering on the finished work of Christ.
+Use it regularly. The church has logged it 4 times across at least four years (2023, 2024, 2025, 2026). Stanzas 2 and 3 must never be cut, because they give the reason it is well: Christ's blood and sin nailed to the cross. Stanza 4 should stay for the hope of Christ's return. The label rests on a hymn that grounds the believer's peace in suffering on the finished work of Christ.
 
 ---
 
@@ -161,4 +161,4 @@ One hymn. Most hymnals print four stanzas; Spafford's original had more, includi
 
 ## Why this overall label
 
-The hymn lets the congregation confess peace in sorrow and grounds that peace in Christ's blood and sin nailed to the cross in full. It then looks ahead to Christ's return. Each stanza can be traced to a text, and the room knows and sings it well.
+The hymn lets the congregation confess peace in sorrow and grounds that peace in Christ's blood and sin nailed to the cross in full. It then looks ahead to Christ's return. Each stanza can be traced to a text, and the room knows and sings it well. Use it regularly, and keep stanzas 2 and 3.

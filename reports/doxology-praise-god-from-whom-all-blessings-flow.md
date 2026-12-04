@@ -19,7 +19,7 @@
 
 ## Thesis
 
-All blessings flow from God, so every creature below and the heavenly host above are told to praise him. The praise is aimed at the Father, the Son, and the Holy Ghost.
+All blessings flow from God, so every creature below and the heavenly host above are told to praise Him. The praise is aimed at the Father, the Son, and the Holy Ghost.
 
 ---
 
@@ -53,7 +53,7 @@ There is no "I." The lines command praise: creatures here below, and the heavenl
 
 ## How the text moves
 
-It starts with God as the source of every blessing and calls every creature to praise him. It then lifts the praise above the earth to the heavenly host. The last line names the ones who receive that praise: Father, Son, and Holy Ghost. Four lines, and the Amen. Nothing after the names tells a work of the Son. The blessing and the three persons are the whole text.
+It starts with God as the source of every blessing and calls every creature to praise Him. It then lifts the praise above the earth to the heavenly host. The last line names the ones who receive that praise: Father, Son, and Holy Ghost. Four lines, and the Amen. Nothing after the names tells a work of the Son. The blessing and the three persons are the whole text.
 
 ---
 
@@ -84,7 +84,7 @@ It starts with God as the source of every blessing and calls every creature to p
 
 ## Persons of the Trinity named
 
-The Father, the Son, and the Holy Ghost are named in one line. "Praise God, from whom all blessings flow" and "praise Him" are the same God, and the last line says who he is. All three persons are in the text. No work of any person is told.
+The Father, the Son, and the Holy Ghost are named in one line. "Praise God, from whom all blessings flow" and "praise Him" are the same God, and the last line says who He is. All three persons are in the text. No work of any person is told.
 
 ---
 

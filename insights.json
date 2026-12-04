@@ -1,5 +1,5 @@
 {
-  "asOf": "3 Dec 2026",
+  "asOf": "4 Dec 2026",
   "uniqueSongs": 195,
   "highConfidence": 195,
   "graded": 164,
@@ -85,11 +85,11 @@
   "recommendations": [
     {
       "name": "Excellent / Prefer",
-      "count": 58
+      "count": 55
     },
     {
       "name": "Strong",
-      "count": 35
+      "count": 38
     },
     {
       "name": "Acceptable with notes",
@@ -107,11 +107,11 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 408
+      "count": 397
     },
     {
       "name": "Strong",
-      "count": 192
+      "count": 203
     },
     {
       "name": "Acceptable with notes",

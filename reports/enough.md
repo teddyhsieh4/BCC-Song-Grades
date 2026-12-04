@@ -37,11 +37,11 @@ The lyric is reaching for a God who is enough, and for a sacrifice and a coming 
 
 **Already sung**
 
-**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). Logged 11 times across at least four years (2023, 2024, 2025, 2026). Christ is the sinner's only hope, from the cross to the life he gives.
+**All I Have Is Christ** (Jordan Kauflin, Sovereign Grace, CCLI 5174122). Logged 11 times across at least four years (2023, 2024, 2025, 2026). Christ is the sinner's only hope, from the cross to the life He gives.
 
 **Jesus, Your Mercy** (Bob Kauflin / Jordan Kauflin / Nathan Stiff, Sovereign Grace, CCLI 7138116). Logged 14 times across at least four years (2023, 2024, 2025, 2026). Mercy is Jesus' mercy, and the song names the cross.
 
-**In Christ Alone** (Keith Getty / Stuart Townend, Getty, CCLI 3350395). Logged 8 times across at least four years (2023, 2024, 2025, 2026). The hope is Christ alone, and the song tells the cross, the wrath he bore, and the resurrection.
+**In Christ Alone** (Keith Getty / Stuart Townend, Getty, CCLI 3350395). Logged 8 times across at least four years (2023, 2024, 2025, 2026). The hope is Christ alone, and the song tells the cross, the wrath He bore, and the resurrection.
 
 **Not yet logged**
 
@@ -71,7 +71,7 @@ First person, speaking to God as "You." "All of me," "you satisfy me," "you're m
 
 ## How the text moves
 
-The chorus says that all of God is more than enough for every thirst and need, that his love satisfies, and that all the singer has in him is enough. The first verse calls him supply, breath of life, and reward, worth living for, and each line adds "still more awesome than I know." The second verse calls him the sacrifice of greatest price and the coming King, and everything, with the same tag. The bridge repeats "more than all I want, more than all I need." The sacrifice and the King are one verse. The chorus and the bridge are the singer's "enough."
+The chorus says that all of God is more than enough for every thirst and need, that His love satisfies, and that all the singer has in Him is enough. The first verse calls Him supply, breath of life, and reward, worth living for, and each line adds "still more awesome than I know." The second verse calls Him the sacrifice of greatest price and the coming King, and everything, with the same tag. The bridge repeats "more than all I want, more than all I need." The sacrifice and the King are one verse. The chorus and the bridge are the singer's "enough."
 
 ---
 
@@ -122,7 +122,7 @@ The chorus can. "All of You is more than enough for all of me" and "you satisfy 
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-"All of You is more than enough for all of me / For every thirst and every need" stands near the sufficiency of grace in 2 Corinthians 12:9, and the listings often cite that verse. The song says enough for thirst and need. It does not say "my grace is sufficient for you," and it does not say the weakness in which that word was spoken. "You satisfy me with Your love" is the singer's report. "You're my sacrifice of greatest price" says God offered a sacrifice that cost. "You're my coming King" says he will come as King. Both can be tied to the gospel in a general way. The score stays at 3 because those two lines are brief and the rest of the song is sufficiency without a text unfolded.
+"All of You is more than enough for all of me / For every thirst and every need" stands near the sufficiency of grace in 2 Corinthians 12:9, and the listings often cite that verse. The song says enough for thirst and need. It does not say "my grace is sufficient for you," and it does not say the weakness in which that word was spoken. "You satisfy me with Your love" is the singer's report. "You're my sacrifice of greatest price" says God offered a sacrifice that cost. "You're my coming King" says He will come as King. Both can be tied to the gospel in a general way. The score stays at 3 because those two lines are brief and the rest of the song is sufficiency without a text unfolded.
 
 ---
 
@@ -166,7 +166,7 @@ The congregation never names Jesus, never says the word cross, and never says th
 
 - **When it serves the sermon.** The sufficiency of God, if the sacrifice verse is sung. It does not serve a sermon on the cross by itself.
 - **Gaps the rest of the hour must cover.** The name of Jesus and the death. Pair it with *Jesus, Your Mercy* (logged 14 times) or *In Christ Alone* (logged 8 times).
-- **Diet sentence.** Three times in at least three years, it adds a God who is enough for the singer's thirst, and one line that calls him a sacrifice and a coming King. It never adds the cross in plain words.
+- **Diet sentence.** Three times in at least three years, it adds a God who is enough for the singer's thirst, and one line that calls Him a sacrifice and a coming King. It never adds the cross in plain words.
 - **What not to do.** Do not loop the chorus and the bridge and drop "sacrifice of greatest price." Do not treat "you satisfy me with your love" as the doctrine.
 
 ---

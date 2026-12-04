@@ -5,7 +5,7 @@
 - **Slug:** let-everything-that-has-breath
 - **Catalog ID:** let-everything-that-has-breath
 - **Writers:** Matt Redman
-- **Year written:** 1998 (catalog); copyright 1997
+- **Year written:** 1998
 - **Arrangement year:** not on file
 - **Family:** Modern
 - **Era:** 1990–1999

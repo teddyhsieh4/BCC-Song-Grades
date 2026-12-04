@@ -4,8 +4,8 @@
 
 - **Slug:** joy-to-the-world
 - **Catalog ID:** joy-to-the-world
-- **Writers:** Isaac Watts (words) / George Frideric Handel (tune, attrib.) / Chris Tomlin / Ed Cash / Matt Gilder (chorus and arrangement)
-- **Year written:** 1719 (Watts); 2009 (Tomlin setting)
+- **Writers:** Isaac Watts / George Frideric Handel (attrib.) / Chris Tomlin / Ed Cash / Matt Gilder
+- **Year written:** 1719
 - **Arrangement year:** 2009
 - **Family:** Hymn / Christmas
 - **Era:** Before 1900 (hymns)
@@ -162,7 +162,7 @@ The congregation never sings the name of Jesus, sin, the curse, the cross, the b
 
 ## Identification notes
 
-The catalog row once listed the plain hymn (Watts / Mason, CCLI 24025). Theodore confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row now carries the Tomlin setting's CCLI and writers, with the setting noted.
+The catalog row once listed the plain hymn (Watts / Mason, CCLI 24025). Theodore confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row now carries the Tomlin setting's CCLI and writers. The catalog year is Watts's 1719. Handel's tune is an attribution. Tomlin, Cash, and Gilder wrote the chorus and the arrangement in 2009, and that year is the arrangement year.
 
 ---
 

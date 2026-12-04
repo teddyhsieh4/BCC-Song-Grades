@@ -19,7 +19,7 @@
 
 ## Thesis
 
-The greatest day in history is the day death was beaten and the singer was rescued. Jesus is alive. The cross is empty, the grave is empty, life is eternal, and he has won the day. It is a happy day because he washed the singer's sin away. The singer will never be the same. There is a place of meeting face to face, where pain ceases, and the joy is endless.
+The greatest day in history is the day death was beaten and the singer was rescued. Jesus is alive. The cross is empty, the grave is empty, life is eternal, and He has won the day. It is a happy day because He washed the singer's sin away. The singer will never be the same. There is a place of meeting face to face, where pain ceases, and the joy is endless.
 
 ---
 
@@ -53,7 +53,7 @@ First person, speaking to Jesus. "You have rescued me," "You have won the day," 
 
 ## How the text moves
 
-It opens on the greatest day, death beaten, the singer rescued, and the shout that Jesus is alive. The empty cross and the empty grave follow, with eternal life and the day he won. The chorus calls it a happy day because sin was washed away, and says the singer will never be the same. The next verse looks to standing in that place, free at last, face to face, "I am Yours, Jesus, You are mine," and to endless joy when earthly pain ceases. A bridge calls the day and the name glorious because he has saved. The chorus returns to the change. The verses are the resurrection. The chorus is the washed sinner who is no longer the same.
+It opens on the greatest day, death beaten, the singer rescued, and the shout that Jesus is alive. The empty cross and the empty grave follow, with eternal life and the day He won. The chorus calls it a happy day because sin was washed away, and says the singer will never be the same. The next verse looks to standing in that place, free at last, face to face, "I am Yours, Jesus, You are mine," and to endless joy when earthly pain ceases. A bridge calls the day and the name glorious because He has saved. The chorus returns to the change. The verses are the resurrection. The chorus is the washed sinner who is no longer the same.
 
 ---
 
@@ -84,7 +84,7 @@ It opens on the greatest day, death beaten, the singer rescued, and the shout th
 
 ## Persons of the Trinity named
 
-Jesus is named, alive, the one who rescued, who won the day, who washed sin, and who will meet the singer face to face. The Father and the Spirit are unnamed. The empty cross and the empty grave are his.
+Jesus is named, alive, the one who rescued, who won the day, who washed sin, and who will meet the singer face to face. The Father and the Spirit are unnamed. The empty cross and the empty grave are His.
 
 ---
 
@@ -104,7 +104,7 @@ No. "Jesus is alive," "the empty cross, the empty grave," and "You washed my sin
 
 ## Theological Accuracy and Biblical Fidelity: 4
 
-"Death is beaten" and "Jesus is alive" agree with 1 Corinthians 15:54-57, death swallowed up, and with the Easter confession. "The empty cross, the empty grave" agrees with Luke 24:1-6, the body gone and the word that he is risen. "You washed my sin away" agrees with Revelation 1:5, freed from sins, and with the washing of pardon. "You have rescued me" is that freedom in the singer's mouth. "When I stand in that place, free at last, meeting face to face" stands near 1 Corinthians 13:12, then face to face, and near Revelation 21:4, pain ended. "I am Yours, Jesus, You are mine" is the belonging the gospel gives. The empty grave, the washed sin, and the living Jesus can be tied to those texts. The song does not describe a death, the blood, or a substitution. The score stays at 4.
+"Death is beaten" and "Jesus is alive" agree with 1 Corinthians 15:54-57, death swallowed up, and with the Easter confession. "The empty cross, the empty grave" agrees with Luke 24:1-6, the body gone and the word that He is risen. "You washed my sin away" agrees with Revelation 1:5, freed from sins, and with the washing of pardon. "You have rescued me" is that freedom in the singer's mouth. "When I stand in that place, free at last, meeting face to face" stands near 1 Corinthians 13:12, then face to face, and near Revelation 21:4, pain ended. "I am Yours, Jesus, You are mine" is the belonging the gospel gives. The empty grave, the washed sin, and the living Jesus can be tied to those texts. The song does not describe a death, the blood, or a substitution. The score stays at 4.
 
 ---
 
@@ -161,4 +161,4 @@ One song. Tim Hughes and Ben Cantelon, 2006, CCLI 4847027, matching the catalog 
 
 ## Why this overall label
 
-The verses say death is beaten, Jesus is alive, and the cross and the grave are empty, and the chorus says he washed the singer's sin away. The repeated line is the singer's change. With the empty grave kept in the singing, the church can use this regularly at Easter and beyond.
+The verses say death is beaten, Jesus is alive, and the cross and the grave are empty, and the chorus says He washed the singer's sin away. The repeated line is the singer's change. With the empty grave kept in the singing, the church can use this regularly at Easter and beyond.

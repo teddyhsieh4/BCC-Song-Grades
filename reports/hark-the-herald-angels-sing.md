@@ -25,9 +25,9 @@ The child announced by the angels is the eternal Lord, "the incarnate Deity," wh
 
 ## Overall recommendation
 
-Excellent / Prefer
+Strong
 
-Use it every Advent and Christmas season, and feel free to open a Christmas Eve service with it. The church has logged it 2 times in at least two years (2023, 2025), which is low for a carol this strong. Stanza 2 must stay, because it holds "veiled in flesh the Godhead see" and "pleased as man with man to dwell." Stanza 3 must stay too, because it says why the Son came: "born that man no more may die." If time is short, cut a repeat of the refrain before you cut a stanza. The label rests on how much doctrine of the person of Christ the congregation sings in three short stanzas.
+Use it regularly in Advent and at Christmas. The church has logged it 2 times in at least two years (2023, 2025). Stanza 2 must stay, because it holds "veiled in flesh the Godhead see" and "pleased as man with man to dwell." Stanza 3 must stay too, because it says why the Son came: "born that man no more may die." If time is short, cut a repeat of the refrain before you cut a stanza. The label rests on the incarnation and the purpose of the birth. The cross is for another song in the hour.
 
 ---
 
@@ -36,7 +36,7 @@ Use it every Advent and Christmas season, and feel free to open a Christmas Eve 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 5 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -73,7 +73,7 @@ Stanza 2 is the one the grade depends on. "Christ, by highest heaven adored, / C
 | Wrath or curse | No | |
 | Cross | No | |
 | Burial | No | |
-| Resurrection | Yes | "risen with healing in His wings" |
+| Resurrection | No | |
 | Reign / session | Partly | "newborn King," "Prince of Peace" |
 | Repentance | No | |
 | Lordship | Yes | "Christ, the everlasting Lord" |
@@ -108,9 +108,9 @@ No. "Hail the incarnate Deity" and "Christ, the everlasting Lord" would stop a J
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 3
 
-Christ is the subject of every stanza. The carol names reconciliation, resurrection, and new birth, and it states His deity with unusual precision. It does not name the cross or say that He bore sin, so the gospel is announced more than explained. A Christmas text can leave the cross to the next song, and the score is 4 only because the lyric never names it.
+Christ is the subject of every stanza. The score rests on the incarnation, on "God and sinners reconciled," and on "born that man no more may die." The Cross row is No. Substitution is only Implied. The score is 3.
 
 ---
 
@@ -161,4 +161,4 @@ One song. The text is Wesley's 1739 "Hymn for Christmas-Day" as altered by White
 
 ## Why this overall label
 
-The carol says the child is the eternal God made flesh and that He came to reconcile sinners, raise them, and give them a second birth. Each line can be traced to a text, and the congregation already sings it well. It names the incarnation clearly enough that it is the Christmas text to build around.
+The carol says the child is the eternal God made flesh, and that He came so God and sinners are reconciled and man no more may die. Each line can be traced to a text. Use it regularly at Christmas, and let another song name the cross.

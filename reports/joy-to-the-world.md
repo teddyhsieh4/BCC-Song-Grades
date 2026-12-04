@@ -1,33 +1,33 @@
 # Joy to the World
 
-**Source:** Isaac Watts's text from *The Psalms of David Imitated* (1719), his Christian reading of Psalm 98, as printed in Hymnary.org and standard hymnals, set to ANTIOCH (arranged by Lowell Mason, 1839). Text read 3 Dec 2026. The grade covers the four stanzas in common use.
+**Source:** published text of *Joy to the World (Unspeakable Joy)*, Chris Tomlin's setting from *Glory in the Highest* (2009), as listed on Worship Together and PraiseCharts. Lyrics read 3 Dec 2026. Theodore confirmed the band sings this version. The grade covers the three Watts stanzas in the setting and the added chorus.
 
 - **Slug:** joy-to-the-world
 - **Catalog ID:** joy-to-the-world
-- **Writers:** Isaac Watts (words) / Lowell Mason (tune ANTIOCH, from Handel)
-- **Year written:** 1719
-- **Arrangement year:** not on file
+- **Writers:** Isaac Watts (words) / George Frideric Handel (tune, attrib.) / Chris Tomlin / Ed Cash / Matt Gilder (chorus and arrangement)
+- **Year written:** 1719 (Watts); 2009 (Tomlin setting)
+- **Arrangement year:** 2009
 - **Family:** Hymn / Christmas
 - **Era:** Before 1900 (hymns)
-- **CCLI:** 24025
+- **CCLI:** 5607039
 - **Times logged (2023–Sept 2026):** 2
 - **Years seen:** 2023, 2025 (at least two years in this window)
 - **Setlist variants:** Joy to the World
-- **Publishers / association:** public domain.
+- **Publishers / association:** worshiptogether.com songs / sixsteps Music / Vamos Publishing (admin. Capitol CMG Publishing).
 
 ---
 
 ## Thesis
 
-The Lord has come as King and Savior, so heaven, earth, and every heart should receive Him with joy. His reign undoes the curse wherever it reaches, and He rules the nations in truth, grace, righteousness, and love.
+The Lord has come as King and Savior, so heaven, earth, and every heart should receive Him with joy, and He rules the nations in truth, grace, righteousness, and love. The added chorus turns to the singer's own joy, which no tongue can tell and which never lets him go.
 
 ---
 
 ## Overall recommendation
 
-Strong
+Acceptable with notes
 
-The church has logged it twice, in 2023 and 2025, both at Christmas. Use it every Advent and Christmas season, and it can serve any Sunday on Christ's kingship or His return. Stanza 3 must stay, because "He comes to make His blessings flow / Far as the curse is found" is the only place the hymn says what His coming is for. The main reason it falls short of Prefer is that it never names the cross or the name of Jesus. It sings what His reign accomplishes without saying how He won it.
+The church has logged it twice, in 2023 and 2025, both at Christmas. Keep it for the Christmas season, and plan the rest of the set to say why He came. The Tomlin setting drops Watts's stanza "No more let sins and sorrows grow," which is the only stanza that names sin and the curse. What remains is a call to welcome a King with no word about sin or the cross, and the added chorus spends its time on the singer's feelings. The Watts stanzas that remain are sound and well loved, which keeps it usable.
 
 ---
 
@@ -35,11 +35,11 @@ The church has logged it twice, in 2023 and 2025, both at Christmas. Use it ever
 
 | Category | Score |
 |---|---|
-| Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 3 |
-| Objectivity vs. Subjectivity | 5 |
+| Theological Accuracy and Biblical Fidelity | 4 |
+| Christ-Exalting and Gospel-Saturated | 2 |
+| Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 4 |
-| Congregational Usefulness and Clarity | 5 |
+| Congregational Usefulness and Clarity | 3 |
 
 Rubric version v1. Grade date 2026-12-03.
 
@@ -47,19 +47,19 @@ Rubric version v1. Grade date 2026-12-03.
 
 ## Voice and addressee
 
-No one speaks as "I" or "we." The hymn is a herald's call addressed to the world, the earth, and every heart: "Let earth receive her King," "Let men their songs employ." The congregation sings about Christ in the third person and calls creation to join in.
+The Watts stanzas have no "I" or "we." They are a herald's call to the world and every heart: "Let earth receive her King." The chorus switches to the first person singular and describes joy that "rises in my soul." No line addresses God directly.
 
 ---
 
 ## How the text moves
 
-Stanza 1 announces that the Lord has come and calls every heart to make room for Him. Stanza 2 says the Savior reigns and calls all creation to repeat the joy. Stanza 3 says what His reign does to sin, sorrow, and the curse. Stanza 4 ends with His rule over the nations and the righteousness and love they will see.
+The first stanza announces the Lord's coming and calls every heart to make room for Him. The second says the Savior reigns and calls creation to echo the joy. The chorus then turns inward to unspeakable joy in the singer's soul. The last stanza is Watts's "He rules the world with truth and grace," and the chorus closes the song.
 
 ---
 
 ## Lines you cannot cut
 
-Stanza 3 is the stanza the grade depends on. "No more let sins and sorrows grow, / Nor thorns infest the ground" reaches back to Genesis 3:17–18, and "Far as the curse is found" says Christ's reign goes as far as the fall went. It is the stanza most often dropped for time. Without it the hymn is a call to rejoice at a King with no word about sin, and the label would fall to Acceptable with notes. No line is a problem.
+"He rules the world with truth and grace" is the stanza the grade depends on now. It names Christ's rule over the nations, His righteousness, and His love. If the band drops it to repeat the chorus, the song becomes a call to rejoice plus a description of the singer's feelings, and it would fall to Weak. No line is a theological problem.
 
 ---
 
@@ -68,17 +68,17 @@ Stanza 3 is the stanza the grade depends on. "No more let sins and sorrows grow,
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | Yes | "the Lord is come"; "Let every heart prepare Him room" |
-| Our sin named | Yes | "No more let sins and sorrows grow" |
+| Our sin named | No | Watts's "No more let sins and sorrows grow" is not in this setting |
 | Substitution stated | No | |
-| Wrath or curse | Yes | "Far as the curse is found" |
+| Wrath or curse | No | |
 | Cross | No | |
 | Burial | No | |
 | Resurrection | No | |
 | Reign / session | Yes | "the Savior reigns"; "He rules the world" |
-| Repentance | Implied | "Let every heart prepare Him room" calls for the heart to receive Him, but it does not name turning from sin |
+| Repentance | No | |
 | Lordship | Yes | "Let earth receive her King" |
 | Present intercession | No | |
-| Justification / imputed righteousness | No | "the glories of His righteousness" is His own righteousness shown to the nations, not righteousness counted to us |
+| Justification / imputed righteousness | No | |
 
 ---
 
@@ -90,33 +90,33 @@ The Son is the subject throughout, called Lord, King, and Savior, though the nam
 
 ## Could another worshiper sing this unchanged?
 
-A Jewish worshiper could sing much of it, since Watts built it on Psalm 98 and the Lord who comes to judge the earth is already in that psalm. What stops him is the claim that the Lord "is come" and that the Savior "reigns" now. A Christian hearer knows this is the incarnate Son. The text itself never says Jesus, so a careful outsider could hear a hymn about God's coming kingdom in general.
+A Jewish worshiper could sing most of it, since Watts built it on Psalm 98, where the Lord comes to rule the earth with righteousness. Only the claim that the Lord "is come" and that the Savior "reigns" now marks it as Christian, and the text never says who He is. The chorus could be sung about joy in any god.
 
 ---
 
 ## Unbiblical, non-biblical, thin
 
 - **Unbiblical:** none.
-- **Non-biblical:** none.
-- **Thin:** stanza 2's "fields and floods, rocks, hills, and plains / Repeat the sounding joy" is Psalm 98:7–8 and true, but it adds only creation's response.
+- **Non-biblical:** "An overflowing well" is a picture for joy that the setting adds. It does not draw on a particular text.
+- **Thin:** the chorus. "Rises in my soul, never lets me go" says the joy is strong and lasting, and says nothing about what the joy is in.
 
 ---
 
-## Theological Accuracy and Biblical Fidelity: 5
+## Theological Accuracy and Biblical Fidelity: 4
 
-The hymn is Psalm 98:4–9 read in light of Christ's coming. "Joy to the world, the Lord is come" carries Luke 2:10–11 alongside the psalm's call to the earth. "While fields and floods, rocks, hills, and plains / Repeat the sounding joy" is Psalm 98:7–8. "Nor thorns infest the ground" is Genesis 3:17–18, and "Far as the curse is found" fits Romans 8:19–22 and Revelation 22:3. "He rules the world with truth and grace" and "makes the nations prove / The glories of His righteousness" is Psalm 98:2–3 and 9, where the Lord makes His righteousness known to the nations and judges the world with righteousness and equity. Watts kept the psalm's order and its meaning and added only what the New Testament says about the King who came. That is the reason for the 5.
-
----
-
-## Christ-Exalting and Gospel-Saturated: 3
-
-The whole hymn is about the Son, who has come, reigns, and undoes the curse. That reaches past titles to His work in its widest scope. Yet the hymn never names the cross, the blood, or the empty tomb, so the singer is told what His reign accomplishes and not how sin's curse was borne. Galatians 3:13 says Christ became a curse for us. The hymn sings the curse lifted without that verse's middle step.
+The Watts stanzas carry Psalm 98 into the incarnation with care. "Joy to the world, the Lord is come" joins Luke 2:10–11 to the psalm's call to the earth. "While fields and floods, rocks, hills, and plains / Repeat the sounding joy" is Psalm 98:7–8. "He rules the world with truth and grace" and "The glories of His righteousness" are Psalm 98:2–3 and 9. The chorus's "unspeakable joy" is a real phrase from 1 Peter 1:8 (KJV), where believers rejoice in Christ "with joy unspeakable and full of glory." Peter grounds that joy in a living hope through the resurrection (1:3) and in loving Christ unseen. The chorus keeps the phrase and loses its object. Accurate lines with a chorus that floats free of its text give a 4.
 
 ---
 
-## Objectivity vs. Subjectivity: 5
+## Christ-Exalting and Gospel-Saturated: 2
 
-Every line declares a fact about Christ or calls creation to respond to it. There is no first-person feeling in the text at all. Even "Let every heart prepare Him room" is a summons grounded in "the Lord is come," the line before it.
+The song is about the coming King, and that is to its credit. But with the curse stanza gone, it never says what He came to do about sin. There is no cross, blood, resurrection, or forgiveness. The congregation welcomes a King and rejoices, and is not told that the King came to save sinners. Titles and reign without the work score 2.
+
+---
+
+## Objectivity vs. Subjectivity: 3
+
+The three Watts stanzas are objective from start to finish. The chorus, which repeats after every stanza in this arrangement, is about the singer's inner state: joy "rises in my soul" and "never lets me go." The arrangement gives the subjective lines more time than any single stanza of Watts.
 
 ---
 
@@ -125,49 +125,47 @@ Every line declares a fact about Christ or calls creation to respond to it. Ther
 | Attribute | Line |
 |---|---|
 | Kingship | "Let earth receive her King"; "He rules the world" |
-| Truth | "with truth and grace" |
-| Grace | "with truth and grace" |
+| Truth and grace | "with truth and grace" |
 | Righteousness | "The glories of His righteousness" |
 | Love | "And wonders of His love" |
-| Saving purpose | "To make His blessings flow / Far as the curse is found" |
 
-Judgment, which closes Psalm 98, does not appear in these stanzas. Holiness is not named, and wrath is only implied by the curse.
+Holiness, judgment, and His saving purpose toward sin are not stated in this setting.
 
 ---
 
-## Congregational Usefulness and Clarity: 5
+## Congregational Usefulness and Clarity: 3
 
-Almost everyone in the room already knows the tune and stanza 1. Watts uses common words, and each stanza is four short lines. By singing it the congregation learns that Christ's birth means His reign, that His reign reaches as far as the curse, and that the nations will see His righteousness. That is more than most Christmas songs teach, and it makes the hymn useful outside December too.
+Everyone knows the Watts stanzas, and the Tomlin arrangement is easy for a band to lead. What the congregation learns is that the Lord has come, reigns, and rules in truth and grace. The chorus is the part of the song a room will remember longest, and it teaches nothing about Christ. For this church that trade lowers the score.
 
 ---
 
 ## Tone
 
-The tone is jubilant and reverent. "Let heaven and nature sing" sets it. The joy is always a response to a King who has come.
+The tone is bright and celebratory. "Joy, unspeakable joy" sets it in this arrangement. The chorus is emotional in a festive way and is never flippant.
 
 ---
 
 ## What the congregation never says
 
-The congregation never sings the name of Jesus, the cross, substitution, the resurrection, repentance by name, justification, the Father, the Spirit, or a confession of its own sin.
+The congregation never sings the name of Jesus, sin, the curse, the cross, the blood, the resurrection, repentance, the Father, the Spirit, or why the King came.
 
 ---
 
 ## Setlist notes
 
-- **When it serves the sermon.** Psalm 98, Luke 2:8–14, Genesis 3:14–19 alongside Romans 8:18–25, Isaiah 9:6–7, Revelation 11:15, and Revelation 22:1–5. It suits Advent, Christmas, and any sermon on Christ's kingship or the new creation.
-- **Gaps the rest of the hour must cover.** The cross and the name of Jesus. Pair it with *Hark! The Herald Angels Sing* at Christmas, or with *Come Behold the Wondrous Mystery*, which moves from the manger to the cross and the empty tomb.
-- **Diet sentence.** Two logs in at least two years, both seasonal. It adds Christ's reign over creation and the reach of His victory over the curse. It never adds how that victory was won.
-- **What not to do.** Do not drop stanza 3 for time. Do not save it only for Christmas Eve, since stanza 4's rule over the nations fits a mission or kingdom sermon any time of year.
+- **When it serves the sermon.** Christmas services and Advent texts on Christ's coming kingship: Psalm 98, Luke 2:8–14, Isaiah 9:6–7.
+- **Gaps the rest of the hour must cover.** Sin, the cross, and the name of Jesus. Pair it with *Hark! The Herald Angels Sing* ("born that man no more may die") or *Come Behold the Wondrous Mystery*, which moves from the manger to the cross and the empty tomb.
+- **Diet sentence.** Two logs in at least two years, both at Christmas. It adds a festive welcome to the King. It never adds why He came.
+- **What not to do.** Do not drop "He rules the world" to fit another chorus. Do not close a Christmas service with it if nothing earlier in the hour has named the cross.
 
 ---
 
 ## Identification notes
 
-One text and one tune in common use. Watts wrote it as the second part of his Psalm 98 paraphrase. The tune ANTIOCH was arranged by Lowell Mason and long credited to Handel. The catalog's CCLI 24025 is the standard hymn listing. Other modern settings with added choruses carry different CCLI numbers. If the band uses one of those, the catalog row should change to that setting.
+The catalog row lists the plain hymn (Watts / Mason, CCLI 24025). Theodore confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row's CCLI, writers, and arrangement year should change to match when this grade is published.
 
 ---
 
 ## Why this overall label
 
-The hymn is Psalm 98 sung in light of the incarnation, with every line traceable to a text, and stanza 3 sets Christ's reign against the curse of Genesis 3. It never names Jesus or the cross, so it needs a song about the cross beside it. That makes it Strong.
+The Watts stanzas that remain are accurate and name Christ's rule in truth, grace, and righteousness. The setting drops the only stanza about sin and the curse and adds a chorus about the singer's own joy, so the song never says what the King came to do. It is usable at Christmas with a gospel song beside it, which makes it Acceptable with notes.

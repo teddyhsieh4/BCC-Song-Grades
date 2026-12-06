@@ -2,6 +2,7 @@
 const fs = require("fs");
 const path = require("path");
 const grades = require("../lib/grades.js");
+const { computeInsights } = require("./build-insights.js");
 
 const file = process.argv[2] || "songs.json";
 const abs = path.resolve(process.cwd(), file);
@@ -13,10 +14,11 @@ if (!fs.existsSync(abs)) {
 
 const raw = fs.readFileSync(abs, "utf8");
 const size = Buffer.byteLength(raw, "utf8");
+const PLACEHOLDER_RE = /PLACEHOLDER|FULL_SONGS_CONTENT_HERE|\$\(cat\s/;
 
 // Reject placeholder or truncated live catalog. Sample catalogs are small by design.
 const isLive = file === "songs.json" || file.endsWith("/songs.json") && !file.includes("sample");
-if (raw.includes("PLACEHOLDER") || (isLive && size < 100000)) {
+if (PLACEHOLDER_RE.test(raw) || (isLive && size < 100000)) {
   console.error(file, "looks truncated or contains a placeholder string (size:", size, "bytes).");
   process.exit(1);
 }
@@ -96,6 +98,97 @@ songs.forEach((s, i) => {
     });
   }
 });
+
+if (isLive) {
+  const dir = path.dirname(abs);
+
+  const insightsPath = path.join(dir, "insights.json");
+  if (!fs.existsSync(insightsPath)) {
+    errors.push("insights.json: missing file. Run: node scripts/build-insights.js");
+  } else {
+    const insightsRaw = fs.readFileSync(insightsPath, "utf8");
+    if (PLACEHOLDER_RE.test(insightsRaw)) {
+      errors.push("insights.json: contains a placeholder string. Run: node scripts/build-insights.js");
+    } else {
+      try {
+        const insights = JSON.parse(insightsRaw);
+        const expected = computeInsights(songs);
+        const drifted = Object.keys(expected).filter(
+          (k) => k !== "asOf" && JSON.stringify(insights[k]) !== JSON.stringify(expected[k])
+        );
+        if (drifted.length) {
+          errors.push("insights.json: out of sync with songs.json (" + drifted.join(", ") + "). Run: node scripts/build-insights.js");
+        }
+      } catch (err) {
+        errors.push("insights.json: invalid JSON (" + err.message + "). Run: node scripts/build-insights.js");
+      }
+    }
+  }
+
+  const historyPath = path.join(dir, "data", "grade-history.json");
+  if (!fs.existsSync(historyPath)) {
+    errors.push("data/grade-history.json: missing file");
+  } else {
+    const historyRaw = fs.readFileSync(historyPath, "utf8");
+    if (PLACEHOLDER_RE.test(historyRaw)) {
+      errors.push("data/grade-history.json: contains a placeholder string; restore from git and re-apply entries");
+    } else {
+      let history;
+      try {
+        history = JSON.parse(historyRaw);
+      } catch (err) {
+        errors.push("data/grade-history.json: invalid JSON (" + err.message + ")");
+      }
+      if (history !== undefined && !Array.isArray(history)) {
+        errors.push("data/grade-history.json: must be a JSON array");
+      } else if (Array.isArray(history)) {
+        const songById = new Map(songs.map((s) => [s.id, s]));
+        const latestById = new Map();
+        history.forEach((entry, idx) => {
+          const tag = "data/grade-history.json[" + idx + "]";
+          if (!entry || typeof entry.id !== "string" || !songById.has(entry.id)) {
+            errors.push(tag + ": unknown song id " + JSON.stringify(entry && entry.id));
+            return;
+          }
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.date || "")) {
+            errors.push(tag + " (" + entry.id + "): date must be YYYY-MM-DD");
+          }
+          if (!grades.isAllowedLabel(entry.recommendation)) {
+            errors.push(tag + " (" + entry.id + "): recommendation is not one of the five official labels");
+          }
+          const sc = entry.scores || {};
+          grades.DIMENSIONS.forEach((dim) => {
+            if (!grades.isScore(sc[dim.key])) {
+              errors.push(tag + " (" + entry.id + "): missing or invalid score " + dim.key);
+            }
+          });
+          latestById.set(entry.id, entry);
+        });
+        songs.forEach((s) => {
+          if (s.status !== "graded") return;
+          const latest = latestById.get(s.id);
+          if (!latest) return;
+          if (latest.recommendation !== s.recommendation) {
+            errors.push(
+              "data/grade-history.json (" + s.id + "): latest recommendation is " +
+              JSON.stringify(latest.recommendation) + " but songs.json has " + JSON.stringify(s.recommendation) +
+              ". Append a grade-history entry matching songs.json."
+            );
+          }
+          grades.DIMENSIONS.forEach((dim) => {
+            if (latest.scores && latest.scores[dim.key] !== s.scores[dim.key]) {
+              errors.push(
+                "data/grade-history.json (" + s.id + "): latest " + dim.key + " is " +
+                latest.scores[dim.key] + " but songs.json has " + s.scores[dim.key] +
+                ". Append a grade-history entry matching songs.json."
+              );
+            }
+          });
+        });
+      }
+    }
+  }
+}
 
 if (errors.length) {
   console.error("Validation failed for", file);

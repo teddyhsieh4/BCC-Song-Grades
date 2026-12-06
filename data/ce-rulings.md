@@ -46,7 +46,7 @@ Amazing Grace (My Chains Are Gone) says "my God, my Savior has ransomed me," so 
 
 Bethel songs stay Avoid, whatever their scores.
 
-Same scores receive the same label, unless a written reason says otherwise and Teddy has approved it. After scores are set, re-check every five-score set, leaving out Bethel Avoid songs. If two labels remain in one set, flag the split for Teddy. Do not move a label to resolve a split until he approves it.
+Same scores receive the same label, unless a written reason says otherwise and Teddy has approved it. After scores are set, re-check every five-score set, leaving out Bethel Avoid songs. If two labels remain in one set, flag the split for Teddy. Do not move a label to resolve a split until he approves it. `scripts/validate.js` fails in CI if any non-Avoid score set has conflicting labels.
 
 The score set 5/4/4/4/5 is Strong. Teddy gave that ruling on 4 Dec 2026.
 

@@ -194,6 +194,31 @@ if (isLive) {
   }
 }
 
+// Score-set label consistency (data/ce-rulings.md): same five scores receive the same label
+// unless Teddy approves a written exception. Bethel Avoid songs are excluded.
+const APPROVED_LABEL_SPLITS = {};
+const scoreSets = new Map();
+songs.forEach((s) => {
+  if (!s || s.status !== "graded" || s.recommendation === "Avoid") return;
+  const sc = s.scores || {};
+  if (!grades.DIMENSIONS.every((d) => grades.isScore(sc[d.key]))) return;
+  const tuple = grades.DIMENSIONS.map((d) => sc[d.key]).join("/");
+  if (!scoreSets.has(tuple)) scoreSets.set(tuple, new Map());
+  const byLabel = scoreSets.get(tuple);
+  if (!byLabel.has(s.recommendation)) byLabel.set(s.recommendation, []);
+  byLabel.get(s.recommendation).push(s.id);
+});
+scoreSets.forEach((byLabel, tuple) => {
+  if (byLabel.size <= 1 || APPROVED_LABEL_SPLITS[tuple]) return;
+  const detail = [...byLabel.entries()]
+    .map(([label, list]) => label + " (" + list.join(", ") + ")")
+    .join(" vs. ");
+  errors.push(
+    "score set " + tuple + ": conflicting labels: " + detail +
+    ". Check data/ce-rulings.md and get Teddy's ruling before merging."
+  );
+});
+
 if (errors.length) {
   console.error("Validation failed for", file);
   errors.forEach((e) => console.error(" -", e));

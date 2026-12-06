@@ -1,18 +1,6 @@
-function esc(s) {
-  const map = { "&": "&" + "amp;", "<": "&" + "lt;", ">": "&" + "gt;", '"': "&" + "quot;", "'": "&#" + "39;" };
-  return String(s ?? "").replace(/[&<>"']/g, (c) => map[c]);
-}
-
-function statusLabel(song) {
-  if (typeof BCC_GRADES !== "undefined" && BCC_GRADES.displayLabel) return BCC_GRADES.displayLabel(song);
-  if (song.recommendation) return song.recommendation;
-  return "Not yet graded";
-}
-
-function badgeClass(song) {
-  if (typeof BCC_GRADES !== "undefined" && BCC_GRADES.badgeClass) return BCC_GRADES.badgeClass(song);
-  return "wait";
-}
+function esc(s) { return BCC_GRADES.esc(s); }
+function statusLabel(song) { return BCC_GRADES.displayLabel(song); }
+function badgeClass(song) { return BCC_GRADES.badgeClass(song); }
 
 /* Catalog links reuse the query keys index.html already understands.
    A zero count is not a link: there is nothing to open. */

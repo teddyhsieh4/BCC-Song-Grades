@@ -21,17 +21,7 @@ function songNote(s) {
   return `<div class="note">${esc(note)}</div>`;
 }
 
-function esc(s) {
-  const amp = String.fromCharCode(38);
-  const map = {
-    "&": amp + "amp;",
-    "<": amp + "lt;",
-    ">": amp + "gt;",
-    '"': amp + "quot;",
-    "'": amp + "#39;"
-  };
-  return String(s ?? "").replace(/[&<>"']/g, (c) => map[c]);
-}
+function esc(s) { return BCC_GRADES.esc(s); }
 
 function inlineMd(text) {
   let s = esc(text);
@@ -118,27 +108,9 @@ async function loadReport(song) {
   return res.text();
 }
 
-function statusLabel(song) {
-  if (typeof BCC_GRADES !== "undefined" && BCC_GRADES.displayLabel) {
-    return BCC_GRADES.displayLabel(song);
-  }
-  if (song.recommendation) return song.recommendation;
-  return "Not yet graded";
-}
-
-function badgeClass(song) {
-  if (typeof BCC_GRADES !== "undefined" && BCC_GRADES.badgeClass) {
-    return BCC_GRADES.badgeClass(song);
-  }
-  return song && song.recommendation ? "strong" : "wait";
-}
-
-function actionLine(song) {
-  if (typeof BCC_GRADES !== "undefined" && BCC_GRADES.actionLine) {
-    return BCC_GRADES.actionLine(song);
-  }
-  return song && song.recommendation ? "" : "Identification only";
-}
+function statusLabel(song) { return BCC_GRADES.displayLabel(song); }
+function badgeClass(song) { return BCC_GRADES.badgeClass(song); }
+function actionLine(song) { return BCC_GRADES.actionLine(song); }
 
 function haystack(song) {
   return [
@@ -147,7 +119,6 @@ function haystack(song) {
   ].join(" ").toLowerCase();
 }
 
-/* Graded rows show the five scores in small type, with short names. */
 function rowScores(song) {
   if (!song.scores || typeof BCC_GRADES === "undefined" || !BCC_GRADES.DIMENSIONS) return "";
   const parts = BCC_GRADES.DIMENSIONS.filter((d) => Number.isInteger(song.scores[d.key])).map((d) =>
@@ -161,7 +132,6 @@ function optionLabel(el) {
   return opt ? opt.text : el.value;
 }
 
-/* Active search, filters, and a non-default sort. Empty when the catalog is at its defaults. */
 function activeFilterParts() {
   const parts = [];
   const q = ($("#q")?.value || "").trim();
@@ -244,7 +214,6 @@ function sortSongs(songs, how) {
     });
   }
   if (how === "recent") {
-    /* Newest gradeDate first. Ungraded songs go last. */
     return list.sort((a, b) => {
       const da = a.status === "graded" ? a.gradeDate || "" : "";
       const db = b.status === "graded" ? b.gradeDate || "" : "";
@@ -348,7 +317,6 @@ function trimEdges(lines) {
   return lines;
 }
 
-/* Split a report into the part before the first "## " heading and one entry per "## " section. */
 function splitReport(md) {
   const lines = String(md || "").replace(/\r\n/g, "\n").split("\n");
   const intro = [];
@@ -480,7 +448,6 @@ function prevNext(all, song) {
 
 const LYRICS_NOTE = '<div class="note">This page does not reprint the full lyric. CCLI covers congregational use (service slides, SongSelect, printed charts), not a lyrics catalog on this site. Grade reports quote short lines for analysis only. Use SongSelect or a printed chart for the complete text.</div>';
 
-/* Printing a song report opens every section, then puts them back. */
 function wirePrint() {
   let closed = [];
   window.addEventListener("beforeprint", () => {

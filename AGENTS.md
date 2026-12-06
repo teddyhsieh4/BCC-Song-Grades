@@ -50,6 +50,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/sample/` | Tiny fake catalog for local checks |
 | `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, or drifted `data/grade-history.json` |
 | `scripts/validate-reports.js` | Checks published `reports/*.md` files against `songs.json` |
+| `scripts/check-site.js` | Checks site JS syntax, `esc()` output, `<base>` tags, and matching `?v=` cache versions |
 | `scripts/build-insights.js` | Rebuilds `insights.json` from `songs.json` |
 | `RUBRIC.md` | Binding grading standard for agents |
 | `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |
@@ -158,6 +159,7 @@ No named login, database, bundler, live AI grader, notifications, polling, or vi
 node scripts/validate.js songs.json
 node scripts/validate.js data/sample/songs.json
 node scripts/validate-reports.js
+node scripts/check-site.js
 node scripts/build-insights.js
 ```
 
@@ -165,7 +167,7 @@ GitHub Actions runs the validator on pull requests.
 
 ## Escape function (do not break this)
 
-`app.js` and `insights.js` each have an `esc()` helper that builds HTML entities at runtime (`&` + `amp;`, etc.). Do not rewrite it with literal `&` or `<` strings in the source.
+`lib/grades.js` exports the shared `esc()` helper (`BCC_GRADES.esc`), which `app.js` and `insights.js` delegate to. It builds HTML entities at runtime using `String.fromCharCode(38)`. Do not rewrite it with literal `&` or `<` entity strings in the source; `scripts/check-site.js` enforces this in CI.
 
 When an agent writes a JS file through a tool that base64-encodes or re-encodes content, literal entities get decoded or stripped. The resulting script fails to parse. Catalog and Insights then render blank.
 

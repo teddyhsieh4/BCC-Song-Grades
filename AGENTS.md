@@ -56,6 +56,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |
 | `README.md` | Short human intro |
 | `skills/bcc-prose/` | Prose cadence skill for agents |
+| `docs/fix-lists/` | Working to-do lists: `site-fix-list.md` (site design and features) and `prose-tics-fix-list.md` (AI-sounding wording in reports and site copy). These are the main copies. Update them after each merge |
 
 After you change CSS or JS, bump the `?v=` query on every HTML page that loads that file. GitHub Pages and browsers cache hard.
 
@@ -129,6 +130,18 @@ Do not use em dashes. Do not stack “not this, but that.” Do not use stock AI
 
 Quote a line, say what it does, name Scripture only when the link is real.
 
+
+## Working rules from Theodore
+
+These came from working sessions with Theodore. They apply in every tool.
+
+- **CCLI numbers.** Go by SongSelect or PraiseCharts (or the publisher's site), not by what `songs.json` says. When they disagree, update the catalog row to match.
+- **Banned ministries.** A Bethel, Hillsong, or Elevation credit on the song counts even when the church sings another artist's recording. *This Is Amazing Grace* stays Avoid for this reason. When a song once had a Hillsong publishing credit that is no longer on its credits, the report notes it and the grade rests on the lyric (*10,000 Reasons*).
+- **Grade dates.** The grade date written in a report does not have to match `gradeDate` in `songs.json`.
+- **Grading batches.** Grade about 10 songs at a time, most-logged first, on one branch per batch. Theodore proofreads each full report. When he says "we're good," the batch goes into a pull request and those songs count as graded.
+- **Fixes.** One branch and one pull request per fix-list item. Wait for the validate check to pass. Theodore merges.
+- **Opening pull requests from Claude sessions.** `gh pr create` can fail there. Use `gh api repos/teddyhsieh4/BCC-Song-Grades/pulls -f title=... -f head=... -f base=main -F body=@file`.
+- **Explain simply.** Theodore is not a programmer. When you report back, say what changed and what he needs to do (for example, "merge pull request #44"), in plain words.
 
 ## Commits and pull requests
 

@@ -8,7 +8,7 @@
 - **Year written:** 1978
 - **Arrangement year:** not on file
 - **Family:** Chorus
-- **Era:** 1900–1989
+- **Era:** 1970–1979
 - **CCLI:** 25981
 - **Times logged (2023–Sept 2026):** 2
 - **Years seen:** 2023, 2025 (at least two years in this window)

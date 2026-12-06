@@ -265,7 +265,7 @@ async function initHome() {
   const eras = [...new Set(all.map((s) => s.era))];
   fillSelect($("#family"), families, "All families");
   const eraOrder = (typeof BCC_GRADES !== "undefined" && BCC_GRADES.ERAS) || [
-    "Before 1900 (hymns)", "1900–1989", "1990–1999", "2000–2009", "2010–2019", "2020–2025", "Unknown / traditional"
+    "Before 1900 (hymns)", "1900–1969", "1970–1979", "1980–1989", "1990–1999", "2000–2009", "2010–2019", "2020–2025", "Unknown / traditional"
   ];
   fillSelect($("#era"), eraOrder.filter((e) => eras.includes(e)), "All eras");
 

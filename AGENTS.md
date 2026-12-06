@@ -49,6 +49,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/grade-history.json` | Append-only log of grade changes |
 | `data/sample/` | Tiny fake catalog for local checks |
 | `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, or drifted `data/grade-history.json` |
+| `scripts/validate-reports.js` | Checks published `reports/*.md` files against `songs.json` |
 | `scripts/build-insights.js` | Rebuilds `insights.json` from `songs.json` |
 | `RUBRIC.md` | Binding grading standard for agents |
 | `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |
@@ -127,7 +128,6 @@ Do not use em dashes. Do not stack “not this, but that.” Do not use stock AI
 
 Quote a line, say what it does, name Scripture only when the link is real.
 
-Do not open a report with a Status line (Draft grade, Published grade, or an approval sentence). If the report is on the song page, it is the published grade. If it is not published, the page does not show a report.
 
 ## Commits and pull requests
 
@@ -157,6 +157,7 @@ No named login, database, bundler, live AI grader, notifications, polling, or vi
 ```
 node scripts/validate.js songs.json
 node scripts/validate.js data/sample/songs.json
+node scripts/validate-reports.js
 node scripts/build-insights.js
 ```
 

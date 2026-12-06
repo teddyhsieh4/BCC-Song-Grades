@@ -23,15 +23,14 @@ Musical and audio analysis is out of scope.
 
 ## Red flags (Avoid, or heavy caution)
 
-- Prosperity gospel or health-and-wealth implications
-- Charismatic excess, or language that treats private revelation as weightier than the written Word
-- Romanticized “Jesus is my boyfriend” intimacy language
-- Minimizing of sin, repentance, or substitutionary atonement
-- A heavily man-centered core
-- Strong association with Hillsong, Elevation, or Bethel (never used)
+- Prosperity gospel, or promises of health and wealth
+- Charismatic excess: treating private revelation, or the Spirit as a personal guide, as weightier than the written Word
+- Romanticized “Jesus is my boyfriend” language
+- Minimizing sin, repentance, or substitutionary atonement
+- A lyric centered on us more than on God
+- A Hillsong, Elevation, or Bethel credit on the song, even when the church sings another artist’s recording (these ministries are never used)
 - Vague spiritual language a non-Christian could sing without tension
-- Easy-believeism, or “Savior only” language that severs faith from repentance and lordship
-- Language that treats the Spirit as a private guide apart from the written Word
+- Easy-believeism, or “Savior only” language that separates faith from repentance and lordship
 - Invitation hooks that treat the gathered church mainly as an evangelistic crowd
 
 ## How to grade this room
@@ -54,7 +53,7 @@ First-person vow or desire lyrics are scored under Objectivity and Congregationa
 2. **Christ-Exalting and Gospel-Saturated.** Focus on the person *and finished work* of Christ. Titles without the cross, substitution, resurrection, or mediation score 2–3, not 4–5. Standing applications of this score are in `data/ce-rulings.md`.
 3. **Objectivity vs. Subjectivity.** Does the song declare truths about God and Christ, or is it mostly personal feeling?
 4. **Description of God’s Character.** Balanced attributes, or overweight on love and feelings while holiness, justice, and sovereignty drop out? “God is great / good / love” without specificity is thin.
-5. **Congregational Usefulness and Clarity.** Clear *and* doctrinally rich. Singability alone does not earn a 4 or 5.
+5. **Congregational Usefulness and Clarity.** Clear *and* doctrinally rich. Corporate language (“we,” “us,” “your people”) is preferred where it fits. Singability alone does not earn a 4 or 5.
 
 ## What the numbers mean
 
@@ -68,7 +67,7 @@ Use the full range. Do not inflate.
 
 ## Overall recommendation
 
-- **Excellent / Prefer** gold-standard texts; feature freely (Getty, CityAlight, Sovereign Grace, *In Christ Alone*, *Before the Throne*, *Is He Worthy*, *Yet Not I*, and songs like them)
+- **Excellent / Prefer** gold-standard texts; feature freely (much of the Getty, CityAlight, and Sovereign Grace catalogs, and songs such as *In Christ Alone*, *Before the Throne of God Above*, *Is He Worthy*, and *Yet Not I*)
 - **Strong** rich enough to use regularly; small notes only
 - **Acceptable with notes** orthodox and usable sparingly when the rest of the set supplies what the song lacks
 - **Weak** popular, generically true, low rigor; do not feature. At most a brief filler after the Scripture reading. *How Great Is Our God* (Tomlin / Cash / Reeves, CCLI 4348399) is the calibration example of Weak: true fragments, thin gospel, impressionistic light/darkness line, seeker-shaped hook.
@@ -76,13 +75,13 @@ Use the full range. Do not inflate.
 
 Label consistency rules (same scores get the same label, the consistency-check formula, and flagging score sets with no precedent) are in `data/ce-rulings.md`.
 
-If a song thrives mainly because it is easy, emotional, and broadly theistic, cap it at Weak or low Acceptable.
+If a song thrives mainly because it is easy, emotional, and broadly theistic, cap it at Weak, or at most Acceptable with notes.
 
 ## Alternative song suggestions
 
 Write this section only when the overall label is Weak or Avoid. Omit the heading on Excellent / Prefer, Strong, and Acceptable with notes. Do not leave it blank.
 
-Give three or four other songs the church can sing in place of this one. Mix titles already logged in the catalog with titles the church has not sung, so the section can also introduce a stronger text. New titles still come from usable families: hymn, modern hymn, Getty, CityAlight, Sovereign Grace, and other writers who are not Hillsong, Elevation, or Bethel. Do not suggest a title from a banned ministry because the theme happens to match. Mark each suggestion as already sung or not yet logged.
+Give three or four other songs the church can sing in place of this one. Mix titles already logged in the catalog with titles the church has not sung, so the section can also introduce a stronger text. New titles still come from usable sources: hymn, modern hymn, Getty, CityAlight, Sovereign Grace, and other writers who are not Hillsong, Elevation, or Bethel. Do not suggest a title from a banned ministry because the theme happens to match. Mark each suggestion as already sung (in the catalog) or not yet logged (new to the church).
 
 Match the theme the weak or banned song is reaching for: the doctrine, the sermon text, or the job the song was doing in the set. For each suggestion, name the title, writers, family, and CCLI, then say in a sentence or two what that lyric actually confesses. A hymn or a modern hymn may be the right replacement. Do not write a rule that prefers one era over another.
 

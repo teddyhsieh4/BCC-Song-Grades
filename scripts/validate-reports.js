@@ -19,7 +19,10 @@ try {
   console.error("Invalid JSON in", songsPath + ":", err.message);
   process.exit(1);
 }
-const songById = new Map(songs.map((s) => [s.id, s]));
+const songById = new Map();
+songs.forEach((s) => {
+  if (s && typeof s.id === "string") songById.set(s.id, s);
+});
 const errors = [];
 
 const PLACEHOLDER_RE = /#\s*Placeholder for\b|\bPLACEHOLDER\b|Full approved report content/i;
@@ -68,6 +71,7 @@ reportFiles.forEach((file) => {
 let checked = 0;
 
 songs.forEach((s) => {
+  if (!s || typeof s.id !== "string") return;
   if (s.status !== "graded") {
     const stray = ["recommendation", "scores", "report", "gradeDate"].filter((k) => s[k] != null && s[k] !== "");
     if (stray.length) {
@@ -110,10 +114,16 @@ songs.forEach((s) => {
     }
   });
 
-  const overallMatch = md.match(/^## Overall recommendation\s*\n+([^\n]+)/m);
-  if (overallMatch) {
-    const firstLine = overallMatch[1].replace(/\*\*/g, "").trim();
-    if (!firstLine.startsWith(s.recommendation)) {
+  const overallMatch = md.match(/^## Overall recommendation\s*\n+([^\n]+)/im);
+  const rawLine = overallMatch && overallMatch[1].trim();
+  if (!overallMatch || /^##\s/.test(rawLine)) {
+    fail(s.id, "report Overall recommendation section is missing or empty");
+  } else {
+    const firstLine = rawLine.replace(/\*\*/g, "").trim();
+    const rec = s.recommendation || "";
+    const rest = firstLine.slice(rec.length);
+    const ok = rec && firstLine.startsWith(rec) && (rest === "" || !/^[A-Za-z]/.test(rest));
+    if (!ok) {
       fail(
         s.id,
         "report Overall recommendation (" + JSON.stringify(firstLine) + ") does not match songs.json (" +

@@ -413,3 +413,22 @@ node scripts/validate.js songs.json
 ```
 
 No score, label, Scripture reference, CCLI number, or quoted lyric should change during this work. If a rewrite seems to need a different score, stop and ask Theodore.
+
+
+## Part 4: Report sweep after the Rubric page rewording (added 6 Dec 2026)
+
+The Rubric page and `RUBRIC.md` were reworded in the `rubric-wording-fixes` pull request. Some of the old rubric wording was copied into reports. Sweep the reports as a separate effort, on its own branch, after that pull request is merged. Same rule as above: no score, label, Scripture reference, CCLI number, or quoted lyric changes.
+
+Phrases to look for (report counts from a search on 6 Dec 2026):
+
+| Old wording | Reports | Replace with |
+|---|---|---|
+| "catalog setting" | 15, plus `reports/TEMPLATE.md` | "the version listed in the catalog," or just name the version. Fix the template first. |
+| "strong association" with Hillsong, Elevation, or Bethel | 1 | Name the credit: "a Bethel credit" (and whose). |
+| "usable families" | 1 | "usable sources" or name the writers. |
+| "seeker-accessible" / "Berean-rigorous" | 1 | Plain words: "easy to sing but light on substance." |
+| "Bible-ish" | 1 | Say what the line claims and which text it misses. |
+| "teach and admonish" | 1 | Keep only if it is quoting Col. 3:16. |
+| "that yes" | 1 | "approval." |
+
+Also check the "Alternative song suggestions" headings stay "Already sung" and "Not yet logged" (40 reports use them, and the Rubric page now explains both). "Finished work" (53 reports) is ordinary language and does not need changing.

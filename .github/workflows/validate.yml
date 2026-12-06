@@ -17,6 +17,8 @@ jobs:
         run: node scripts/validate.js songs.json
       - name: Validate sample catalog
         run: node scripts/validate.js data/sample/songs.json
+      - name: Validate published reports
+        run: node scripts/validate-reports.js
       - name: Reject Sheet URLs and plaintext password markers
         run: |
           if git grep -n "docs.google.com/spreadsheets" -- ':!.github/workflows/validate.yml' ':!docs/**'; then

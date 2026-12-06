@@ -48,7 +48,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `insights.json` | Generated summary counts. Do not hand-edit |
 | `data/grade-history.json` | Append-only log of grade changes |
 | `data/sample/` | Tiny fake catalog for local checks |
-| `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI |
+| `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, or drifted `data/grade-history.json` |
 | `scripts/build-insights.js` | Rebuilds `insights.json` from `songs.json` |
 | `RUBRIC.md` | Binding grading standard for agents |
 | `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |

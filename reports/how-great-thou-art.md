@@ -8,7 +8,7 @@
 - **Year written:** 1949
 - **Arrangement year:** not on file
 - **Family:** Hymn
-- **Era:** 1900–1989
+- **Era:** 1900–1969
 - **CCLI:** 14181
 - **Times logged (2023–Sept 2026):** 5
 - **Years seen:** 2023, 2024, 2025, 2026 (at least four years in this window)

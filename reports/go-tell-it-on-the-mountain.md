@@ -8,7 +8,7 @@
 - **Year written:** 1907
 - **Arrangement year:** not on file
 - **Family:** Hymn / Christmas
-- **Era:** 1900–1989
+- **Era:** 1900–1969
 - **CCLI:** none
 - **Times logged (2023–Sept 2026):** 1
 - **Years seen:** 2023 (one year in this window)

@@ -8,7 +8,7 @@
 - **Year written:** 1989
 - **Arrangement year:** not on file
 - **Family:** Modern
-- **Era:** 1900–1989
+- **Era:** 1980–1989
 - **CCLI:** 121799 (PraiseCharts; older catalog row listed 208526)
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2023, 2024, 2025, 2026 (at least four years in this window)

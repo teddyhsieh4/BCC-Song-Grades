@@ -8,7 +8,7 @@
 - **Year written:** 1985
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
-- **Era:** 1900–1989
+- **Era:** 1980–1989
 - **CCLI:** 24047
 - **Times logged (2023–Sept 2026):** 2
 - **Years seen:** 2025, 2026 (at least two years in this window)

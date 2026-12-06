@@ -142,7 +142,10 @@ if (isLive) {
       if (history !== undefined && !Array.isArray(history)) {
         errors.push("data/grade-history.json: must be a JSON array");
       } else if (Array.isArray(history)) {
-        const songById = new Map(songs.map((s) => [s.id, s]));
+        const songById = new Map();
+        songs.forEach((s) => {
+          if (s && typeof s.id === "string") songById.set(s.id, s);
+        });
         const latestById = new Map();
         history.forEach((entry, idx) => {
           const tag = "data/grade-history.json[" + idx + "]";
@@ -165,7 +168,7 @@ if (isLive) {
           latestById.set(entry.id, entry);
         });
         songs.forEach((s) => {
-          if (s.status !== "graded") return;
+          if (!s || s.status !== "graded") return;
           const latest = latestById.get(s.id);
           if (!latest) return;
           if (latest.recommendation !== s.recommendation) {
@@ -176,10 +179,11 @@ if (isLive) {
             );
           }
           grades.DIMENSIONS.forEach((dim) => {
-            if (latest.scores && latest.scores[dim.key] !== s.scores[dim.key]) {
+            const catalogScore = s.scores && s.scores[dim.key];
+            if (latest.scores && latest.scores[dim.key] !== catalogScore) {
               errors.push(
                 "data/grade-history.json (" + s.id + "): latest " + dim.key + " is " +
-                latest.scores[dim.key] + " but songs.json has " + s.scores[dim.key] +
+                latest.scores[dim.key] + " but songs.json has " + catalogScore +
                 ". Append a grade-history entry matching songs.json."
               );
             }

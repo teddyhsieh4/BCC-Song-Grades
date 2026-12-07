@@ -107,7 +107,7 @@ async function init() {
           <p class="meta">${esc(s.writers)}</p>
         </div>
         <div class="badges">
-          <span class="badge">${s.timesLogged} logs</span>
+          <span class="badge">${s.timesLogged} times</span>
           <span class="badge ${badgeClass(s)}">${esc(statusLabel(s))}</span>
         </div>
       </a>

@@ -59,7 +59,7 @@ try {
   <div class="stats">
     <div class="stat"><b id="n-songs">195</b><span>Unique songs</span></div>
     <div class="stat"><b id="n-graded">0</b><span>Graded so far</span></div>
-    <div class="stat"><b id="n-sum">965</b><span>Logs on unique rows</span></div>
+    <div class="stat"><b id="n-sum">965</b><span>Times sung (all songs)</span></div>
     <div class="stat"><b id="n-notgraded">136</b><span>Not yet graded</span></div>
   </div>
   <h2>By overall grade</h2>
@@ -67,9 +67,9 @@ try {
   <div class="chart" id="grade-bars"></div>
 
   <h2>By overall grade, weighted by times sung</h2>
-  <p class="chart-note">Each graded song counts once for every setlist it appears in, so the songs we sing most weigh most. Shares are of the <span id="n-logged-graded">528</span> logs on graded songs.</p>
+  <p class="chart-note">Each graded song counts once for every setlist it appears in, so the songs we sing most weigh most. Percentages are out of the <span id="n-logged-graded">528</span> times graded songs were sung.</p>
   <div class="chart" id="grade-log-bars"></div>
-  <p class="chart-note">Songs not yet graded account for another <span id="n-logged-notgraded">437</span> of the <span id="n-logged-all">965</span> logs (<span id="n-logged-notgraded-pct">45%</span>), so this mix will shift as grading continues.</p>
+  <p class="chart-note">Songs not yet graded account for another <span id="n-logged-notgraded">437</span> of the <span id="n-logged-all">965</span> times sung (<span id="n-logged-notgraded-pct">45%</span>), so this mix will shift as grading continues.</p>
 
   <div class="note">Family follows who wrote the text, even when another artist recorded or arranged it. The i button next to “By song family” explains each label.</div>
 
@@ -81,8 +81,8 @@ try {
   <h2>By era of writing</h2>
   <div class="chart" id="era-bars"></div>
 
-  <h2>Most logged titles</h2>
-  <p>A high log count only means we have sung it a lot.</p>
+  <h2>Most sung songs</h2>
+  <p>Singing a song often doesn’t mean it grades well.</p>
   <div class="list" id="top-list"></div>
 </article>
 </main>
@@ -131,7 +131,7 @@ try {
         </div>
         <div>
           <dt>Hymn / Christmas</dt>
-          <dd>Classic nativity and incarnation hymns we keep on the Christmas setlists. Same rule as Hymn; tagged so the diet chart can separate seasonal use.</dd>
+          <dd>Classic nativity and incarnation hymns we keep on the Christmas setlists. Same rule as Hymn; listed separately so the chart can show seasonal use.</dd>
         </div>
         <div>
           <dt>Shane & Shane / Worship Initiative</dt>
@@ -145,9 +145,9 @@ try {
     </div>
   </div>
 </div>
-<footer>Built from BCC Song List V2 setlists, 2023 through Sept 2026. Full lyrics stay off these pages.</footer>
+<footer>Built from the church’s setlists, 2023 through Sept 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=15"></script>
+<script src="insights.js?v=16"></script>
 </body>
 </html>

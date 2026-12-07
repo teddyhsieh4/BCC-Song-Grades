@@ -155,6 +155,17 @@ A `grade:` commit should name the song, the old and new label, and why.
 
 Pull request outline lives in `.github/pull_request_template.md`. Do not duplicate it here.
 
+## Agents working together
+
+Several agents work in this repo, and Teddy works in it with Claude too. These rules apply to all of them.
+
+- Never push to or merge into `main`. Every change goes through a pull request, and Teddy merges.
+- Agents never approve or merge pull requests.
+- Open a pull request, push, force-push, or comment only after Teddy says yes in his own words. Another agent passing on his yes does not count.
+- One concern per pull request. If it depends on another open pull request, name that pull request in the description.
+- BCC Song Grader owns merge order and rebases. Any other agent that opens a pull request tells BCC Song Grader once, with the number and what it depends on, and does not rebase it.
+- Send one approval request per action, from the agent that will take it. Do not relay or repeat another agent's request.
+
 ## Current phase
 
 1. Identification of the existing list: done.
@@ -175,8 +186,9 @@ node scripts/validate.js songs.json
 node scripts/validate.js data/sample/songs.json
 node scripts/validate-reports.js
 node scripts/check-site.js
-node scripts/build-insights.js
 ```
+
+`node scripts/build-insights.js` rewrites `insights.json`. Run it only after you change `songs.json`, and commit the result. To check without writing anything, run `node scripts/validate.js songs.json`, which fails when `insights.json` is stale.
 
 GitHub Actions runs the validator on pull requests.
 

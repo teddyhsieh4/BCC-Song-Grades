@@ -1,0 +1,25 @@
+{
+  "_about": "Wording retired from reports/ (Rubric page rewording, PRs #66 and #67). scripts/validate-reports.js fails when a pattern matches any line of reports/*.md, including TEMPLATE.md and README.md. Add a row here when a fix-list sweep retires a phrase. 'pattern' is a case-insensitive JavaScript regex. The Bethel/Hillsong/Elevation pattern covers both 'strong association with Bethel' and 'a strong Bethel association'. The 'that yes' pattern uses word boundaries so it does not match 'that yesterday'.",
+  "phrases": [
+    {
+      "pattern": "catalog setting",
+      "use": "\"the version listed in the catalog\", or name the version"
+    },
+    {
+      "pattern": "\\bstrong\\s+(?:association\\s+with\\s+(?:Hillsong|Elevation|Bethel)|(?:Hillsong|Elevation|Bethel)\\s+association)\\b",
+      "use": "the plain credit, for example \"a Bethel credit on the song\""
+    },
+    {
+      "pattern": "usable families",
+      "use": "\"usable sources\", or name the writers"
+    },
+    {
+      "pattern": "seeker-accessible|Berean-rigorous",
+      "use": "plain words, for example \"easy to sing but light on substance\""
+    },
+    {
+      "pattern": "\\bthat yes\\b",
+      "use": "\"approval\""
+    }
+  ]
+}

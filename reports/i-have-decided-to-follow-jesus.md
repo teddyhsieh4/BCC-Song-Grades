@@ -8,7 +8,7 @@
 - **Year written:** unknown (in North American hymnals by 1950)
 - **Arrangement year:** not on file
 - **Family:** Hymn
-- **Era:** Unknown/traditional
+- **Era:** Unknown / traditional
 - **CCLI:** 24494
 - **Times logged (2023–Sept 2026):** 3
 - **Years seen:** 2023, 2026 (at least two years in this window)

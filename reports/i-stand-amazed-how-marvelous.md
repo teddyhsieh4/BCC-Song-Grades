@@ -8,7 +8,7 @@
 - **Year written:** 1905
 - **Arrangement year:** not on file (original text)
 - **Family:** Hymn
-- **Era:** Before 1900 (hymns)
+- **Era:** 1900–1969
 - **CCLI:** 3462040 (catalog); 25297 (traditional)
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2023, 2024, 2025, 2026

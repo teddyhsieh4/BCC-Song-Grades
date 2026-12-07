@@ -8,7 +8,7 @@
 - **Year written:** 2024
 - **Arrangement year:** not on file
 - **Family:** Getty
-- **Era:** 2020s
+- **Era:** 2020–2025
 - **CCLI:** 7223136 (catalog); 7245980 (published sources)
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2025, 2026

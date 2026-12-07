@@ -8,7 +8,7 @@
 - **Year written:** 2005
 - **Arrangement year:** not on file
 - **Family:** Modern
-- **Era:** 2000s (modern)
+- **Era:** 2000–2009
 - **CCLI:** 4662491
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2023, 2024, 2025, 2026

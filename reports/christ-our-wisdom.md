@@ -8,7 +8,7 @@
 - **Year written:** 2024
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
-- **Era:** 2020–2029
+- **Era:** 2020–2025
 - **CCLI:** 7235315
 - **Times logged (2023–Sept 2026):** 9
 - **Years seen:** at least 2024, 2025, 2026

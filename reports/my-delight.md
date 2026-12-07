@@ -8,7 +8,7 @@
 - **Year written:** 1987
 - **Arrangement year:** not on file
 - **Family:** Vineyard
-- **Era:** 1990–1999
+- **Era:** 1980–1989
 - **CCLI:** 72161
 - **Times logged (2023–Sept 2026):** 1
 - **Years seen:** 2026 (one year in this window)

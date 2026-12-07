@@ -30,7 +30,7 @@ Do not put a Status line in the report. A grade is published when the report fil
 - **Year written:**
 - **Arrangement year:** (or “not on file”)
 - **Family:**
-- **Era:**
+- **Era:** copy the catalog era string exactly. Do not shorten it or invent a range.
 - **CCLI:** official SongSelect number. If an older catalog row differs, note that under Identification, not as a second CCLI line here.
 - **Times logged (2023–Sept 2026):**
 - **Years seen:** this window is a snapshot, not all-time use. In prose say “at least X years.”

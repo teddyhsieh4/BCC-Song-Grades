@@ -8,7 +8,7 @@
 - **Year written:** c. 1847 (Welsh); English translation later
 - **Arrangement year:** not on file
 - **Family:** Hymn
-- **Era:** 1900–1989 (or earlier)
+- **Era:** Before 1900 (hymns)
 - **CCLI:** public domain text (catalog may list a specific arrangement number)
 - **Times logged (2023–Sept 2026):** 9
 - **Years seen:** at least 2023, 2024, 2025, 2026

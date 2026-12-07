@@ -3008,5 +3008,19 @@
       "congregationalUsefulness": 5
     },
     "note": "Teddy ruling Dec 4. Label Excellent / Prefer -> Strong. Scores unchanged at 5/4/4/3/5. A lower Character score should not sit above the 5/4/4/4/5 songs ruled Strong."
+  },
+  {
+    "id": "build-my-life",
+    "date": "2026-12-07",
+    "action": "published",
+    "recommendation": "Avoid",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy ruling Dec 7. Label Weak -> Avoid. Scores unchanged at 3/2/2/3/3. Bethel Music Publishing is on the copyright line."
   }
 ]

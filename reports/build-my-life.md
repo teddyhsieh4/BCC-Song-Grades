@@ -13,7 +13,7 @@
 - **Times logged (2023–Sept 2026):** 12
 - **Years seen:** 2023, 2024, 2025, 2026
 - **Setlist variants:** Build my life; Build My Life; several E-key labels
-- **Publishers / association:** Housefires / sixsteps / Thankyou / Capitol CMG lane. See Identification for the Kaple note.
+- **Publishers / association:** Kaple Music, Capitol CMG Genesis, Housefires Sounds, Said and Done Music, sixsteps Music, Thankyou Music, worshiptogether.com songs, and Bethel Music Publishing (admin. Bethel Music Publishing and Capitol CMG Publishing).
 
 ---
 
@@ -25,17 +25,17 @@ Jesus is worthy of song, praise, and breath, the only One who can save, holy and
 
 ## Overall recommendation
 
-**Weak**
+**Avoid**
 
-Do not feature it. The church has already sung it for at least four years (12 logs in the 2023–2026 snapshot). That history does not raise the lyric. If it is used at all, put it after Scripture and another song have already named sin and the cross, and keep it short.
+Do not use it. The reason is the credit line. Hymnary.org lists the copyright for CCLI 7070345 as Kaple Music, Capitol CMG Genesis, Housefires Sounds, Said and Done Music, sixsteps Music, Thankyou Music, worshiptogether.com songs, and Bethel Music Publishing, administered by Bethel Music Publishing and Capitol CMG Publishing. Bethel Music hosts the same song on Peace Vol. II. This church’s rule is already written: a Bethel credit on a song means Avoid.
 
-The main reason for Weak is the missing gospel. Jesus is “the only One who could ever save,” and the song never says from what, by what, or at what cost. The chorus asks for an inner experience. The bridge is a first-person vow that treats “Your love” as the foundation. Matthew 7 ties a wise life to hearing and doing Jesus’ words. This lyric names love and stops.
+The scores below grade the words on their own. The overall label does not follow those scores. The Bethel credit is why the label is Avoid. The lyric still names a Savior and never says the cross.
 
 ---
 
 ## Alternative song suggestions
 
-The lyric is reaching for worthiness, a Savior with no rival, and a life set on a firm foundation. Two of these the church has already sung. Two are not in the catalog, and would be new to the congregation. All four name the work of Christ that this lyric leaves out.
+The lyric is reaching for worthiness, a Savior with no rival, and a life set on a firm foundation. Two of these the church has already sung. Two are not in the catalog, and would be new to the congregation. All four name the work of Christ that this lyric leaves out. None of them has a Bethel credit.
 
 **Already sung**
 
@@ -60,6 +60,8 @@ The lyric is reaching for worthiness, a Savior with no rival, and a life set on 
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
+
+These five numbers grade the lyric. The label above them is Avoid because of the Bethel credit.
 
 Rubric version: v1. Draft date: 2026-09-24. Prose pass: 2026-09-29.
 
@@ -207,24 +209,26 @@ If this song is the only sung prayer in an hour, the gospel has not been sung.
 
 ## Setlist notes
 
-**When it serves the sermon.** Almost never as the main song for a text. At most after a Matthew 7 sermon, and only if the leader is willing to say out loud that the lyric’s “foundation” is thinner than the text. Neighbor-love in the last chorus line can answer a brief application, but it does not teach the doctrine.
+**When it serves the sermon.** It does not. Take it out of the rotation.
 
-**Gaps the rest of the hour must cover.** The entire gospel inventory except the bare word “save.”
+**Gaps the rest of the hour must cover.** The entire gospel inventory except the bare word “save.” The replacement has to carry that, and it has to be a song without a Bethel credit.
 
-**What it adds to the year’s diet.** Almost nothing this catalog cannot get from stronger texts: a worthiness refrain and a neighbor-love request. It never adds sin, cross, or resurrection.
+**What it adds to the year’s diet.** It should add nothing going forward.
 
-**What not to do.** Do not open with it. Do not loop the bridge. Do not use it as the song after a sermon that already lacked atonement language.
+**What not to do.** Do not keep it because the room already knows it. Do not sing the words and ignore the Bethel credit.
 
 ---
 
 ## Identification notes
 
-Pat Barrett / Redman / Younker / Kaple / Martin, CCLI 7070345, 2016, Housefires origin. One song.
+Pat Barrett, Matt Redman, Brett Younker, Kirby Kaple, and Karl Martin, CCLI 7070345, 2016, Housefires origin. One song.
 
-Kirby Kaple, a writer on this title, later recorded with Bethel Music. The catalog already flagged that link and said the song is not on the banned-ministry list. The Avoid rule in the rubric fires when Hillsong, Elevation, or Bethel stands in the credits as the ministry source. This row was left off that list on purpose. The Weak label comes from the lyric alone.
+Hymnary.org gives the copyright as © 2016 Kaple Music, Capitol CMG Genesis, Housefires Sounds, Said and Done Music, sixsteps Music, Thankyou Music, worshiptogether.com songs, and Bethel Music Publishing, administered by Bethel Music Publishing and Capitol CMG Publishing. Bethel Music hosts the same CCLI 7070345 on Peace Vol. II. A Bethel name on that copyright line is a Bethel credit. Under this church’s rule, a Bethel credit on the song means Avoid. The five lyric scores stand.
+
+Kirby Kaple later recorded with Bethel Music. The copyright line is what decides the label. That later recording is a separate fact.
 
 ---
 
 ## Why this overall label
 
-True fragments, a Savior named without His work, and a vow built on “love.” Matthew 7 ties the wise life to hearing and doing Jesus’ words. Weak means at most brief filler after the Scripture reading, and the song is better replaced.
+The words name a worthy Savior and then ask the singer to build a life on His love, without saying what the cross did. Those words are thin. Bethel Music Publishing is on the copyright line, and Bethel Music hosts the song. This church does not use that credit. The label is Avoid. The lyric scores stand.

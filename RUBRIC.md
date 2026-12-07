@@ -59,7 +59,7 @@ First-person vow or desire lyrics are scored under Objectivity and Congregationa
 
 - **5** dense, precise, Scripture-shaped; models what this church wants to sing
 - **4** solid and usable; minor gaps, still teaches
-- **3** true but thin, vague, or incomplete; seeker-accessible more than Berean-rigorous
+- **3** true but thin, vague, or incomplete; easy to sing but light on substance
 - **2** serious omission or imbalance (missing gospel, or mushy poetry in place of doctrine)
 - **1** error, man-centered core, or disqualifying confusion
 
@@ -147,4 +147,4 @@ Do:
 1. Identify title, writers, year, arrangement, CCLI from the live catalog.
 2. Write the full grade against this rubric, using the heading order in `reports/TEMPLATE.md`.
 3. Note how it fits (or does not fit) typical sermon themes.
-4. Leave it as a draft until Theodore gives an official yes on the scores and overall label. That yes is what flips `songs.json` to `graded`.
+4. Leave it as a draft until Theodore gives an official yes on the scores and overall label. That approval is what flips `songs.json` to `graded`.

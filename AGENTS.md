@@ -10,14 +10,14 @@ This repo is a password-gated static staff site for Berean Community Church (Irv
 
 Berean Community Church (Irvine): a ~1000-person Southern Baptist congregation named from Acts 17:11. Preaching is expositional. The church holds the inerrancy and sufficiency of Scripture and reads it with a grammatical-historical hermeneutic. The first vision item is God-centered worship. Songs are chosen for doctrinal accuracy. The theological stream is close to The Master’s Seminary (lordship salvation, Doctrines of Grace, Word over private impression). Do not grade as if the room were seeker-friendly. “Not heretical” is the floor, not a 4. Binding standard: `RUBRIC.md`.
 
-Owner: Theodore Hsieh (`teddyhsieh4`).
+Owner: Teddy (Theodore Hsieh) (`teddyhsieh4`).
 Repo: https://github.com/teddyhsieh4/BCC-Song-Grades
 Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 Church public site (visual reference only): https://bereancc.com/
 
 ## Ask before you change these
 
-Ask Theodore before you:
+Ask Teddy before you:
 
 - Publish or change a song grade or recommendation
 - Change colors, layout, fonts, or the password gate
@@ -133,17 +133,17 @@ Do not use em dashes. Do not stack “not this, but that.” Do not use stock AI
 Quote a line, say what it does, name Scripture only when the link is real.
 
 
-## Working rules from Theodore
+## Working rules from Teddy
 
-These came from working sessions with Theodore. They apply in every tool.
+These came from working sessions with Teddy. They apply in every tool.
 
 - **CCLI numbers.** Go by SongSelect or PraiseCharts (or the publisher's site), not by what `songs.json` says. When they disagree, update the catalog row to match.
 - **Banned-ministry credit.** A Bethel, Hillsong, or Elevation name in a song's writer credits or on its copyright or publisher line, including as administrator of a co-writer's company, is a credit and means Avoid. Judge it from the SongSelect (CCLI) copyright line. A writer's past or present tie to a banned ministry does not count on its own. A former credit that is no longer listed does not count either (*10,000 Reasons*). *This Is Amazing Grace* stays Avoid because that credit is still on the song.
 - **Grade dates.** The grade date written in a report does not have to match `gradeDate` in `songs.json`.
-- **Grading batches.** Grade about 10 songs at a time, most-logged first, on one branch per batch. Theodore proofreads each full report. When he says "we're good," the batch goes into a pull request and those songs count as graded.
-- **Fixes.** One branch and one pull request per fix-list item. Wait for the validate check to pass. Theodore merges.
+- **Grading batches.** Grade about 10 songs at a time, most-logged first, on one branch per batch. Teddy proofreads each full report. When he says "we're good," the batch goes into a pull request and those songs count as graded.
+- **Fixes.** One branch and one pull request per fix-list item. Wait for the validate check to pass. Teddy merges.
 - **Opening pull requests from Claude sessions.** `gh pr create` can fail there. Use `gh api repos/teddyhsieh4/BCC-Song-Grades/pulls -f title=... -f head=... -f base=main -F body=@file`.
-- **Explain simply.** Theodore is not a programmer. When you report back, say what changed and what he needs to do (for example, "merge pull request #44"), in plain words.
+- **Explain simply.** Teddy is not a programmer. When you report back, say what changed and what he needs to do (for example, "merge pull request #44"), in plain words.
 
 ## Commits and pull requests
 

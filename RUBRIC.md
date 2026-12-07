@@ -43,7 +43,7 @@ Do not grade for a seeker-friendly service. The Sunday gathering is not primaril
 
 Every song gets a written analysis with its scores. Quote lyrics. Connect them to Scripture when the link is real. Include setlist notes: sermon placement, pairings, thematic strength.
 
-Grade the official lyrics of the version listed in the catalog (title, writers, CCLI already on the song row). A chord sheet on file is not required for approval. The published page waits on Theodore’s official yes.
+Grade the official lyrics of the version listed in the catalog (title, writers, CCLI already on the song row). A chord sheet on file is not required for approval. The published page waits on Teddy’s official yes.
 
 First-person vow or desire lyrics are scored under Objectivity and Congregational Usefulness. Psalms model honest thirst. High-claim present-tense vows without gospel grounding, or flattening lament into sweet arrival, cap a song. Songs that need a weekly “only sing if you mean it” disclaimer are usually Weak or Acceptable with notes.
 
@@ -147,4 +147,4 @@ Do:
 1. Identify title, writers, year, arrangement, CCLI from the live catalog.
 2. Write the full grade against this rubric, using the heading order in `reports/TEMPLATE.md`.
 3. Note how it fits (or does not fit) typical sermon themes.
-4. Leave it as a draft until Theodore gives an official yes on the scores and overall label. That approval is what flips `songs.json` to `graded`.
+4. Leave it as a draft until Teddy gives an official yes on the scores and overall label. That approval is what flips `songs.json` to `graded`.

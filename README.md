@@ -24,7 +24,7 @@ This site does not store or display full copyrighted lyrics. CCLI covers congreg
 
 ## Staff password
 
-The shared password is stored only as a SHA-256 hash in `gate.js`. Ask Theodore for the password. Do not commit the plaintext password to this README.
+The shared password is stored only as a SHA-256 hash in `gate.js`. Ask Teddy for the password. Do not commit the plaintext password to this README.
 
 The gate is a simple front door. It is not bank-grade security. Files next to the site can be fetched without the password.
 

@@ -8,8 +8,8 @@ Started 16 Nov 2026 from a review of https://github.com/teddyhsieh4/BCC-Song-Gra
 
 1. Open this repo. In Claude Code it is already open. In a chat session, ask Claude to add `teddyhsieh4/BCC-Song-Grades` with push access and clone it. The repo's `AGENTS.md` (pulled in by `CLAUDE.md`) loads automatically and is the binding rulebook.
 2. Read "Rules learned the hard way" below before editing.
-3. Pick the next item from "Open items". Every open item changes how the site looks or behaves, so confirm with Theodore before starting it, per `AGENTS.md`.
-4. Work the same way as before: one new branch per item, browser-test at 360px, 390px, and 1280px, open a pull request, wait for the "validate" check to pass, then Theodore merges. Update this file after each merge.
+3. Pick the next item from "Open items". Every open item changes how the site looks or behaves, so confirm with Teddy before starting it, per `AGENTS.md`.
+4. Work the same way as before: one new branch per item, browser-test at 360px, 390px, and 1280px, open a pull request, wait for the "validate" check to pass, then Teddy merges. Update this file after each merge.
 
 Connected tools that worked on 17 Nov: GitHub (push and pull requests), Google Drive (search and read), and Google Sheets (read and write cells).
 
@@ -42,7 +42,7 @@ None. Every item from the 16 Nov review is done.
 ## Where the data lives
 
 - **Site catalog:** `songs.json` in the repo. This is what the site shows.
-- **Catalog spreadsheet:** "BCC Song Catalog Starting Dataset" (Google Sheets, in Theodore's "BCC Song Grader Assistant" Drive folder). Its "Song Catalog" tab has one row per song (194 rows). Column A is the slug, which matches the `id` in `songs.json`, and column K holds "Identification Notes". When a note changes in `songs.json`, change the same cell here so a future export matches. Do not put the spreadsheet's URL in the repo (`AGENTS.md`).
+- **Catalog spreadsheet:** "BCC Song Catalog Starting Dataset" (Google Sheets, in Teddy's "BCC Song Grader Assistant" Drive folder). Its "Song Catalog" tab has one row per song (194 rows). Column A is the slug, which matches the `id` in `songs.json`, and column K holds "Identification Notes". When a note changes in `songs.json`, change the same cell here so a future export matches. Do not put the spreadsheet's URL in the repo (`AGENTS.md`).
 - **Setlists:** "BCC Song List V2" (same folder). One tab per year, 2023 to 2026. It has no notes column.
 
 ## Done (17 Nov 2026)
@@ -52,8 +52,8 @@ None. Every item from the 16 Nov review is done.
 | #15 | `grade-label-filter` | Catalog grade filter works for each label. Insights shows a grade-mix chart and a live "Not yet graded" count. Header no longer squashed (chart class renamed to `.meter`). Login title shows "Grades". Stale docs fixed. One cache number per file. Validator no longer fails on the sample catalog. |
 | #16 | `cleanup-leftover-files` | Deleted unused `js/app.js` and `families.html`. Deleted `data/published-grades.json` (all 33 entries matched `songs.json`); grades live only in `songs.json`. |
 | #17 | `shorter-phone-pages` | Song page: five score bars, key sections open at top, the rest collapsible with Open all. Catalog: compact phone stats, sticky search and filters, sort control, one-line rows without numbers. Phone heights: King Forevermore 16,444px to 3,694px; catalog 31,006px to 19,208px. |
-| #18 | `navy-header-reading-width` | Solid navy header (Theodore's choice) with a gold underline on the current page. Desktop prose capped at 44rem. Header fits 360px phones. Theodore chose to keep the grade dropdown instead of chips. |
-| #19 | `fonts-and-tap-sizes` | One variable Source Sans 3 file; unused Source Serif 4 dropped. Chip and stat text about 12.5px. 44px tap area on the Insights "i" button; taller phone menu links. Theodore checked the live site on his phone on 17 Nov: headings look normal and bold. |
+| #18 | `navy-header-reading-width` | Solid navy header (Teddy's choice) with a gold underline on the current page. Desktop prose capped at 44rem. Header fits 360px phones. Teddy chose to keep the grade dropdown instead of chips. |
+| #19 | `fonts-and-tap-sizes` | One variable Source Sans 3 file; unused Source Serif 4 dropped. Chip and stat text about 12.5px. 44px tap area on the Insights "i" button; taller phone menu links. Teddy checked the live site on his phone on 17 Nov: headings look normal and bold. |
 | #20 | `song-nav-and-rubric-links` | "← Catalog" link at the top of song pages, returning to the same filters. Previous / Next follow the list the reader came from. Catalog keeps search, filters, and sort in the address. Quieter ungraded pages with "Also logged as". ID confidence removed. Rubric jump links and label legend. |
 | #21 | `tidy-memo-notes` | 14 memo-style song notes reworded in `songs.json`; the site hides memo sentences if they return. The same 14 cells (column K, Song Catalog tab) were updated in the catalog spreadsheet the same day, and a check confirmed no other cell changed. |
 | #22 | `remember-password-30-days` | The password is remembered on each device for 30 days (`localStorage`, hash plus end date), then asked again. A new password hash makes every device ask again. The early `<head>` check on each page reads the same entry. README explains it. |

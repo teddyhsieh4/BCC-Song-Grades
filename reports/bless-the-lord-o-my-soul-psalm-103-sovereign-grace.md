@@ -157,7 +157,7 @@ The congregation never names the Son, the cross, or the Spirit. The psalm’s fo
 
 ## Identification notes
 
-One song. Music and words by Zach Jones, © 2005 Sovereign Grace, CCLI 4764203. Theodore confirmed on 18 Nov 2026 that this is the setting the church sings, and the catalog now matches. It is a different song from the Fournier / Zimmer Bless the Lord, O My Soul (Psalm 103), CCLI 7190360.
+One song. Music and words by Zach Jones, © 2005 Sovereign Grace, CCLI 4764203. Teddy confirmed on 18 Nov 2026 that this is the setting the church sings, and the catalog now matches. It is a different song from the Fournier / Zimmer Bless the Lord, O My Soul (Psalm 103), CCLI 7190360.
 
 ---
 

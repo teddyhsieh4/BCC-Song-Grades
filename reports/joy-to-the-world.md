@@ -1,6 +1,6 @@
 # Joy to the World
 
-**Source:** published text of *Joy to the World (Unspeakable Joy)*, Chris Tomlin's setting from *Glory in the Highest* (2009), as listed on Worship Together and PraiseCharts. Lyrics read 3 Dec 2026. Theodore confirmed the band sings this version. The grade covers the three Watts stanzas in the setting and the added chorus.
+**Source:** published text of *Joy to the World (Unspeakable Joy)*, Chris Tomlin's setting from *Glory in the Highest* (2009), as listed on Worship Together and PraiseCharts. Lyrics read 3 Dec 2026. Teddy confirmed the band sings this version. The grade covers the three Watts stanzas in the setting and the added chorus.
 
 - **Slug:** joy-to-the-world
 - **Catalog ID:** joy-to-the-world
@@ -162,7 +162,7 @@ The congregation never sings the name of Jesus, sin, the curse, the cross, the b
 
 ## Identification notes
 
-The catalog row once listed the plain hymn (Watts / Mason, CCLI 24025). Theodore confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row now carries the Tomlin setting's CCLI and writers. The catalog year is Watts's 1719. Handel's tune is an attribution. Tomlin, Cash, and Gilder wrote the chorus and the arrangement in 2009, and that year is the arrangement year.
+The catalog row once listed the plain hymn (Watts / Mason, CCLI 24025). Teddy confirmed the band plays Chris Tomlin's *Joy to the World (Unspeakable Joy)*, CCLI 5607039 on Worship Together and PraiseCharts, written by Chris Tomlin, Ed Cash, and Matt Gilder with Watts and Handel. The Tomlin setting uses Watts's first, second, and fourth stanzas and adds the "Unspeakable Joy" chorus. The catalog row now carries the Tomlin setting's CCLI and writers. The catalog year is Watts's 1719. Handel's tune is an attribution. Tomlin, Cash, and Gilder wrote the chorus and the arrangement in 2009, and that year is the arrangement year.
 
 ---
 

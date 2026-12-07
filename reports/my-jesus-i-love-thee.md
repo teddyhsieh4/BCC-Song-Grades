@@ -1,6 +1,6 @@
 # My Jesus, I Love Thee
 
-**Source:** William R. Featherston's text, first printed anonymously in 1862, as given in Hymnary.org and standard hymnals, set to GORDON (Adoniram J. Gordon, 1876). Text read 3 Dec 2026. Theodore confirmed the band sings all four stanzas.
+**Source:** William R. Featherston's text, first printed anonymously in 1862, as given in Hymnary.org and standard hymnals, set to GORDON (Adoniram J. Gordon, 1876). Text read 3 Dec 2026. Teddy confirmed the band sings all four stanzas.
 
 - **Slug:** my-jesus-i-love-thee
 - **Catalog ID:** my-jesus-i-love-thee
@@ -155,7 +155,7 @@ The congregation never sings the resurrection, Christ's reign or intercession, G
 
 ## Identification notes
 
-One text and one tune in common use. Hymnary.org notes that the text first appeared anonymously in 1862, and later sources credit William R. Featherston. The catalog's year is 1864. The catalog listed CCLI 27805. Theodore confirmed CCLI 27817 for the plain hymn in SongSelect, and the catalog row now carries 27817. Modern arrangements carry their own numbers (Tommy Walker's with an added chorus, CCLI 7048631; Shane & Shane's with an added tag, CCLI 7160190). The *Baptist Hymnal* (2008) ends stanza 4 with "And singing Thy praises, before Thee I'll bow" in place of "I'll sing with the glittering crown on my brow." This report quotes the older line. Both say the same thing. No arrangement year is on file.
+One text and one tune in common use. Hymnary.org notes that the text first appeared anonymously in 1862, and later sources credit William R. Featherston. The catalog's year is 1864. The catalog listed CCLI 27805. Teddy confirmed CCLI 27817 for the plain hymn in SongSelect, and the catalog row now carries 27817. Modern arrangements carry their own numbers (Tommy Walker's with an added chorus, CCLI 7048631; Shane & Shane's with an added tag, CCLI 7160190). The *Baptist Hymnal* (2008) ends stanza 4 with "And singing Thy praises, before Thee I'll bow" in place of "I'll sing with the glittering crown on my brow." This report quotes the older line. Both say the same thing. No arrangement year is on file.
 
 ---
 

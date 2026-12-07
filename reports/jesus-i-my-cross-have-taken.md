@@ -173,7 +173,7 @@ The church sings Lyte's text in the Indelible Grace setting, with music by Bill 
 
 The band sings the Indelible Grace setting with all six stanzas.
 
-The church reports this setting as CCLI 3874967, confirmed by Theodore on 2026-11-24. The older catalog row listed 3414460. PraiseCharts does not carry the Indelible Grace setting, and the Indelible Grace hymnbook page gives only the copyright line, © 2001 Bill Moore Music.
+The church reports this setting as CCLI 3874967, confirmed by Teddy on 2026-11-24. The older catalog row listed 3414460. PraiseCharts does not carry the Indelible Grace setting, and the Indelible Grace hymnbook page gives only the copyright line, © 2001 Bill Moore Music.
 
 ---
 

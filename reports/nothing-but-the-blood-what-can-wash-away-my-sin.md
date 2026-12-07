@@ -155,7 +155,7 @@ The congregation never sings the resurrection, God's wrath, repentance, the inca
 
 ## Identification notes
 
-This is Matt Redman's song from *Facedown* (2004). Its chorus borrows Robert Lowry's questions from the 1876 hymn, which has its own catalog row (nothing-but-the-blood-hymn, CCLI 21332). Theodore confirmed that all three logs (October 25, 2024; April 3, 2026; June 7, 2026) are the Redman version, and that it usually appears on setlists as "Nothing But the Blood (what can wash away my sin)." One setlist key is A, one of the published keys. CCLI 4329411 matches the catalog and the published listings. No arrangement year is on file.
+This is Matt Redman's song from *Facedown* (2004). Its chorus borrows Robert Lowry's questions from the 1876 hymn, which has its own catalog row (nothing-but-the-blood-hymn, CCLI 21332). Teddy confirmed that all three logs (October 25, 2024; April 3, 2026; June 7, 2026) are the Redman version, and that it usually appears on setlists as "Nothing But the Blood (what can wash away my sin)." One setlist key is A, one of the published keys. CCLI 4329411 matches the catalog and the published listings. No arrangement year is on file.
 
 ---
 

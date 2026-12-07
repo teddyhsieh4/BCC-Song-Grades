@@ -159,7 +159,7 @@ The congregation never names the Spirit or the resurrection. When the sermon nee
 
 ## Identification notes
 
-This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public domain. Variants on file are key differences or modern arrangements only. Theodore confirmed on 4 Dec 2026 that the band sings the version that includes the closing stanza, “O that day when freed from sinning.” The grade covers that stanza with the three commonly sung stanzas.
+This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public domain. Variants on file are key differences or modern arrangements only. Teddy confirmed on 4 Dec 2026 that the band sings the version that includes the closing stanza, “O that day when freed from sinning.” The grade covers that stanza with the three commonly sung stanzas.
 
 ---
 

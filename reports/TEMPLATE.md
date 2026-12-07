@@ -22,7 +22,7 @@ Do not put a Status line in the report. A grade is published when the report fil
 
 # Official title (as in the catalog)
 
-**Source:** published text of the catalog setting (title, writers, CCLI). Note the date the text was read.
+**Source:** published lyrics of the version listed in the catalog (title, writers, CCLI). Note the date the text was read.
 
 - **Slug:**
 - **Catalog ID:**
@@ -57,9 +57,9 @@ Then 3–6 sentences a leader can act on: use it how often, which stanza must st
 
 Include this heading only when the overall label is Weak or Avoid. Omit it on every other label. Do not leave an empty heading.
 
-Three or four songs that cover the theme this lyric is reaching for. Mix titles the church has already logged with titles that are not in the catalog, so a Weak or Avoid song can also be a door for a better text the congregation has not sung. New titles still have to come from usable families: hymn, modern hymn, Getty, CityAlight, Sovereign Grace, and other writers who are not Hillsong, Elevation, or Bethel. Do not suggest a banned-ministry title because the theme matches. Mark each suggestion as already sung or not yet logged.
+Three or four songs that cover the theme this lyric is reaching for. Mix titles the church has already logged with titles that are not in the catalog, so a Weak or Avoid song can also be a door for a better text the congregation has not sung. New titles still have to come from usable sources: hymn, modern hymn, Getty, CityAlight, Sovereign Grace, and other writers who are not Hillsong, Elevation, or Bethel. Do not suggest a banned-ministry title because the theme matches. Mark each suggestion as already sung (in the catalog) or not yet logged (new to the church).
 
-For each suggestion: title, writers, family, and the CCLI already on the catalog row. Then one or two sentences on the doctrine or text it actually sings. A hymn may be the right pick. Do not say that hymns outrank other usable families.
+For each suggestion: title, writers, family, and the CCLI already on the catalog row. Then one or two sentences on the doctrine or text it actually sings. A hymn may be the right pick. Do not say that hymns outrank other usable sources.
 
 This is the one place other titles may be named as replacements. The rest of the report still does not use them as foils.
 

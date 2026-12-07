@@ -1,6 +1,6 @@
 # As the Deer
 
-**Source:** published text of the catalog setting (Martin Nystrom, 1984, CCLI 1431). Text read 25 Oct 2026.
+**Source:** published lyrics of the version listed in the catalog (Martin Nystrom, 1984, CCLI 1431). Text read 25 Oct 2026.
 
 - **Slug:** as-the-deer
 - **Catalog ID:** as-the-deer

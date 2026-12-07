@@ -1,6 +1,6 @@
 # It Is Good to Praise the Lord
 
-**Source:** published text of the catalog setting (Lenny LeBlanc, 1989). Read 18 November 2026. Core lyric confirmed across multiple charts. CCLI 121782 matches the catalog.
+**Source:** published lyrics of the version listed in the catalog (Lenny LeBlanc, 1989). Read 18 November 2026. Core lyric confirmed across multiple charts. CCLI 121782 matches the catalog.
 
 - **Slug:** it-is-good-to-praise-the-lord
 - **Catalog ID:** it-is-good-to-praise-the-lord

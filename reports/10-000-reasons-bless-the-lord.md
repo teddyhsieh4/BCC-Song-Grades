@@ -1,6 +1,6 @@
 # 10,000 Reasons (Bless the Lord)
 
-**Source:** published text of the catalog setting (Jonas Myrin / Matt Redman, 2011). Lyrics and credits read 2026-11-23 from the PraiseCharts listings and Hymnary.org.
+**Source:** published lyrics of the version listed in the catalog (Jonas Myrin / Matt Redman, 2011). Lyrics and credits read 2026-11-23 from the PraiseCharts listings and Hymnary.org.
 
 - **Slug:** 10-000-reasons-bless-the-lord
 - **Catalog ID:** 10-000-reasons-bless-the-lord

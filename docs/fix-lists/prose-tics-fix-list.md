@@ -419,6 +419,8 @@ No score, label, Scripture reference, CCLI number, or quoted lyric should change
 
 The Rubric page and `RUBRIC.md` were reworded in the `rubric-wording-fixes` pull request. Some of the old rubric wording was copied into reports. Sweep the reports as a separate effort, on its own branch, after that pull request is merged. Same rule as above: no score, label, Scripture reference, CCLI number, or quoted lyric changes.
 
+**Status 6 Dec 2026:** Done in the `report-sweep-rubric-wording` pull request, after Theodore approved the list of changes. "Teach and admonish" (10,000 Reasons quotes Col. 3:16) and "Bible-ish" (matches the rubric) were left as they are.
+
 Phrases to look for (report counts from a search on 6 Dec 2026):
 
 | Old wording | Reports | Replace with |

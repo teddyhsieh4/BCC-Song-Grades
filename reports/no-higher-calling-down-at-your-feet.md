@@ -1,6 +1,6 @@
 # No Higher Calling (Down at Your Feet)
 
-**Source:** published text of the catalog setting (Lenny LeBlanc / Greg Gulley, 1989). Lyrics read 2026-11-24 from published lyric listings; credits from PraiseCharts and GIA.
+**Source:** published lyrics of the version listed in the catalog (Lenny LeBlanc / Greg Gulley, 1989). Lyrics read 2026-11-24 from published lyric listings; credits from PraiseCharts and GIA.
 
 - **Slug:** no-higher-calling-down-at-your-feet
 - **Catalog ID:** no-higher-calling-down-at-your-feet

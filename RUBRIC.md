@@ -106,6 +106,8 @@ Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker /
 
 ## Identification reminders
 
+Era goes by the approximate year the words were written, not the arrangement. A translated or versified older text goes by the date of the original text (for example Praise to the Lord at 1680, All Creatures, Be Thou My Vision), unless the English is largely a new text, as with How Great Thou Art (Hine 1949, who wrote stanzas 3 and 4 himself). Ask Teddy before adding a new era.
+
 - Dataset artists are the source of truth for related fields.
 - *Nothing But the Blood* has two catalog rows: the Matt Redman setting (CCLI 4329411) and the Robert Lowry hymn (1876, CCLI 21332). Keep them separate.
 - *He Is Worthy* (Nathan Stiff / David Zimmer, SGM, CCLI 7138112) is distinct from *Is He Worthy* (Peterson).

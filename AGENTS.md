@@ -76,6 +76,8 @@ Relative URLs must work under `/BCC-Song-Grades/`. There is a `<base href="/BCC-
 
 Identity fields come from the church Sheet plus the band chord sheets: title, writers, year written, arrangement year, CCLI, family, variants, setlist counts, years seen.
 
+Era goes by the approximate year the words were written, not the arrangement. A translated or versified older text goes by the date of the original text (for example Praise to the Lord at 1680, All Creatures, Be Thou My Vision), unless the English is largely a new text, as with How Great Thou Art (Hine 1949, who wrote stanzas 3 and 4 himself). Ask Teddy before adding a new era.
+
 Grade fields come from the approved report: the five scores, overall label, lyric quotes, Scripture references, setlist notes, rubric version, grade date.
 
 An export from the Sheet must not overwrite grade fields. A grade must not invent identity fields. Cover artist does not change song family. *Is He Worthy* (Peterson) stays distinct from *He Is Worthy* (Stiff / Zimmer, SGM, CCLI 7138112).

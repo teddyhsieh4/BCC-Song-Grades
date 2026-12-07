@@ -18,7 +18,7 @@ Read `references/patterns.md` before a revision pass. Read `references/report-vo
 
 - Any song grade report (`reports/<slug>.md`)
 - Catalog notes, setlist diet comments, site blurbs
-- Project replies that will be read by Theodore or the worship team
+- Project replies that will be read by Teddy or the worship team
 - A user request to humanize, de-slop, or lint prose
 
 ## When this does not apply

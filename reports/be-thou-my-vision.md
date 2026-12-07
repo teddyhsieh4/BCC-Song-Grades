@@ -8,7 +8,7 @@
 - **Year written:** c. 8th cent. / 1905–1912
 - **Arrangement year:** not on file
 - **Family:** Hymn
-- **Era:** Pre-1900
+- **Era:** Before 1900 (hymns)
 - **CCLI:** 30639
 - **Times logged (2023–Sept 2026):** 7
 - **Years seen:** at least 2023, 2024, 2025, 2026

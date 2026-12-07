@@ -27,7 +27,7 @@ Jesus is the King of Glory who breaks the power of sin, rules the nations, and m
 
 Avoid
 
-Do not use it. The reason is the credit line. Bethel Music Publishing holds part of the song, Bethel Music recorded and released it, and the co-writer who led that recording was on Bethel Church's staff when it was written. This church's rule for a strong Bethel association is Avoid, and the rule does not bend for a good lyric. The band sings Phil Wickham's recording. The song's ownership is the same either way. A CCLI number belongs to the song itself, so Bethel keeps its share of the credit and royalties whichever version the band learns from.
+Do not use it. The reason is the credit line. Bethel Music Publishing holds part of the song, Bethel Music recorded and released it, and the co-writer who led that recording was on Bethel Church's staff when it was written. This church's rule for a Bethel credit is Avoid, and the rule does not bend for a good lyric. The band sings Phil Wickham's recording. The song's ownership is the same either way. A CCLI number belongs to the song itself, so Bethel keeps its share of the credit and royalties whichever version the band learns from.
 
 The church has logged it 7 times across at least four years of the 2023–2026 window, so the room will miss it. The scores below grade the words on their own, and they are good: the chorus states substitution plainly. That is why the replacements below need to say the same things just as clearly.
 

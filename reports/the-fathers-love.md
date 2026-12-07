@@ -8,7 +8,7 @@
 - **Year written:** 2009
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
-- **Era:** 2000s (modern)
+- **Era:** 2000–2009
 - **CCLI:** 5604537
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2023, 2024, 2025, 2026

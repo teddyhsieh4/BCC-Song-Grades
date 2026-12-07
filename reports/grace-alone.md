@@ -8,7 +8,7 @@
 - **Year written:** 2015 (catalog); earlier recordings exist
 - **Arrangement year:** not on file
 - **Family:** Modern
-- **Era:** 2010s
+- **Era:** 2010–2019
 - **CCLI:** 7004659
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2023, 2024, 2025, 2026

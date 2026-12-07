@@ -8,7 +8,7 @@
 - **Year written:** 1758
 - **Arrangement year:** not on file
 - **Family:** Hymn
-- **Era:** 1900–1989 (or earlier)
+- **Era:** Before 1900 (hymns)
 - **CCLI:** public domain text (catalog may list a specific arrangement number)
 - **Times logged (2023–Sept 2026):** 9
 - **Years seen:** at least 2023, 2024, 2025, 2026
@@ -159,7 +159,7 @@ The congregation never names the Spirit or the resurrection. When the sermon nee
 
 ## Identification notes
 
-This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public domain. Variants on file are key differences or modern arrangements only. Theodore confirmed on 4 Dec 2026 that the band sings the version that includes the closing stanza, “O that day when freed from sinning.” The grade covers that stanza with the three commonly sung stanzas.
+This is one song. Text by Robert Robinson, 1758. Tune commonly Nettleton. Public domain. Variants on file are key differences or modern arrangements only. Teddy confirmed on 4 Dec 2026 that the band sings the version that includes the closing stanza, “O that day when freed from sinning.” The grade covers that stanza with the three commonly sung stanzas.
 
 ---
 

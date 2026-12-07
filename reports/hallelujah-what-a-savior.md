@@ -172,7 +172,7 @@ This is Philip Bliss's hymn, sometimes indexed by its first line, "Man of Sorrow
 
 The band sings two arrangements: Ascend the Hill's, and one by Kara Young and Maggie Boswell. Both keep Bliss's stanzas, and the band sings them with "helpless we" in stanza 3. The Ascend the Hill recording adds a chorus of repeated "Hallelujah" between stanzas, which the band does not sing. This report grades Bliss's stanzas, so the grade is the same for both arrangements.
 
-The church reports this hymn as CCLI 29530, confirmed by Theodore on 2026-11-24. The older catalog row listed 29515. PraiseCharts carries a different arrangement, Tommy Walker's (2004, Integrity's Hosanna! Music, CCLI 5065729), which the band does not use.
+The church reports this hymn as CCLI 29530, confirmed by Teddy on 2026-11-24. The older catalog row listed 29515. PraiseCharts carries a different arrangement, Tommy Walker's (2004, Integrity's Hosanna! Music, CCLI 5065729), which the band does not use.
 
 ---
 

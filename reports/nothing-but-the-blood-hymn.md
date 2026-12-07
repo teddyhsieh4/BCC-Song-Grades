@@ -1,6 +1,6 @@
 # Nothing but the Blood (hymn)
 
-**Source:** Robert Lowry's hymn (1876), as printed on Hymnary.org and in standard hymnals. Text read 3 Dec 2026. CCLI 21332 was confirmed by Theodore in SongSelect. Lowry wrote six stanzas, and many hymnals print four. Theodore confirmed the band usually sings the first four, so the grade covers stanzas 1 to 4 and the refrain.
+**Source:** Robert Lowry's hymn (1876), as printed on Hymnary.org and in standard hymnals. Text read 3 Dec 2026. CCLI 21332 was confirmed by Teddy in SongSelect. Lowry wrote six stanzas, and many hymnals print four. Teddy confirmed the band usually sings the first four, so the grade covers stanzas 1 to 4 and the refrain.
 
 - **Slug:** nothing-but-the-blood-hymn
 - **Catalog ID:** nothing-but-the-blood-hymn
@@ -155,7 +155,7 @@ The congregation never sings the cross by name, the resurrection, Christ's reign
 
 ## Identification notes
 
-This is Robert Lowry's 1876 hymn, words and music, and it is in the public domain. It is a separate catalog row from the Matt Redman setting (nothing-but-the-blood-what-can-wash-away-my-sin, CCLI 4329411), whose verses are new and whose chorus borrows Lowry's opening questions. Do not merge them. The catalog notes that the hymn was planned on September 13, 2026, and replaced by *I Surrender All*. Theodore asked that it be graded anyway. CCLI 21332 was confirmed by Theodore in SongSelect in November 2026. No arrangement year is on file.
+This is Robert Lowry's 1876 hymn, words and music, and it is in the public domain. It is a separate catalog row from the Matt Redman setting (nothing-but-the-blood-what-can-wash-away-my-sin, CCLI 4329411), whose verses are new and whose chorus borrows Lowry's opening questions. Do not merge them. The catalog notes that the hymn was planned on September 13, 2026, and replaced by *I Surrender All*. Teddy asked that it be graded anyway. CCLI 21332 was confirmed by Teddy in SongSelect in November 2026. No arrangement year is on file.
 
 ---
 

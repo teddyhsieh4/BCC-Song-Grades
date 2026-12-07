@@ -1,6 +1,6 @@
 # My Worth Is Not in What I Own
 
-**Source:** published text of the Getty / Kendrick hymn (2014), as listed on PraiseCharts and Hymnary.org. Lyrics read 3 Dec 2026. Theodore confirmed the band sings all five stanzas. The grade covers all five and the refrain.
+**Source:** published text of the Getty / Kendrick hymn (2014), as listed on PraiseCharts and Hymnary.org. Lyrics read 3 Dec 2026. Teddy confirmed the band sings all five stanzas. The grade covers all five and the refrain.
 
 - **Slug:** my-worth-is-not-in-what-i-own
 - **Catalog ID:** my-worth-is-not-in-what-i-own

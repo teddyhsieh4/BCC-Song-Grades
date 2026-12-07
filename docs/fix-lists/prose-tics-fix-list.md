@@ -201,7 +201,7 @@ Fix: use the plain word. "True but thin." "No line is false." "The singer's feel
 
 ## Part 2: Site pages
 
-**Status 18 Nov 2026:** Catalog intro, Insights intro and family note, family glossary wording, and the two Bethel catalog notes are done in pull request #31 (https://github.com/teddyhsieh4/BCC-Song-Grades/pull/31). The song page message and the "confirmed by you" notes were already fixed on the site before this list was worked. The Rubric page lines were approved by Theodore on 18 Nov 2026 and are in pull request #32 (https://github.com/teddyhsieh4/BCC-Song-Grades/pull/32), with the same changes in `RUBRIC.md`.
+**Status 18 Nov 2026:** Catalog intro, Insights intro and family note, family glossary wording, and the two Bethel catalog notes are done in pull request #31 (https://github.com/teddyhsieh4/BCC-Song-Grades/pull/31). The song page message and the "confirmed by you" notes were already fixed on the site before this list was worked. The Rubric page lines were approved by Teddy on 18 Nov 2026 and are in pull request #32 (https://github.com/teddyhsieh4/BCC-Song-Grades/pull/32), with the same changes in `RUBRIC.md`.
 
 The site copy is in better shape than the reports. These are the places worth a second look.
 
@@ -229,7 +229,7 @@ One idea ("belongs in this family") is written five different ways: "sit here," 
 - Line 131: "Not Christ Is Risen." A trailing fragment. Suggested: "Christ Is Risen is not an option because of its Bethel co-writer." (Check that reason against the catalog note before using it.)
 - Line 134 (and `RUBRIC.md` line 45): "Every song gets a written analysis, not only a score." Suggested: "Every song gets a written analysis with its scores."
 
-Any change to rubric wording needs Theodore's yes, since the rubric is the official standard.
+Any change to rubric wording needs Teddy's yes, since the rubric is the official standard.
 
 ### Song page message (`app.js` lines 252, 257, 262)
 
@@ -300,7 +300,7 @@ Do not make the reports bland while fixing them. Keep the judgments and the cert
 
 ## Report rewrite order (all 58)
 
-Rule from Theodore (18 Nov 2026): for CCLI numbers, go by SongSelect, not the catalog. Pull request #37 (merged) corrects `christ-our-wisdom`, `glorious-christ`, and `i-will-glory-in-my-redeemer` in `songs.json`. Pull request #38 (merged) sets `christ-our-wisdom` year to 2024 and `glorious-christ` writers to Bob Kauflin. Decided by Theodore: leave the `i-will-trust-my-savior-jesus` writers as they are, and grade dates in reports do not have to match `songs.json`.
+Rule from Teddy (18 Nov 2026): for CCLI numbers, go by SongSelect, not the catalog. Pull request #37 (merged) corrects `christ-our-wisdom`, `glorious-christ`, and `i-will-glory-in-my-redeemer` in `songs.json`. Pull request #38 (merged) sets `christ-our-wisdom` year to 2024 and `glorious-christ` writers to Bob Kauflin. Decided by Teddy: leave the `i-will-trust-my-savior-jesus` writers as they are, and grade dates in reports do not have to match `songs.json`.
 
 Work the batches in this order. Mark a report done only when its pull request is merged. A report marked done is not reworked for this list again.
 
@@ -380,7 +380,7 @@ Done in pull request #41 (https://github.com/teddyhsieh4/BCC-Song-Grades/pull/41
 45. [x] `from-everlasting-psalm-90`
 46. [x] `god-is-for-us`
 47. [x] `only-a-holy-god`
-48. [x] `bless-the-lord-o-my-soul-psalm-103-sovereign-grace` (pull request #43, merged 18 Nov 2026: Theodore confirmed the Zach Jones setting; catalog CCLI 4764203, year 2005)
+48. [x] `bless-the-lord-o-my-soul-psalm-103-sovereign-grace` (pull request #43, merged 18 Nov 2026: Teddy confirmed the Zach Jones setting; catalog CCLI 4764203, year 2005)
 49. [x] `here-is-love-vast-as-the-ocean`
 50. [x] `all-glory-be-to-christ`
 
@@ -401,9 +401,9 @@ Done in pull request #42 (https://github.com/teddyhsieh4/BCC-Song-Grades/pull/42
 
 1. Fix `lint_prose.py` (3c). It is small, and it makes every later check trustworthy.
 2. Fix `TEMPLATE.md` and `patterns.md` (3a, 3b) before grading any of the 136 remaining songs.
-3. Site pages (Part 2). Short, and visible on every visit. Ask Theodore before changing rubric wording.
+3. Site pages (Part 2). Short, and visible on every visit. Ask Teddy before changing rubric wording.
 4. Group B reports (B1 to B6). Ten files, with exact lines listed above.
-5. Group A reports, starting with the eight in the A1 table. This is the largest job. Do it in batches of five to ten with the fixed lint script, and have Theodore spot-check one batch before the rest.
+5. Group A reports, starting with the eight in the A1 table. This is the largest job. Do it in batches of five to ten with the fixed lint script, and have Teddy spot-check one batch before the rest.
 
 After each batch, run:
 
@@ -412,14 +412,14 @@ python3 skills/bcc-prose/scripts/lint_prose.py reports/<file>.md
 node scripts/validate.js songs.json
 ```
 
-No score, label, Scripture reference, CCLI number, or quoted lyric should change during this work. If a rewrite seems to need a different score, stop and ask Theodore.
+No score, label, Scripture reference, CCLI number, or quoted lyric should change during this work. If a rewrite seems to need a different score, stop and ask Teddy.
 
 
 ## Part 4: Report sweep after the Rubric page rewording (added 6 Dec 2026)
 
 The Rubric page and `RUBRIC.md` were reworded in the `rubric-wording-fixes` pull request. Some of the old rubric wording was copied into reports. Sweep the reports as a separate effort, on its own branch, after that pull request is merged. Same rule as above: no score, label, Scripture reference, CCLI number, or quoted lyric changes.
 
-**Status 6 Dec 2026:** Done in the `report-sweep-rubric-wording` pull request, after Theodore approved the list of changes. "Teach and admonish" (10,000 Reasons quotes Col. 3:16) and "Bible-ish" (matches the rubric) were left as they are.
+**Status 6 Dec 2026:** Done in the `report-sweep-rubric-wording` pull request, after Teddy approved the list of changes. "Teach and admonish" (10,000 Reasons quotes Col. 3:16) and "Bible-ish" (matches the rubric) were left as they are.
 
 Phrases to look for (report counts from a search on 6 Dec 2026):
 

@@ -28,7 +28,7 @@ Musical and audio analysis is out of scope.
 - Romanticized “Jesus is my boyfriend” language
 - Minimizing sin, repentance, or substitutionary atonement
 - A lyric centered on us more than on God
-- A Hillsong, Elevation, or Bethel credit on the song, even when the church sings another artist’s recording (these ministries are never used)
+- A banned-ministry credit: a Bethel, Hillsong, or Elevation name in the writer credits or on the copyright or publisher line, including as administrator of a co-writer's company (these ministries are never used). Judge it from the SongSelect (CCLI) copyright line. A writer's past or present tie to one of them does not count on its own. A former credit that is no longer listed does not count either.
 - Vague spiritual language a non-Christian could sing without tension
 - Easy-believeism, or “Savior only” language that separates faith from repentance and lordship
 - Invitation hooks that treat the gathered church mainly as an evangelistic crowd
@@ -43,7 +43,7 @@ Do not grade for a seeker-friendly service. The Sunday gathering is not primaril
 
 Every song gets a written analysis with its scores. Quote lyrics. Connect them to Scripture when the link is real. Include setlist notes: sermon placement, pairings, thematic strength.
 
-Grade the official lyrics of the version listed in the catalog (title, writers, CCLI already on the song row). A chord sheet on file is not required for approval. The published page waits on Theodore’s official yes.
+Grade the official lyrics of the version listed in the catalog (title, writers, CCLI already on the song row). A chord sheet on file is not required for approval. The published page waits on Teddy’s official yes.
 
 First-person vow or desire lyrics are scored under Objectivity and Congregational Usefulness. Psalms model honest thirst. High-claim present-tense vows without gospel grounding, or flattening lament into sweet arrival, cap a song. Songs that need a weekly “only sing if you mean it” disclaimer are usually Weak or Acceptable with notes.
 
@@ -59,7 +59,7 @@ First-person vow or desire lyrics are scored under Objectivity and Congregationa
 
 - **5** dense, precise, Scripture-shaped; models what this church wants to sing
 - **4** solid and usable; minor gaps, still teaches
-- **3** true but thin, vague, or incomplete; seeker-accessible more than Berean-rigorous
+- **3** true but thin, vague, or incomplete; easy to sing but light on substance
 - **2** serious omission or imbalance (missing gospel, or mushy poetry in place of doctrine)
 - **1** error, man-centered core, or disqualifying confusion
 
@@ -71,7 +71,7 @@ Use the full range. Do not inflate.
 - **Strong** rich enough to use regularly; small notes only
 - **Acceptable with notes** orthodox and usable sparingly when the rest of the set supplies what the song lacks
 - **Weak** popular, generically true, low rigor; do not feature. At most a brief filler after the Scripture reading. *How Great Is Our God* (Tomlin / Cash / Reeves, CCLI 4348399) is the calibration example of Weak: true fragments, thin gospel, impressionistic light/darkness line, seeker-shaped hook.
-- **Avoid** red-flag theology or banned-ministry association
+- **Avoid** red-flag theology or a banned-ministry credit
 
 Label consistency rules (same scores get the same label, the consistency-check formula, and flagging score sets with no precedent) are in `data/ce-rulings.md`.
 
@@ -87,7 +87,7 @@ Match the theme the weak or banned song is reaching for: the doctrine, the sermo
 
 These titles are replacements. They are not foils for the rest of the report. Outside this section, other songs still appear only as setlist pairings.
 
-Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker / Kaple / Martin, CCLI 7070345) is Weak. The lyric reaches for worthiness, a unique Savior, and a life set on a firm foundation, and never names the cross. Already sung: *The Solid Rock (My Hope Is Built)* and *In Christ Alone*. Not yet logged: *Christ Is Mine Forevermore* (CityAlight) and *The Church’s One Foundation* (Stone). The same batch’s *Living Hope* is Avoid on the Bethel credit (Wickham / Brian Johnson, CCLI 7106807). A resurrection-hope replacement would mix songs already sung, such as *Christ Our Hope in Life and Death* and *Yet Not I but Through Christ in Me*, with a usable text not in the catalog. Do not point it at *Christ Is Risen* (Wickham / Johnson / Brock). That title carries the same association.
+Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker / Kaple / Martin, CCLI 7070345) is Weak. The lyric reaches for worthiness, a unique Savior, and a life set on a firm foundation, and never names the cross. Already sung: *The Solid Rock (My Hope Is Built)* and *In Christ Alone*. Not yet logged: *Christ Is Mine Forevermore* (CityAlight) and *The Church’s One Foundation* (Stone). The same batch’s *Living Hope* is Avoid on the Bethel credit (Wickham / Brian Johnson, CCLI 7106807). A resurrection-hope replacement would mix songs already sung, such as *Christ Our Hope in Life and Death* and *Yet Not I but Through Christ in Me*, with a usable text not in the catalog. Do not point it at *Christ Is Risen* (Wickham / Johnson / Brock). That title carries the same Bethel credit.
 
 ## Known strong examples
 
@@ -105,6 +105,8 @@ Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker /
 - How Great Is Our God (Chris Tomlin / Ed Cash / Jesse Reeves, CCLI 4348399)
 
 ## Identification reminders
+
+Era goes by the approximate year the words were written, not the arrangement. A translated or versified older text goes by the date of the original text (for example Praise to the Lord at 1680, All Creatures, Be Thou My Vision), unless the English is largely a new text, as with How Great Thou Art (Hine 1949, who wrote stanzas 3 and 4 himself). Ask Teddy before adding a new era.
 
 - Dataset artists are the source of truth for related fields.
 - *Nothing But the Blood* has two catalog rows: the Matt Redman setting (CCLI 4329411) and the Robert Lowry hymn (1876, CCLI 21332). Keep them separate.
@@ -145,4 +147,4 @@ Do:
 1. Identify title, writers, year, arrangement, CCLI from the live catalog.
 2. Write the full grade against this rubric, using the heading order in `reports/TEMPLATE.md`.
 3. Note how it fits (or does not fit) typical sermon themes.
-4. Leave it as a draft until Theodore gives an official yes on the scores and overall label. That yes is what flips `songs.json` to `graded`.
+4. Leave it as a draft until Teddy gives an official yes on the scores and overall label. That approval is what flips `songs.json` to `graded`.

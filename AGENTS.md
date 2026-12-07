@@ -138,7 +138,7 @@ Quote a line, say what it does, name Scripture only when the link is real.
 These came from working sessions with Theodore. They apply in every tool.
 
 - **CCLI numbers.** Go by SongSelect or PraiseCharts (or the publisher's site), not by what `songs.json` says. When they disagree, update the catalog row to match.
-- **Banned ministries.** A Bethel, Hillsong, or Elevation credit on the song counts even when the church sings another artist's recording. *This Is Amazing Grace* stays Avoid for this reason. When a song once had a Hillsong publishing credit that is no longer on its credits, the report notes it and the grade rests on the lyric (*10,000 Reasons*).
+- **Banned-ministry credit.** A Bethel, Hillsong, or Elevation name in a song's writer credits or on its copyright or publisher line, including as administrator of a co-writer's company, is a credit and means Avoid. Judge it from the SongSelect (CCLI) copyright line. A writer's past or present tie to a banned ministry does not count on its own. A former credit that is no longer listed does not count either (*10,000 Reasons*). *This Is Amazing Grace* stays Avoid because that credit is still on the song.
 - **Grade dates.** The grade date written in a report does not have to match `gradeDate` in `songs.json`.
 - **Grading batches.** Grade about 10 songs at a time, most-logged first, on one branch per batch. Theodore proofreads each full report. When he says "we're good," the batch goes into a pull request and those songs count as graded.
 - **Fixes.** One branch and one pull request per fix-list item. Wait for the validate check to pass. Theodore merges.

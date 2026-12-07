@@ -28,7 +28,7 @@ Musical and audio analysis is out of scope.
 - Romanticized “Jesus is my boyfriend” language
 - Minimizing sin, repentance, or substitutionary atonement
 - A lyric centered on us more than on God
-- A Hillsong, Elevation, or Bethel credit on the song, even when the church sings another artist’s recording (these ministries are never used)
+- A banned-ministry credit: a Bethel, Hillsong, or Elevation name in the writer credits or on the copyright or publisher line, including as administrator of a co-writer's company (these ministries are never used). Judge it from the SongSelect (CCLI) copyright line. A writer's past or present tie to one of them does not count on its own. A former credit that is no longer listed does not count either.
 - Vague spiritual language a non-Christian could sing without tension
 - Easy-believeism, or “Savior only” language that separates faith from repentance and lordship
 - Invitation hooks that treat the gathered church mainly as an evangelistic crowd
@@ -71,7 +71,7 @@ Use the full range. Do not inflate.
 - **Strong** rich enough to use regularly; small notes only
 - **Acceptable with notes** orthodox and usable sparingly when the rest of the set supplies what the song lacks
 - **Weak** popular, generically true, low rigor; do not feature. At most a brief filler after the Scripture reading. *How Great Is Our God* (Tomlin / Cash / Reeves, CCLI 4348399) is the calibration example of Weak: true fragments, thin gospel, impressionistic light/darkness line, seeker-shaped hook.
-- **Avoid** red-flag theology or banned-ministry association
+- **Avoid** red-flag theology or a banned-ministry credit
 
 Label consistency rules (same scores get the same label, the consistency-check formula, and flagging score sets with no precedent) are in `data/ce-rulings.md`.
 
@@ -87,7 +87,7 @@ Match the theme the weak or banned song is reaching for: the doctrine, the sermo
 
 These titles are replacements. They are not foils for the rest of the report. Outside this section, other songs still appear only as setlist pairings.
 
-Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker / Kaple / Martin, CCLI 7070345) is Weak. The lyric reaches for worthiness, a unique Savior, and a life set on a firm foundation, and never names the cross. Already sung: *The Solid Rock (My Hope Is Built)* and *In Christ Alone*. Not yet logged: *Christ Is Mine Forevermore* (CityAlight) and *The Church’s One Foundation* (Stone). The same batch’s *Living Hope* is Avoid on the Bethel credit (Wickham / Brian Johnson, CCLI 7106807). A resurrection-hope replacement would mix songs already sung, such as *Christ Our Hope in Life and Death* and *Yet Not I but Through Christ in Me*, with a usable text not in the catalog. Do not point it at *Christ Is Risen* (Wickham / Johnson / Brock). That title carries the same association.
+Worked example: the draft grade of *Build My Life* (Barrett / Redman / Younker / Kaple / Martin, CCLI 7070345) is Weak. The lyric reaches for worthiness, a unique Savior, and a life set on a firm foundation, and never names the cross. Already sung: *The Solid Rock (My Hope Is Built)* and *In Christ Alone*. Not yet logged: *Christ Is Mine Forevermore* (CityAlight) and *The Church’s One Foundation* (Stone). The same batch’s *Living Hope* is Avoid on the Bethel credit (Wickham / Brian Johnson, CCLI 7106807). A resurrection-hope replacement would mix songs already sung, such as *Christ Our Hope in Life and Death* and *Yet Not I but Through Christ in Me*, with a usable text not in the catalog. Do not point it at *Christ Is Risen* (Wickham / Johnson / Brock). That title carries the same Bethel credit.
 
 ## Known strong examples
 

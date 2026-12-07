@@ -9,7 +9,7 @@ Started 16 Nov 2026 from a review of https://github.com/teddyhsieh4/BCC-Song-Gra
 1. Open this repo. In Claude Code it is already open. In a chat session, ask Claude to add `teddyhsieh4/BCC-Song-Grades` with push access and clone it. The repo's `AGENTS.md` (pulled in by `CLAUDE.md`) loads automatically and is the binding rulebook.
 2. Read "Rules learned the hard way" below before editing.
 3. Pick the next item from "Open items". Every open item changes how the site looks or behaves, so confirm with Teddy before starting it, per `AGENTS.md`.
-4. Work the same way as before: one new branch per item, browser-test at 360px, 390px, and 1280px, open a pull request, wait for the "validate" check to pass, then Teddy merges. Update this file after each merge.
+4. Work the same way as before: one new branch per item, browser-test at 360px, 390px, and 1280px, open a pull request, wait for the "validate" check to pass, then Teddy merges. Update the fix lists in the same pull request that finishes an item.
 
 Connected tools that worked on 17 Nov: GitHub (push and pull requests), Google Drive (search and read), and Google Sheets (read and write cells).
 

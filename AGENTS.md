@@ -56,7 +56,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |
 | `README.md` | Short human intro |
 | `skills/bcc-prose/` | Prose cadence skill for agents |
-| `docs/fix-lists/` | Working to-do lists: `site-fix-list.md` (site design and features) and `prose-tics-fix-list.md` (AI-sounding wording in reports and site copy). These are the main copies. Update them after each merge |
+| `docs/fix-lists/` | Working to-do lists: `site-fix-list.md` (site design and features) and `prose-tics-fix-list.md` (AI-sounding wording in reports and site copy). These are the main copies. Update the fix lists in the same pull request that finishes an item |
 
 After you change CSS or JS, bump the `?v=` query on every HTML page that loads that file. GitHub Pages and browsers cache hard.
 
@@ -118,7 +118,7 @@ Five scores, 1–5: Theological Accuracy (highest weight), Christ-Exalting and G
 
 Overall: Excellent / Prefer, Strong, Acceptable with notes, Weak, Avoid.
 
-On Weak and Avoid only, the report adds Alternative song suggestions: three or four titles that cover the same theme, mixing songs already logged with songs not in the catalog. New titles still come from usable families. Omit that heading on every other label. See `RUBRIC.md`.
+On Weak and Avoid only, the report adds Alternative song suggestions: three or four titles that cover the same theme, mixing songs already logged with songs not in the catalog. New titles still come from usable sources. Omit that heading on every other label. See `RUBRIC.md`.
 
 Calibration Weak: *How Great Is Our God* (Tomlin / Cash / Reeves, CCLI 4348399).
 

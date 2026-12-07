@@ -80,6 +80,14 @@ songs.forEach((s, i) => {
     }
   }
 
+  if (grades.ERAS.indexOf(s.era) === -1) {
+    fail(
+      i, id,
+      "era " + JSON.stringify(s.era) + " is not on the official list (" + grades.ERAS.join(", ") +
+      "). Use one of those values. Ask Teddy before adding a new era to ERAS in lib/grades.js (the one place the list lives)."
+    );
+  }
+
   const scores = s.scores || {};
   grades.DIMENSIONS.forEach((dim) => {
     if (scores[dim.key] != null && !grades.isScore(scores[dim.key])) {

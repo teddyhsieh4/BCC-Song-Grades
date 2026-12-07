@@ -68,6 +68,34 @@ reportFiles.forEach((file) => {
   }
 });
 
+// Retired wording (data/retired-phrases.json). Scans every report file, plus TEMPLATE.md and README.md.
+const retiredPath = path.join(root, "data", "retired-phrases.json");
+if (fs.existsSync(retiredPath)) {
+  let retired = [];
+  try {
+    retired = JSON.parse(fs.readFileSync(retiredPath, "utf8")).phrases.map((p) => ({
+      rx: new RegExp(p.pattern, "i"),
+      use: p.use
+    }));
+  } catch (err) {
+    errors.push("data/retired-phrases.json: unreadable (" + err.message + ")");
+  }
+  const mdFiles = fs.existsSync(reportsDir) ? fs.readdirSync(reportsDir).filter((f) => f.endsWith(".md")) : [];
+  mdFiles.forEach((file) => {
+    fs.readFileSync(path.join(reportsDir, file), "utf8").split("\n").forEach((line, idx) => {
+      retired.forEach((p) => {
+        const m = line.match(p.rx);
+        if (m) {
+          fail(
+            "reports/" + file + ":" + (idx + 1),
+            "retired phrase " + JSON.stringify(m[0]) + ". Replace with " + p.use + " (see data/retired-phrases.json)"
+          );
+        }
+      });
+    });
+  });
+}
+
 let checked = 0;
 
 songs.forEach((s) => {

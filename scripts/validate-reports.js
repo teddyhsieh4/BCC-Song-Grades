@@ -106,6 +106,16 @@ songs.forEach((s) => {
     fail(s.id, "report has a forbidden Status line; remove it (publication is the file plus songs.json status)");
   }
 
+  const eraMatch = headerPart.match(/^- \*\*Era:\*\*\s*(.*)$/m);
+  const reportEra = eraMatch ? eraMatch[1].trim() : "";
+  if (!eraMatch || reportEra !== s.era) {
+    fail(
+      s.id,
+      "report Era line (" + JSON.stringify(reportEra || "missing") + ") does not match songs.json (" +
+      JSON.stringify(s.era) + "). Use the catalog era exactly."
+    );
+  }
+
   const h2s = [...md.matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim());
   const h2Lower = new Set(h2s.map((h) => h.toLowerCase()));
   REQUIRED_HEADINGS.forEach((req) => {

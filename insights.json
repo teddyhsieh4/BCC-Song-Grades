@@ -1,5 +1,5 @@
 {
-  "asOf": "6 Dec 2026",
+  "asOf": "7 Dec 2026",
   "uniqueSongs": 195,
   "highConfidence": 195,
   "graded": 164,
@@ -105,11 +105,11 @@
     },
     {
       "name": "Weak",
-      "count": 37
+      "count": 36
     },
     {
       "name": "Avoid",
-      "count": 3
+      "count": 4
     }
   ],
   "recommendationsByLogs": [
@@ -127,11 +127,11 @@
     },
     {
       "name": "Weak",
-      "count": 127
+      "count": 115
     },
     {
       "name": "Avoid",
-      "count": 24
+      "count": 36
     }
   ],
   "loggedGraded": 876,
@@ -191,7 +191,7 @@
       "id": "build-my-life",
       "timesLogged": 12,
       "writers": "Pat Barrett / Matt Redman / Brett Younker / Kirby Kaple / Karl Martin",
-      "recommendation": "Weak"
+      "recommendation": "Avoid"
     },
     {
       "title": "Living Hope",

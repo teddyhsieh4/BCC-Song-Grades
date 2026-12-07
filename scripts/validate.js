@@ -202,6 +202,69 @@ if (isLive) {
   }
 }
 
+// Banned ministries (AGENTS.md, RUBRIC.md): a Bethel, Hillsong, or Elevation
+// name on the copyright, publisher, or administrator line is a credit and means Avoid.
+// A writer's ministry ties on their own do not count. songs.json has no publisher,
+// copyright, or administrator field, so data/banned-ministries.json records the
+// credit line and is the source of truth. This check does not infer a credit from
+// writers or notes, and it does not edit songs.json.
+if (isLive) {
+  const bannedPath = path.join(path.dirname(abs), "data", "banned-ministries.json");
+  if (!fs.existsSync(bannedPath)) {
+    errors.push("data/banned-ministries.json: missing file");
+  } else {
+    let banned = null;
+    try {
+      banned = JSON.parse(fs.readFileSync(bannedPath, "utf8"));
+    } catch (err) {
+      errors.push("data/banned-ministries.json: invalid JSON (" + err.message + ")");
+    }
+    if (banned) {
+      const byId = new Map(songs.filter((s) => s && typeof s.id === "string").map((s) => [s.id, s]));
+      function entryId(entry) {
+        return typeof entry === "string" ? entry : entry && entry.id;
+      }
+      function entrySource(entry) {
+        return entry && typeof entry === "object" && entry.source ? entry.source : "";
+      }
+      const avoidEntries = banned.avoid || [];
+      const reviewedEntries = banned.reviewedNotBanned || [];
+      const avoidIds = new Set();
+      avoidEntries.forEach((entry) => {
+        const id = entryId(entry);
+        if (!id) {
+          errors.push("data/banned-ministries.json: avoid entry is missing an id");
+          return;
+        }
+        avoidIds.add(id);
+        const s = byId.get(id);
+        if (!s) {
+          errors.push("data/banned-ministries.json: unknown song id " + JSON.stringify(id));
+        } else if (s.status === "graded" && s.recommendation !== "Avoid") {
+          const source = entrySource(entry);
+          errors.push(
+            id + ": carries a Bethel, Hillsong, or Elevation credit on the copyright, publisher, or " +
+            "administrator line (data/banned-ministries.json) so it must be Avoid, but songs.json has " +
+            JSON.stringify(s.recommendation) +
+            (source ? ". Source: " + source : ".") +
+            " A writer's ministry ties on their own do not count. The grade change belongs in a separate " +
+            "grade PR; do not edit songs.json from this check. Get Teddy's ruling before changing either file."
+          );
+        }
+      });
+      reviewedEntries.forEach((entry) => {
+        const id = entryId(entry);
+        if (!id) {
+          errors.push("data/banned-ministries.json: reviewedNotBanned entry is missing an id");
+          return;
+        }
+        if (!byId.has(id)) errors.push("data/banned-ministries.json: unknown song id " + JSON.stringify(id));
+        if (avoidIds.has(id)) errors.push("data/banned-ministries.json: " + id + " is in both avoid and reviewedNotBanned");
+      });
+    }
+  }
+}
+
 // Score-set label consistency (data/ce-rulings.md): same five scores receive the same label
 // unless Teddy approves a written exception. Bethel Avoid songs are excluded.
 const APPROVED_LABEL_SPLITS = {};

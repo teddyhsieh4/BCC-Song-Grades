@@ -1,0 +1,35 @@
+{
+  "_about": "A Bethel, Hillsong, or Elevation name on the copyright, publisher, or administrator line is a credit and means Avoid. A writer's ministry ties on their own do not count. songs.json has no publisher, copyright, or administrator field, so the credit line recorded on each avoid entry here is the source of truth. scripts/validate.js enforces those listed credits; it does not infer a credit from the writers or notes fields, because those fields also record writer ties, historical credits, and contrasts. Do not add a publisher field to songs.json from this check.",
+  "avoid": [
+    {
+      "id": "build-my-life",
+      "source": "Hymnary / CCLI 7070345 copyright line names Bethel Music Publishing as publisher and administrator."
+    },
+    {
+      "id": "christ-is-risen",
+      "source": "Catalog notes: Bethel Music Publishing is on the song (Brian Johnson co-write)."
+    },
+    {
+      "id": "living-hope",
+      "source": "Catalog notes: Bethel Music Publishing holds half the song (Brian Johnson co-write)."
+    },
+    {
+      "id": "this-is-amazing-grace",
+      "source": "Catalog notes: Bethel Music Publishing is on the copyright line and Bethel Music recorded it."
+    }
+  ],
+  "reviewedNotBanned": [
+    {
+      "id": "10-000-reasons-bless-the-lord",
+      "source": "Original 2011 credits listed SHOUT! Music Publishing (Hillsong); current credits name Atlas Mountain Songs. Graded on the lyric (AGENTS.md)."
+    },
+    {
+      "id": "hallelujah-what-a-savior",
+      "source": "Catalog notes only contrast Hillsong 'Man of Sorrows' (2013). The listed work is the Bliss hymn; no Hillsong credit."
+    },
+    {
+      "id": "jesus-lord-of-heaven",
+      "source": "Catalog notes: Thirsty Moon River Publishing and Phil Wickham. No Bethel credit."
+    }
+  ]
+}

@@ -56,7 +56,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/ce-rulings.md` | Teddy's standing CE rulings, label consistency rules, and dated applications |
 | `README.md` | Short human intro |
 | `skills/bcc-prose/` | Prose cadence skill for agents |
-| `docs/fix-lists/` | Working to-do lists: `site-fix-list.md` (site design and features) and `prose-tics-fix-list.md` (AI-sounding wording in reports and site copy). These are the main copies. Update the fix lists in the same pull request that finishes an item |
+| `docs/fix-lists/` | Working to-do lists: `site-fix-list.md` (site design and features) `prose-tics-fix-list.md` (AI-sounding wording in reports and site copy), and `feature-ideas.md` (new features, with Teddy's decisions for them). These are the main copies. Update the fix lists in the same pull request that finishes an item |
 
 After you change CSS or JS, bump the `?v=` query on every HTML page that loads that file. GitHub Pages and browsers cache hard.
 

@@ -1,6 +1,6 @@
 # This Is Amazing Grace
 
-**Source:** published text of the catalog setting (Phil Wickham / Josh Farro / Jeremy Riddle, 2012). Lyrics and credits read 2026-11-23 from the Bethel Music song page, the PraiseCharts listings, and Hymnary.org.
+**Source:** published lyrics of the version listed in the catalog (Phil Wickham / Josh Farro / Jeremy Riddle, 2012). Lyrics and credits read 2026-11-23 from the Bethel Music song page, the PraiseCharts listings, and Hymnary.org.
 
 - **Slug:** this-is-amazing-grace
 - **Catalog ID:** this-is-amazing-grace

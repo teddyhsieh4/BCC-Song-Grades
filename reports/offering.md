@@ -1,6 +1,6 @@
 # Offering
 
-**Source:** published text of the catalog setting (Paul Baloche, © 2003 Integrity's Hosanna! Music). Lyrics and credits read 2026-11-23 from the publisher's song page (Integrity Worship) and the PraiseCharts and Hymnary.org listings.
+**Source:** published lyrics of the version listed in the catalog (Paul Baloche, © 2003 Integrity's Hosanna! Music). Lyrics and credits read 2026-11-23 from the publisher's song page (Integrity Worship) and the PraiseCharts and Hymnary.org listings.
 
 - **Slug:** offering
 - **Catalog ID:** offering

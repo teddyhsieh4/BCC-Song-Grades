@@ -1,6 +1,6 @@
 # You Alone Can Rescue
 
-**Source:** published text of the catalog setting (Matt Redman / Jonas Myrin, Thankyou Music). Lyrics and credits read 2026-11-23 from the PraiseCharts listings and the Worship Together song page.
+**Source:** published lyrics of the version listed in the catalog (Matt Redman / Jonas Myrin, Thankyou Music). Lyrics and credits read 2026-11-23 from the PraiseCharts listings and the Worship Together song page.
 
 - **Slug:** you-alone-can-rescue
 - **Catalog ID:** you-alone-can-rescue

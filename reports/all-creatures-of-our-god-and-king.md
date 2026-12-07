@@ -1,6 +1,6 @@
 # All Creatures of Our God and King
 
-**Source:** published text of the catalog setting (St. Francis of Assisi; tr. William H. Draper, 1225 / 1919, CCLI 807667). Text read 25 Oct 2026.
+**Source:** published lyrics of the version listed in the catalog (St. Francis of Assisi; tr. William H. Draper, 1225 / 1919, CCLI 807667). Text read 25 Oct 2026.
 
 - **Slug:** all-creatures-of-our-god-and-king
 - **Catalog ID:** all-creatures-of-our-god-and-king

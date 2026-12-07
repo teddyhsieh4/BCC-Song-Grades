@@ -1,6 +1,6 @@
 # How Great You Are
 
-**Source:** published text of the catalog setting (Joel Sczebel / Pat Sczebel, Sovereign Grace, 2012). Lyrics and credits read 2026-11-23 from Sovereign Grace Music and the PraiseCharts listings.
+**Source:** published lyrics of the version listed in the catalog (Joel Sczebel / Pat Sczebel, Sovereign Grace, 2012). Lyrics and credits read 2026-11-23 from Sovereign Grace Music and the PraiseCharts listings.
 
 - **Slug:** how-great-you-are
 - **Catalog ID:** how-great-you-are

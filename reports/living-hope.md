@@ -27,7 +27,7 @@ A chasm stood between the sinner and God. The God of ages stepped down, wore the
 
 **Avoid**
 
-Do not use it. The reason is the credit line. Brian Johnson is a co-writer, Bethel Music Publishing owns half the song, and this church’s rule is already written: a strong association with Bethel is automatic Avoid. The ministries on that short list are never to be used.
+Do not use it. The reason is the credit line. Brian Johnson is a co-writer, Bethel Music Publishing owns half the song, and this church’s rule is already written: a Bethel credit on a song means it is Avoid. Bethel, Hillsong, and Elevation are never used.
 
 The church has sung it for at least four years (12 logs in the 2023–2026 snapshot). That history is why the row is in the catalog, but it is no reason to keep the title in the rotation. Replace it with a resurrection-and-hope text that does not carry this credit.
 

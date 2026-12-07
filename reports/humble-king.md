@@ -1,6 +1,6 @@
 # Humble King
 
-**Source:** published text of the catalog setting (Brenton Brown / Vineyard Songs UK/Eire, CCLI 2650388). Read 18 November 2026.
+**Source:** published lyrics of the version listed in the catalog (Brenton Brown / Vineyard Songs UK/Eire, CCLI 2650388). Read 18 November 2026.
 
 - **Slug:** humble-king
 - **Catalog ID:** humble-king

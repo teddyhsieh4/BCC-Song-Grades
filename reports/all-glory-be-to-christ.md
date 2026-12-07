@@ -1,6 +1,6 @@
 # All Glory Be to Christ
 
-**Source:** published text of the catalog setting (Dustin Kensrue, 2012, CCLI 7004543). Text read 25 Oct 2026.
+**Source:** published lyrics of the version listed in the catalog (Dustin Kensrue, 2012, CCLI 7004543). Text read 25 Oct 2026.
 
 - **Slug:** all-glory-be-to-christ
 - **Catalog ID:** all-glory-be-to-christ

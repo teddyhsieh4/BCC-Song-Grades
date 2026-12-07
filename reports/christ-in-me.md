@@ -1,6 +1,6 @@
 # Christ in Me
 
-**Source:** published text of the catalog setting (Gary Garcia, 1976, CCLI 39056). No church chart was on file. Text read 25 Nov 2026.
+**Source:** published lyrics of the version listed in the catalog (Gary Garcia, 1976, CCLI 39056). No church chart was on file. Text read 25 Nov 2026.
 
 - **Slug:** christ-in-me
 - **Catalog ID:** christ-in-me

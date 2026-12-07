@@ -1,6 +1,6 @@
 # I Offer My Life
 
-**Source:** published text of the catalog setting (Don Moen / Claire Cloninger, 1994). Lyrics and credits read 2026-11-18 from the publisher's chart listings (PraiseCharts, Lifeway Worship) and printed charts.
+**Source:** published lyrics of the version listed in the catalog (Don Moen / Claire Cloninger, 1994). Lyrics and credits read 2026-11-18 from the publisher's chart listings (PraiseCharts, Lifeway Worship) and printed charts.
 
 - **Slug:** i-offer-my-life
 - **Catalog ID:** i-offer-my-life

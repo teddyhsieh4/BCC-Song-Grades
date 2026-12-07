@@ -156,7 +156,7 @@ The list is broad, but God's holiness and justice are absent, and the love line 
 
 ## Congregational Usefulness and Clarity: 3
 
-The room learns that creation displays God's power and wisdom, and verse 2 sends them to Job 38. The tune is well known. The song stops at creation, so the congregation learns nothing about how this God saves. That makes it a seeker-accessible song more than a teaching one.
+The room learns that creation displays God's power and wisdom, and verse 2 sends them to Job 38. The tune is well known. The song stops at creation, so the congregation learns nothing about how this God saves. That makes it easy to sing but light on teaching.
 
 ---
 

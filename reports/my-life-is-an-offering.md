@@ -1,6 +1,6 @@
 # My Life Is an Offering
 
-**Source:** published text of the catalog setting (Joel Sczebel / Pat Sczebel, Sovereign Grace, 2013). Lyrics and credits read 2026-11-24 from Sovereign Grace Music and the PraiseCharts listings.
+**Source:** published lyrics of the version listed in the catalog (Joel Sczebel / Pat Sczebel, Sovereign Grace, 2013). Lyrics and credits read 2026-11-24 from Sovereign Grace Music and the PraiseCharts listings.
 
 - **Slug:** my-life-is-an-offering
 - **Catalog ID:** my-life-is-an-offering

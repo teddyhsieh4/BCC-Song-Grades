@@ -25,7 +25,7 @@ Jesus is worthy of song, praise, and breath, the only One who can save, holy and
 
 ## Overall recommendation
 
-Avoid
+**Avoid**
 
 Do not use it. The reason is the credit line. Hymnary.org lists the copyright for CCLI 7070345 as Kaple Music, Capitol CMG Genesis, Housefires Sounds, Said and Done Music, sixsteps Music, Thankyou Music, worshiptogether.com songs, and Bethel Music Publishing, administered by Bethel Music Publishing and Capitol CMG Publishing. Bethel Music hosts the same song on Peace Vol. II. This church’s rule is already written: a Bethel credit on a song means Avoid.
 

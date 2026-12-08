@@ -115,6 +115,96 @@ async function init() {
   }
 }
 
+/* Workhorses and hidden gems: one box per grade.
+   "Often" and "rarely" are the top and bottom quarters of graded songs by times sung,
+   so the lines move as more songs are graded. */
+function lastYear(song) {
+  const years = String(song.yearsSeen || "").match(/\d{4}/g);
+  return years ? years[years.length - 1] : "";
+}
+
+function timesText(n) {
+  return n + (n === 1 ? " time" : " times");
+}
+
+function quarterCuts(songs) {
+  const t = songs.map((s) => s.timesLogged || 0).sort((a, b) => a - b);
+  if (!t.length) return { low: 0, high: 0 };
+  const at = (q) => t[Math.min(t.length - 1, Math.floor(q * t.length))];
+  return { low: at(0.25), high: at(0.75) };
+}
+
+/* Which songs each box lists: the ones worth a second look for that grade. */
+const BOX_WATCH = {
+  "Excellent / Prefer": { side: "rare", title: "Sung rarely" },
+  "Strong": { side: "rare", title: "Sung rarely" },
+  "Acceptable with notes": { side: "often", title: "Sung often" },
+  "Weak": { side: "often", title: "Sung often" },
+  "Avoid": { side: "often", title: "Sung often" }
+};
+
+async function initGradeBoxes() {
+  const host = document.getElementById("gradeboxes");
+  if (!host) return;
+  const res = await fetch("songs.json");
+  const all = await res.json();
+  const graded = all.filter((s) => s.status === "graded" && BCC_GRADES.isAllowedLabel(s.recommendation));
+  if (!graded.length) return;
+  const cuts = quarterCuts(graded);
+  const band = (s) => {
+    const n = s.timesLogged || 0;
+    if (n >= cuts.high) return "often";
+    if (n <= cuts.low) return "rare";
+    return "some";
+  };
+  const note = document.getElementById("box-note");
+  if (note) {
+    note.textContent += ` Often means ${cuts.high} or more times since 2018. Rarely means ${cuts.low} or fewer. Each line marks a quarter of the graded songs.`;
+  }
+
+  host.innerHTML = BCC_GRADES.OVERALL_LABELS.map((label) => {
+    const meta = BCC_GRADES.LABEL_META[label] || {};
+    const cls = meta.cls || "";
+    const songs = graded.filter((s) => s.recommendation === label);
+    const count = { often: 0, some: 0, rare: 0 };
+    songs.forEach((s) => { count[band(s)] += 1; });
+    const total = songs.length || 1;
+    const seg = (k) => count[k] ? `<i class="${k}" style="width:${(count[k] / total) * 100}%"></i>` : "";
+    const watch = BOX_WATCH[label];
+    const picks = songs
+      .filter((s) => band(s) === watch.side)
+      .sort((a, b) => watch.side === "often"
+        ? (b.timesLogged - a.timesLogged) || a.title.localeCompare(b.title)
+        : (a.timesLogged - b.timesLogged) || a.title.localeCompare(b.title));
+    const list = picks.length
+      ? `<details>
+          <summary>${esc(watch.title)}: ${picks.length} ${picks.length === 1 ? "song" : "songs"}</summary>
+          <ul class="boxsongs">${picks.map((s) => {
+            const last = lastYear(s);
+            return `<li><a href="song.html?id=${encodeURIComponent(s.id)}">
+              <span class="t">${esc(s.title)}</span>
+              <span class="m">${esc(timesText(s.timesLogged || 0))}${last ? "<br>last " + esc(last) : ""}</span>
+            </a></li>`;
+          }).join("")}</ul>
+        </details>`
+      : `<p class="none">${esc(watch.title)}: none.</p>`;
+    return `<section class="gradebox ${esc(cls)}" aria-label="${esc(label)}">
+      <div class="gradebox-head">
+        <span class="badge ${esc(cls)}">${esc(label)}</span>
+        <span class="gradebox-n">${songs.length}<small>${songs.length === 1 ? "song" : "songs"}</small></span>
+      </div>
+      <p class="gradebox-action">${esc(meta.action || "")}</p>
+      <div class="usebar" aria-hidden="true">${seg("often")}${seg("some")}${seg("rare")}</div>
+      <div class="usekey">
+        <span class="often">Often <b>${count.often}</b></span>
+        <span class="some">Sometimes <b>${count.some}</b></span>
+        <span class="rare">Rarely <b>${count.rare}</b></span>
+      </div>
+      ${list}
+    </section>`;
+  }).join("");
+}
+
 function familyInfoDialog() {
   const root = document.getElementById("family-info");
   const openBtn = document.getElementById("family-info-btn");
@@ -145,5 +235,6 @@ function familyInfoDialog() {
 
 document.addEventListener("DOMContentLoaded", () => {
   init();
+  initGradeBoxes();
   familyInfoDialog();
 });

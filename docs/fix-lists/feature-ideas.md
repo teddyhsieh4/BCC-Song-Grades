@@ -45,10 +45,6 @@ One chart a reader can change with a few controls:
 
 When the page opens, show the grade mix, counted by times sung, with every year side by side. Show percentages, and the actual counts on tap or hover. Label the current year "so far".
 
-### 3. Workhorses and hidden gems
-
-A scatter chart with one dot per graded song. Times sung runs along one side, and the grade runs along the other. Weak or Avoid songs sung often are candidates to retire, and Excellent or Strong songs sung rarely are candidates to bring back. Tapping a dot opens that song's page. Ask Teddy whether the grade axis should be the overall label or the average of the five scores. This works with the data the site has today, so it can be built before item 1 if Teddy wants.
-
 ### 4. Rubric category averages
 
 The average of each of the five rubric scores across the songs actually sung, weighted by times sung, with the same year and family filters as item 2. This shows which category is the church's weak spot.
@@ -70,4 +66,4 @@ A list or small chart of songs that dropped out after a given year, and songs th
 
 ## Done
 
-None yet.
+- **3. Workhorses and hidden gems** (Dec 2026, branch `claude/adoring-euler-7wdwxi`). A dot chart was tried first and dropped: the dots were too small to tap on a phone. Teddy chose five boxes instead, one per overall label in its label color. Each box gives the song count, the action line, and a bar showing how many of its songs are sung often, sometimes, or rarely. "Often" and "rarely" are the top and bottom quarters of graded songs by times sung, so the lines move as grading continues. Each box opens a list: rarely sung songs for Excellent / Prefer and Strong, often sung songs for Acceptable, Weak, and Avoid. Plain HTML and CSS; reads `songs.json` directly and does not change `insights.json`.

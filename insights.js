@@ -356,6 +356,7 @@ async function initMix() {
   initSetGrades();
   initGrids();
   initWriters();
+  initHighlights();
 }
 
 /* Rubric categories: the average of each of the five scores across graded
@@ -977,6 +978,8 @@ function initComing() {
    list because they only come round once a year. Needs the setlist file;
    without it the section is hidden. */
 const ROT_TOP = 10;
+/* The 12-month top list and the set-aside list, kept for the highlights. */
+let rotSummary = null;
 const ROT_GOOD = ["Excellent / Prefer", "Strong"];
 
 function rotSeason(occasions) {
@@ -1048,6 +1051,7 @@ function initRotation() {
   const seasonal = good.filter((p) => rotSeason(p.occasions));
   const gone = good.filter((p) => !rotSeason(p.occasions))
     .sort((a, b) => b.total - a.total || a.last.localeCompare(b.last) || a.song.title.localeCompare(b.song.title));
+  rotSummary = { top, gone };
   const topHost = document.getElementById("rot-top");
   if (topHost) {
     topHost.innerHTML = top.map((p) => rotItem(p.song,
@@ -1087,6 +1091,101 @@ function initRotation() {
     }
     foot.textContent = text;
   }
+}
+
+/* At a glance: four sentences at the top of Overview, each linking to the
+   section that explains it. Teddy approved the wording on 8 Dec 2026. The
+   wording describes what we sing; it does not tell anyone what to sing.
+   Like Rotation health, everything follows asOf in data/setlists.json.
+   1. Share of times sung this year that were Excellent / Prefer or Strong,
+      with last year's share.
+   2. Weak or Avoid songs in the 12-month top 10 (Rotation health).
+   3. Excellent / Prefer and Strong songs not sung in over a year.
+   4. New and Back counts for this year (Coming and going). */
+const HL_GOOD = ["Excellent / Prefer", "Strong"];
+const HL_WEAK = ["Weak", "Avoid"];
+
+function hlPlural(n, one, many) { return n + " " + (n === 1 ? one : many); }
+
+function hlJoin(items) {
+  if (items.length <= 1) return items.join("");
+  if (items.length === 2) return items[0] + " and " + items[1];
+  return items.slice(0, -1).join(", ") + ", and " + items[items.length - 1];
+}
+
+function hlYearShare(year) {
+  let total = 0;
+  let good = 0;
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  mixServices.forEach((day) => {
+    const date = String(day.date || "");
+    if (date > mixAsOf || date.slice(0, 4) !== String(year)) return;
+    (day.songs || []).forEach((id) => {
+      const song = byId[id];
+      if (!song) return;
+      total += 1;
+      if (song.status === "graded" && HL_GOOD.indexOf(song.recommendation) !== -1) good += 1;
+    });
+  });
+  return total ? Math.round((good / total) * 100) : null;
+}
+
+function initHighlights() {
+  const section = document.getElementById("hl-section");
+  const host = document.getElementById("hl-list");
+  if (!section || !host || !mixServices || !rotSummary || !cgData) return;
+  const year = cgData.latest;
+  const yearText = year + " so far";
+  const items = [];
+
+  const now = hlYearShare(year);
+  if (now !== null) {
+    const before = hlYearShare(year - 1);
+    items.push({
+      href: "year-by-year",
+      text: now + "% of what we sang in " + yearText + " was Excellent / Prefer or Strong" +
+        (before === null ? "." : " (" + before + "% in " + (year - 1) + ").")
+    });
+  }
+
+  const weak = rotSummary.top.filter((p) => p.song.status === "graded" && HL_WEAK.indexOf(p.song.recommendation) !== -1);
+  items.push({
+    href: "rot-section",
+    text: weak.length
+      ? hlJoin(weak.map((p) => p.song.title + " (" + p.song.recommendation + ")")) +
+        (weak.length === 1 ? " is" : " are") + " among our " + ROT_TOP + " most sung songs in the last 12 months."
+      : "None of our " + ROT_TOP + " most sung songs in the last 12 months is graded Weak or Avoid."
+  });
+
+  const gone = rotSummary.gone;
+  items.push({
+    href: "rot-section",
+    text: !gone.length
+      ? "Every Excellent / Prefer and Strong song has been sung in the last year."
+      : gone.length === 1
+        ? "1 Excellent / Prefer or Strong song hasn’t been sung in over a year: " + gone[0].song.title + "."
+        : gone.length + " Excellent / Prefer and Strong songs haven’t been sung in over a year, led by " + gone[0].song.title + "."
+  });
+
+  const cell = cgData.cells[year];
+  if (cell) {
+    const nNew = cell.new.length;
+    const nBack = cell.back.length;
+    items.push({
+      href: "coming-and-going",
+      text: (nNew === 1 ? "1 song was" : (nNew ? nNew : "No") + " songs were") + " new in " + yearText + ", and " +
+        (nBack === 0 ? "none came" : nBack + " came") + " back after two or more years away."
+    });
+  }
+
+  /* Each link keeps this page's own path and query, so tapping it only
+     changes the hash and the tabs open the section without a reload.
+     A bare "#id" would follow the <base> tag to the site root. */
+  const here = location.pathname + location.search + "#";
+  host.innerHTML = items.map((it) =>
+    `<li><a href="${esc(here + it.href)}"><span>${esc(it.text)}</span><span class="go" aria-hidden="true">›</span></a></li>`).join("");
+  section.hidden = false;
 }
 
 /* Most sung writers. The writers field is free text, so names are cleaned

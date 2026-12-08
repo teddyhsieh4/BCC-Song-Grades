@@ -36,7 +36,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 |---|---|
 | `index.html` | Catalog (default page) |
 | `rubric.html` | Human-readable rubric |
-| `insights.html` | Insights in four tabs (Overview, What we sing, Over time, Where songs come from): grade mix, rotation, setlist history, family / era, and writer charts |
+| `insights.html` | Insights in four tabs (Overview, What we sing, Over time, Where songs come from): highlights, grade mix, rotation, setlist history, family / era, and writer charts |
 | `song.html` | One song. Reads `?id=` from `songs.json` |
 | `style.css` | Navy bulletin theme |
 | `gate.js` | Client-side password. Hash only. Never commit the plaintext |

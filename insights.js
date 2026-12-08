@@ -356,6 +356,7 @@ async function initMix() {
   drawMix();
   initComing();
   initCats();
+  initSetGrades();
   initGrids();
 }
 
@@ -480,6 +481,145 @@ function initCats() {
     famSel.addEventListener("change", drawCats);
   }
   drawCats();
+}
+
+/* Setlist grades: one score per service day in data/setlists.json.
+   A song's score is the average of its five rubric scores; a set's score is
+   the average of its graded songs. A set is scored only when at least 3 of
+   every 4 songs in it are graded. Ties go to the more recent set. Needs the
+   setlist file; without it the section is hidden. */
+const SG_SHOW = 5;
+const SG_OCCASION = {
+  christmas: "Christmas",
+  "good-friday": "Good Friday",
+  easter: "Easter",
+  pp: "Praise & Prayer",
+  retreat: "Retreat",
+  "new-year": "New Year’s Eve"
+};
+const SG_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+let sgSets = [];
+
+function sgSongScore(song) {
+  if (!song || song.status !== "graded") return null;
+  const scores = song.scores || {};
+  if (!BCC_GRADES.DIMENSIONS.every((d) => BCC_GRADES.isScore(scores[d.key]))) return null;
+  return BCC_GRADES.DIMENSIONS.reduce((sum, d) => sum + scores[d.key], 0) / BCC_GRADES.DIMENSIONS.length;
+}
+
+function sgDate(iso) {
+  const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return String(iso || "");
+  return Number(m[3]) + " " + SG_MONTHS[Number(m[2]) - 1] + " " + m[1];
+}
+
+function sgBuild() {
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  return mixServices.map((day) => {
+    const songs = (day.songs || []).filter((id) => byId[id]).map((id) => {
+      const song = byId[id];
+      return { song, score: sgSongScore(song) };
+    });
+    const graded = songs.filter((e) => e.score !== null);
+    const avg = graded.length ? graded.reduce((sum, e) => sum + e.score, 0) / graded.length : 0;
+    return {
+      date: String(day.date || ""),
+      year: String(day.date || "").slice(0, 4),
+      occasion: day.occasion || "",
+      songs,
+      graded: graded.length,
+      scored: songs.length > 0 && graded.length * 4 >= songs.length * 3,
+      avg
+    };
+  });
+}
+
+function sgMeter(avg) {
+  const w = Math.max(0, Math.min(100, ((avg - BCC_GRADES.SCORE_MIN) / (BCC_GRADES.SCORE_MAX - BCC_GRADES.SCORE_MIN)) * 100));
+  return `<span class="meter" aria-hidden="true"><i class="cat" style="width:${w.toFixed(1)}%"></i></span>`;
+}
+
+function sgRow(set) {
+  const occ = SG_OCCASION[set.occasion];
+  const sub = (occ ? occ + " · " : "") + set.graded + " of " + set.songs.length + " graded";
+  const items = set.songs.map((e) => {
+    const s = e.song;
+    const right = e.score === null ? "" : e.score.toFixed(1);
+    return `<li><a href="song.html?id=${encodeURIComponent(s.id)}">
+      <span class="t">${esc(s.title)}<span class="cg-tags"><span class="badge ${esc(badgeClass(s))}">${esc(statusLabel(s))}</span></span></span>
+      <span class="m">${esc(right)}</span>
+    </a></li>`;
+  }).join("");
+  return `<details class="sgrow">
+    <summary aria-label="${esc(sgDate(set.date) + (occ ? ", " + occ : "") + ": " + set.avg.toFixed(1) + " out of 5, " + set.graded + " of " + set.songs.length + " songs graded")}">
+      <span class="sg-date">${esc(sgDate(set.date))}<small>${esc(sub)}</small></span>
+      ${sgMeter(set.avg)}
+      <span class="sg-score">${esc(set.avg.toFixed(1))}</span>
+    </summary>
+    <ul class="boxsongs cg-songs">${items}</ul>
+  </details>`;
+}
+
+function drawSetGrades() {
+  const yearSel = document.getElementById("sg-year");
+  const year = yearSel ? yearSel.value : "";
+  const years = catYears();
+  const latest = years[years.length - 1];
+  const when = year ? (year === latest ? "in " + year + " so far" : "in " + year) : "across all years";
+  const inYear = sgSets.filter((s) => !year || s.year === year);
+  const scored = inYear.filter((s) => s.scored);
+  const best = document.getElementById("sg-best");
+  const worst = document.getElementById("sg-worst");
+  const summary = document.getElementById("sg-summary");
+  const foot = document.getElementById("sg-foot");
+  if (!scored.length) {
+    if (best) best.innerHTML = "";
+    if (worst) worst.innerHTML = "";
+    if (summary) summary.textContent = "No set " + when + " has enough graded songs for a score yet.";
+    if (foot) foot.textContent = "";
+    return;
+  }
+  const mean = scored.reduce((sum, s) => sum + s.avg, 0) / scored.length;
+  if (summary) {
+    summary.innerHTML = "Average set " + esc(when) + ": <b>" + esc(mean.toFixed(1)) + " out of 5</b>";
+  }
+  const newer = (a, b) => b.date.localeCompare(a.date);
+  const high = scored.slice().sort((a, b) => b.avg - a.avg || newer(a, b));
+  /* With fewer than ten scored sets, split them so no set shows in both lists. */
+  const nBest = Math.min(SG_SHOW, Math.ceil(scored.length / 2));
+  const topSets = high.slice(0, nBest);
+  const rest = high.slice(nBest).sort((a, b) => a.avg - b.avg || newer(a, b));
+  const lowSets = rest.slice(0, SG_SHOW);
+  if (best) best.innerHTML = topSets.map(sgRow).join("");
+  if (worst) worst.innerHTML = lowSets.length ? lowSets.map(sgRow).join("") : `<p class="chart-note">No other sets to compare yet.</p>`;
+  if (foot) {
+    const left = inYear.length - scored.length;
+    const setWord = (n) => n === 1 ? "set" : "sets";
+    let text = scored.length + " of " + inYear.length + " " + setWord(inYear.length) + " " + when + " have a score.";
+    if (left) text += " The other " + left + " still have too many songs without a grade.";
+    text += " Ties go to the more recent set.";
+    foot.textContent = text;
+  }
+}
+
+function initSetGrades() {
+  const section = document.getElementById("sg-section");
+  if (!section) return;
+  if (!mixServices || !mixSongs.length) {
+    section.hidden = true;
+    return;
+  }
+  sgSets = sgBuild();
+  const yearSel = document.getElementById("sg-year");
+  const years = catYears();
+  if (yearSel) {
+    const latest = years[years.length - 1];
+    yearSel.innerHTML = `<option value="">All years</option>` + years.map((y) =>
+      `<option value="${esc(y)}">${esc(y === latest ? y + " so far" : y)}</option>`).join("");
+    yearSel.addEventListener("change", drawSetGrades);
+  }
+  drawSetGrades();
 }
 
 /* Grades by family and era: two grids, one row per family or era, one

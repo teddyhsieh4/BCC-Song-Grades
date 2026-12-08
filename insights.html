@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=39">
+  <link rel="stylesheet" href="style.css?v=40">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -104,6 +104,20 @@ try {
   <p class="cat-lowest" id="cat-lowest"></p>
   <div class="chart cats" id="cat-bars"></div>
   <p class="chart-note" id="cat-foot"></p>
+
+  <section id="sg-section">
+  <h2>Setlist grades</h2>
+  <p class="chart-note">Each song’s score is the average of its five rubric scores. A set’s score is the average of its graded songs, out of 5. A set gets a score once at least 3 of every 4 songs in it are graded. Tap a set to see its songs.</p>
+  <div class="cat-filters">
+    <label>Year <select id="sg-year"></select></label>
+  </div>
+  <p class="cat-lowest" id="sg-summary"></p>
+  <h3 class="sg-head">Strongest sets</h3>
+  <div class="sg-sets" id="sg-best"></div>
+  <h3 class="sg-head">Weakest sets</h3>
+  <div class="sg-sets" id="sg-worst"></div>
+  <p class="chart-note" id="sg-foot"></p>
+  </section>
 
   <h2>Grades by family and era</h2>
   <p class="chart-note" id="xg-note">Each row is one song family or one era of writing. Numbers are songs, each counted once. Darker cells hold a bigger share of their row. Tap a number to see the songs.</p>
@@ -194,6 +208,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=22"></script>
+<script src="insights.js?v=23"></script>
 </body>
 </html>

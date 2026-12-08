@@ -257,6 +257,25 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .catline .c { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
 .catline.low .label, .catline.low .c { color: var(--blue); font-weight: 650; }
 .meter > i.cat { background: var(--blue); }
+/* Setlist grades (Insights). One row per set; the bar runs on the 1 to 5 score scale. */
+#sg-section[hidden] { display: none; }
+.prose h3.sg-head { margin: 1.2rem 0 0.2rem; font-size: 1rem; color: var(--navy); }
+.sg-sets { max-width: 40rem; }
+.sgrow { border-bottom: 1px solid var(--rule); }
+.sgrow > summary {
+  list-style: none; cursor: pointer; display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 2.4rem; gap: 0.6rem; align-items: center;
+  min-height: 2.75rem; padding: 0.35rem 0.2rem;
+}
+.sgrow > summary::-webkit-details-marker { display: none; }
+.sg-date { font-weight: 650; color: var(--navy); font-variant-numeric: tabular-nums; line-height: 1.2; font-size: 0.95rem; }
+.sg-date small { display: block; font-weight: 400; color: var(--muted); font-size: 0.78rem; }
+.sg-score { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
+.sgrow[open] > summary .sg-date { color: var(--blue); }
+.sgrow .boxsongs { list-style: none; margin: 0 0 0.6rem; padding: 0 0 0 0.6rem; border-left: 3px solid var(--rule); }
+.sgrow .boxsongs li:first-child { border-top: 0; }
+@media (max-width: 420px) {
+  .sgrow > summary { grid-template-columns: 7.6rem minmax(0, 1fr) 2.1rem; gap: 0.45rem; }
+}
 /* Grades by family and era (Insights). Cells are shaded by share of the row via --xg-a. */
 .vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .xgrid { margin: 0.9rem 0 0.4rem; max-width: 44rem; }

@@ -263,7 +263,7 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .sg-sets { max-width: 40rem; }
 .sgrow { border-bottom: 1px solid var(--rule); }
 .sgrow > summary {
-  list-style: none; cursor: pointer; display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 2.4rem; gap: 0.6rem; align-items: center;
+  list-style: none; cursor: pointer; display: grid; grid-template-columns: 13rem minmax(0, 1fr) 2.4rem; gap: 0.8rem; align-items: center;
   min-height: 2.75rem; padding: 0.35rem 0.2rem;
 }
 .sgrow > summary::-webkit-details-marker { display: none; }
@@ -273,6 +273,11 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .sgrow[open] > summary .sg-date { color: var(--blue); }
 .sgrow .boxsongs { list-style: none; margin: 0 0 0.6rem; padding: 0 0 0 0.6rem; border-left: 3px solid var(--rule); }
 .sgrow .boxsongs li:first-child { border-top: 0; }
+/* The note under a list sits clear of its last row. */
+.sg-sets + .chart-note, .prose ul.rot-list + .chart-note { margin: 0.9rem 0 2rem; }
+@media (max-width: 720px) {
+  .sgrow > summary { grid-template-columns: 9.5rem minmax(0, 1fr) 2.4rem; gap: 0.6rem; }
+}
 @media (max-width: 420px) {
   .sgrow > summary { grid-template-columns: 7.6rem minmax(0, 1fr) 2.1rem; gap: 0.45rem; }
 }

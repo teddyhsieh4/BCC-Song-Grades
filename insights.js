@@ -1105,8 +1105,6 @@ function initRotation() {
 const HL_GOOD = ["Excellent / Prefer", "Strong"];
 const HL_WEAK = ["Weak", "Avoid"];
 
-function hlPlural(n, one, many) { return n + " " + (n === 1 ? one : many); }
-
 function hlJoin(items) {
   if (items.length <= 1) return items.join("");
   if (items.length === 2) return items[0] + " and " + items[1];

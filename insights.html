@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=34">
+  <link rel="stylesheet" href="style.css?v=35">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -74,6 +74,16 @@ try {
   <h2>Workhorses and hidden gems</h2>
   <p class="chart-note" id="box-note">Each box is one grade. The bar shows how many of its songs we sing often, sometimes, or rarely. Tap a box’s list to see the songs worth a look: strong songs we seldom sing, and weaker songs we sing a lot.</p>
   <div class="gradeboxes" id="gradeboxes"></div>
+  <h2>Year by year</h2>
+  <p class="chart-note">Each bar is one year of setlists. Every song we sang that year counts once, however often we sang it. Tap a year for exact numbers.</p>
+  <div class="mix-switch" role="group" aria-label="Group the years by">
+    <button type="button" data-mix="grade" aria-pressed="true">Grade</button>
+    <button type="button" data-mix="family" aria-pressed="false">Song family</button>
+    <button type="button" data-mix="era" aria-pressed="false">Era of writing</button>
+  </div>
+  <div class="mix-legend" id="mix-legend"></div>
+  <div class="chart mix" id="mix-years"></div>
+  <p class="chart-note" id="mix-foot"></p>
 
   <div class="note">Family follows who wrote the text, even when another artist recorded or arranged it. The i button next to “By song family” explains each label.</div>
 
@@ -152,6 +162,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=17"></script>
+<script src="insights.js?v=18"></script>
 </body>
 </html>

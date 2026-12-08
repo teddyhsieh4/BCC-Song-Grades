@@ -205,6 +205,117 @@ async function initGradeBoxes() {
   }).join("");
 }
 
+/* Year by year: one 100% bar per calendar year. Each song counts once in
+   every year listed in its yearsSeen. A count by times sung needs per-Sunday
+   setlist data, which the site does not have yet. */
+const MIX_FAMILY_FOLD = {
+  "Chorus medley": "Chorus",
+  "Hymn / Christmas": "Hymn",
+  "Shane & Shane / Worship Initiative": "Modern hymn"
+};
+const MIX_FAMILIES = ["Modern", "Hymn", "Sovereign Grace", "Chorus", "Modern hymn", "Vineyard", "CityAlight", "Getty"];
+const MIX_NOT_GRADED = "Not graded yet";
+let mixSongs = [];
+let mixMode = "grade";
+
+function mixGroups(mode) {
+  if (mode === "grade") {
+    return BCC_GRADES.OVERALL_LABELS.map((name) => ({ name, cls: "g-" + BCC_GRADES.LABEL_META[name].cls }))
+      .concat([{ name: MIX_NOT_GRADED, cls: "g-wait" }]);
+  }
+  if (mode === "family") {
+    return MIX_FAMILIES.map((name, i) => ({ name, cls: "f" + (i + 1) }));
+  }
+  return BCC_GRADES.ERAS.map((name, i) => ({ name, cls: name === "Unknown / traditional" ? "g-wait" : "f" + (i + 1) }));
+}
+
+function mixKey(song, mode) {
+  if (mode === "grade") {
+    return song.status === "graded" && BCC_GRADES.isAllowedLabel(song.recommendation) ? song.recommendation : MIX_NOT_GRADED;
+  }
+  if (mode === "family") return MIX_FAMILY_FOLD[song.family] || song.family;
+  return song.era || "Unknown / traditional";
+}
+
+function pctText(n, total) {
+  if (!total || !n) return "0%";
+  const p = (n / total) * 100;
+  return p < 1 ? "<1%" : Math.round(p) + "%";
+}
+
+function drawMix() {
+  const host = document.getElementById("mix-years");
+  const legend = document.getElementById("mix-legend");
+  if (!host || !mixSongs.length) return;
+  const groups = mixGroups(mixMode);
+  const years = {};
+  mixSongs.forEach((song) => {
+    const key = mixKey(song, mixMode);
+    (String(song.yearsSeen || "").match(/\d{4}/g) || []).forEach((y) => {
+      years[y] = years[y] || {};
+      years[y][key] = (years[y][key] || 0) + 1;
+    });
+  });
+  const list = Object.keys(years).sort();
+  const latest = list[list.length - 1];
+  /* Drop groups no year uses, so the legend only names what is drawn. */
+  const used = groups.filter((g) => list.some((y) => years[y][g.name]));
+  if (legend) {
+    legend.innerHTML = used.map((g) => `<span><i class="mix-sw ${esc(g.cls)}"></i>${esc(g.name)}</span>`).join("");
+  }
+  host.innerHTML = list.map((y) => {
+    const counts = years[y];
+    const total = used.reduce((sum, g) => sum + (counts[g.name] || 0), 0);
+    const label = y === latest ? y + " so far" : y;
+    const segs = used.map((g) => {
+      const n = counts[g.name] || 0;
+      if (!n) return "";
+      const w = (n / total) * 100;
+      const text = w >= 9 ? `<b>${esc(pctText(n, total))}</b>` : "";
+      return `<i class="mix-seg ${esc(g.cls)}" style="flex-grow:${n}" title="${esc(g.name + ": " + pctText(n, total))}">${text}</i>`;
+    }).join("");
+    const rows = used.map((g) => {
+      const n = counts[g.name] || 0;
+      return `<tr><th scope="row"><i class="mix-sw ${esc(g.cls)}"></i>${esc(g.name)}</th><td>${esc(pctText(n, total))}</td><td>${n}</td></tr>`;
+    }).join("");
+    return `<details class="mixrow">
+      <summary>
+        <span class="mix-year">${esc(label)}<small>${total} songs</small></span>
+        <span class="mix-bar" aria-hidden="true">${segs}</span>
+      </summary>
+      <table class="mix-table">
+        <thead><tr><th scope="col">${esc(label)}</th><th scope="col">Share</th><th scope="col">Songs</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </details>`;
+  }).join("");
+  const foot = document.getElementById("mix-foot");
+  if (foot) {
+    foot.textContent = mixMode === "family"
+      ? "Small families are folded in: Chorus medley into Chorus, Hymn / Christmas into Hymn, and Shane & Shane / Worship Initiative into Modern hymn."
+      : mixMode === "era"
+        ? "Era follows when the words were written, not when the arrangement was made. Eras run oldest to newest from left to right."
+        : "Songs without a published report show in gray, so the colored share will grow as grading continues.";
+  }
+}
+
+async function initMix() {
+  const host = document.getElementById("mix-years");
+  if (!host) return;
+  const res = await fetch("songs.json");
+  mixSongs = await res.json();
+  document.querySelectorAll(".mix-switch button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      mixMode = btn.getAttribute("data-mix");
+      document.querySelectorAll(".mix-switch button").forEach((b) => {
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      drawMix();
+    });
+  });
+  drawMix();
+}
+
 function familyInfoDialog() {
   const root = document.getElementById("family-info");
   const openBtn = document.getElementById("family-info-btn");
@@ -236,5 +347,6 @@ function familyInfoDialog() {
 document.addEventListener("DOMContentLoaded", () => {
   init();
   initGradeBoxes();
+  initMix();
   familyInfoDialog();
 });

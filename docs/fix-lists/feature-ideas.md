@@ -45,6 +45,12 @@ One chart a reader can change with a few controls:
 
 When the page opens, show the grade mix, counted by times sung, with every year side by side. Show percentages, and the actual counts on tap or hover. Label the current year "so far".
 
+**Part done (Dec 2026, branch `claude/insights-year-mix`).** Insights has a "Year by year" chart: one 100% bar per calendar year, with a Grade / Song family / Era of writing switch. Tapping a year opens a table of shares and counts. The latest year reads "so far". It counts each song once per year it appears in `yearsSeen`, so it works without the setlist import. Teddy chose to fold "Shane & Shane / Worship Initiative" into "Modern hymn" in this chart (with "Chorus medley" into "Chorus" and "Hymn / Christmas" into "Hymn"); the existing "By song family" chart is unchanged. Family and era share the eight-color set checked for color blindness; grades keep the `LABEL_META` colors. Still to do after item 1: the "by times sung" count.
+
+### 3. Workhorses and hidden gems
+
+A scatter chart with one dot per graded song. Times sung runs along one side, and the grade runs along the other. Weak or Avoid songs sung often are candidates to retire, and Excellent or Strong songs sung rarely are candidates to bring back. Tapping a dot opens that song's page. Ask Teddy whether the grade axis should be the overall label or the average of the five scores. This works with the data the site has today, so it can be built before item 1 if Teddy wants.
+
 ### 4. Rubric category averages
 
 The average of each of the five rubric scores across the songs actually sung, weighted by times sung, with the same year and family filters as item 2. This shows which category is the church's weak spot.

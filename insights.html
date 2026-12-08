@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=43">
+  <link rel="stylesheet" href="style.css?v=44">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -56,6 +56,13 @@ try {
   <p class="kicker">Repertoire snapshot · as of <span id="n-asof">7 Dec 2026</span></p>
   <h1>Insights</h1>
   <p class="lede">These numbers come from the setlists. They show how often we sing a song. The grade charts count only songs with a published report.</p>
+  <div class="ins-tabs" role="tablist" aria-label="Insights sections">
+    <button type="button" role="tab" id="tabbtn-overview" aria-controls="tab-overview" aria-selected="true" tabindex="0" data-tab="overview">Overview</button>
+    <button type="button" role="tab" id="tabbtn-what-we-sing" aria-controls="tab-what-we-sing" aria-selected="false" tabindex="-1" data-tab="what-we-sing">What we sing</button>
+    <button type="button" role="tab" id="tabbtn-over-time" aria-controls="tab-over-time" aria-selected="false" tabindex="-1" data-tab="over-time">Over time</button>
+    <button type="button" role="tab" id="tabbtn-where-songs-come-from" aria-controls="tab-where-songs-come-from" aria-selected="false" tabindex="-1" data-tab="where-songs-come-from">Where songs come from</button>
+  </div>
+  <section class="ins-panel" role="tabpanel" id="tab-overview" aria-labelledby="tabbtn-overview">
   <div class="stats">
     <div class="stat"><b id="n-songs">228</b><span>Unique songs</span></div>
     <div class="stat"><b id="n-graded">0</b><span>Graded so far</span></div>
@@ -77,9 +84,41 @@ try {
     <p class="chart-note">Songs not yet graded account for another <span id="n-logged-notgraded">343</span> of the <span id="n-logged-all">2483</span> times sung (<span id="n-logged-notgraded-pct">14%</span>), so this mix will shift as grading continues.</p>
   </div>
 
+  <h2>By rubric category</h2>
+  <p class="chart-note">The average score in each of the five rubric categories, out of 5. A song counts once for each day we sang it, so the songs we sing most weigh most.</p>
+  <div class="cat-filters">
+    <label>Year <select id="cat-year"></select></label>
+    <label>Song family <select id="cat-family"></select></label>
+  </div>
+  <p class="cat-lowest" id="cat-lowest"></p>
+  <div class="chart cats" id="cat-bars"></div>
+  <p class="chart-note" id="cat-foot"></p>
+
+  </section>
+
+  <section class="ins-panel" role="tabpanel" id="tab-what-we-sing" aria-labelledby="tabbtn-what-we-sing" hidden>
   <h2>Workhorses and hidden gems</h2>
   <p class="chart-note" id="box-note">Each box is one grade. The bar shows how many of its songs we sing often, sometimes, or rarely. Tap a box’s list to see the songs worth a look: strong songs we seldom sing, and weaker songs we sing a lot.</p>
   <div class="gradeboxes" id="gradeboxes"></div>
+
+  <section id="rot-section">
+  <h2>Rotation health</h2>
+  <p class="chart-note" id="rot-note">Which songs we have leaned on most in the last 12 months, and which good songs have slipped out of use. A song counts once for each day we sang it.</p>
+  <h3 class="sg-head">Most sung</h3>
+  <div class="mix-switch" role="group" aria-label="Most sung over">
+    <button type="button" data-rot="top" aria-pressed="true">Last 12 months</button>
+    <button type="button" data-rot="all" aria-pressed="false">All time</button>
+  </div>
+  <ul class="boxsongs cg-songs rot-list" id="rot-top"></ul>
+  <ul class="boxsongs cg-songs rot-list" id="rot-all" hidden></ul>
+  <h3 class="sg-head">Good songs not sung in over a year</h3>
+  <p class="chart-note rot-sub">Excellent / Prefer and Strong songs, most familiar first. These are the easiest to bring back.</p>
+  <ul class="boxsongs cg-songs rot-list" id="rot-gone"></ul>
+  <p class="chart-note" id="rot-foot"></p>
+  </section>
+  </section>
+
+  <section class="ins-panel" role="tabpanel" id="tab-over-time" aria-labelledby="tabbtn-over-time" hidden>
   <h2>Year by year</h2>
   <p class="chart-note" id="mix-note">Each bar is one year of setlists. A song counts once for each day we sang it, so the songs we sing most weigh most. Tap a year for exact numbers.</p>
   <div class="mix-switch" role="group" aria-label="Group the years by">
@@ -101,32 +140,6 @@ try {
   <div class="xg-list" id="cg-list" aria-live="polite"></div>
   <p class="chart-note" id="cg-foot"></p>
 
-  <section id="rot-section">
-  <h2>Rotation health</h2>
-  <p class="chart-note" id="rot-note">Which songs we have leaned on most in the last 12 months, and which good songs have slipped out of use. A song counts once for each day we sang it.</p>
-  <h3 class="sg-head">Most sung</h3>
-  <div class="mix-switch" role="group" aria-label="Most sung over">
-    <button type="button" data-rot="top" aria-pressed="true">Last 12 months</button>
-    <button type="button" data-rot="all" aria-pressed="false">All time</button>
-  </div>
-  <ul class="boxsongs cg-songs rot-list" id="rot-top"></ul>
-  <ul class="boxsongs cg-songs rot-list" id="rot-all" hidden></ul>
-  <h3 class="sg-head">Good songs not sung in over a year</h3>
-  <p class="chart-note rot-sub">Excellent / Prefer and Strong songs, most familiar first. These are the easiest to bring back.</p>
-  <ul class="boxsongs cg-songs rot-list" id="rot-gone"></ul>
-  <p class="chart-note" id="rot-foot"></p>
-  </section>
-
-  <h2>By rubric category</h2>
-  <p class="chart-note">The average score in each of the five rubric categories, out of 5. A song counts once for each day we sang it, so the songs we sing most weigh most.</p>
-  <div class="cat-filters">
-    <label>Year <select id="cat-year"></select></label>
-    <label>Song family <select id="cat-family"></select></label>
-  </div>
-  <p class="cat-lowest" id="cat-lowest"></p>
-  <div class="chart cats" id="cat-bars"></div>
-  <p class="chart-note" id="cat-foot"></p>
-
   <section id="sg-section">
   <h2>Setlist grades</h2>
   <p class="chart-note">Each song’s score is the average of its five rubric scores. A set’s score is the average of its graded songs, out of 5. A set gets a score once at least 3 of every 4 songs in it are graded. Tap a set to see its songs.</p>
@@ -140,7 +153,9 @@ try {
   <div class="sg-sets" id="sg-worst"></div>
   <p class="chart-note" id="sg-foot"></p>
   </section>
+  </section>
 
+  <section class="ins-panel" role="tabpanel" id="tab-where-songs-come-from" aria-labelledby="tabbtn-where-songs-come-from" hidden>
   <h2 class="with-info">Grades by family and era
     <button type="button" class="info-btn" id="family-info-btn" title="What the family labels mean" aria-label="What the family labels mean" aria-haspopup="dialog" aria-controls="family-info">i</button>
   </h2>
@@ -160,6 +175,7 @@ try {
   <p class="chart-note">The 15 writers whose songs we sing most. A co-written song counts for each of its writers. The score is the average of the writer’s graded songs, each counted once, out of 5. Tap a writer to see their songs.</p>
   <div class="sg-sets" id="wr-list"></div>
   <p class="chart-note" id="wr-foot"></p>
+  </section>
   </section>
 
 </article>
@@ -226,6 +242,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=28"></script>
+<script src="insights.js?v=29"></script>
 </body>
 </html>

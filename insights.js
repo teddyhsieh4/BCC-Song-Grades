@@ -1005,12 +1005,19 @@ function rotItem(song, meta) {
 function initRotation() {
   const section = document.getElementById("rot-section");
   if (!section) return;
-  const m = String(mixAsOf).match(/^(\d{4})(-\d{2}-\d{2})$/);
+  const m = String(mixAsOf).match(/^(\d{4})-(\d{2})-(\d{2})$/);
   if (!mixServices || !mixSongs.length || !m) {
     section.hidden = true;
     return;
   }
-  const cutoff = (Number(m[1]) - 1) + m[2];
+  /* One year before asOf. A leap day (29 Feb) steps back to 28 Feb, so the
+     date is always real. */
+  const back = new Date(Date.UTC(Number(m[1]) - 1, Number(m[2]) - 1, Number(m[3])));
+  if (back.getUTCMonth() !== Number(m[2]) - 1) back.setUTCDate(0);
+  const cutoff = back.toISOString().slice(0, 10);
+  const fromDay = new Date(back.getTime());
+  fromDay.setUTCDate(fromDay.getUTCDate() + 1);
+  const from = fromDay.toISOString().slice(0, 10);
   const byId = {};
   mixSongs.forEach((song) => { byId[song.id] = song; });
   const per = {};
@@ -1048,9 +1055,7 @@ function initRotation() {
   }
   const note = document.getElementById("rot-note");
   if (note) {
-    const from = new Date(cutoff + "T00:00:00Z");
-    from.setUTCDate(from.getUTCDate() + 1);
-    note.textContent = "Which songs we have leaned on most in the last 12 months (" + sgDate(from.toISOString().slice(0, 10)) + " to " + sgDate(mixAsOf) +
+    note.textContent = "Which songs we have leaned on most in the last 12 months (" + sgDate(from) + " to " + sgDate(mixAsOf) +
       "), and which good songs have slipped out of use. A song counts once for each day we sang it.";
   }
   const foot = document.getElementById("rot-foot");

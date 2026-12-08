@@ -7,6 +7,32 @@ async function loadSongs() {
   return res.json();
 }
 
+/* Last service day each song id was sung, from data/setlists.json. Null if the file does not load. */
+async function loadLastSung() {
+  try {
+    const res = await fetch("data/setlists.json");
+    if (!res.ok) return null;
+    const data = await res.json();
+    const last = {};
+    (data.services || []).forEach((day) => {
+      (day.songs || []).forEach((id) => {
+        if (!last[id] || day.date > last[id]) last[id] = day.date;
+      });
+    });
+    return last;
+  } catch (err) {
+    return null;
+  }
+}
+
+const SHORT_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function shortDate(iso) {
+  const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return String(iso || "");
+  return Number(m[3]) + " " + SHORT_MONTHS[Number(m[2]) - 1] + " " + m[1];
+}
+
 /* Working-memo sentences from the catalog Sheet ("Writer confirmed by you.") stay off the site. */
 const MEMO_SENTENCE = /\b(?:confirmed by you|implied by your|(?:to )?match(?:es)? your|previous (?:row|ccli)|corrected to)\b/i;
 
@@ -159,18 +185,24 @@ function renderCount(songs) {
   if (reset) reset.hidden = parts.length === 0;
 }
 
-function renderList(songs) {
+function renderList(songs, lastSung) {
   const host = $("#results");
   if (!host) return;
   if (!songs.length) {
     host.innerHTML = '<p class="empty">No songs match that search.</p>';
     return;
   }
+  /* lastSung is passed only while the list is sorted by last sung. The date leads the line,
+     since the line is cut short on phones. */
+  const when = (s) => {
+    if (!lastSung) return "";
+    return (lastSung[s.id] ? "Last sung " + esc(shortDate(lastSung[s.id])) : "No setlist date") + " · ";
+  };
   host.innerHTML = songs.map((s) => `
     <a class="row" href="song.html?id=${encodeURIComponent(s.id)}">
       <h2>${esc(s.title)}</h2>
       <span class="badge ${badgeClass(s)}">${esc(statusLabel(s))}</span>
-      <p class="meta">${esc(s.writers)}${s.year ? " · " + esc(s.year) : ""}${s.ccli ? " · CCLI " + esc(s.ccli) : ""} · ${s.timesLogged} logged</p>
+      <p class="meta">${when(s)}${esc(s.writers)}${s.year ? " · " + esc(s.year) : ""}${s.ccli ? " · CCLI " + esc(s.ccli) : ""} · ${s.timesLogged} logged</p>
       ${rowScores(s)}
     </a>
   `).join("");
@@ -198,10 +230,22 @@ function gradeRank(song) {
   return i === -1 ? -1 : i;
 }
 
-function sortSongs(songs, how) {
+function sortSongs(songs, how, lastSung) {
   const byTitle = (a, b) => a.title.localeCompare(b.title);
+  const byLogged = (a, b) => (b.timesLogged || 0) - (a.timesLogged || 0) || byTitle(a, b);
   const list = songs.slice();
-  if (how === "logged") return list.sort((a, b) => (b.timesLogged || 0) - (a.timesLogged || 0) || byTitle(a, b));
+  if (how === "logged") return list.sort(byLogged);
+  if (how === "lastsung" && lastSung) {
+    /* Longest ago first. Same day: most sung first. Songs with no setlist date go last. */
+    return list.sort((a, b) => {
+      const da = lastSung[a.id] || "";
+      const db = lastSung[b.id] || "";
+      if (!da && !db) return byTitle(a, b);
+      if (!da) return 1;
+      if (!db) return -1;
+      return da.localeCompare(db) || byLogged(a, b);
+    });
+  }
   if (how === "grade") {
     /* Avoid first, then Weak, up to Excellent / Prefer. Ungraded songs go last. */
     return list.sort((a, b) => {
@@ -259,7 +303,12 @@ function readCatalogState() {
 }
 
 async function initHome() {
-  const all = await loadSongs();
+  const [all, lastSung] = await Promise.all([loadSongs(), loadLastSung()]);
+  /* Without the setlist file there is nothing to sort by, so drop that choice. */
+  if (!lastSung) {
+    const opt = $('#sort option[value="lastsung"]');
+    if (opt) opt.remove();
+  }
   all.sort((a, b) => a.title.localeCompare(b.title));
   const families = [...new Set(all.map((s) => s.family))].sort();
   const eras = [...new Set(all.map((s) => s.era))];
@@ -278,8 +327,9 @@ async function initHome() {
   });
 
   const draw = () => {
-    const list = sortSongs(applyFilters(all), $("#sort")?.value || "az");
-    renderList(list);
+    const how = $("#sort")?.value || "az";
+    const list = sortSongs(applyFilters(all), how, lastSung);
+    renderList(list, how === "lastsung" ? lastSung : null);
     renderCount(list);
     rememberCatalog(FIELDS, list);
   };

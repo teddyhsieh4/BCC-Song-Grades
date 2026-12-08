@@ -196,6 +196,45 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .meter > i.avoid { background: #9b2c2c; }
 .barline .c { color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .barline .c .pct { color: var(--muted); font-size: 0.85em; display: inline-block; min-width: 2.6em; }
+/* Workhorses and hidden gems (Insights): one box per grade, built by insights.js. */
+.gradeboxes { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); align-items: start; gap: 0.8rem; margin: 1rem 0 2.2rem; }
+.gradebox { background: var(--paper); border: 1px solid var(--rule); border-top: 5px solid #c5ced8; border-radius: 8px; padding: 0.85rem 0.95rem 0.6rem; }
+.gradebox.prefer { border-top-color: #d4af37; }
+.gradebox.strong { border-top-color: #1f6b45; }
+.gradebox.acceptable { border-top-color: #e3b341; }
+.gradebox.weak { border-top-color: #5c6777; }
+.gradebox.avoid { border-top-color: #9b2c2c; }
+.gradebox-head { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.gradebox-n { font-size: 1.6rem; font-weight: 700; color: var(--navy); line-height: 1; font-variant-numeric: tabular-nums; }
+.gradebox-n small { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-left: 0.2rem; }
+.gradebox-action { color: var(--muted); font-size: 0.88rem; margin: 0.35rem 0 0.55rem; }
+.usebar { display: flex; height: 0.75rem; border-radius: 99px; overflow: hidden; background: #e4ebf2; }
+.usebar i { display: block; height: 100%; }
+.usebar .often { background: var(--navy); }
+.usebar .some { background: #7fa3cf; }
+.usebar .rare { background: #c5d3e2; }
+.usekey { display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; margin: 0.35rem 0 0.2rem; font-size: 0.82rem; color: var(--muted); }
+.usekey b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.usekey span::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; margin-right: 0.3rem; vertical-align: -0.02em; }
+.usekey .often::before { background: var(--navy); }
+.usekey .some::before { background: #7fa3cf; }
+.usekey .rare::before { background: #c5d3e2; }
+.gradebox details { border-top: 1px solid var(--rule); margin-top: 0.55rem; }
+.gradebox summary {
+  list-style: none; cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; justify-content: space-between; gap: 0.6rem;
+  font-weight: 650; color: var(--blue); font-size: 0.95rem;
+}
+.gradebox summary::-webkit-details-marker { display: none; }
+.gradebox summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 1.3rem; line-height: 1; }
+.gradebox details[open] summary::after { content: "\2212"; }
+.gradebox .none { color: var(--muted); font-size: 0.9rem; margin: 0.55rem 0 0.3rem; }
+.gradebox .boxsongs { list-style: none; margin: 0 0 0.4rem; padding: 0; max-width: none; }
+.gradebox .boxsongs li { margin: 0; }
+.boxsongs li { border-top: 1px solid var(--rule); }
+.boxsongs a { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; padding: 0.6rem 0.1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
+.boxsongs a:hover { background: #eef3f8; text-decoration: none; }
+.boxsongs .t { font-weight: 600; color: var(--navy); }
+.boxsongs .m { color: var(--muted); font-size: 0.84rem; white-space: nowrap; text-align: right; }
 /* Year by year (Insights). One 100% bar per year; segments sized by flex-grow. */
 .mix-switch { display: flex; gap: 0; margin: 1rem 0 0.7rem; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; width: fit-content; max-width: 100%; }
 .mix-switch button {
@@ -558,6 +597,11 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   html[data-theme="dark"] .meter > i.acceptable { background: #e3b341; }
   html[data-theme="dark"] .meter > i.weak { background: #5c6777; }
   html[data-theme="dark"] .meter > i.avoid { background: #9b2c2c; }
+  html[data-theme="dark"] .usebar { background: #26313e; }
+  html[data-theme="dark"] .usebar .often, html[data-theme="dark"] .usekey .often::before { background: #cfdcec; }
+  html[data-theme="dark"] .usebar .some, html[data-theme="dark"] .usekey .some::before { background: #6f93bd; }
+  html[data-theme="dark"] .usebar .rare, html[data-theme="dark"] .usekey .rare::before { background: #3a4d63; }
+  html[data-theme="dark"] .boxsongs a:hover { background: var(--tint); }
   html[data-theme="dark"] .mix-switch button[aria-pressed="true"] { background: #2e7ab8; color: #fff; }
   html[data-theme="dark"] .prose .mix-table th { background: none; }
   html[data-theme="dark"] .g-wait { background: #3a4757; color: #e3e8ef; }

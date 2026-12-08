@@ -72,4 +72,4 @@ A list or small chart of songs that dropped out after a given year, and songs th
 
 ## Done
 
-None yet.
+- **3. Workhorses and hidden gems** (Dec 2026, branch `claude/adoring-euler-7wdwxi`). A dot chart was tried first and dropped: the dots were too small to tap on a phone. Teddy chose five boxes instead, one per overall label in its label color. Each box gives the song count, the action line, and a bar showing how many of its songs are sung often, sometimes, or rarely. "Often" and "rarely" are the top and bottom quarters of graded songs by times sung, so the lines move as grading continues. Each box opens a list: rarely sung songs for Excellent / Prefer and Strong, often sung songs for Acceptable, Weak, and Avoid. Plain HTML and CSS; reads `songs.json` directly and does not change `insights.json`.

@@ -29,9 +29,30 @@ These answer the questions an agent would otherwise have to ask. Do not ask them
 - **Keep the existing colors.** Use the label colors from `lib/grades.js` (`LABEL_META`) and `style.css`, in light and dark mode. Always show label text, not color alone.
 - **Write the page text for readers.** Explanation text on Insights is for church staff, not for agents. Follow `skills/bcc-prose/SKILL.md`.
 
+## Decisions Teddy has made on organizing Insights (8 Dec 2026)
+
+Items 1 to 9 left Insights as one long page: 13 sections, about 19 screens of scrolling on a phone (375px wide) and about 11 on a tablet. Teddy agreed to break it into tabs, merge the sections that repeat each other, and add a few plain-sentence highlights at the top. The tools themselves stay. Items 10 to 15 below carry this out.
+
+- **Four tabs, each answering one question.** Tab names and contents:
+  - **Overview** (how healthy is our song diet?): highlights, the four number boxes, the grade mix, and "By rubric category".
+  - **What we sing** (what are we leaning on, and what have we set aside?): "Workhorses and hidden gems" and "Rotation health".
+  - **Over time** (how has it changed?): "Year by year", "Coming and going", and "Setlist grades".
+  - **Where songs come from** (which writers and traditions do we lean on?): "Grades by family and era" and "Most sung writers".
+- **Soft wording.** The site informs the pastors and the worship team. It does not tell them what to sing. Teddy chose "What we sing" over "What to sing" for that reason. Keep tab names, highlights, and notes descriptive ("we have not sung this in a year") rather than directive ("you should sing this"). This holds across the whole site.
+- **Merges approved.** The two "By overall grade" charts become one with an "Each song once / Times sung" switch. The "By song family" and "By era of writing" bars are dropped, since the family and era grid already gives each row's song count; the family "i" button moves onto that grid. "Most sung songs" folds into "Rotation health" as a "Last 12 months / All time" switch on its top list.
+- **One page, not four.** The tabs stay on `insights.html`. Each tab gets its own link (for example `insights.html#what-we-sing`) so a pastor can text someone a tab and it opens there.
+- **Phones first** still applies. Check each tab at 360px, 390px, 768px, and 1280px.
+
 ## Open items (in order)
 
-Items 1 to 9 are done; see "Done" below. No ideas are waiting. Add new ones under "Later ideas" when Teddy has them.
+Items 1 to 9 are done; see "Done" below.
+
+- **10. Merge the sections that repeat each other.** Do the three merges listed above on the current single page, before adding tabs, so the tabs start with less to hold. Keep every count the same; only the layout changes. Update the `insights.html` row in `AGENTS.md` if its description no longer fits.
+- **11. Tabs on Insights.** Add the four tabs under the "Insights" title, with the sections grouped as listed above. The tab row stays visible at the top of the page while scrolling on a phone. Each tab has its own link, and opening a link with a tab name opens that tab. With no tab named, open Overview. Buttons must work with a keyboard and a screen reader (use the tab pattern, with `aria-selected`). Plain HTML, CSS, and JS; no framework.
+- **12. Highlights on Overview.** Three or four short sentences at the top of Overview, written by the page from data it already has, each linking to the tab that explains it. Examples: an Avoid or Weak song in this year's top 10, how many Excellent / Prefer and Strong songs have gone a year without being sung, the lowest rubric category, and how many songs were new this year. Show Teddy the exact list of highlights and their wording before building, and keep the wording descriptive (see "Soft wording"). Like Rotation health, these follow `asOf` in `data/setlists.json`, not today's date.
+- **13. Shorter notes and shorter lists.** Cut each section's explanation to one sentence and put the rest behind a small "How this is counted" link that opens in place. Long song lists (Rotation health, Coming and going, Most sung writers) show the first 5 with a "Show all" button. Follow `skills/bcc-prose/SKILL.md` for the new wording.
+- **14. Setlist history on song pages.** Each song page gets a short line from `data/setlists.json`, for example "Sung 14 times since 2018 · last sung 30 Nov 2025 · mostly at Christmas." Keep it to one or two lines; no chart unless Teddy asks. Songs with no setlist days say so. Hide the line if the setlist file does not load.
+- **15. "Last sung" sort on the Catalog.** Add "Last sung" to the Catalog's sort menu, using `data/setlists.json`. Ask Teddy whether he also wants a quick filter for Excellent / Prefer and Strong songs not sung in over a year (the same list as Rotation health) before adding one.
 
 ## Later ideas (not yet scoped)
 

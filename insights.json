@@ -1,47 +1,47 @@
 {
   "asOf": "7 Dec 2026",
-  "uniqueSongs": 195,
-  "highConfidence": 195,
+  "uniqueSongs": 228,
+  "highConfidence": 219,
   "graded": 164,
-  "notGraded": 31,
-  "setlistMentionsRaw": 966,
-  "timesLoggedSum": 966,
+  "notGraded": 64,
+  "setlistMentionsRaw": 2483,
+  "timesLoggedSum": 2483,
   "families": [
     {
       "name": "Modern",
-      "count": 59
+      "count": 67
     },
     {
       "name": "Hymn",
-      "count": 37
+      "count": 42
     },
     {
       "name": "Sovereign Grace",
-      "count": 35
+      "count": 36
     },
     {
       "name": "Chorus",
-      "count": 14
+      "count": 26
     },
     {
       "name": "Modern hymn",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Vineyard",
-      "count": 11
+      "count": 13
     },
     {
       "name": "CityAlight",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Getty",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Hymn / Christmas",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Shane & Shane / Worship Initiative",
@@ -55,35 +55,35 @@
   "eras": [
     {
       "name": "Before 1900 (hymns)",
-      "count": 32
+      "count": 35
     },
     {
       "name": "1900–1969",
-      "count": 9
+      "count": 11
     },
     {
       "name": "1970–1979",
-      "count": 4
+      "count": 6
     },
     {
       "name": "1980–1989",
-      "count": 18
-    },
-    {
-      "name": "1990–1999",
       "count": 27
     },
     {
+      "name": "1990–1999",
+      "count": 30
+    },
+    {
       "name": "2000–2009",
-      "count": 46
+      "count": 52
     },
     {
       "name": "2010–2019",
-      "count": 44
+      "count": 51
     },
     {
       "name": "2020–2025",
-      "count": 14
+      "count": 15
     },
     {
       "name": "Unknown / traditional",
@@ -115,132 +115,132 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 388
+      "count": 987
     },
     {
       "name": "Strong",
-      "count": 209
+      "count": 475
     },
     {
       "name": "Acceptable with notes",
-      "count": 128
+      "count": 293
     },
     {
       "name": "Weak",
-      "count": 115
+      "count": 284
     },
     {
       "name": "Avoid",
-      "count": 36
+      "count": 101
     }
   ],
-  "loggedGraded": 876,
-  "loggedNotGraded": 90,
+  "loggedGraded": 2140,
+  "loggedNotGraded": 343,
   "mostLogged": [
-    {
-      "title": "King Forevermore (God the Uncreated One)",
-      "id": "king-forevermore-god-the-uncreated-one",
-      "timesLogged": 16,
-      "writers": "Aaron Keyes / Pete James",
-      "recommendation": "Strong"
-    },
-    {
-      "title": "Your Will Be Done",
-      "id": "your-will-be-done",
-      "timesLogged": 15,
-      "writers": "Jonny Robinson / Rich Thompson (CityAlight)",
-      "recommendation": "Excellent / Prefer"
-    },
-    {
-      "title": "Abide",
-      "id": "abide",
-      "timesLogged": 14,
-      "writers": "Aaron Williams / Aaron Keyes / Jake Fauber (The Worship Initiative / Shane & Shane circle)",
-      "recommendation": "Acceptable with notes"
-    },
-    {
-      "title": "He Is Worthy",
-      "id": "he-is-worthy",
-      "timesLogged": 14,
-      "writers": "Nathan Stiff / David Zimmer (Sovereign Grace)",
-      "recommendation": "Excellent / Prefer"
-    },
     {
       "title": "His Mercy Is More",
       "id": "his-mercy-is-more",
-      "timesLogged": 14,
+      "timesLogged": 39,
       "writers": "Matt Boswell / Matt Papa",
       "recommendation": "Excellent / Prefer"
     },
     {
-      "title": "Jesus, Your Mercy",
-      "id": "jesus-your-mercy",
-      "timesLogged": 14,
-      "writers": "Bob Kauflin / Jordan Kauflin / Nathan Stiff (Sovereign Grace)",
-      "recommendation": "Strong"
+      "title": "Christ the Sure and Steady Anchor",
+      "id": "christ-the-sure-and-steady-anchor",
+      "timesLogged": 32,
+      "writers": "Matt Boswell / Matt Papa",
+      "recommendation": "Excellent / Prefer"
     },
     {
-      "title": "Behold Him",
-      "id": "behold-him",
-      "timesLogged": 12,
-      "writers": "Paul Baloche / Mitch Wong",
-      "recommendation": "Strong"
+      "title": "All Glory Be to Christ",
+      "id": "all-glory-be-to-christ",
+      "timesLogged": 30,
+      "writers": "Dustin Kensrue (tune AULD LANG SYNE)",
+      "recommendation": "Excellent / Prefer"
     },
     {
       "title": "Build My Life",
       "id": "build-my-life",
-      "timesLogged": 12,
+      "timesLogged": 30,
       "writers": "Pat Barrett / Matt Redman / Brett Younker / Kirby Kaple / Karl Martin",
       "recommendation": "Avoid"
     },
     {
+      "title": "In Christ Alone",
+      "id": "in-christ-alone",
+      "timesLogged": 30,
+      "writers": "Keith Getty / Stuart Townend",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
       "title": "Living Hope",
       "id": "living-hope",
-      "timesLogged": 12,
+      "timesLogged": 30,
       "writers": "Phil Wickham / Brian Johnson",
       "recommendation": "Avoid"
     },
     {
+      "title": "Yet Not I but Through Christ in Me",
+      "id": "yet-not-i-but-through-christ-in-me",
+      "timesLogged": 29,
+      "writers": "Jonny Robinson / Rich Thompson / Michael Farren (CityAlight)",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
       "title": "All I Have Is Christ",
       "id": "all-i-have-is-christ",
-      "timesLogged": 11,
+      "timesLogged": 28,
       "writers": "Jordan Kauflin (Sovereign Grace)",
       "recommendation": "Excellent / Prefer"
     },
     {
-      "title": "From Everlasting (Psalm 90)",
-      "id": "from-everlasting-psalm-90",
-      "timesLogged": 11,
-      "writers": "Lisa Clow / Lacy Hudson (Sovereign Grace)",
-      "recommendation": "Strong"
-    },
-    {
-      "title": "It Was Finished Upon That Cross",
-      "id": "it-was-finished-upon-that-cross",
-      "timesLogged": 11,
-      "writers": "Jonny Robinson / Rich Thompson / Nigel Hendroff (CityAlight)",
+      "title": "O Lord, My Rock and My Redeemer",
+      "id": "o-lord-my-rock-and-my-redeemer",
+      "timesLogged": 28,
+      "writers": "Nathan Stiff (Sovereign Grace)",
       "recommendation": "Excellent / Prefer"
     },
     {
-      "title": "My Soul Will Wait (Psalm 62)",
-      "id": "my-soul-will-wait-psalm-62",
-      "timesLogged": 11,
-      "writers": "Keaton Bunting / Bob Kauflin (Sovereign Grace)",
+      "title": "Before the Throne of God Above",
+      "id": "before-the-throne-of-god-above",
+      "timesLogged": 27,
+      "writers": "Charitie Lees Bancroft / Vikki Cook (tune)",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
+      "title": "He Is Our God",
+      "id": "he-is-our-god",
+      "timesLogged": 27,
+      "writers": "Bob Kauflin / Jon Althoff (Sovereign Grace)",
       "recommendation": "Strong"
     },
     {
-      "title": "All Things",
-      "id": "all-things",
-      "timesLogged": 10,
-      "writers": "Nathan Stiff / David Zimmer (Sovereign Grace)",
-      "recommendation": "Acceptable with notes"
+      "title": "Here Is Love (Vast as the Ocean)",
+      "id": "here-is-love-vast-as-the-ocean",
+      "timesLogged": 27,
+      "writers": "William Rees / Robert Lowry",
+      "recommendation": "Excellent / Prefer"
     },
     {
-      "title": "As the Deer",
-      "id": "as-the-deer",
-      "timesLogged": 10,
-      "writers": "Martin Nystrom",
-      "recommendation": "Weak"
+      "title": "Behold Our God",
+      "id": "behold-our-god",
+      "timesLogged": 26,
+      "writers": "Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge (Sovereign Grace)",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
+      "title": "Come Behold the Wondrous Mystery",
+      "id": "come-behold-the-wondrous-mystery",
+      "timesLogged": 26,
+      "writers": "Matt Boswell / Matt Papa / Michael Bleecker",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
+      "title": "Glorious Christ",
+      "id": "glorious-christ",
+      "timesLogged": 26,
+      "writers": "Bob Kauflin (Sovereign Grace)",
+      "recommendation": "Excellent / Prefer"
     }
   ]
 }

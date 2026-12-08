@@ -1315,17 +1315,31 @@ function initTabs() {
     const want = fromHash();
     show(want.tab);
     if (want.target) want.target.scrollIntoView({ block: "start" });
+    return want;
   }
   window.addEventListener("hashchange", follow);
-  follow();
+  const first = follow();
+
+  /* The charts draw after their data loads, which pushes a linked section
+     down the page. Once they are drawn, scroll to it again, unless the
+     visitor has already scrolled, tapped, or changed tabs. */
+  let moved = false;
+  const stop = () => { moved = true; };
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach((type) => {
+    window.addEventListener(type, stop, { once: true, passive: true });
+  });
+  const hashAtLoad = location.hash;
+  return function settle() {
+    if (!first.target || moved || location.hash !== hashAtLoad) return;
+    first.target.scrollIntoView({ block: "start" });
+  };
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  initTabs();
-  init();
+  const settle = initTabs();
+  const loads = [init(), initGradeBoxes(), initMix()];
   initGradeSwitch();
   initRotationSwitch();
-  initGradeBoxes();
-  initMix();
   familyInfoDialog();
+  if (settle) Promise.allSettled(loads).then(settle);
 });

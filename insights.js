@@ -354,6 +354,7 @@ async function initMix() {
   wire("data-mix", (v) => { mixMode = v; });
   wire("data-count", (v) => { mixCount = v; });
   drawMix();
+  initComing();
   initCats();
   initGrids();
 }
@@ -634,6 +635,198 @@ function initGrids() {
     }
   });
   drawGrids();
+}
+
+/* Coming and going: one row per calendar year.
+   New: first sung that year (not counted for the first year of setlists).
+   Back: sung that year after missing the two calendar years before it, and
+   sung at some point before that gap.
+   Last sung: not sung after that year (not counted for the latest year).
+   Years come from data/setlists.json, falling back to yearsSeen. A song
+   whose every use was a Christmas service gets a "Christmas only" tag. */
+const CG_COLS = [
+  { key: "new", name: "New", long: "New that year" },
+  { key: "back", name: "Back", long: "Back after a break" },
+  { key: "last", name: "Last sung", long: "Last sung that year" }
+];
+let cgData = null;
+let cgOpen = null;
+
+function cgBuild() {
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  const perSong = {};
+  const occasions = {};
+  if (mixServices) {
+    mixServices.forEach((day) => {
+      const y = String(day.date || "").slice(0, 4);
+      (day.songs || []).forEach((id) => {
+        if (!byId[id]) return;
+        perSong[id] = perSong[id] || {};
+        perSong[id][y] = (perSong[id][y] || 0) + 1;
+        occasions[id] = occasions[id] || {};
+        occasions[id][day.occasion || "sunday"] = true;
+      });
+    });
+  } else {
+    mixSongs.forEach((song) => {
+      (String(song.yearsSeen || "").match(/\d{4}/g) || []).forEach((y) => {
+        perSong[song.id] = perSong[song.id] || {};
+        perSong[song.id][y] = perSong[song.id][y] || 0;
+      });
+    });
+  }
+  const allYears = {};
+  Object.keys(perSong).forEach((id) => Object.keys(perSong[id]).forEach((y) => { allYears[y] = true; }));
+  const years = Object.keys(allYears).map(Number).sort((a, b) => a - b);
+  if (!years.length) return null;
+  const first = years[0];
+  const latest = years[years.length - 1];
+  const cells = {};
+  years.forEach((y) => { cells[y] = { new: [], back: [], last: [] }; });
+  Object.keys(perSong).forEach((id) => {
+    const sung = Object.keys(perSong[id]).map(Number).sort((a, b) => a - b);
+    const song = byId[id];
+    const xmas = occasions[id] && Object.keys(occasions[id]).length === 1 && occasions[id].christmas;
+    const entry = (y, extra) => Object.assign({ song, xmas: !!xmas, years: sung, counts: perSong[id], year: y }, extra || {});
+    if (sung[0] > first) cells[sung[0]].new.push(entry(sung[0]));
+    const end = sung[sung.length - 1];
+    if (end < latest) cells[end].last.push(entry(end));
+    for (let i = 1; i < sung.length; i++) {
+      if (sung[i] - sung[i - 1] >= 3) cells[sung[i]].back.push(entry(sung[i], { before: sung[i - 1] }));
+    }
+  });
+  return { years, first, latest, cells };
+}
+
+/* Which cells have no meaningful count: no New in the first year, no Back
+   until two full years of setlists lie behind it, no Last sung in the latest year. */
+function cgBlank(key, y) {
+  if (!cgData) return true;
+  if (key === "new") return y === cgData.first;
+  if (key === "back") return y < cgData.first + 3;
+  return y === cgData.latest;
+}
+
+function cgYearLabel(y) {
+  return cgData && y === cgData.latest ? y + " so far" : String(y);
+}
+
+function cgTimes(entry) {
+  const n = entry.counts[entry.year];
+  return mixServices && n ? timesText(n) + " in " + entry.year : "";
+}
+
+function cgMeta(key, entry) {
+  const totalUses = Object.keys(entry.counts).reduce((sum, y) => sum + (entry.counts[y] || 0), 0);
+  if (key === "last") {
+    const span = entry.years[0] === entry.year ? "only " + entry.year : entry.years[0] + " to " + entry.year;
+    const total = mixServices ? totalUses : Number(entry.song.timesLogged) || 0;
+    return esc(timesText(total) + " in all") + "<br>" + esc(span);
+  }
+  if (key === "back") {
+    const times = cgTimes(entry);
+    return (times ? esc(times) + "<br>" : "") + esc("before that, " + entry.before);
+  }
+  return esc(cgTimes(entry) || "first sung " + entry.year);
+}
+
+function cgSort(key, list) {
+  const total = (e) => Object.keys(e.counts).reduce((sum, y) => sum + (e.counts[y] || 0), 0) || Number(e.song.timesLogged) || 0;
+  const score = key === "last" ? total : (e) => e.counts[e.year] || 0;
+  return list.slice().sort((a, b) => score(b) - score(a) || a.song.title.localeCompare(b.song.title));
+}
+
+function drawComing() {
+  const host = document.getElementById("cg-grid");
+  if (!host || !cgData) return;
+  const head = CG_COLS.map((c) => `<th scope="col" title="${esc(c.long)}">${esc(c.name)}</th>`).join("");
+  const body = cgData.years.slice().reverse().map((y) => {
+    const tds = CG_COLS.map((c) => {
+      if (cgBlank(c.key, y)) {
+        return `<td><span class="xg-cell zero cg-blank" title="Not counted for this year"><span aria-hidden="true">–</span><span class="vh">Not counted</span></span></td>`;
+      }
+      const n = cgData.cells[y][c.key].length;
+      if (!n) return `<td><span class="xg-cell zero">0</span></td>`;
+      const open = cgOpen && cgOpen.year === y && cgOpen.key === c.key;
+      const label = cgYearLabel(y) + ", " + c.long + ": " + n + (n === 1 ? " song" : " songs");
+      return `<td><button type="button" class="xg-cell cg-${esc(c.key)}" data-year="${y}" data-key="${esc(c.key)}" aria-pressed="${open ? "true" : "false"}" aria-label="${esc(label)}">${n}</button></td>`;
+    }).join("");
+    return `<tr><th scope="row">${esc(cgYearLabel(y))}</th>${tds}</tr>`;
+  }).join("");
+  host.innerHTML = `<table class="xg-table cg-table">
+    <thead><tr><th scope="col" class="xg-corner">Year</th>${head}</tr></thead>
+    <tbody>${body}</tbody>
+  </table>`;
+  drawComingList();
+}
+
+function drawComingList() {
+  const host = document.getElementById("cg-list");
+  if (!host) return;
+  const list = cgOpen && cgData && cgData.cells[cgOpen.year] ? cgData.cells[cgOpen.year][cgOpen.key] : [];
+  if (!cgOpen || !list.length) {
+    cgOpen = null;
+    host.innerHTML = "";
+    return;
+  }
+  const key = cgOpen.key;
+  const y = cgOpen.year;
+  const title = key === "new" ? "New in " + cgYearLabel(y)
+    : key === "back" ? "Back after a break in " + cgYearLabel(y)
+      : "Last sung in " + y;
+  const sorted = cgSort(key, list);
+  host.innerHTML = `<div class="xg-list-head">
+      <h3>${esc(title)}<small>${sorted.length} ${sorted.length === 1 ? "song" : "songs"}</small></h3>
+      <button type="button" class="xg-close" data-close-cg>Close</button>
+    </div>
+    <ul class="boxsongs cg-songs">${sorted.map((e) => {
+      const s = e.song;
+      const xmas = e.xmas ? `<span class="badge cg-xmas">Christmas only</span>` : "";
+      return `<li><a href="song.html?id=${encodeURIComponent(s.id)}">
+        <span class="t">${esc(s.title)}<span class="cg-tags"><span class="badge ${esc(badgeClass(s))}">${esc(statusLabel(s))}</span>${xmas}</span></span>
+        <span class="m">${cgMeta(key, e)}</span>
+      </a></li>`;
+    }).join("")}</ul>`;
+}
+
+function initComing() {
+  const host = document.getElementById("cg-grid");
+  if (!host || !mixSongs.length) return;
+  cgData = cgBuild();
+  if (!cgData) return;
+  const list = document.getElementById("cg-list");
+  host.addEventListener("click", (e) => {
+    const btn = e.target.closest("button.xg-cell");
+    if (!btn) return;
+    const year = Number(btn.getAttribute("data-year"));
+    const key = btn.getAttribute("data-key");
+    cgOpen = cgOpen && cgOpen.year === year && cgOpen.key === key ? null : { year, key };
+    drawComing();
+    if (cgOpen && list) list.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+  if (list) {
+    list.addEventListener("click", (e) => {
+      if (!e.target.closest("[data-close-cg]")) return;
+      const was = cgOpen;
+      cgOpen = null;
+      drawComing();
+      if (was) {
+        const back = [...host.querySelectorAll("button.xg-cell")].find((b) =>
+          Number(b.getAttribute("data-year")) === was.year && b.getAttribute("data-key") === was.key);
+        if (back) back.focus();
+      }
+    });
+  }
+  const foot = document.getElementById("cg-foot");
+  if (foot) {
+    const start = mixServices && mixServices.length ? String(mixServices[0].date || "").slice(0, 4) : String(cgData.first);
+    foot.textContent = "Setlists start in " + start + ", so that year has no New count, and Back starts in " + (cgData.first + 3) + ". " +
+      cgData.latest + " has no Last sung count because the year is not over. " +
+      "A song last sung a year or two ago has not necessarily dropped out: many songs come back after a gap of several years. " +
+      "Songs we have only sung at Christmas are tagged so they are not mistaken for songs we have let go.";
+  }
+  drawComing();
 }
 
 function familyInfoDialog() {

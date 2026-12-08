@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=36">
+  <link rel="stylesheet" href="style.css?v=37">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -88,6 +88,16 @@ try {
   <div class="mix-legend" id="mix-legend"></div>
   <div class="chart mix" id="mix-years"></div>
   <p class="chart-note" id="mix-foot"></p>
+
+  <h2>By rubric category</h2>
+  <p class="chart-note">The average score in each of the five rubric categories, out of 5. A song counts once for each day we sang it, so the songs we sing most weigh most.</p>
+  <div class="cat-filters">
+    <label>Year <select id="cat-year"></select></label>
+    <label>Song family <select id="cat-family"></select></label>
+  </div>
+  <p class="cat-lowest" id="cat-lowest"></p>
+  <div class="chart cats" id="cat-bars"></div>
+  <p class="chart-note" id="cat-foot"></p>
 
   <div class="note">Family follows who wrote the text, even when another artist recorded or arranged it. The i button next to “By song family” explains each label.</div>
 
@@ -166,6 +176,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=19"></script>
+<script src="insights.js?v=20"></script>
 </body>
 </html>

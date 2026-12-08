@@ -1079,7 +1079,9 @@ function initRotation() {
    tune and music credits do not, because the grades judge the words.
    - Split on "/", ";", ",", "+", and "and", but not inside parentheses.
    - Drop a credit whose parentheses say "tune" or "music", and any
-     "arrangement" credit.
+     "arrangement" credit. A song's only credit is kept even then: there it
+     names the melody the words are set to, as in
+     "Dustin Kensrue (tune AULD LANG SYNE)".
    - "CityAlight (A / B / C)" counts the names inside.
    - Other parentheses ("(Sovereign Grace)", "(1787 revision)") are removed,
      as are the prefixes "tr.", "vers.", "attrib.", "after", and
@@ -1130,9 +1132,11 @@ function wrSplit(text) {
 function wrNames(song) {
   const out = [];
   const tuneHere = WR_TUNE_BY_SONG[song.id] || [];
+  const parts = wrSplit(song.writers);
+  const solo = parts.length === 1;
   const add = (part) => {
     const paren = (part.match(/\(([^)]*)\)/) || [])[1] || "";
-    if (/\btune\b|\bmusic\b/i.test(paren) || /\barrangement\b/i.test(part)) return;
+    if ((!solo && /\btune\b|\bmusic\b/i.test(paren)) || /\barrangement\b/i.test(part)) return;
     let name = part.replace(/\s*\([^)]*\)/g, "").trim();
     if (/^cityalight$/i.test(name) && /\//.test(paren)) {
       wrSplit(paren).forEach(add);
@@ -1144,7 +1148,7 @@ function wrNames(song) {
     if (WR_COMPOSERS.indexOf(name) !== -1 || tuneHere.indexOf(name) !== -1) return;
     if (out.indexOf(name) === -1) out.push(name);
   };
-  wrSplit(song.writers).forEach(add);
+  parts.forEach(add);
   return out;
 }
 

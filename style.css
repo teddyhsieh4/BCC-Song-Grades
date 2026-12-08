@@ -276,6 +276,12 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 @media (max-width: 420px) {
   .sgrow > summary { grid-template-columns: 7.6rem minmax(0, 1fr) 2.1rem; gap: 0.45rem; }
 }
+/* Rotation health (Insights). Two plain song lists. */
+#rot-section[hidden] { display: none; }
+.prose ul.rot-list { list-style: none; margin: 0.3rem 0 0.6rem; padding: 0; max-width: 40rem; }
+.prose ul.rot-list li { margin: 0; }
+.prose .rot-sub { margin: 0.1rem 0 0.2rem; }
+.rot-list .rot-none { color: var(--muted); padding: 0.6rem 0.1rem; }
 /* Grades by family and era (Insights). Cells are shaded by share of the row via --xg-a. */
 .vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .xgrid { margin: 0.9rem 0 0.4rem; max-width: 44rem; }

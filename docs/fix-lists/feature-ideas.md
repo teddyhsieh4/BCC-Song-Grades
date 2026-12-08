@@ -45,11 +45,10 @@ Items 1 to 9 left Insights as one long page: 13 sections, about 19 screens of sc
 
 ## Open items (in order)
 
-Items 1 to 12 are done; see "Done" below.
+Items 1 to 12 and 15 are done; see "Done" below.
 
 - **13. Shorter notes and shorter lists.** Cut each section's explanation to one sentence and put the rest behind a small "How this is counted" link that opens in place. Long song lists (Rotation health, Coming and going, Most sung writers) show the first 5 with a "Show all" button. Follow `skills/bcc-prose/SKILL.md` for the new wording.
 - **14. Setlist history on song pages.** Each song page gets a short line from `data/setlists.json`, for example "Sung 14 times since 2018 · last sung 30 Nov 2025 · mostly at Christmas." Keep it to one or two lines; no chart unless Teddy asks. Songs with no setlist days say so. Hide the line if the setlist file does not load.
-- **15. "Last sung" sort on the Catalog.** Add "Last sung" to the Catalog's sort menu, using `data/setlists.json`. Ask Teddy whether he also wants a quick filter for Excellent / Prefer and Strong songs not sung in over a year (the same list as Rotation health) before adding one.
 
 ## Later ideas (not yet scoped)
 

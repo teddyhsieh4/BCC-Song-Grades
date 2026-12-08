@@ -205,9 +205,11 @@ async function initGradeBoxes() {
   }).join("");
 }
 
-/* Year by year: one 100% bar per calendar year. Each song counts once in
-   every year listed in its yearsSeen. A count by times sung needs per-Sunday
-   setlist data, which the site does not have yet. */
+/* Year by year: one 100% bar per calendar year. "Times sung" counts each
+   song once per service day in data/setlists.json, the same rule as
+   timesLogged. "Each song once" counts each song once in every year listed
+   in its yearsSeen. If the setlist file does not load, only the second
+   count is offered. */
 const MIX_FAMILY_FOLD = {
   "Chorus medley": "Chorus",
   "Hymn / Christmas": "Hymn",
@@ -217,6 +219,8 @@ const MIX_FAMILIES = ["Modern", "Hymn", "Sovereign Grace", "Chorus", "Modern hym
 const MIX_NOT_GRADED = "Not graded yet";
 let mixSongs = [];
 let mixMode = "grade";
+let mixCount = "uses";
+let mixServices = null;
 
 function mixGroups(mode) {
   if (mode === "grade") {
@@ -249,13 +253,33 @@ function drawMix() {
   if (!host || !mixSongs.length) return;
   const groups = mixGroups(mixMode);
   const years = {};
-  mixSongs.forEach((song) => {
-    const key = mixKey(song, mixMode);
-    (String(song.yearsSeen || "").match(/\d{4}/g) || []).forEach((y) => {
-      years[y] = years[y] || {};
-      years[y][key] = (years[y][key] || 0) + 1;
+  const add = (y, key) => {
+    years[y] = years[y] || {};
+    years[y][key] = (years[y][key] || 0) + 1;
+  };
+  const byUse = mixCount === "uses" && mixServices;
+  if (byUse) {
+    const byId = {};
+    mixSongs.forEach((song) => { byId[song.id] = song; });
+    mixServices.forEach((day) => {
+      const y = String(day.date || "").slice(0, 4);
+      (day.songs || []).forEach((id) => {
+        if (byId[id]) add(y, mixKey(byId[id], mixMode));
+      });
     });
-  });
+  } else {
+    mixSongs.forEach((song) => {
+      const key = mixKey(song, mixMode);
+      (String(song.yearsSeen || "").match(/\d{4}/g) || []).forEach((y) => add(y, key));
+    });
+  }
+  const unit = byUse ? "times" : "songs";
+  const note = document.getElementById("mix-note");
+  if (note) {
+    note.textContent = byUse
+      ? "Each bar is one year of setlists. A song counts once for each day we sang it, so the songs we sing most weigh most. Tap a year for exact numbers."
+      : "Each bar is one year of setlists. Every song we sang that year counts once, however often we sang it. Tap a year for exact numbers.";
+  }
   const list = Object.keys(years).sort();
   const latest = list[list.length - 1];
   /* Drop groups no year uses, so the legend only names what is drawn. */
@@ -280,11 +304,11 @@ function drawMix() {
     }).join("");
     return `<details class="mixrow">
       <summary>
-        <span class="mix-year">${esc(label)}<small>${total} songs</small></span>
+        <span class="mix-year">${esc(label)}<small>${total} ${esc(unit)}</small></span>
         <span class="mix-bar" aria-hidden="true">${segs}</span>
       </summary>
       <table class="mix-table">
-        <thead><tr><th scope="col">${esc(label)}</th><th scope="col">Share</th><th scope="col">Songs</th></tr></thead>
+        <thead><tr><th scope="col">${esc(label)}</th><th scope="col">Share</th><th scope="col">${byUse ? "Times" : "Songs"}</th></tr></thead>
         <tbody>${rows}</tbody>
       </table>
     </details>`;
@@ -304,15 +328,31 @@ async function initMix() {
   if (!host) return;
   const res = await fetch("songs.json");
   mixSongs = await res.json();
-  document.querySelectorAll(".mix-switch button").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      mixMode = btn.getAttribute("data-mix");
-      document.querySelectorAll(".mix-switch button").forEach((b) => {
-        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+  try {
+    const sres = await fetch("data/setlists.json");
+    if (sres.ok) mixServices = (await sres.json()).services || null;
+  } catch (e) {
+    mixServices = null;
+  }
+  if (!mixServices) {
+    mixCount = "songs";
+    const countSwitch = document.getElementById("mix-count");
+    if (countSwitch) countSwitch.hidden = true;
+  }
+  function wire(attr, set) {
+    const buttons = document.querySelectorAll(".mix-switch button[" + attr + "]");
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        set(btn.getAttribute(attr));
+        buttons.forEach((b) => {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        drawMix();
       });
-      drawMix();
     });
-  });
+  }
+  wire("data-mix", (v) => { mixMode = v; });
+  wire("data-count", (v) => { mixCount = v; });
   drawMix();
 }
 

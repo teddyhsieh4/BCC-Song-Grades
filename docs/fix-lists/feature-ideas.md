@@ -31,23 +31,7 @@ These answer the questions an agent would otherwise have to ask. Do not ask them
 
 ## Open items (in order)
 
-Item 1 (import the setlist data) is done; see "Done" below. Items 2, 4, and 6 read `data/setlists.json`. Items 3 and 5 can use the totals already in `songs.json`.
-
-### 2. Interactive Insights chart
-
-One chart a reader can change with a few controls:
-
-- **Group by:** Grade, Song family, or Era of writing.
-- **Count:** by times sung (one use per song per Sunday) or each song once.
-- **Year:** each year on its own, or all years side by side as stacked bars, each bar adding up to 100%, so changes from year to year are easy to see.
-
-When the page opens, show the grade mix, counted by times sung, with every year side by side. Show percentages, and the actual counts on tap or hover. Label the current year "so far".
-
-**Part done (Dec 2026, branch `claude/insights-year-mix`).** Insights has a "Year by year" chart: one 100% bar per calendar year, with a Grade / Song family / Era of writing switch. Tapping a year opens a table of shares and counts. The latest year reads "so far". It counts each song once per year it appears in `yearsSeen`, so it works without the setlist import. Teddy chose to fold "Shane & Shane / Worship Initiative" into "Modern hymn" in this chart (with "Chorus medley" into "Chorus" and "Hymn / Christmas" into "Hymn"); the existing "By song family" chart is unchanged. Family and era share the eight-color set checked for color blindness; grades keep the `LABEL_META` colors. Still to do after item 1: the "by times sung" count.
-
-### 3. Workhorses and hidden gems
-
-A scatter chart with one dot per graded song. Times sung runs along one side, and the grade runs along the other. Weak or Avoid songs sung often are candidates to retire, and Excellent or Strong songs sung rarely are candidates to bring back. Tapping a dot opens that song's page. Ask Teddy whether the grade axis should be the overall label or the average of the five scores. This works with the data the site has today, so it can be built before item 1 if Teddy wants.
+Items 1, 2, and 3 are done; see "Done" below. Items 4 and 6 read `data/setlists.json`. Item 5 can use the totals already in `songs.json`.
 
 ### 4. Rubric category averages
 
@@ -78,4 +62,5 @@ A list or small chart of songs that dropped out after a given year, and songs th
   - Left out on purpose: the Hillsong songs in `data/banned-songs-sung.md`, *Because He Lives*, the undated first block on the 2018 tab, communion and instrumental filler cells, and an instrumental *Mary, Did You Know?* on 22 Dec 2019.
   - Dates kept as the sheet has them, though the weekday looks off: 15 Sep 2018 (a Saturday), 21 Dec 2018 (a Friday with no label), 29 Feb 2024 (P&P on a Thursday), 8 Aug 2024 (Communion on a Thursday), and the New Year's Eve service dated 1 Jan 2026.
   - To refresh: export the sheet, add the new days after `asOf`, move `asOf` to the refresh date, update `timesLogged` and `yearsSeen` to match, then run `node scripts/build-insights.js` and `node scripts/validate.js songs.json`.
+- **2. Interactive Insights chart** (Dec 2026, branches `claude/insights-year-mix` and `feat/insights-times-sung`). Insights has a "Year by year" chart: one 100% bar per calendar year, with a Grade / Song family / Era of writing switch and a Times sung / Each song once switch. It opens on the grade mix counted by times sung. Tapping a year opens a table of shares and counts. The latest year reads "so far". "Times sung" counts each song once per service day in `data/setlists.json`, the same rule as `timesLogged`, so P&P, retreat, and New Year's Eve days count too. "Each song once" counts each song once per year in its `yearsSeen`. If the setlist file does not load, the page falls back to "Each song once" and hides that switch. Teddy chose to fold "Shane & Shane / Worship Initiative" into "Modern hymn" in this chart (with "Chorus medley" into "Chorus" and "Hymn / Christmas" into "Hymn"); the existing "By song family" chart is unchanged. Family and era share the eight-color set checked for color blindness; grades keep the `LABEL_META` colors. The page reads the data directly and does not change `insights.json`.
 - **3. Workhorses and hidden gems** (Dec 2026, branch `claude/adoring-euler-7wdwxi`). A dot chart was tried first and dropped: the dots were too small to tap on a phone. Teddy chose five boxes instead, one per overall label in its label color. Each box gives the song count, the action line, and a bar showing how many of its songs are sung often, sometimes, or rarely. "Often" and "rarely" are the top and bottom quarters of graded songs by times sung, so the lines move as grading continues. Each box opens a list: rarely sung songs for Excellent / Prefer and Strong, often sung songs for Acceptable, Weak, and Avoid. Plain HTML and CSS; reads `songs.json` directly and does not change `insights.json`.

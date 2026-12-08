@@ -47,9 +47,10 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `songs.json` | Identified songs. Source of truth on the site for identity plus published grade pointers |
 | `insights.json` | Generated summary counts. Do not hand-edit |
 | `data/grade-history.json` | Append-only log of grade changes |
+| `data/setlists.json` | One record per service day from the setlist sheet: date, song `id`s, optional `occasion`. `asOf` is the refresh date |
 | `data/banned-songs-sung.md` | Hillsong songs sung 2018 to 2020, before the ban. Kept out of `songs.json` and the counts |
 | `data/sample/` | Tiny fake catalog for local checks |
-| `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, or drifted `data/grade-history.json` |
+| `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, drifted `data/grade-history.json`, or `data/setlists.json` counts that disagree with `timesLogged` and `yearsSeen` |
 | `scripts/validate-reports.js` | Checks published `reports/*.md` files against `songs.json` |
 | `scripts/check-site.js` | Checks site JS syntax, `esc()` output, `<base>` tags, and matching `?v=` cache versions |
 | `scripts/build-insights.js` | Rebuilds `insights.json` from `songs.json` |
@@ -87,6 +88,7 @@ An export from the Sheet must not overwrite grade fields. A grade must not inven
 
 - Identification lives in `songs.json` (228 rows as of Dec 2026). Rows whose CCLI number or writers are not yet confirmed are marked Medium confidence. The rest are High.
 - `timesLogged` and `yearsSeen` count setlist uses from 2018 on, once per song per day, however many services or sets ran that day. Planned setlists dated after the last refresh are not counted. *Because He Lives* closes every Sunday service whatever the setlist, so its sheet mentions are not counted; its row says so.
+- `data/setlists.json` holds the day-by-day record behind those counts. It has one record per service day, including Friday Praise & Prayer, retreat sessions, and New Year's Eve, and each song appears once per day. `occasion` is one of `christmas`, `good-friday`, `easter`, `pp`, `retreat`, or `new-year`; a plain Sunday has none. Banned-ministry songs and *Because He Lives* are left out. No record is dated after `asOf`. `scripts/validate.js` checks that each song's days add up to `timesLogged` and that its years match `yearsSeen`, so change the file and those fields together, and only after Teddy agrees.
 - Give every song a permanent `id` that is not its title. Do not rename slugs once links exist.
 - Repertoire membership can be `active`, `retired`, or `not-in-repertoire` on `repertoireStatus` when that field is present. Grade progress uses `status`: `not-graded` or `graded`. Do not delete a row to retire a song.
 - Grade fields (label, five scores, report path, `rubricVersion`, `gradeDate`) live only on the song row in `songs.json`. There is no separate grades file.

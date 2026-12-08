@@ -202,6 +202,71 @@ if (isLive) {
   }
 }
 
+// Setlist history (data/setlists.json): one record per service day, read from the
+// church setlist sheet. Each song counts once per day, so a song's records must add
+// up to its timesLogged, and the years must match yearsSeen.
+if (isLive) {
+  const setlistPath = path.join(path.dirname(abs), "data", "setlists.json");
+  if (!fs.existsSync(setlistPath)) {
+    errors.push("data/setlists.json: missing file");
+  } else {
+    let setlists = null;
+    try {
+      setlists = JSON.parse(fs.readFileSync(setlistPath, "utf8"));
+    } catch (err) {
+      errors.push("data/setlists.json: invalid JSON (" + err.message + ")");
+    }
+    if (setlists) {
+      const OCCASIONS = ["christmas", "good-friday", "easter", "pp", "retreat", "new-year"];
+      const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+      const asOf = setlists.asOf;
+      if (!DATE_RE.test(asOf || "")) errors.push("data/setlists.json: asOf must be YYYY-MM-DD");
+      const services = Array.isArray(setlists.services) ? setlists.services : [];
+      if (!Array.isArray(setlists.services)) errors.push("data/setlists.json: services must be an array");
+      const known = new Set(songs.map((s) => s && s.id));
+      const uses = new Map();
+      let prev = "";
+      services.forEach((svc, idx) => {
+        const tag = "data/setlists.json services[" + idx + "]";
+        const date = svc && svc.date;
+        if (!DATE_RE.test(date || "")) {
+          errors.push(tag + ": date must be YYYY-MM-DD");
+          return;
+        }
+        if (date <= prev) errors.push(tag + " (" + date + "): dates must be in order with no repeats");
+        prev = date;
+        if (asOf && date > asOf) errors.push(tag + " (" + date + "): dated after asOf " + asOf + "; planned sets stay out until they happen");
+        if (svc.occasion != null && OCCASIONS.indexOf(svc.occasion) === -1) {
+          errors.push(tag + " (" + date + "): occasion must be one of " + OCCASIONS.join(", "));
+        }
+        if (!Array.isArray(svc.songs) || !svc.songs.length) {
+          errors.push(tag + " (" + date + "): songs must be a non-empty list of song ids");
+          return;
+        }
+        const seenToday = new Set();
+        svc.songs.forEach((id) => {
+          if (!known.has(id)) errors.push(tag + " (" + date + "): unknown song id " + JSON.stringify(id));
+          if (seenToday.has(id)) errors.push(tag + " (" + date + "): " + id + " is listed twice on one day");
+          seenToday.add(id);
+          if (!uses.has(id)) uses.set(id, []);
+          uses.get(id).push(date);
+        });
+      });
+      songs.forEach((s) => {
+        if (!s || typeof s.id !== "string") return;
+        const dates = uses.get(s.id) || [];
+        const years = [...new Set(dates.map((d) => d.slice(0, 4)))].sort().join(", ");
+        if (dates.length !== (s.timesLogged || 0)) {
+          errors.push(s.id + ": timesLogged is " + (s.timesLogged || 0) + " but data/setlists.json has " + dates.length + " days. Ask Teddy before changing either.");
+        }
+        if (years !== (s.yearsSeen || "")) {
+          errors.push(s.id + ": yearsSeen is " + JSON.stringify(s.yearsSeen || "") + " but data/setlists.json has " + JSON.stringify(years) + ".");
+        }
+      });
+    }
+  }
+}
+
 // Banned ministries (AGENTS.md, RUBRIC.md): a Bethel, Hillsong, or Elevation
 // name on the copyright, publisher, or administrator line is a credit and means Avoid.
 // A writer's ministry ties on their own do not count. songs.json has no publisher,

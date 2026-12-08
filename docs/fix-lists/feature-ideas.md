@@ -31,9 +31,7 @@ These answer the questions an agent would otherwise have to ask. Do not ask them
 
 ## Open items (in order)
 
-### 1. Import the setlist data
-
-Read the setlist sheet and save one record per Sunday: the date, the song `id`s sung that Sunday, and an optional `occasion` tag. Add a check to `scripts/validate.js` that every `id` in the file exists in `songs.json`. Show Teddy the unmatched-title list and the differences from `timesLogged` before opening the pull request. Items 2, 4, and 6 need this data. Items 3 and 5 can use the totals already in `songs.json`.
+Item 1 (import the setlist data) is done; see "Done" below. Items 2, 4, and 6 read `data/setlists.json`. Items 3 and 5 can use the totals already in `songs.json`.
 
 ### 2. Interactive Insights chart
 
@@ -72,4 +70,12 @@ A list or small chart of songs that dropped out after a given year, and songs th
 
 ## Done
 
+- **1. Import the setlist data** (7 Dec 2026, branch `feat/import-setlists`). `data/setlists.json` holds 522 service days from Feb 2018 through 6 Dec 2026 (2,483 song uses), read from a CSV export of the setlist sheet. `scripts/validate.js` checks that every song `id` exists and that each song's days match `timesLogged` and `yearsSeen`. Teddy's answers on 7 Dec 2026, beyond the decisions above:
+  - Friday Praise & Prayer, retreat sessions, and New Year's Eve stay in the file as their own days, tagged `pp`, `retreat`, and `new-year`. The Sunday-only rule above became once per service day, which is how `timesLogged` already counted.
+  - Christmas Sundays for unlabeled years: 22 Dec 2019, 20 Dec 2020, 19 Dec 2021, 25 Dec 2022, 24 Dec 2023, 22 Dec 2024.
+  - Retreat dates: 13 to 15 Aug 2021, 16 to 18 Aug 2024, 7 to 9 Aug 2026. The 2022 retreat is dated 14 Aug 2022 on the sheet and stays that way.
+  - "Nothing But the Blood" on 7 Jun 2026 was the Redman song.
+  - Left out on purpose: the Hillsong songs in `data/banned-songs-sung.md`, *Because He Lives*, the undated first block on the 2018 tab, communion and instrumental filler cells, and an instrumental *Mary, Did You Know?* on 22 Dec 2019.
+  - Dates kept as the sheet has them, though the weekday looks off: 15 Sep 2018 (a Saturday), 21 Dec 2018 (a Friday with no label), 29 Feb 2024 (P&P on a Thursday), 8 Aug 2024 (Communion on a Thursday), and the New Year's Eve service dated 1 Jan 2026.
+  - To refresh: export the sheet, add the new days after `asOf`, move `asOf` to the refresh date, update `timesLogged` and `yearsSeen` to match, then run `node scripts/build-insights.js` and `node scripts/validate.js songs.json`.
 - **3. Workhorses and hidden gems** (Dec 2026, branch `claude/adoring-euler-7wdwxi`). A dot chart was tried first and dropped: the dots were too small to tap on a phone. Teddy chose five boxes instead, one per overall label in its label color. Each box gives the song count, the action line, and a bar showing how many of its songs are sung often, sometimes, or rarely. "Often" and "rarely" are the top and bottom quarters of graded songs by times sung, so the lines move as grading continues. Each box opens a list: rarely sung songs for Excellent / Prefer and Strong, often sung songs for Acceptable, Weak, and Avoid. Plain HTML and CSS; reads `songs.json` directly and does not change `insights.json`.

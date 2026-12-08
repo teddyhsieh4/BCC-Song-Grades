@@ -354,6 +354,130 @@ async function initMix() {
   wire("data-mix", (v) => { mixMode = v; });
   wire("data-count", (v) => { mixCount = v; });
   drawMix();
+  initCats();
+}
+
+/* Rubric categories: the average of each of the five scores across graded
+   songs, weighted by times sung (once per service day in
+   data/setlists.json). Filters: year and song family, with the same family
+   folds as Year by year. Without the setlist file, the weights fall back to
+   timesLogged and the year filter is hidden. */
+function catYears() {
+  if (!mixServices) return [];
+  const set = {};
+  mixServices.forEach((day) => { set[String(day.date || "").slice(0, 4)] = true; });
+  return Object.keys(set).filter((y) => /^\d{4}$/.test(y)).sort();
+}
+
+function catTally(year, family) {
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  const uses = {};
+  let total = 0;
+  const count = (song, n) => {
+    if (family && mixKey(song, "family") !== family) return;
+    total += n;
+    uses[song.id] = (uses[song.id] || 0) + n;
+  };
+  if (mixServices) {
+    mixServices.forEach((day) => {
+      if (year && String(day.date || "").slice(0, 4) !== year) return;
+      (day.songs || []).forEach((id) => { if (byId[id]) count(byId[id], 1); });
+    });
+  } else {
+    mixSongs.forEach((song) => count(song, Number(song.timesLogged) || 0));
+  }
+  const sums = {};
+  BCC_GRADES.DIMENSIONS.forEach((d) => { sums[d.key] = 0; });
+  let graded = 0;
+  let songs = 0;
+  Object.keys(uses).forEach((id) => {
+    const song = byId[id];
+    const scores = song.scores || {};
+    const ok = song.status === "graded" && BCC_GRADES.DIMENSIONS.every((d) => BCC_GRADES.isScore(scores[d.key]));
+    if (!ok) return;
+    graded += uses[id];
+    songs += 1;
+    BCC_GRADES.DIMENSIONS.forEach((d) => { sums[d.key] += scores[d.key] * uses[id]; });
+  });
+  const avgs = BCC_GRADES.DIMENSIONS.map((d) => ({
+    name: d.short,
+    full: d.label,
+    avg: graded ? sums[d.key] / graded : 0
+  }));
+  return { avgs, graded, songs, total };
+}
+
+function drawCats() {
+  const host = document.getElementById("cat-bars");
+  if (!host) return;
+  const yearSel = document.getElementById("cat-year");
+  const famSel = document.getElementById("cat-family");
+  const year = yearSel ? yearSel.value : "";
+  const family = famSel ? famSel.value : "";
+  const years = catYears();
+  const latest = years[years.length - 1];
+  const when = year ? (year === latest ? "in " + year + " so far" : "in " + year) : "across all years";
+  const t = catTally(year, family);
+  const lowest = document.getElementById("cat-lowest");
+  const foot = document.getElementById("cat-foot");
+  if (!t.graded) {
+    host.innerHTML = "";
+    if (lowest) lowest.textContent = "";
+    if (foot) {
+      foot.textContent = t.total
+        ? "None of the songs in this choice has a published grade yet."
+        : "We did not sing any songs from this family " + when + ".";
+    }
+    return;
+  }
+  const shown = t.avgs.map((a) => Object.assign({}, a, { text: a.avg.toFixed(1) }));
+  const low = Math.min(...shown.map((a) => Number(a.text)));
+  const lows = shown.filter((a) => Number(a.text) === low).map((a) => a.name);
+  if (lowest) {
+    lowest.innerHTML = "Lowest: <b>" + esc(lows.join(" and ")) + "</b>";
+  }
+  host.innerHTML = shown.map((a) => {
+    const w = Math.max(0, Math.min(100, ((a.avg - BCC_GRADES.SCORE_MIN) / (BCC_GRADES.SCORE_MAX - BCC_GRADES.SCORE_MIN)) * 100));
+    const isLow = Number(a.text) === low;
+    return `<div class="catline${isLow ? " low" : ""}" title="${esc(a.full)}">
+      <span class="label">${esc(a.name)}</span>
+      <span class="meter" aria-hidden="true"><i class="cat" style="width:${w.toFixed(1)}%"></i></span>
+      <span class="c">${esc(a.text)}</span>
+    </div>`;
+  }).join("");
+  if (foot) {
+    const songWord = t.songs === 1 ? "song" : "songs";
+    const timeWord = t.total === 1 ? "time" : "times";
+    let text = "Based on " + t.graded + " of " + t.total + " " + timeWord + " sung " + when + " (" + t.songs + " graded " + songWord + ").";
+    if (t.graded < t.total) text += " Songs not yet graded are left out.";
+    foot.textContent = text;
+  }
+}
+
+function initCats() {
+  const host = document.getElementById("cat-bars");
+  if (!host || !mixSongs.length) return;
+  const yearSel = document.getElementById("cat-year");
+  const famSel = document.getElementById("cat-family");
+  const years = catYears();
+  if (yearSel) {
+    if (years.length) {
+      const latest = years[years.length - 1];
+      yearSel.innerHTML = `<option value="">All years</option>` + years.map((y) =>
+        `<option value="${esc(y)}">${esc(y === latest ? y + " so far" : y)}</option>`).join("");
+    } else {
+      const wrap = yearSel.closest("label");
+      if (wrap) wrap.hidden = true;
+    }
+    yearSel.addEventListener("change", drawCats);
+  }
+  if (famSel) {
+    famSel.innerHTML = `<option value="">All families</option>` + MIX_FAMILIES.map((f) =>
+      `<option value="${esc(f)}">${esc(f)}</option>`).join("");
+    famSel.addEventListener("change", drawCats);
+  }
+  drawCats();
 }
 
 function familyInfoDialog() {

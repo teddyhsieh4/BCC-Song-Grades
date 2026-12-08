@@ -221,6 +221,7 @@ let mixSongs = [];
 let mixMode = "grade";
 let mixCount = "uses";
 let mixServices = null;
+let mixAsOf = "";
 
 function mixGroups(mode) {
   if (mode === "grade") {
@@ -330,7 +331,11 @@ async function initMix() {
   mixSongs = await res.json();
   try {
     const sres = await fetch("data/setlists.json");
-    if (sres.ok) mixServices = (await sres.json()).services || null;
+    if (sres.ok) {
+      const sdata = await sres.json();
+      mixServices = sdata.services || null;
+      mixAsOf = sdata.asOf || "";
+    }
   } catch (e) {
     mixServices = null;
   }
@@ -355,6 +360,7 @@ async function initMix() {
   wire("data-count", (v) => { mixCount = v; });
   drawMix();
   initComing();
+  initRotation();
   initCats();
   initSetGrades();
   initGrids();
@@ -967,6 +973,99 @@ function initComing() {
       "Songs we have only sung at Christmas are tagged so they are not mistaken for songs we have let go.";
   }
   drawComing();
+}
+
+/* Rotation health. "Last 12 months" runs back one year from asOf in
+   data/setlists.json, not from today, so the lists only change when the
+   setlists are refreshed. Most sung: the top 10 by days sung in that window,
+   ties going to the song sung more recently. Not sung in over a year:
+   Excellent / Prefer and Strong songs whose last day is a year or more
+   before asOf, most sung overall first. Songs whose every day was a Christmas
+   service, or whose every day was Good Friday or Easter, are left off that
+   list because they only come round once a year. Needs the setlist file;
+   without it the section is hidden. */
+const ROT_TOP = 10;
+const ROT_GOOD = ["Excellent / Prefer", "Strong"];
+
+function rotSeason(occasions) {
+  const kinds = Object.keys(occasions);
+  if (!kinds.length) return "";
+  if (kinds.every((k) => k === "christmas")) return "christmas";
+  if (kinds.every((k) => k === "easter" || k === "good-friday")) return "easter";
+  return "";
+}
+
+function rotItem(song, meta) {
+  return `<li><a href="song.html?id=${encodeURIComponent(song.id)}">
+    <span class="t">${esc(song.title)}<span class="cg-tags"><span class="badge ${esc(badgeClass(song))}">${esc(statusLabel(song))}</span></span></span>
+    <span class="m">${meta}</span>
+  </a></li>`;
+}
+
+function initRotation() {
+  const section = document.getElementById("rot-section");
+  if (!section) return;
+  const m = String(mixAsOf).match(/^(\d{4})(-\d{2}-\d{2})$/);
+  if (!mixServices || !mixSongs.length || !m) {
+    section.hidden = true;
+    return;
+  }
+  const cutoff = (Number(m[1]) - 1) + m[2];
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  const per = {};
+  mixServices.forEach((day) => {
+    const date = String(day.date || "");
+    if (date > mixAsOf) return;
+    (day.songs || []).forEach((id) => {
+      if (!byId[id]) return;
+      const p = per[id] = per[id] || { song: byId[id], total: 0, recent: 0, last: "", occasions: {} };
+      p.total += 1;
+      if (date > cutoff) p.recent += 1;
+      if (date > p.last) p.last = date;
+      p.occasions[day.occasion || "sunday"] = true;
+    });
+  });
+  const all = Object.keys(per).map((id) => per[id]);
+  const top = all.filter((p) => p.recent > 0)
+    .sort((a, b) => b.recent - a.recent || b.last.localeCompare(a.last) || a.song.title.localeCompare(b.song.title))
+    .slice(0, ROT_TOP);
+  const good = all.filter((p) => p.song.status === "graded" && ROT_GOOD.indexOf(p.song.recommendation) !== -1 && p.last <= cutoff);
+  const seasonal = good.filter((p) => rotSeason(p.occasions));
+  const gone = good.filter((p) => !rotSeason(p.occasions))
+    .sort((a, b) => b.total - a.total || a.last.localeCompare(b.last) || a.song.title.localeCompare(b.song.title));
+  const topHost = document.getElementById("rot-top");
+  if (topHost) {
+    topHost.innerHTML = top.map((p) => rotItem(p.song,
+      esc(timesText(p.recent)) + "<br>last " + esc(sgDate(p.last)))).join("");
+  }
+  const goneHost = document.getElementById("rot-gone");
+  if (goneHost) {
+    goneHost.innerHTML = gone.length
+      ? gone.map((p) => rotItem(p.song,
+        "last " + esc(sgDate(p.last)) + "<br>" + esc(timesText(p.total) + " in all"))).join("")
+      : `<li class="rot-none">None right now.</li>`;
+  }
+  const note = document.getElementById("rot-note");
+  if (note) {
+    const from = new Date(cutoff + "T00:00:00Z");
+    from.setUTCDate(from.getUTCDate() + 1);
+    note.textContent = "Which songs we have leaned on most in the last 12 months (" + sgDate(from.toISOString().slice(0, 10)) + " to " + sgDate(mixAsOf) +
+      "), and which good songs have slipped out of use. A song counts once for each day we sang it.";
+  }
+  const foot = document.getElementById("rot-foot");
+  if (foot) {
+    let text = "Ties in the top 10 go to the song sung more recently.";
+    if (seasonal.length) {
+      const xmas = seasonal.filter((p) => rotSeason(p.occasions) === "christmas").length;
+      const easter = seasonal.length - xmas;
+      const parts = [];
+      if (xmas) parts.push(xmas + (xmas === 1 ? " song" : " songs") + " sung only at Christmas");
+      if (easter) parts.push(easter + (easter === 1 ? " song" : " songs") + " sung only at Good Friday or Easter");
+      text += " Left off the second list: " + parts.join(" and ") + ", since " + (seasonal.length === 1 ? "it comes" : "they come") + " round once a year.";
+    }
+    foot.textContent = text;
+  }
 }
 
 function familyInfoDialog() {

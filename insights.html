@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="style.css?v=41">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -94,6 +94,17 @@ try {
   <div class="xgrid cg-grid" id="cg-grid"></div>
   <div class="xg-list" id="cg-list" aria-live="polite"></div>
   <p class="chart-note" id="cg-foot"></p>
+
+  <section id="rot-section">
+  <h2>Rotation health</h2>
+  <p class="chart-note" id="rot-note">Which songs we have leaned on most in the last 12 months, and which good songs have slipped out of use. A song counts once for each day we sang it.</p>
+  <h3 class="sg-head">Most sung in the last 12 months</h3>
+  <ul class="boxsongs cg-songs rot-list" id="rot-top"></ul>
+  <h3 class="sg-head">Good songs not sung in over a year</h3>
+  <p class="chart-note rot-sub">Excellent / Prefer and Strong songs, most familiar first. These are the easiest to bring back.</p>
+  <ul class="boxsongs cg-songs rot-list" id="rot-gone"></ul>
+  <p class="chart-note" id="rot-foot"></p>
+  </section>
 
   <h2>By rubric category</h2>
   <p class="chart-note">The average score in each of the five rubric categories, out of 5. A song counts once for each day we sang it, so the songs we sing most weigh most.</p>
@@ -208,6 +219,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=23"></script>
+<script src="insights.js?v=24"></script>
 </body>
 </html>

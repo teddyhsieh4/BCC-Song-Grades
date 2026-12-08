@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=44">
+  <link rel="stylesheet" href="style.css?v=45">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -63,6 +63,10 @@ try {
     <button type="button" role="tab" id="tabbtn-where-songs-come-from" aria-controls="tab-where-songs-come-from" aria-selected="false" tabindex="-1" data-tab="where-songs-come-from">Where songs come from</button>
   </div>
   <section class="ins-panel" role="tabpanel" id="tab-overview" aria-labelledby="tabbtn-overview">
+  <section id="hl-section" hidden>
+  <h2 class="hl-head">At a glance</h2>
+  <ul class="hl-list" id="hl-list"></ul>
+  </section>
   <div class="stats">
     <div class="stat"><b id="n-songs">228</b><span>Unique songs</span></div>
     <div class="stat"><b id="n-graded">0</b><span>Graded so far</span></div>
@@ -119,7 +123,7 @@ try {
   </section>
 
   <section class="ins-panel" role="tabpanel" id="tab-over-time" aria-labelledby="tabbtn-over-time" hidden>
-  <h2>Year by year</h2>
+  <h2 id="year-by-year">Year by year</h2>
   <p class="chart-note" id="mix-note">Each bar is one year of setlists. A song counts once for each day we sang it, so the songs we sing most weigh most. Tap a year for exact numbers.</p>
   <div class="mix-switch" role="group" aria-label="Group the years by">
     <button type="button" data-mix="grade" aria-pressed="true">Grade</button>
@@ -134,7 +138,7 @@ try {
   <div class="chart mix" id="mix-years"></div>
   <p class="chart-note" id="mix-foot"></p>
 
-  <h2>Coming and going</h2>
+  <h2 id="coming-and-going">Coming and going</h2>
   <p class="chart-note">Each row is one year of setlists. <b>New</b> counts songs we sang for the first time that year. <b>Back</b> counts songs that returned after two or more calendar years away. <b>Last sung</b> counts songs we have not sung since that year. Tap a number to see the songs.</p>
   <div class="xgrid cg-grid" id="cg-grid"></div>
   <div class="xg-list" id="cg-list" aria-live="polite"></div>
@@ -242,6 +246,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=29"></script>
+<script src="insights.js?v=30"></script>
 </body>
 </html>

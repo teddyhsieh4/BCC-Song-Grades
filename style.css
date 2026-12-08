@@ -617,7 +617,21 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
 .ins-panel[hidden] { display: none; }
 .ins-panel > .stats:first-child { margin-top: 1.2rem; }
 .ins-panel > h2:first-child { margin-top: 1.4rem; }
-.ins-panel section[id] { scroll-margin-top: 4.5rem; }
+.ins-panel section[id], .ins-panel h2[id] { scroll-margin-top: 4.5rem; }
+
+/* At a glance: a short list of linked sentences at the top of Overview. */
+#hl-section[hidden] { display: none; }
+.prose h2.hl-head { margin: 1.3rem 0 0.4rem; font-size: 1rem; }
+.prose ul.hl-list { list-style: none; margin: 0 0 0.4rem; padding: 0; border-top: 1px solid var(--rule); }
+.prose ul.hl-list li { margin: 0; }
+.hl-list a {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.8rem;
+  padding: 0.65rem 0.1rem; min-height: 2.75rem;
+  border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none;
+}
+.hl-list a:hover { background: #eef3f8; text-decoration: none; }
+.hl-list .go { color: var(--blue); font-weight: 700; font-size: 1.2rem; line-height: 1; }
+#hl-section + .stats { margin-top: 1.1rem; }
 @media (max-width: 560px) {
   .ins-tabs { gap: 0; }
   .ins-tabs button { flex: 1 1 auto; min-width: 0; font-size: 0.86rem; padding: 0.5rem 0.3rem 0.45rem; }
@@ -722,7 +736,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   html[data-theme="dark"] .usebar .often, html[data-theme="dark"] .usekey .often::before { background: #cfdcec; }
   html[data-theme="dark"] .usebar .some, html[data-theme="dark"] .usekey .some::before { background: #6f93bd; }
   html[data-theme="dark"] .usebar .rare, html[data-theme="dark"] .usekey .rare::before { background: #3a4d63; }
-  html[data-theme="dark"] .boxsongs a:hover { background: var(--tint); }
+  html[data-theme="dark"] .boxsongs a:hover, html[data-theme="dark"] .hl-list a:hover { background: var(--tint); }
   html[data-theme="dark"] .mix-switch button[aria-pressed="true"] { background: #2e7ab8; color: #fff; }
   html[data-theme="dark"] .prose .mix-table th { background: none; }
   html[data-theme="dark"] .g-wait { background: #3a4757; color: #e3e8ef; }

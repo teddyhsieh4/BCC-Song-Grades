@@ -378,7 +378,7 @@ function songDetails(s, reportIntro) {
     <dl class="idgrid">
       <div><dt>Year written</dt><dd>${esc(s.year || "None on file")}</dd></div>
       <div><dt>CCLI</dt><dd>${s.ccli ? esc(s.ccli) : "None on file"}</dd></div>
-      <div><dt>Times logged (2023–Sept 2026)</dt><dd>${s.timesLogged}</dd></div>
+      <div><dt>Times logged (2018–Dec 2026)</dt><dd>${s.timesLogged}</dd></div>
       <div><dt>Years seen</dt><dd>${esc(s.yearsSeen || "None on file")}</dd></div>
     </dl>
     ${s.variants ? `<p><strong>Setlist variants.</strong> ${esc(s.variants)}</p>` : ""}
@@ -488,7 +488,7 @@ async function initSong() {
       <dl class="idgrid">
         <div><dt>Year written</dt><dd>${esc(s.year || "None on file")}</dd></div>
         <div><dt>CCLI</dt><dd>${s.ccli ? esc(s.ccli) : "None on file"}</dd></div>
-        <div><dt>Times logged (2023–Sept 2026)</dt><dd>${s.timesLogged}</dd></div>
+        <div><dt>Times logged (2018–Dec 2026)</dt><dd>${s.timesLogged}</dd></div>
         <div><dt>Years seen</dt><dd>${esc(s.yearsSeen || "None on file")}</dd></div>
       </dl>
       <p class="no-grade">No published grade yet. The report will be posted here after approval.</p>

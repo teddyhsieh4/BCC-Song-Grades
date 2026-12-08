@@ -47,6 +47,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `songs.json` | Identified songs. Source of truth on the site for identity plus published grade pointers |
 | `insights.json` | Generated summary counts. Do not hand-edit |
 | `data/grade-history.json` | Append-only log of grade changes |
+| `data/banned-songs-sung.md` | Hillsong songs sung 2018 to 2020, before the ban. Kept out of `songs.json` and the counts |
 | `data/sample/` | Tiny fake catalog for local checks |
 | `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, or drifted `data/grade-history.json` |
 | `scripts/validate-reports.js` | Checks published `reports/*.md` files against `songs.json` |
@@ -84,7 +85,8 @@ An export from the Sheet must not overwrite grade fields. A grade must not inven
 
 ## Data rules
 
-- Identification lives in `songs.json` (195 rows, High confidence as of Sept 2026).
+- Identification lives in `songs.json` (228 rows as of Dec 2026). Rows whose CCLI number or writers are not yet confirmed are marked Medium confidence. The rest are High.
+- `timesLogged` and `yearsSeen` count setlist uses from 2018 on, once per song per day, however many services or sets ran that day. Planned setlists dated after the last refresh are not counted. *Because He Lives* closes every Sunday service whatever the setlist, so its sheet mentions are not counted; its row says so.
 - Give every song a permanent `id` that is not its title. Do not rename slugs once links exist.
 - Repertoire membership can be `active`, `retired`, or `not-in-repertoire` on `repertoireStatus` when that field is present. Grade progress uses `status`: `not-graded` or `graded`. Do not delete a row to retire a song.
 - Grade fields (label, five scores, report path, `rubricVersion`, `gradeDate`) live only on the song row in `songs.json`. There is no separate grades file.

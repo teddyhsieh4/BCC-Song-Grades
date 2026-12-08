@@ -355,6 +355,7 @@ async function initMix() {
   wire("data-count", (v) => { mixCount = v; });
   drawMix();
   initCats();
+  initGrids();
 }
 
 /* Rubric categories: the average of each of the five scores across graded
@@ -478,6 +479,161 @@ function initCats() {
     famSel.addEventListener("change", drawCats);
   }
   drawCats();
+}
+
+/* Grades by family and era: two grids, one row per family or era, one
+   column per overall label plus "Not graded yet". Each cell prints its
+   count and is shaded by its share of the row, so small and large families
+   compare fairly. "Each song once" counts songs; "Times sung" adds up
+   timesLogged. Tapping a count lists those songs under the grid. */
+const GRID_SHORT = {
+  "Excellent / Prefer": "Prefer",
+  "Strong": "Strong",
+  "Acceptable with notes": "Accept­able",
+  "Weak": "Weak",
+  "Avoid": "Avoid"
+};
+GRID_SHORT[MIX_NOT_GRADED] = "Not yet";
+let gridCount = "songs";
+const gridOpen = { family: null, era: null };
+
+function gridRows(mode) {
+  if (mode === "family") return MIX_FAMILIES;
+  return BCC_GRADES.ERAS;
+}
+
+function gridTally(mode) {
+  const cols = mixGroups("grade");
+  const rows = {};
+  mixSongs.forEach((song) => {
+    const r = mixKey(song, mode);
+    const c = mixKey(song, "grade");
+    rows[r] = rows[r] || {};
+    rows[r][c] = rows[r][c] || [];
+    rows[r][c].push(song);
+  });
+  return { cols, rows };
+}
+
+function gridValue(songs) {
+  if (!songs || !songs.length) return 0;
+  if (gridCount === "uses") return songs.reduce((sum, s) => sum + (Number(s.timesLogged) || 0), 0);
+  return songs.length;
+}
+
+function gridUnit(n) {
+  if (gridCount === "uses") return n === 1 ? "time sung" : "times sung";
+  return n === 1 ? "song" : "songs";
+}
+
+function drawGrid(mode) {
+  const host = document.getElementById("xg-" + mode);
+  if (!host) return;
+  const t = gridTally(mode);
+  const rowNames = gridRows(mode).filter((r) => t.rows[r]);
+  const head = t.cols.map((c) => `<th scope="col" title="${esc(c.name)}">
+      <span class="xg-chip ${esc(c.cls)}" aria-hidden="true">${esc(GRID_SHORT[c.name] || c.name)}</span><span class="vh">${esc(c.name)}</span>
+    </th>`).join("");
+  const body = rowNames.map((r) => {
+    const cells = t.rows[r];
+    const total = t.cols.reduce((sum, c) => sum + gridValue(cells[c.name]), 0);
+    const tds = t.cols.map((c) => {
+      const n = gridValue(cells[c.name]);
+      if (!n) return `<td><span class="xg-cell zero">0</span></td>`;
+      const share = total ? n / total : 0;
+      /* Capped so the dark number stays readable; 60% of a row or more gets the darkest shade. */
+      const alpha = (0.08 + 0.62 * Math.min(1, share / 0.6)).toFixed(2);
+      const open = gridOpen[mode] && gridOpen[mode].row === r && gridOpen[mode].col === c.name;
+      const label = r + ", " + c.name + ": " + n + " " + gridUnit(n) + ", " + pctText(n, total) + " of the row";
+      return `<td><button type="button" class="xg-cell" style="--xg-a:${alpha}" data-row="${esc(r)}" data-col="${esc(c.name)}" aria-pressed="${open ? "true" : "false"}" aria-label="${esc(label)}" title="${esc(pctText(n, total) + " of " + r)}">${n}</button></td>`;
+    }).join("");
+    return `<tr><th scope="row">${esc(r)}<small>${total} ${esc(gridUnit(total))}</small></th>${tds}</tr>`;
+  }).join("");
+  const first = mode === "family" ? "Family" : "Era";
+  host.innerHTML = `<table class="xg-table">
+    <thead><tr><th scope="col" class="xg-corner">${first}</th>${head}</tr></thead>
+    <tbody>${body}</tbody>
+  </table>`;
+  drawGridList(mode, t);
+}
+
+function drawGridList(mode, tally) {
+  const host = document.getElementById("xg-" + mode + "-list");
+  if (!host) return;
+  const pick = gridOpen[mode];
+  const songs = pick && tally.rows[pick.row] ? (tally.rows[pick.row][pick.col] || []) : [];
+  if (!pick || !songs.length) {
+    gridOpen[mode] = null;
+    host.innerHTML = "";
+    return;
+  }
+  const sorted = songs.slice().sort((a, b) => (b.timesLogged || 0) - (a.timesLogged || 0) || a.title.localeCompare(b.title));
+  host.innerHTML = `<div class="xg-list-head">
+      <h3>${esc(pick.row)} · ${esc(pick.col)}<small>${sorted.length} ${sorted.length === 1 ? "song" : "songs"}</small></h3>
+      <button type="button" class="xg-close" data-close-grid="${esc(mode)}">Close</button>
+    </div>
+    <ul class="boxsongs">${sorted.map((s) => {
+      const last = lastYear(s);
+      return `<li><a href="song.html?id=${encodeURIComponent(s.id)}">
+        <span class="t">${esc(s.title)}</span>
+        <span class="m">${esc(timesText(s.timesLogged || 0))}${last ? "<br>last " + esc(last) : ""}</span>
+      </a></li>`;
+    }).join("")}</ul>`;
+}
+
+function drawGrids() {
+  drawGrid("family");
+  drawGrid("era");
+  const note = document.getElementById("xg-note");
+  if (note) {
+    note.textContent = gridCount === "uses"
+      ? "Each row is one song family or one era of writing. Numbers are times sung, so the songs we sing most weigh most. Darker cells hold a bigger share of their row. Tap a number to see the songs."
+      : "Each row is one song family or one era of writing. Numbers are songs, each counted once. Darker cells hold a bigger share of their row. Tap a number to see the songs.";
+  }
+}
+
+function initGrids() {
+  const fam = document.getElementById("xg-family");
+  if (!fam || !mixSongs.length) return;
+  const buttons = document.querySelectorAll(".mix-switch button[data-xg]");
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      gridCount = btn.getAttribute("data-xg");
+      buttons.forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      drawGrids();
+    });
+  });
+  ["family", "era"].forEach((mode) => {
+    const grid = document.getElementById("xg-" + mode);
+    const list = document.getElementById("xg-" + mode + "-list");
+    if (grid) {
+      grid.addEventListener("click", (e) => {
+        const btn = e.target.closest("button.xg-cell");
+        if (!btn) return;
+        const row = btn.getAttribute("data-row");
+        const col = btn.getAttribute("data-col");
+        const cur = gridOpen[mode];
+        gridOpen[mode] = cur && cur.row === row && cur.col === col ? null : { row, col };
+        drawGrid(mode);
+        const again = gridOpen[mode] && list ? list.querySelector("h3") : null;
+        if (again) list.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      });
+    }
+    if (list) {
+      list.addEventListener("click", (e) => {
+        if (!e.target.closest("[data-close-grid]")) return;
+        const was = gridOpen[mode];
+        gridOpen[mode] = null;
+        drawGrid(mode);
+        if (was && grid) {
+          const back = [...grid.querySelectorAll("button.xg-cell")].find((b) =>
+            b.getAttribute("data-row") === was.row && b.getAttribute("data-col") === was.col);
+          if (back) back.focus();
+        }
+      });
+    }
+  });
+  drawGrids();
 }
 
 function familyInfoDialog() {

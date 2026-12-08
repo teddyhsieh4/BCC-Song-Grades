@@ -6,7 +6,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 
 ## What is here
 
-- Catalog of 195 identified songs from setlists 2023 through Sept 2026
+- Catalog of 228 identified songs from setlists 2018 through Dec 2026
 - Rubric page
 - Insights page (grade mix, family, era, most-logged titles)
 - Song pages (identification now; grade reports as they are written)

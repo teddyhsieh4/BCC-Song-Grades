@@ -364,6 +364,7 @@ async function initMix() {
   initCats();
   initSetGrades();
   initGrids();
+  initWriters();
 }
 
 /* Rubric categories: the average of each of the five scores across graded
@@ -1070,6 +1071,130 @@ function initRotation() {
       text += " Left off the second list: " + parts.join(" and ") + ", since " + (seasonal.length === 1 ? "it comes" : "they come") + " round once a year.";
     }
     foot.textContent = text;
+  }
+}
+
+/* Most sung writers. The writers field is free text, so names are cleaned
+   here and songs.json is left alone. Words writers and translators count;
+   tune and music credits do not, because the grades judge the words.
+   - Split on "/", ";", ",", "+", and "and", but not inside parentheses.
+   - Drop a credit whose parentheses say "tune" or "music", and any
+     "arrangement" credit.
+   - "CityAlight (A / B / C)" counts the names inside.
+   - Other parentheses ("(Sovereign Grace)", "(1787 revision)") are removed,
+     as are the prefixes "tr.", "vers.", "attrib.", "after", and
+     "English text associated with".
+   - Unnamed sources (spirituals, traditional texts) are skipped.
+   - WR_COMPOSERS lists hymn composers credited without a "tune" mark, and
+     WR_TUNE_BY_SONG one credit that is the tune on one song only.
+   Times sung adds up timesLogged. The score averages each graded song's
+   five rubric scores, each song counted once. */
+const WR_TOP = 15;
+const WR_COMPOSERS = [
+  "William M. Runyan", "Charles C. Converse", "William Bradbury", "Phoebe P. Knapp", "Lowell Mason",
+  "Felix Mendelssohn", "Ludwig van Beethoven", "Adolphe Adam", "Thomas Hastings", "George Beverly Shea",
+  "Peter P. Bilhorn", "Philip Bliss", "William J. Kirkpatrick", "Daniel B. Towner", "Adoniram J. Gordon",
+  "Winfield S. Weeden", "John T. Grape", "George Frideric Handel"
+];
+const WR_TUNE_BY_SONG = { "here-is-love-vast-as-the-ocean": ["Robert Lowry"] };
+const WR_SKIP = /spiritual|^traditional|hymn$|^rippon's selection/i;
+/* The same writer credited two ways. */
+const WR_SAME = { "Tom Coomes": "Tommy Coomes" };
+
+function wrSplit(text) {
+  const parts = [];
+  let depth = 0;
+  let cur = "";
+  const s = String(text || "");
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i];
+    if (ch === "(") depth += 1;
+    if (ch === ")") depth = Math.max(0, depth - 1);
+    if (!depth && (ch === "/" || ch === ";" || ch === "," || ch === "+")) {
+      parts.push(cur);
+      cur = "";
+      continue;
+    }
+    if (!depth && /^\s+and\s+/i.test(s.slice(i)) && /\S/.test(cur)) {
+      parts.push(cur);
+      cur = "";
+      i += s.slice(i).match(/^\s+and\s+/i)[0].length - 1;
+      continue;
+    }
+    cur += ch;
+  }
+  parts.push(cur);
+  return parts.map((p) => p.trim()).filter(Boolean);
+}
+
+function wrNames(song) {
+  const out = [];
+  const tuneHere = WR_TUNE_BY_SONG[song.id] || [];
+  const add = (part) => {
+    const paren = (part.match(/\(([^)]*)\)/) || [])[1] || "";
+    if (/\btune\b|\bmusic\b/i.test(paren) || /\barrangement\b/i.test(part)) return;
+    let name = part.replace(/\s*\([^)]*\)/g, "").trim();
+    if (/^cityalight$/i.test(name) && /\//.test(paren)) {
+      wrSplit(paren).forEach(add);
+      return;
+    }
+    name = name.replace(/^and\s+/i, "").replace(/^(?:tr\.|vers\.|attrib\.|after|English text associated with)\s+/i, "").trim();
+    name = WR_SAME[name] || name;
+    if (!name || WR_SKIP.test(name)) return;
+    if (WR_COMPOSERS.indexOf(name) !== -1 || tuneHere.indexOf(name) !== -1) return;
+    if (out.indexOf(name) === -1) out.push(name);
+  };
+  wrSplit(song.writers).forEach(add);
+  return out;
+}
+
+function wrRow(w) {
+  const scored = w.scores.length;
+  const avg = scored ? w.scores.reduce((a, b) => a + b, 0) / scored : 0;
+  const sub = w.songs.length + (w.songs.length === 1 ? " song" : " songs") + " · " + timesText(w.times) + " sung";
+  const songs = w.songs.slice().sort((a, b) => (b.timesLogged || 0) - (a.timesLogged || 0) || a.title.localeCompare(b.title));
+  const items = songs.map((s) => {
+    const sc = sgSongScore(s);
+    const meta = esc(timesText(s.timesLogged || 0)) + (sc === null ? "" : "<br>score " + esc(sc.toFixed(1)));
+    return `<li><a href="song.html?id=${encodeURIComponent(s.id)}">
+      <span class="t">${esc(s.title)}<span class="cg-tags"><span class="badge ${esc(badgeClass(s))}">${esc(statusLabel(s))}</span></span></span>
+      <span class="m">${meta}</span>
+    </a></li>`;
+  }).join("");
+  const gradedText = scored + " of " + w.songs.length + " graded";
+  const label = w.name + ": " + sub + ", " + (scored ? avg.toFixed(1) + " out of 5, " : "no graded songs yet, ") + gradedText;
+  return `<details class="sgrow wrrow">
+    <summary aria-label="${esc(label)}">
+      <span class="sg-date">${esc(w.name)}<small>${esc(sub)}</small></span>
+      ${scored ? sgMeter(avg) : `<span class="meter" aria-hidden="true"></span>`}
+      <span class="sg-score">${scored ? esc(avg.toFixed(1)) : `<span class="wr-none" title="No graded songs yet">–</span>`}</span>
+    </summary>
+    <p class="wr-graded">${esc(gradedText)}</p>
+    <ul class="boxsongs cg-songs">${items}</ul>
+  </details>`;
+}
+
+function initWriters() {
+  const host = document.getElementById("wr-list");
+  if (!host || !mixSongs.length) return;
+  const by = {};
+  mixSongs.forEach((song) => {
+    wrNames(song).forEach((name) => {
+      const w = by[name] = by[name] || { name, songs: [], times: 0, scores: [] };
+      w.songs.push(song);
+      w.times += Number(song.timesLogged) || 0;
+      const sc = sgSongScore(song);
+      if (sc !== null) w.scores.push(sc);
+    });
+  });
+  const top = Object.keys(by).map((k) => by[k])
+    .sort((a, b) => b.times - a.times || b.songs.length - a.songs.length || a.name.localeCompare(b.name))
+    .slice(0, WR_TOP);
+  host.innerHTML = top.map(wrRow).join("");
+  const foot = document.getElementById("wr-foot");
+  if (foot) {
+    foot.textContent = "Tune and music credits are left out, since the grades judge the words. Translators count, since they wrote the English we sing. " +
+      "Times sung counts every day since 2018. Songs not yet graded are left out of the score.";
   }
 }
 

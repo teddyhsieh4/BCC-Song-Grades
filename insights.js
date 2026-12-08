@@ -1320,9 +1320,8 @@ function initTabs() {
   follow();
 }
 
-initTabs();
-
 document.addEventListener("DOMContentLoaded", () => {
+  initTabs();
   init();
   initGradeSwitch();
   initRotationSwitch();

@@ -257,6 +257,40 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .catline .c { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
 .catline.low .label, .catline.low .c { color: var(--blue); font-weight: 650; }
 .meter > i.cat { background: var(--blue); }
+/* Grades by family and era (Insights). Cells are shaded by share of the row via --xg-a. */
+.vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.xgrid { margin: 0.9rem 0 0.4rem; max-width: 44rem; }
+.xg-list { max-width: 44rem; }
+.prose table.xg-table { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; margin: 0; font-size: 0.9rem; }
+.prose .xg-table th, .prose .xg-table td { border: 0; background: none; padding: 0; vertical-align: middle; }
+.prose .xg-table thead th { text-align: center; vertical-align: bottom; padding-bottom: 0.2rem; }
+.prose .xg-table th.xg-corner { width: 9rem; text-align: left; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 400; }
+.xg-chip { display: inline-block; max-width: 100%; padding: 0.15rem 0.3rem; border-radius: 4px; font-size: 0.74rem; font-weight: 650; line-height: 1.15; hyphens: manual; color: #fff; }
+.xg-chip.g-prefer, .xg-chip.g-acceptable { color: #3a2c08; }
+.xg-chip.g-wait { color: #1c2430; }
+.prose .xg-table tbody th { text-align: left; font-weight: 600; color: var(--navy); line-height: 1.2; padding-right: 0.3rem; }
+.prose .xg-table tbody th small { display: block; font-weight: 400; color: var(--muted); font-size: 0.76rem; }
+.xg-cell {
+  display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.75rem;
+  font: inherit; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 5px; cursor: pointer;
+  background: rgba(46, 122, 184, var(--xg-a, 0.1));
+}
+.xg-cell.zero { cursor: default; color: var(--muted); font-weight: 400; background: none; border-style: dashed; }
+.xg-cell[aria-pressed="true"] { outline: 3px solid var(--navy); outline-offset: 1px; }
+.xg-list:empty { display: none; }
+.xg-list { margin: 0.3rem 0 1.2rem; border: 1px solid var(--rule); border-radius: 6px; padding: 0.6rem 0.8rem 0.2rem; background: var(--paper); }
+.xg-list-head { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
+.prose .xg-list h3 { margin: 0; font-size: 1rem; }
+.xg-list h3 small { display: block; font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+.xg-close { font: inherit; font-size: 0.9rem; font-weight: 600; min-height: 2.75rem; padding: 0.3rem 0.8rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--blue); cursor: pointer; }
+.xg-list .boxsongs { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+@media (max-width: 560px) {
+  .prose table.xg-table { border-spacing: 2px; font-size: 0.84rem; }
+  .prose .xg-table th.xg-corner { width: 5.6rem; }
+  .prose .xg-table tbody th { font-size: 0.8rem; }
+  .xg-chip { font-size: 0.64rem; padding: 0.12rem 0.1rem; }
+}
 .mix-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.95rem; font-size: 0.84rem; color: var(--muted); margin: 0 0 0.6rem; }
 .mix-legend span { white-space: nowrap; }
 .mix-sw { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; margin-right: 0.35rem; vertical-align: -0.04em; }
@@ -612,6 +646,8 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   html[data-theme="dark"] .meter > i.weak { background: #5c6777; }
   html[data-theme="dark"] .meter > i.avoid { background: #9b2c2c; }
   html[data-theme="dark"] .meter > i.cat { background: var(--blue); }
+  html[data-theme="dark"] .xg-cell { background: rgba(106, 169, 224, calc(var(--xg-a, 0.1) * 0.85)); }
+  html[data-theme="dark"] .xg-cell.zero { background: none; }
   html[data-theme="dark"] .usebar { background: #26313e; }
   html[data-theme="dark"] .usebar .often, html[data-theme="dark"] .usekey .often::before { background: #cfdcec; }
   html[data-theme="dark"] .usebar .some, html[data-theme="dark"] .usekey .some::before { background: #6f93bd; }

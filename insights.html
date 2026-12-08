@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=37">
+  <link rel="stylesheet" href="style.css?v=38">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -98,6 +98,18 @@ try {
   <p class="cat-lowest" id="cat-lowest"></p>
   <div class="chart cats" id="cat-bars"></div>
   <p class="chart-note" id="cat-foot"></p>
+
+  <h2>Grades by family and era</h2>
+  <p class="chart-note" id="xg-note">Each row is one song family or one era of writing. Numbers are songs, each counted once. Darker cells hold a bigger share of their row. Tap a number to see the songs.</p>
+  <div class="mix-switch" role="group" aria-label="Count by">
+    <button type="button" data-xg="songs" aria-pressed="true">Each song once</button>
+    <button type="button" data-xg="uses" aria-pressed="false">Times sung</button>
+  </div>
+  <div class="xgrid" id="xg-family"></div>
+  <div class="xg-list" id="xg-family-list" aria-live="polite"></div>
+  <div class="xgrid" id="xg-era"></div>
+  <div class="xg-list" id="xg-era-list" aria-live="polite"></div>
+  <p class="chart-note">Small families are folded in, as in Year by year. Era follows when the words were written.</p>
 
   <div class="note">Family follows who wrote the text, even when another artist recorded or arranged it. The i button next to “By song family” explains each label.</div>
 
@@ -176,6 +188,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=20"></script>
+<script src="insights.js?v=21"></script>
 </body>
 </html>

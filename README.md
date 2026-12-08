@@ -8,7 +8,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 
 - Catalog of 228 identified songs from setlists 2018 through Dec 2026
 - Rubric page
-- Insights page (grade mix, family, era, most-logged titles)
+- Insights page (grade mix, setlist history, most sung songs, family, era, and writers)
 - Song pages (identification now; grade reports as they are written)
 - `AGENTS.md` for coding tools, `RUBRIC.md` for the grading standard
 - `lib/grades.js` for shared labels and score rules

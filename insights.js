@@ -89,30 +89,21 @@ async function init() {
   set("n-logged-notgraded", d.loggedNotGraded);
   set("n-logged-all", allLogs);
   set("n-logged-notgraded-pct", allLogs ? `${Math.round((d.loggedNotGraded / allLogs) * 100)}%` : "0%");
-  bars(d.families, "family-bars", {
-    unit: "song",
-    hrefFor: (r) => catalogQuery({ family: r.name })
+}
+
+/* One grade chart, two counts. Both are drawn on load; the switch shows one. */
+function initGradeSwitch() {
+  const buttons = document.querySelectorAll(".mix-switch button[data-gm]");
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.getAttribute("data-gm");
+      buttons.forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      ["songs", "uses"].forEach((m) => {
+        const box = document.getElementById("gm-" + m);
+        if (box) box.hidden = m !== mode;
+      });
+    });
   });
-  bars(d.eras, "era-bars", {
-    unit: "song",
-    hrefFor: (r) => catalogQuery({ era: r.name })
-  });
-  const top = document.getElementById("top-list");
-  if (top) {
-    top.innerHTML = d.mostLogged.map((s, i) => `
-      <a class="row" href="song.html?id=${encodeURIComponent(s.id)}">
-        <span class="n">${i + 1}</span>
-        <div>
-          <h2>${esc(s.title)}</h2>
-          <p class="meta">${esc(s.writers)}</p>
-        </div>
-        <div class="badges">
-          <span class="badge">${s.timesLogged} times</span>
-          <span class="badge ${badgeClass(s)}">${esc(statusLabel(s))}</span>
-        </div>
-      </a>
-    `).join("");
-  }
 }
 
 /* Workhorses and hidden gems: one box per grade.
@@ -1003,6 +994,21 @@ function rotItem(song, meta) {
   </a></li>`;
 }
 
+/* Most sung: last 12 months or all time. Both lists are drawn; the switch shows one. */
+function initRotationSwitch() {
+  const buttons = document.querySelectorAll(".mix-switch button[data-rot]");
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.getAttribute("data-rot");
+      buttons.forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      ["top", "all"].forEach((m) => {
+        const list = document.getElementById("rot-" + m);
+        if (list) list.hidden = m !== mode;
+      });
+    });
+  });
+}
+
 function initRotation() {
   const section = document.getElementById("rot-section");
   if (!section) return;
@@ -1047,6 +1053,15 @@ function initRotation() {
     topHost.innerHTML = top.map((p) => rotItem(p.song,
       esc(timesText(p.recent)) + "<br>last " + esc(sgDate(p.last)))).join("");
   }
+  /* All time: every day since 2018, same tie rule as the 12-month list. */
+  const allTime = all.slice()
+    .sort((a, b) => b.total - a.total || b.last.localeCompare(a.last) || a.song.title.localeCompare(b.song.title))
+    .slice(0, ROT_TOP);
+  const allHost = document.getElementById("rot-all");
+  if (allHost) {
+    allHost.innerHTML = allTime.map((p) => rotItem(p.song,
+      esc(timesText(p.total)) + "<br>last " + esc(sgDate(p.last)))).join("");
+  }
   const goneHost = document.getElementById("rot-gone");
   if (goneHost) {
     goneHost.innerHTML = gone.length
@@ -1056,8 +1071,8 @@ function initRotation() {
   }
   const note = document.getElementById("rot-note");
   if (note) {
-    note.textContent = "Which songs we have leaned on most in the last 12 months (" + sgDate(from) + " to " + sgDate(mixAsOf) +
-      "), and which good songs have slipped out of use. A song counts once for each day we sang it.";
+    note.textContent = "Which songs we have leaned on most, and which good songs have slipped out of use. The last 12 months run from " +
+      sgDate(from) + " to " + sgDate(mixAsOf) + ". A song counts once for each day we sang it.";
   }
   const foot = document.getElementById("rot-foot");
   if (foot) {
@@ -1232,6 +1247,8 @@ function familyInfoDialog() {
 
 document.addEventListener("DOMContentLoaded", () => {
   init();
+  initGradeSwitch();
+  initRotationSwitch();
   initGradeBoxes();
   initMix();
   familyInfoDialog();

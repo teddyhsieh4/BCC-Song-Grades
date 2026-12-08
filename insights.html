@@ -63,13 +63,19 @@ try {
     <div class="stat"><b id="n-notgraded">64</b><span>Not yet graded</span></div>
   </div>
   <h2>By overall grade</h2>
-  <p class="chart-note">Each graded song counts once.</p>
-  <div class="chart" id="grade-bars"></div>
-
-  <h2>By overall grade, weighted by times sung</h2>
-  <p class="chart-note">Each graded song counts once for every setlist it appears in, so the songs we sing most weigh most. Percentages are out of the <span id="n-logged-graded">2140</span> times graded songs were sung.</p>
-  <div class="chart" id="grade-log-bars"></div>
-  <p class="chart-note">Songs not yet graded account for another <span id="n-logged-notgraded">343</span> of the <span id="n-logged-all">2483</span> times sung (<span id="n-logged-notgraded-pct">14%</span>), so this mix will shift as grading continues.</p>
+  <div class="mix-switch" role="group" aria-label="Count by">
+    <button type="button" data-gm="songs" aria-pressed="true">Each song once</button>
+    <button type="button" data-gm="uses" aria-pressed="false">Times sung</button>
+  </div>
+  <div id="gm-songs">
+    <p class="chart-note">Each graded song counts once.</p>
+    <div class="chart" id="grade-bars"></div>
+  </div>
+  <div id="gm-uses" hidden>
+    <p class="chart-note">Each graded song counts once for every setlist it appears in, so the songs we sing most weigh most. Percentages are out of the <span id="n-logged-graded">2140</span> times graded songs were sung.</p>
+    <div class="chart" id="grade-log-bars"></div>
+    <p class="chart-note">Songs not yet graded account for another <span id="n-logged-notgraded">343</span> of the <span id="n-logged-all">2483</span> times sung (<span id="n-logged-notgraded-pct">14%</span>), so this mix will shift as grading continues.</p>
+  </div>
 
   <h2>Workhorses and hidden gems</h2>
   <p class="chart-note" id="box-note">Each box is one grade. The bar shows how many of its songs we sing often, sometimes, or rarely. Tap a box’s list to see the songs worth a look: strong songs we seldom sing, and weaker songs we sing a lot.</p>
@@ -98,8 +104,13 @@ try {
   <section id="rot-section">
   <h2>Rotation health</h2>
   <p class="chart-note" id="rot-note">Which songs we have leaned on most in the last 12 months, and which good songs have slipped out of use. A song counts once for each day we sang it.</p>
-  <h3 class="sg-head">Most sung in the last 12 months</h3>
+  <h3 class="sg-head">Most sung</h3>
+  <div class="mix-switch" role="group" aria-label="Most sung over">
+    <button type="button" data-rot="top" aria-pressed="true">Last 12 months</button>
+    <button type="button" data-rot="all" aria-pressed="false">All time</button>
+  </div>
   <ul class="boxsongs cg-songs rot-list" id="rot-top"></ul>
+  <ul class="boxsongs cg-songs rot-list" id="rot-all" hidden></ul>
   <h3 class="sg-head">Good songs not sung in over a year</h3>
   <p class="chart-note rot-sub">Excellent / Prefer and Strong songs, most familiar first. These are the easiest to bring back.</p>
   <ul class="boxsongs cg-songs rot-list" id="rot-gone"></ul>
@@ -130,7 +141,9 @@ try {
   <p class="chart-note" id="sg-foot"></p>
   </section>
 
-  <h2>Grades by family and era</h2>
+  <h2 class="with-info">Grades by family and era
+    <button type="button" class="info-btn" id="family-info-btn" title="What the family labels mean" aria-label="What the family labels mean" aria-haspopup="dialog" aria-controls="family-info">i</button>
+  </h2>
   <p class="chart-note" id="xg-note">Each row is one song family or one era of writing. Numbers are songs, each counted once. Darker cells hold a bigger share of their row. Tap a number to see the songs.</p>
   <div class="mix-switch" role="group" aria-label="Count by">
     <button type="button" data-xg="songs" aria-pressed="true">Each song once</button>
@@ -140,7 +153,7 @@ try {
   <div class="xg-list" id="xg-family-list" aria-live="polite"></div>
   <div class="xgrid" id="xg-era"></div>
   <div class="xg-list" id="xg-era-list" aria-live="polite"></div>
-  <p class="chart-note">Small families are folded in, as in Year by year. Era follows when the words were written.</p>
+  <p class="chart-note">Family follows who wrote the text, even when another artist recorded or arranged it. The i button by the heading explains each label. Small families are folded in, as in Year by year. Era follows when the words were written.</p>
 
   <section id="wr-section">
   <h2>Most sung writers</h2>
@@ -149,19 +162,6 @@ try {
   <p class="chart-note" id="wr-foot"></p>
   </section>
 
-  <div class="note">Family follows who wrote the text, even when another artist recorded or arranged it. The i button next to “By song family” explains each label.</div>
-
-  <h2 class="with-info">By song family
-    <button type="button" class="info-btn" id="family-info-btn" title="What the family labels mean" aria-label="What the family labels mean" aria-haspopup="dialog" aria-controls="family-info">i</button>
-  </h2>
-  <div class="chart" id="family-bars"></div>
-
-  <h2>By era of writing</h2>
-  <div class="chart" id="era-bars"></div>
-
-  <h2>Most sung songs</h2>
-  <p>Singing a song often doesn’t mean it grades well.</p>
-  <div class="list" id="top-list"></div>
 </article>
 </main>
 <div class="dialog-root" id="family-info" hidden>
@@ -226,6 +226,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=27"></script>
+<script src="insights.js?v=28"></script>
 </body>
 </html>

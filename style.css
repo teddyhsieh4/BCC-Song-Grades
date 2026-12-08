@@ -285,6 +285,15 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .xg-list h3 small { display: block; font-weight: 400; color: var(--muted); font-size: 0.8rem; }
 .xg-close { font: inherit; font-size: 0.9rem; font-weight: 600; min-height: 2.75rem; padding: 0.3rem 0.8rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--blue); cursor: pointer; }
 .xg-list .boxsongs { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+/* Coming and going (Insights): same cells and list as the family / era grids, one light tint. */
+.cg-grid, .cg-grid + .xg-list { max-width: 32rem; }
+.prose .cg-table thead th { font-size: 0.84rem; font-weight: 650; color: var(--navy); }
+.prose .cg-table th.xg-corner { width: 7rem; }
+.cg-table .xg-cell { --xg-a: 0.14; }
+.cg-songs .t { display: flex; flex-direction: column; gap: 0.3rem; }
+.cg-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.cg-tags .badge { font-size: 0.68rem; padding: 0.12rem 0.4rem; }
+.badge.cg-xmas { color: var(--navy); background: none; border-color: var(--rule); text-transform: none; letter-spacing: 0; }
 @media (max-width: 560px) {
   .prose table.xg-table { border-spacing: 2px; font-size: 0.84rem; }
   .prose .xg-table th.xg-corner { width: 5.6rem; }
@@ -648,6 +657,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   html[data-theme="dark"] .meter > i.cat { background: var(--blue); }
   html[data-theme="dark"] .xg-cell { background: rgba(106, 169, 224, calc(var(--xg-a, 0.1) * 0.85)); }
   html[data-theme="dark"] .xg-cell.zero { background: none; }
+  html[data-theme="dark"] .badge.cg-xmas { color: #cfdcec; background: none; border-color: #3a4757; }
   html[data-theme="dark"] .usebar { background: #26313e; }
   html[data-theme="dark"] .usebar .often, html[data-theme="dark"] .usekey .often::before { background: #cfdcec; }
   html[data-theme="dark"] .usebar .some, html[data-theme="dark"] .usekey .some::before { background: #6f93bd; }

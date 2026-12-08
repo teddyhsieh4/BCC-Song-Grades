@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=38">
+  <link rel="stylesheet" href="style.css?v=39">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -88,6 +88,12 @@ try {
   <div class="mix-legend" id="mix-legend"></div>
   <div class="chart mix" id="mix-years"></div>
   <p class="chart-note" id="mix-foot"></p>
+
+  <h2>Coming and going</h2>
+  <p class="chart-note">Each row is one year of setlists. <b>New</b> counts songs we sang for the first time that year. <b>Back</b> counts songs that returned after two or more calendar years away. <b>Last sung</b> counts songs we have not sung since that year. Tap a number to see the songs.</p>
+  <div class="xgrid cg-grid" id="cg-grid"></div>
+  <div class="xg-list" id="cg-list" aria-live="polite"></div>
+  <p class="chart-note" id="cg-foot"></p>
 
   <h2>By rubric category</h2>
   <p class="chart-note">The average score in each of the five rubric categories, out of 5. A song counts once for each day we sang it, so the songs we sing most weigh most.</p>
@@ -188,6 +194,6 @@ try {
 <footer>Built from the church’s setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=21"></script>
+<script src="insights.js?v=22"></script>
 </body>
 </html>

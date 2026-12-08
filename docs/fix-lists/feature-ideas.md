@@ -31,11 +31,7 @@ These answer the questions an agent would otherwise have to ask. Do not ask them
 
 ## Open items (in order)
 
-Items 1 to 5 are done; see "Done" below. Item 6 reads `data/setlists.json`.
-
-### 6. Coming and going
-
-A list or small chart of songs that dropped out after a given year, and songs that are new in the latest year.
+Items 1 to 6 are done; see "Done" below. Pick the next feature from "Later ideas" with Teddy.
 
 ## Later ideas (not yet scoped)
 
@@ -46,6 +42,7 @@ A list or small chart of songs that dropped out after a given year, and songs th
 
 ## Done
 
+- **6. Coming and going** (Dec 2026, branch `feat/insights-coming-going`). Insights has a "Coming and going" table under "Year by year": one row per calendar year, newest first, with three counts. New is songs first sung that year. Back is songs sung that year after missing the two calendar years before it (for example, sung in 2018, not in 2019 or 2020, then sung again in 2021). Last sung is songs not sung after that year. A dash marks counts the data cannot give: New in 2018, when the setlists start; Back before 2021; Last sung in the latest year, which reads "so far". Tapping a count lists the songs under the table with their grade chips, most sung first, each linking to its song page. Teddy chose a year table over plain lists or a year dropdown, added the Back column, and asked that songs sung only at Christmas be kept and tagged "Christmas only" (every one of their days in `data/setlists.json` is tagged `christmas`). Years and counts come from `data/setlists.json`; if that file does not load, years come from `yearsSeen` and the Christmas tags drop out. Reads the data directly and does not change `insights.json`. When built: 6 songs were new in 2026 so far and 9 came back after a break, while 23 songs last sung in 2025 had not yet been sung in 2026.
 - **1. Import the setlist data** (7 Dec 2026, branch `feat/import-setlists`). `data/setlists.json` holds 522 service days from Feb 2018 through 6 Dec 2026 (2,483 song uses), read from a CSV export of the setlist sheet. `scripts/validate.js` checks that every song `id` exists and that each song's days match `timesLogged` and `yearsSeen`. Teddy's answers on 7 Dec 2026, beyond the decisions above:
   - Friday Praise & Prayer, retreat sessions, and New Year's Eve stay in the file as their own days, tagged `pp`, `retreat`, and `new-year`. The Sunday-only rule above became once per service day, which is how `timesLogged` already counted.
   - Christmas Sundays for unlabeled years: 22 Dec 2019, 20 Dec 2020, 19 Dec 2021, 25 Dec 2022, 24 Dec 2023, 22 Dec 2024.

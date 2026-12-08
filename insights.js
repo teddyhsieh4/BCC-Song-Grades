@@ -1245,11 +1245,101 @@ function familyInfoDialog() {
   });
 }
 
+/* Tabs. Each tab has its own link (insights.html#what-we-sing). A link to an
+   id inside a tab (insights.html#rot-section) opens that tab and scrolls to it.
+   No hash opens Overview. The URL is rewritten from location.pathname, since
+   the page's <base> tag would send a bare "#tab" to the site root.
+   Tab buttons follow the ARIA tab pattern: arrow keys, Home, and End move
+   between tabs and open them. */
+const TAB_IDS = ["overview", "what-we-sing", "over-time", "where-songs-come-from"];
+
+function initTabs() {
+  const list = document.querySelector(".ins-tabs");
+  if (!list) return;
+  const buttons = Array.from(list.querySelectorAll("[role=tab]"));
+  const panels = Array.from(document.querySelectorAll(".ins-panel"));
+
+  function fromHash() {
+    let h = "";
+    try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { h = ""; }
+    if (TAB_IDS.indexOf(h) !== -1) return { tab: h, target: null };
+    const el = h ? document.getElementById(h) : null;
+    const panel = el && el.closest(".ins-panel");
+    if (panel) return { tab: panel.id.replace(/^tab-/, ""), target: el };
+    return { tab: "overview", target: null };
+  }
+
+  function show(id) {
+    buttons.forEach((b) => {
+      const on = b.getAttribute("data-tab") === id;
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      b.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach((p) => { p.hidden = p.id !== "tab-" + id; });
+  }
+
+  /* After a tab change, if the page is scrolled past the tab row, bring the
+     top of the new tab up under it. */
+  function toTop(id) {
+    const panel = document.getElementById("tab-" + id);
+    if (!panel) return;
+    const y = panel.getBoundingClientRect().top + window.scrollY - list.offsetHeight;
+    if (window.scrollY > y) window.scrollTo(0, Math.max(0, y));
+  }
+
+  function choose(id) {
+    show(id);
+    const hash = id === "overview" ? "" : "#" + id;
+    try { history.replaceState(null, "", location.pathname + location.search + hash); } catch (e) {}
+    toTop(id);
+  }
+
+  buttons.forEach((b) => {
+    b.addEventListener("click", () => choose(b.getAttribute("data-tab")));
+  });
+  list.addEventListener("keydown", (e) => {
+    const i = buttons.indexOf(document.activeElement);
+    if (i === -1) return;
+    let next = -1;
+    if (e.key === "ArrowRight") next = (i + 1) % buttons.length;
+    else if (e.key === "ArrowLeft") next = (i - 1 + buttons.length) % buttons.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = buttons.length - 1;
+    if (next === -1) return;
+    e.preventDefault();
+    buttons[next].focus();
+    choose(buttons[next].getAttribute("data-tab"));
+  });
+
+  function follow() {
+    const want = fromHash();
+    show(want.tab);
+    if (want.target) want.target.scrollIntoView({ block: "start" });
+    return want;
+  }
+  window.addEventListener("hashchange", follow);
+  const first = follow();
+
+  /* The charts draw after their data loads, which pushes a linked section
+     down the page. Once they are drawn, scroll to it again, unless the
+     visitor has already scrolled, tapped, or changed tabs. */
+  let moved = false;
+  const stop = () => { moved = true; };
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach((type) => {
+    window.addEventListener(type, stop, { once: true, passive: true });
+  });
+  const hashAtLoad = location.hash;
+  return function settle() {
+    if (!first.target || moved || location.hash !== hashAtLoad) return;
+    first.target.scrollIntoView({ block: "start" });
+  };
+}
+
 document.addEventListener("DOMContentLoaded", () => {
-  init();
+  const settle = initTabs();
+  const loads = [init(), initGradeBoxes(), initMix()];
   initGradeSwitch();
   initRotationSwitch();
-  initGradeBoxes();
-  initMix();
   familyInfoDialog();
+  if (settle) Promise.allSettled(loads).then(settle);
 });

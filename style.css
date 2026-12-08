@@ -596,6 +596,33 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
 .legend a:hover { text-decoration: none; filter: brightness(0.95); }
 .prose h2[id] { scroll-margin-top: 1rem; }
 
+/* Insights tabs. The tab row stays at the top while a tab scrolls, as the
+   Catalog controls do. Four equal columns on phones, so every tab shows. */
+.ins-tabs {
+  position: sticky; top: 0; z-index: 15;
+  display: flex; gap: 0.2rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--rule);
+  margin: 1.3rem 0 0; padding-top: 0.3rem;
+}
+.ins-tabs button {
+  font: inherit; font-size: 0.98rem; font-weight: 650; line-height: 1.2;
+  color: var(--muted); background: none; cursor: pointer;
+  border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px;
+  padding: 0.6rem 0.85rem 0.5rem; min-height: 2.75rem;
+}
+.ins-tabs button:hover { color: var(--navy); }
+.ins-tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--blue); }
+.ins-tabs button:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; border-radius: 4px; }
+.ins-panel[hidden] { display: none; }
+.ins-panel > .stats:first-child { margin-top: 1.2rem; }
+.ins-panel > h2:first-child { margin-top: 1.4rem; }
+.ins-panel section[id] { scroll-margin-top: 4.5rem; }
+@media (max-width: 560px) {
+  .ins-tabs { gap: 0; }
+  .ins-tabs button { flex: 1 1 auto; min-width: 0; font-size: 0.86rem; padding: 0.5rem 0.3rem 0.45rem; }
+}
+
 @media (max-width: 700px) {
   header.site .bar { padding: 0.55rem 0.9rem; gap: 0.4rem; }
   .brand { font-size: 0.95rem; }
@@ -721,4 +748,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   details.rsec > summary::after { content: none !important; }
   h1, h2, h3, summary { break-after: avoid; }
   .scorebars, blockquote, table, .note { break-inside: avoid; }
+  /* Insights prints every tab, one after another. */
+  .ins-tabs { display: none !important; }
+  .ins-panel[hidden] { display: block !important; }
 }

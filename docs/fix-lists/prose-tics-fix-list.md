@@ -434,3 +434,66 @@ Phrases to look for (report counts from a search on 6 Dec 2026):
 | "that yes" | 1 | "approval." |
 
 Also check the "Alternative song suggestions" headings stay "Already sung" and "Not yet logged" (40 reports use them, and the Rubric page now explains both). "Finished work" (53 reports) is ordinary language and does not need changing.
+
+
+## Part 5: CCLI cleanup in reports (added 9 Dec 2026)
+
+A search on 9 Dec 2026 compared the CCLI number in every report with the number on its `songs.json` row, then checked the open ones on SongSelect. Many reports still carry working notes from the grading pass: "(PraiseCharts)" after the number, "The catalog prints X. This check could not attach X to this lyric. The header uses Y," or "An older catalog row listed X." Teddy's rule: list the official CCLI number and drop the back-and-forth.
+
+**How to clean each report**
+
+- The header line is the number only: `- **CCLI:** 6167664`. No source in brackets, no old number. (`as-we-seek-jesus-draw-me-close` keeps both of its numbers, because the row is two songs.)
+- In Identification notes, name the number once, with its source if useful ("CCLI 6167664, as on SongSelect").
+- Drop the history of old catalog numbers. Keep an old number only when it belongs to a different song someone could confuse with this one (for example, 7121851 is CityAlight's *Ancient of Days*; 4874344 is Jeremy Camp's *Give Me Jesus*).
+- Also check the `notes` field on the same `songs.json` row for the same leftover wording (for example, `amazing-grace` still says "Catalog 22000 and 4755360 could not be confirmed").
+- Same rule as Parts 1 to 4: no score, label, Scripture reference, or quoted lyric changes.
+
+### 5a. Catalog number is wrong (needs Teddy's OK, then a `catalog:` commit to `songs.json`)
+
+Checked on SongSelect 9 Dec 2026. In each case the old catalog number does not open a song on SongSelect, or opens a different song.
+
+| Song (`id`) | Catalog now | SongSelect | What SongSelect shows |
+|---|---|---|---|
+| `come-praise-and-glorify` | 5886875 (not found) | **6167664** | Come Praise And Glorify, Bob Kauflin / Tim Chester. Report already uses it. |
+| `once-again` | 1567821 (not found) | **1564362** | Once Again, Matt Redman. Report already uses it. |
+| `i-offer-my-life` | 165547 (not found) | **1375252** | I Offer My Life, Claire Cloninger / Don Moen. Report already uses it. |
+| `christus-victor-amen` | 7223136 (a different song, "Danza") | **7245980** | Christus Victor (Amen). Teddy confirmed the writers match the catalog (Fowler, Getty, Getty, Boswell, Papa). |
+| `i-stand-amazed-how-marvelous` | 3462040 (not found) | **25297** | I Stand Amazed (My Saviour's Love), Charles H. Gabriel |
+| `here-is-love-vast-as-the-ocean` | 3469124 (not found) | **526631** | Here Is Love (Dim Ond Iesu), William Rees / William Edwards / Robert Lowry. Teddy confirmed the two verses the report grades. |
+| `i-will-sing-the-wondrous-story` | 29418 (not found) | **47062** | I Will Sing The Wondrous Story (Wondrous Story), Rowley / Bilhorn. Teddy checked the lyrics: this is the text the church sings. |
+
+Notes on 5a:
+
+- Here Is Love: SongSelect also lists Matt Redman's arrangement (3287884). The report grades the plain Rees / Edwards text, so 526631 fits.
+- Wondrous Story: the report says 2645726 is the 1937 British revision. SongSelect lists 2645726 under Rowley alone, so leave that sentence as it is.
+
+**Still open: Come Thou Fount** (`come-thou-fount-of-every-blessing`, catalog 3199992, which is not on SongSelect). The plain hymn, 108389 (Nettleton, Robinson / Wyeth), does not have the closing verse "O that day when freed from sinning," and Teddy confirmed on 4 Dec 2026 that the band sings that verse. SongSelect's lyric search for that line returns 6578947 first, Bob Kauflin's setting (Kauflin / Wyeth / Robinson). SongSelect has no listing for the Norton Hall Band arrangement. Before changing the row, check the band's chart: if it prints a CCLI number, use that; if it is Kauflin's setting, use 6578947.
+
+### 5b. Number confirmed on SongSelect; only the wording needs cleanup
+
+| Song (`id`) | CCLI | Cleanup |
+|---|---|---|
+| `the-solid-rock-my-hope-is-built` | 25417 (Mote / Bradbury) | Header says "public domain text (catalog may list ...)". Change to 25417. |
+| `theres-no-one-like-you` | 673869 (Eddie Espinosa, *Refiner's Fire*) | Drop "the reviewer should confirm the number before it is reported." |
+| `amazing-grace` | 22025 (Newton / Excell / Rees / Walker) | Drop "The catalog prints CCLI 22000 ..." from the report and the catalog note. |
+
+### 5c. Catalog and report already agree; only the wording needs cleanup
+
+Header line has a bracket note to remove:
+
+`10-000-reasons-bless-the-lord`, `christ-our-hope-in-life-and-death`, `he-is-our-god` (its bracket still says the catalog lists 7053061, which is no longer true), `holy-holy-holy`, `how-great-you-are`, `i-will-offer-up-my-life`, `i-will-trust-my-savior-jesus`, `my-life-is-an-offering`, `no-higher-calling-down-at-your-feet`, `offering`, `rock-of-ages`, `you-alone-can-rescue`.
+
+Identification notes still say "The catalog prints X ... The header uses Y," which is no longer true because the catalog was fixed:
+
+`all-sufficient-merit`, `at-the-cross-love-ran-red`, `awesome-is-the-lord-most-high`, `behold-the-lamb-passion-shane-shane`, `boldly-i-approach-the-art-of-celebration`, `come-all-ye-unfaithful`, `come-let-us-worship-and-bow-down`, `enough`, `glories-of-calvary`, `god-of-wonders`, `grace-and-peace`, `how-can-i-keep-from-singing`, `i-have-decided-to-follow-jesus`, `i-just-want-to-praise-you`, `jesus-lord-of-heaven`, `jesus-youre-the-sweetest-name-of-all`, `lord-i-want-to-know-you-more`, `not-to-us`, `unfailing-love`.
+
+Identification notes tell the history of an old catalog number ("The catalog listed X. The catalog row now carries Y."):
+
+`christ-our-hope-in-life-and-death`, `forever-grateful`, `hallelujah-what-a-savior`, `he-is-our-god`, `he-will-keep-you-psalm-121`, `holy-and-anointed-one`, `holy-holy-holy-vineyard`, `how-high-and-how-wide`, `i-lift-my-eyes-up-psalm-121`, `i-will-offer-up-my-life`, `i-will-trust-my-savior-jesus`, `jesus-i-my-cross-have-taken`, `jesus-theres-no-one-like-you`, `king-forevermore-god-the-uncreated-one`, `let-my-words-be-few`, `lord-most-high`, `my-jesus-i-love-thee`, `my-life-is-an-offering`, `my-savior-my-god`, `my-worth-is-not-in-what-i-own`, `no-higher-calling-down-at-your-feet`, `offering`, `only-a-holy-god`, `the-glory-of-the-cross`, `the-lord-is-my-salvation`, `you-made-us-your-own`.
+
+### 5d. Leave as they are
+
+- `go-tell-it-on-the-mountain` and `habitation-oh-lord-my-heart-longs-to-be` have no CCLI number on file, and `RUBRIC.md` says so. Keep "none."
+- CCLI numbers quoted for other songs in "Alternative song suggestions" all match their catalog rows.
+- The numbers in 5c were confirmed against PraiseCharts or the publisher when each report was written. On 9 Dec, 32 of the 50 were rechecked on SongSelect, one page at a time. All 32 open the right song, so the number stands (three writer credits differ; see the next bullet). SongSelect then began refusing lookups. These 18 are still to recheck: `jesus-lord-of-heaven` 4176073, `jesus-youre-the-sweetest-name-of-all` 24023, `lord-i-want-to-know-you-more` 20560, `not-to-us` 4046093, `unfailing-love` 4403227, `hallelujah-what-a-savior` 29530, `jesus-i-my-cross-have-taken` 3874967, `jesus-theres-no-one-like-you` 7096630, `king-forevermore-god-the-uncreated-one` 7057478, `let-my-words-be-few` 3040980, `lord-most-high` 2037688, `my-jesus-i-love-thee` 27817, `my-savior-my-god` 4592255, `my-worth-is-not-in-what-i-own` 7024758, `only-a-holy-god` 7073332, `the-glory-of-the-cross` 2986533, `the-lord-is-my-salvation` 7063694, `you-made-us-your-own` 5605079.
+- Writer credits that differ on SongSelect, for reference only (the CCLI number is right in each case): `i-will-trust-my-savior-jesus` also credits Jaywan Maxwell and Lucy Ann Bennett (Teddy decided on 18 Nov 2026 to leave the catalog writers as they are); `boldly-i-approach-the-art-of-celebration` credits "Rend Collective"; `i-have-decided-to-follow-jesus` credits "Unknown."

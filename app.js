@@ -7,22 +7,78 @@ async function loadSongs() {
   return res.json();
 }
 
-/* Last service day each song id was sung, from data/setlists.json. Null if the file does not load. */
-async function loadLastSung() {
-  try {
-    const res = await fetch("data/setlists.json");
-    if (!res.ok) return null;
-    const data = await res.json();
-    const last = {};
-    (data.services || []).forEach((day) => {
-      (day.songs || []).forEach((id) => {
-        if (!last[id] || day.date > last[id]) last[id] = day.date;
-      });
-    });
-    return last;
-  } catch (err) {
-    return null;
+/* data/setlists.json, loaded once per page. Null if the file does not load.
+   Days after asOf have not happened yet and are left out. */
+let setlistsPromise = null;
+function loadSetlists() {
+  if (!setlistsPromise) {
+    setlistsPromise = fetch("data/setlists.json")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!data || !Array.isArray(data.services)) return null;
+        const asOf = data.asOf || "9999-12-31";
+        return data.services.filter((day) => day && day.date && day.date <= asOf);
+      })
+      .catch(() => null);
   }
+  return setlistsPromise;
+}
+
+/* Last service day each song id was sung. Null if the file does not load. */
+async function loadLastSung() {
+  const days = await loadSetlists();
+  if (!days) return null;
+  const last = {};
+  days.forEach((day) => {
+    (day.songs || []).forEach((id) => {
+      if (!last[id] || day.date > last[id]) last[id] = day.date;
+    });
+  });
+  return last;
+}
+
+/* Song page line: how often, how recently, and (when more than half its days share one)
+   the occasion it is mostly sung at. One use per song per day. */
+const OCCASION_PHRASE = {
+  christmas: "at Christmas",
+  "good-friday": "on Good Friday",
+  easter: "at Easter",
+  pp: "at Praise & Prayer",
+  retreat: "at retreats",
+  "new-year": "on New Year’s Eve"
+};
+
+/* Songs the setlists leave out on purpose. Their line says why instead of "no setlist days". */
+const SETLIST_NOT_COUNTED = {
+  "because-he-lives": "Sung to close every Sunday service, so the setlists do not count it."
+};
+
+function timesWord(n) {
+  if (n === 1) return "once";
+  if (n === 2) return "twice";
+  return n + " times";
+}
+
+async function setlistLine(song) {
+  const days = await loadSetlists();
+  if (!days) return "";
+  if (SETLIST_NOT_COUNTED[song.id]) return SETLIST_NOT_COUNTED[song.id];
+  let count = 0;
+  let last = "";
+  const occ = {};
+  days.forEach((day) => {
+    if ((day.songs || []).indexOf(song.id) === -1) return;
+    count += 1;
+    if (day.date > last) last = day.date;
+    if (day.occasion) occ[day.occasion] = (occ[day.occasion] || 0) + 1;
+  });
+  if (!count) return "Not on any setlist since 2018.";
+  const parts = ["Sung " + timesWord(count) + " since 2018", "last sung " + shortDate(last)];
+  const top = Object.keys(occ).sort((a, b) => occ[b] - occ[a])[0];
+  if (top && count >= 2 && occ[top] * 2 > count && OCCASION_PHRASE[top]) {
+    parts.push("mostly " + OCCASION_PHRASE[top]);
+  }
+  return parts.join(" · ") + ".";
 }
 
 const SHORT_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -526,6 +582,7 @@ async function initSong() {
     <h1>${esc(s.title)}</h1>
     <p class="lede">${esc(s.writers)}</p>
     <p class="grade-line"><span class="badge ${badgeClass(s)}">${esc(statusLabel(s))}</span><span class="grade-action">${esc(actionLine(s))}</span></p>
+    <p class="sung-line" id="sung-line" hidden></p>
   `;
 
   let md = null;
@@ -549,6 +606,7 @@ async function initSong() {
       <p class="back-link"><a data-back href="index.html">Back to the catalog</a></p>
     `;
     wireBackLinks(host);
+    showSetlistLine(s);
     return;
   }
 
@@ -563,6 +621,16 @@ async function initSong() {
   `;
   wireToggleAll(host);
   wireBackLinks(host);
+  showSetlistLine(s);
+}
+
+/* Fills the line under the grade. It stays hidden if the setlist file does not load. */
+async function showSetlistLine(song) {
+  const text = await setlistLine(song);
+  const el = $("#sung-line");
+  if (!el || !text) return;
+  el.textContent = text;
+  el.hidden = false;
 }
 
 document.addEventListener("DOMContentLoaded", () => {

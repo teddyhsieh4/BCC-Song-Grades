@@ -8,8 +8,10 @@
   --navy: #1b365d;
   --blue: #2e7ab8;
   --gold: #a4843a;
-  --gold-soft: #f4ecd6;
-  --warn: #8a5a12;
+  /* Named by job, so dark mode only has to change them here once.
+     --paper: boxes and cards that sit on the page (lists, stats, buttons, dialogs).
+     --tint: light blue wash for hover rows, notes, table heads, and code. */
+  --tint: #eef3f8;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
@@ -61,17 +63,17 @@ h1 em { font-style: normal; color: var(--navy); font-weight: 650; }
 .lede { color: var(--muted); max-width: 38rem; margin: 0; font-size: 1.05rem; }
 hr.ornament { border: 0; height: 3px; background: var(--gold); width: 3rem; margin: 1.2rem 0 0; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 1.6rem 0 1.3rem; }
-.stat { text-align: left; padding: 0.85rem 0.95rem; background: #fff; border: 1px solid var(--rule); border-radius: 6px; }
+.stat { text-align: left; padding: 0.85rem 0.95rem; background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; }
 .stat b { display: block; font-size: 1.55rem; font-weight: 650; color: var(--navy); }
 .stat span { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; }
 .search-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
 input[type="search"], select, input[type="password"] {
-  font: inherit; background: #fff; color: var(--ink);
+  font: inherit; background: var(--paper); color: var(--ink);
   border: 1px solid var(--rule); border-radius: 6px; padding: 0.55rem 0.75rem;
 }
 input[type="search"] { flex: 1 1 16rem; }
 select { color: var(--muted); }
-.list { background: #fff; border-radius: 6px; overflow: hidden; border: 1px solid var(--rule); }
+.list { background: var(--paper); border-radius: 6px; overflow: hidden; border: 1px solid var(--rule); }
 .row {
   display: grid; grid-template-columns: 2.4rem 1fr auto;
   gap: 0.8rem; align-items: baseline;
@@ -79,7 +81,7 @@ select { color: var(--muted); }
   text-decoration: none; color: inherit;
 }
 .row:last-child { border-bottom: 0; }
-.row:hover { background: #eef3f8; text-decoration: none; }
+.row:hover { background: var(--tint); text-decoration: none; }
 .row .n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 0.9rem; }
 .row h2 { font-size: 1.08rem; margin: 0; font-weight: 650; color: var(--navy); }
 .row .meta { color: var(--muted); font-size: 0.9rem; margin: 0.15rem 0 0; }
@@ -140,10 +142,10 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .prose ul, .prose ol { padding-left: 1.2rem; }
 .prose table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: 0.95rem; }
 .prose th, .prose td { border: 1px solid var(--rule); padding: 0.4rem 0.55rem; text-align: left; vertical-align: top; }
-.prose th { background: #eef3f8; color: var(--navy); font-weight: 650; }
+.prose th { background: var(--tint); color: var(--navy); font-weight: 650; }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: 1.6rem 0; }
-.prose code { font-size: 0.9em; background: #eef3f8; padding: 0.05rem 0.3rem; border-radius: 3px; }
-.note { background: #eef3f8; border-left: 3px solid var(--blue); padding: 0.8rem 1rem; margin: 1.2rem 0; }
+.prose code { font-size: 0.9em; background: var(--tint); padding: 0.05rem 0.3rem; border-radius: 3px; }
+.note { background: var(--tint); border-left: 3px solid var(--blue); padding: 0.8rem 1rem; margin: 1.2rem 0; }
 .idgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem 1.4rem; margin: 1.4rem 0 1.8rem; font-size: 0.98rem; }
 .idgrid dt { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.4rem; }
 .idgrid dd { margin: 0; }
@@ -196,7 +198,7 @@ details.how + .chart { margin-top: 0.6rem; }
 }
 .chart a.barline:hover,
 .chart a.barline:focus-visible { text-decoration: none; }
-.chart a.barline:focus-visible { background: #eef3f8; }
+.chart a.barline:focus-visible { background: var(--tint); }
 .chart a.barline:focus-visible .label { text-decoration-color: var(--blue); }
 .chart a.barline .label {
   color: var(--blue);
@@ -206,7 +208,7 @@ details.how + .chart { margin-top: 0.6rem; }
   text-decoration-color: color-mix(in srgb, var(--blue) 55%, transparent);
 }
 @media (hover: hover) {
-  .chart a.barline:hover { background: #eef3f8; }
+  .chart a.barline:hover { background: var(--tint); }
   .chart a.barline:hover .label { text-decoration-color: var(--blue); }
 }
 .meter { background: #e4ebf2; height: 0.7rem; border-radius: 99px; overflow: hidden; }
@@ -254,7 +256,7 @@ details.how + .chart { margin-top: 0.6rem; }
 .gradebox .boxsongs li { margin: 0; }
 .boxsongs li { border-top: 1px solid var(--rule); }
 .boxsongs a { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; padding: 0.6rem 0.1rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
-.boxsongs a:hover { background: #eef3f8; text-decoration: none; }
+.boxsongs a:hover { background: var(--tint); text-decoration: none; }
 .boxsongs .t { font-weight: 600; color: var(--navy); }
 .boxsongs .m { color: var(--muted); font-size: 0.84rem; white-space: nowrap; text-align: right; }
 /* Year by year (Insights). One 100% bar per year; segments sized by flex-grow. */
@@ -464,7 +466,7 @@ body.dialog-open { overflow: hidden; }
   width: min(36rem, 100%);
   max-height: min(88vh, 40rem);
   overflow: auto;
-  background: #fff;
+  background: var(--paper);
   border: 1px solid var(--rule);
   border-radius: 10px;
   box-shadow: 0 18px 40px rgba(18, 28, 42, 0.18);
@@ -495,7 +497,7 @@ body.dialog-open { overflow: hidden; }
   cursor: pointer;
   border-radius: 4px;
 }
-.dialog-close:hover { color: var(--navy); background: #eef3f8; }
+.dialog-close:hover { color: var(--navy); background: var(--tint); }
 .dialog .lede { font-size: 1rem; max-width: none; }
 .dialog .note { margin-top: 0.9rem; }
 .dialog .family-defs { margin: 0.6rem 0 0; }
@@ -568,7 +570,7 @@ footer { max-width: 980px; margin: 2.5rem auto 0; padding: 1.2rem 1.25rem 2rem; 
 }
 .more-head h2 { margin: 0; }
 .linkbtn {
-  font: inherit; font-size: 0.92rem; color: var(--blue); background: #fff;
+  font: inherit; font-size: 0.92rem; color: var(--blue); background: var(--paper);
   border: 1px solid var(--rule); border-radius: 6px; padding: 0.4rem 0.8rem; cursor: pointer;
   min-height: 2.5rem;
 }
@@ -598,7 +600,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
 }
 .prevnext a {
   display: flex; flex-direction: column; gap: 0.15rem;
-  background: #fff; border: 1px solid var(--rule); border-radius: 6px;
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 6px;
   padding: 0.7rem 0.9rem; min-height: 3.2rem; color: var(--navy);
 }
 .prevnext a:hover { border-color: var(--blue); text-decoration: none; }
@@ -610,7 +612,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
 /* Rubric: jump links and label legend */
 .prose ul.jump { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.1rem 0 0.4rem; padding: 0; list-style: none; max-width: none; }
 .jump a {
-  display: inline-block; background: #fff; border: 1px solid var(--rule); border-radius: 999px;
+  display: inline-block; background: var(--paper); border: 1px solid var(--rule); border-radius: 999px;
   padding: 0.4rem 0.8rem; font-size: 0.92rem; color: var(--navy);
 }
 .jump a:hover { border-color: var(--blue); text-decoration: none; }
@@ -651,7 +653,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   padding: 0.65rem 0.1rem; min-height: 2.75rem;
   border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none;
 }
-.hl-list a:hover { background: #eef3f8; text-decoration: none; }
+.hl-list a:hover { background: var(--tint); text-decoration: none; }
 .hl-list .go { color: var(--blue); font-weight: 700; font-size: 1.2rem; line-height: 1; }
 #hl-section + .stats { margin-top: 1.1rem; }
 @media (max-width: 560px) {
@@ -728,19 +730,17 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
     --navy: #cfdcec;
     --blue: #6aa9e0;
     --gold: #c9a85a;
-    --gold-soft: #2e2817;
-    --warn: #e0b066;
     --tint: #1f2a37;
   }
   html[data-theme="dark"] header.site, html[data-theme="dark"] #gate { background: #1b365d; }
   html[data-theme="dark"] header.site { box-shadow: 0 1px 0 #24466f; }
+  /* Backgrounds follow --paper and --tint above. These boxes also switch to plain ink text in dark mode. */
   html[data-theme="dark"] .stat, html[data-theme="dark"] .list, html[data-theme="dark"] .dialog, html[data-theme="dark"] .linkbtn, html[data-theme="dark"] .prevnext a, html[data-theme="dark"] .jump a,
-  html[data-theme="dark"] input[type="search"], html[data-theme="dark"] input[type="password"], html[data-theme="dark"] select, html[data-theme="dark"] textarea { background: var(--paper); color: var(--ink); }
-  html[data-theme="dark"] .row:hover, html[data-theme="dark"] .prose th, html[data-theme="dark"] .prose code, html[data-theme="dark"] .note, html[data-theme="dark"] .dialog-close:hover { background: var(--tint); }
-  html[data-theme="dark"] .chart a.barline:focus-visible { background: var(--tint); }
-  @media (hover: hover) {
-    html[data-theme="dark"] .chart a.barline:hover { background: var(--tint); }
-  }
+  html[data-theme="dark"] input[type="search"], html[data-theme="dark"] input[type="password"], html[data-theme="dark"] select { color: var(--ink); }
+  html[data-theme="dark"] textarea { background: var(--paper); color: var(--ink); }
+  /* Kept as it looked before the color names: in dark mode the family and era grid headings carry the tint.
+     In light mode they have none. Teddy chose to leave it (13 Dec 2026). */
+  html[data-theme="dark"] .prose .xg-table th { background: var(--tint); }
   html[data-theme="dark"] .meter { background: #26313e; }
   /* Default bars (family, era) lighten so they show on the dark page.
      Grade colors stay the label colors; this rule would otherwise win on specificity. */
@@ -758,7 +758,6 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   html[data-theme="dark"] .usebar .often, html[data-theme="dark"] .usekey .often::before { background: #cfdcec; }
   html[data-theme="dark"] .usebar .some, html[data-theme="dark"] .usekey .some::before { background: #6f93bd; }
   html[data-theme="dark"] .usebar .rare, html[data-theme="dark"] .usekey .rare::before { background: #3a4d63; }
-  html[data-theme="dark"] .boxsongs a:hover, html[data-theme="dark"] .hl-list a:hover { background: var(--tint); }
   html[data-theme="dark"] .mix-switch button[aria-pressed="true"] { background: #2e7ab8; color: #fff; }
   html[data-theme="dark"] .prose .mix-table th { background: none; }
   html[data-theme="dark"] .g-wait { background: #3a4757; color: #e3e8ef; }

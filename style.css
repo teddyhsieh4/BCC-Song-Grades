@@ -12,6 +12,7 @@
      --paper: boxes and cards that sit on the page (lists, stats, buttons, dialogs).
      --tint: light blue wash for hover rows, notes, table heads, and code. */
   --tint: #eef3f8;
+  --press: #dce6f0; /* pressed buttons, a step darker than --tint */
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
@@ -715,6 +716,18 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   header.site nav a { padding: 0.6rem 0.28rem 0.45rem; font-size: 0.88rem; }
 }
 
+/* Button looks: a light wash on hover (pointer devices only, so phones do not keep it after a tap),
+   a darker wash while pressed, and a faded look when a button is unavailable. */
+@media (hover: hover) {
+  .linkbtn:enabled:hover, .show-all:enabled:hover, .xg-close:enabled:hover,
+  .mix-switch button:enabled:not([aria-pressed="true"]):hover { background: var(--tint); }
+  #gate button:enabled:hover { background: #235d8d; }
+}
+.linkbtn:enabled:active, .show-all:enabled:active, .xg-close:enabled:active, .dialog-close:active,
+.mix-switch button:enabled:not([aria-pressed="true"]):active { background: var(--press); }
+#gate button:enabled:active { background: #1d4e77; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
 /* Dark mode. The early script in each page's <head> sets data-theme on <html>:
    the visitor's saved choice from the header switch (theme.js), else the device setting.
    Grade chip and bar colors stay the same. Screen only, so printing stays light. */
@@ -730,8 +743,11 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
     --blue: #6aa9e0;
     --gold: #c9a85a;
     --tint: #1f2a37;
+    --press: #2a3747;
   }
   html[data-theme="dark"] header.site, html[data-theme="dark"] #gate { background: #1b365d; }
+  /* The password button keeps church blue in dark mode; the lighter dark-mode blue was too faint under white text. */
+  html[data-theme="dark"] #gate button { background: #2a6fa8; }
   html[data-theme="dark"] header.site { box-shadow: 0 1px 0 #24466f; }
   /* Backgrounds follow --paper and --tint above. These boxes also switch to plain ink text in dark mode. */
   html[data-theme="dark"] .stat, html[data-theme="dark"] .list, html[data-theme="dark"] .dialog, html[data-theme="dark"] .linkbtn, html[data-theme="dark"] .prevnext a, html[data-theme="dark"] .jump a,

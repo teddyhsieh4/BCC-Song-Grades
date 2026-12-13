@@ -269,8 +269,8 @@ function drawMix() {
   const note = document.getElementById("mix-note");
   if (note) {
     note.textContent = byUse
-      ? "Each bar is one year of setlists. A song counts once for each day we sang it, so the songs we sing most weigh most. Tap a year for exact numbers."
-      : "Each bar is one year of setlists. Every song we sang that year counts once, however often we sang it. Tap a year for exact numbers.";
+      ? "A song counts once for each day we sang it, so the songs we sing most weigh most."
+      : "Every song we sang that year counts once, however often we sang it.";
   }
   const list = Object.keys(years).sort();
   const latest = list[list.length - 1];
@@ -423,11 +423,15 @@ function drawCats() {
   const t = catTally(year, family);
   const lowest = document.getElementById("cat-lowest");
   const foot = document.getElementById("cat-foot");
+  /* Empty-chart messages stay in view; the counting line sits under "How this is counted". */
+  const empty = document.getElementById("cat-empty");
+  if (empty) empty.textContent = "";
   if (!t.graded) {
     host.innerHTML = "";
     if (lowest) lowest.textContent = "";
-    if (foot) {
-      foot.textContent = t.total
+    if (foot) foot.textContent = "";
+    if (empty) {
+      empty.textContent = t.total
         ? "None of the songs in this choice has a published grade yet."
         : "We did not sing any songs from this family " + when + ".";
     }
@@ -727,8 +731,8 @@ function drawGrids() {
   const note = document.getElementById("xg-note");
   if (note) {
     note.textContent = gridCount === "uses"
-      ? "Each row is one song family or one era of writing. Numbers are times sung, so the songs we sing most weigh most. Darker cells hold a bigger share of their row. Tap a number to see the songs."
-      : "Each row is one song family or one era of writing. Numbers are songs, each counted once. Darker cells hold a bigger share of their row. Tap a number to see the songs.";
+      ? "Each row is one song family or one era of writing. Numbers are times sung, so the songs we sing most weigh most. Darker cells hold a bigger share of their row."
+      : "Each row is one song family or one era of writing. Numbers are songs, each counted once. Darker cells hold a bigger share of their row.";
   }
 }
 
@@ -927,6 +931,7 @@ function drawComingList() {
         <span class="m">${cgMeta(key, e)}</span>
       </a></li>`;
     }).join("")}</ul>`;
+  showFirst(host.querySelector("ul.cg-songs"));
 }
 
 function initComing() {
@@ -966,6 +971,34 @@ function initComing() {
       "Songs we have only sung at Christmas are tagged so they are not mistaken for songs we have let go.";
   }
   drawComing();
+}
+
+/* Long lists (Rotation health, Coming and going, Most sung writers) show
+   their first LIST_SHOW rows. A "Show all" button at the foot of the list
+   shows the rest and moves focus to the first row it revealed. The button
+   sits inside the list, so it hides with the list when a switch hides it.
+   Printing shows every row (style.css). */
+const LIST_SHOW = 5;
+
+function showFirst(host) {
+  if (!host) return;
+  const rows = [...host.children].filter((el) => !el.classList.contains("show-all-row"));
+  if (rows.length <= LIST_SHOW) return;
+  rows.slice(LIST_SHOW).forEach((el) => el.classList.add("more-hide"));
+  const row = document.createElement(host.tagName === "UL" ? "li" : "div");
+  row.className = "show-all-row";
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "show-all";
+  btn.textContent = "Show all " + rows.length;
+  btn.addEventListener("click", () => {
+    rows.forEach((el) => el.classList.remove("more-hide"));
+    row.remove();
+    const next = rows[LIST_SHOW].querySelector("a, summary");
+    if (next) next.focus();
+  });
+  row.appendChild(btn);
+  host.appendChild(row);
 }
 
 /* Rotation health. "Last 12 months" runs back one year from asOf in
@@ -1056,6 +1089,7 @@ function initRotation() {
   if (topHost) {
     topHost.innerHTML = top.map((p) => rotItem(p.song,
       esc(timesText(p.recent)) + "<br>last " + esc(sgDate(p.last)))).join("");
+    showFirst(topHost);
   }
   /* All time: every day since 2018, same tie rule as the 12-month list. */
   const allTime = all.slice()
@@ -1065,6 +1099,7 @@ function initRotation() {
   if (allHost) {
     allHost.innerHTML = allTime.map((p) => rotItem(p.song,
       esc(timesText(p.total)) + "<br>last " + esc(sgDate(p.last)))).join("");
+    showFirst(allHost);
   }
   const goneHost = document.getElementById("rot-gone");
   if (goneHost) {
@@ -1072,10 +1107,11 @@ function initRotation() {
       ? gone.map((p) => rotItem(p.song,
         "last " + esc(sgDate(p.last)) + "<br>" + esc(timesText(p.total) + " in all"))).join("")
       : `<li class="rot-none">None right now.</li>`;
+    showFirst(goneHost);
   }
   const note = document.getElementById("rot-note");
   if (note) {
-    note.textContent = "Which songs we have leaned on most, and which good songs have slipped out of use. The last 12 months run from " +
+    note.textContent = "The last 12 months run from " +
       sgDate(from) + " to " + sgDate(mixAsOf) + ". A song counts once for each day we sang it.";
   }
   const foot = document.getElementById("rot-foot");
@@ -1307,6 +1343,7 @@ function initWriters() {
     .sort((a, b) => b.times - a.times || b.songs.length - a.songs.length || a.name.localeCompare(b.name))
     .slice(0, WR_TOP);
   host.innerHTML = top.map(wrRow).join("");
+  showFirst(host);
   const foot = document.getElementById("wr-foot");
   if (foot) {
     foot.textContent = "Tune and music credits are left out, since the grades judge the words. Translators count, since they wrote the English we sing. " +
@@ -1432,7 +1469,21 @@ function initTabs() {
   };
 }
 
+/* Printing opens every "How this is counted" note, then closes the ones it opened. */
+function initPrint() {
+  let opened = [];
+  window.addEventListener("beforeprint", () => {
+    opened = [...document.querySelectorAll("details.how:not([open])")];
+    opened.forEach((d) => { d.open = true; });
+  });
+  window.addEventListener("afterprint", () => {
+    opened.forEach((d) => { d.open = false; });
+    opened = [];
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  initPrint();
   const settle = initTabs();
   const loads = [init(), initGradeBoxes(), initMix()];
   initGradeSwitch();

@@ -149,6 +149,26 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .chart-note { color: var(--muted); font-size: 0.92rem; margin: -0.4rem 0 0; }
 .chart-note + .chart { margin-top: 1rem; }
 .chart + .chart-note { margin: -1.2rem 0 2.2rem; }
+/* "How this is counted" (Insights): one-sentence notes open the full counting rules in place. */
+details.how { margin: 0 0 0.5rem; max-width: 44rem; }
+details.how > summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.4rem;
+  min-height: 2.75rem; color: var(--blue); font-size: 0.9rem; font-weight: 600;
+}
+details.how > summary::-webkit-details-marker { display: none; }
+details.how > summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 1.15rem; line-height: 1; }
+details.how[open] > summary::after { content: "\2212"; }
+details.how > summary:hover { text-decoration: underline; }
+.how-body { border-left: 3px solid var(--rule); padding: 0 0 0.1rem 0.8rem; margin: 0 0 0.6rem; }
+.prose .how-body p { color: var(--muted); font-size: 0.92rem; margin: 0.4rem 0 0; }
+.prose .how-body p:first-child { margin-top: 0; }
+.how-body p:empty { display: none; }
+details.how + .chart { margin-top: 0.6rem; }
+/* Long lists show their first rows; "Show all" shows the rest (insights.js showFirst). */
+.more-hide { display: none !important; }
+.prose li.show-all-row, .boxsongs li.show-all-row { border-top: 0; list-style: none; }
+.show-all { font: inherit; font-size: 0.9rem; font-weight: 600; min-height: 2.75rem; margin: 0.4rem 0 0; padding: 0.3rem 0.9rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--blue); cursor: pointer; }
+.show-all:hover { border-color: var(--blue); }
 .barline {
   display: grid;
   grid-template-columns: 11rem minmax(0, 1fr) 5.2rem;
@@ -765,4 +785,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   /* Insights prints every tab, one after another. */
   .ins-tabs { display: none !important; }
   .ins-panel[hidden] { display: block !important; }
+  .more-hide { display: revert !important; }
+  .show-all-row, details.how > summary { display: none !important; }
+  .how-body { border-left: 0; padding: 0; }
 }

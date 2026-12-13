@@ -19,7 +19,7 @@ None. Every item from the 16 Nov review is done.
 
 ## Rules learned the hard way
 
-1. **Cache numbers.** After any change to `app.js`, `insights.js`, `style.css`, `gate.js`, or `lib/grades.js`, raise the `?v=` number on every HTML page that loads that file, and keep one number per file across all pages. Current: style.css v=47, gate.js v=12, theme.js v=1, lib/grades.js v=15, app.js v=31, insights.js v=31.
+1. **Cache numbers.** After any change to `app.js`, `insights.js`, `style.css`, `gate.js`, or `lib/grades.js`, raise the `?v=` number on every HTML page that loads that file, and keep one number per file across all pages. Current: style.css v=48, gate.js v=12, theme.js v=1, lib/grades.js v=15, app.js v=31, insights.js v=31.
 2. **Checks.** Run these before every pull request:
 
    ```
@@ -36,7 +36,7 @@ None. Every item from the 16 Nov review is done.
 7. **Song page structure depends on report headings.** The song page splits each report on its `## ` headings. Thesis, Overall recommendation, Alternative song suggestions, and Setlist notes stay open at the top. Every other section is a tap-to-open row. New reports must keep the `reports/TEMPLATE.md` headings or they will not sort correctly.
 8. **Memo sentences in notes are hidden.** Song pages skip note sentences that contain "confirmed by you", "implied by your", "match your", "previous row / CCLI", or "corrected to". Write notes for the team, not as working memos.
 9. **GitHub API from Claude sessions.** `gh pr create` fails (GraphQL is blocked). Open pull requests with `gh api repos/teddyhsieh4/BCC-Song-Grades/pulls -f title=... -f head=... -f base=main -F body=@file`.
-10. **Dark mode.** Colors for dark mode live in one block in `style.css` (`html[data-theme="dark"]` rules inside `@media screen`; `theme.js` and the early `<head>` script set `data-theme`). Any new hard-coded light color (for example `background: #fff`) needs a matching line there, or it will show as a white patch in dark mode.
+10. **Dark mode.** Colors for dark mode live in one block in `style.css` (`html[data-theme="dark"]` rules inside `@media screen`; `theme.js` and the early `<head>` script set `data-theme`). For box and hover backgrounds, use the named colors `var(--paper)` (white boxes) and `var(--tint)` (light blue hover, notes, table heads); they switch in dark mode on their own. Any other new hard-coded light color (for example `background: #fff`) needs a matching line in the dark block, or it will show as a white patch in dark mode.
 11. **Password gate.** Two storage keys: `bcc-song-grades-ok` (this tab, `sessionStorage`) and `bcc-song-grades-remember` (30 days, `localStorage`, saved as hash plus end date). The early `<head>` check on each page only hides the gate screen; `gate.js` re-checks the hash and shows the gate again if the entry is old or wrong. Keep both in step if either changes.
 
 ## Where the data lives

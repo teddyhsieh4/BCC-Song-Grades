@@ -6,7 +6,7 @@
   --muted: #5c6777;
   --rule: #d5dbe3;
   --navy: #1b365d;
-  --blue: #2e7ab8;
+  --blue: #2a6fa8;
   --gold: #a4843a;
   /* Named by job, so dark mode only has to change them here once.
      --paper: boxes and cards that sit on the page (lists, stats, buttons, dialogs).
@@ -57,7 +57,8 @@ header.site a:focus-visible, header.site button:focus-visible { outline: 2px sol
 .theme-toggle:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
 .theme-toggle svg { width: 1.15rem; height: 1.15rem; display: block; }
 .hero { text-align: left; padding: 2.4rem 0 0.8rem; }
-.kicker { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); font-weight: 600; }
+/* Church blue is kept for things you can click. The kicker is a label, so it is navy. */
+.kicker { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--navy); font-weight: 600; }
 h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 650; letter-spacing: -0.02em; margin: 0.3rem 0 0.55rem; line-height: 1.2; color: var(--navy); }
 h1 em { font-style: normal; color: var(--navy); font-weight: 650; }
 .lede { color: var(--muted); max-width: 38rem; margin: 0; font-size: 1.05rem; }
@@ -194,7 +195,7 @@ details.how + .chart { margin-top: 0.6rem; }
   color: inherit;
   text-decoration: none;
   touch-action: pan-y;
-  -webkit-tap-highlight-color: rgba(46, 122, 184, 0.18);
+  -webkit-tap-highlight-color: rgba(42, 111, 168, 0.18);
 }
 .chart a.barline:hover,
 .chart a.barline:focus-visible { text-decoration: none; }
@@ -279,7 +280,7 @@ details.how + .chart { margin-top: 0.6rem; }
 .chart.cats { margin: 0.6rem 0 2.2rem; }
 .catline { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) 2.4rem; gap: 0.6rem; align-items: center; margin: 0.55rem 0; font-size: 0.95rem; }
 .catline .c { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
-.catline.low .label, .catline.low .c { color: var(--blue); font-weight: 650; }
+.catline.low .label, .catline.low .c { color: var(--navy); font-weight: 700; }
 .meter > i.cat { background: var(--blue); }
 /* Setlist grades (Insights). One row per set; the bar runs on the 1 to 5 score scale. */
 #sg-section[hidden] { display: none; }
@@ -294,7 +295,6 @@ details.how + .chart { margin-top: 0.6rem; }
 .sg-date { font-weight: 650; color: var(--navy); font-variant-numeric: tabular-nums; line-height: 1.2; font-size: 0.95rem; }
 .sg-date small { display: block; font-weight: 400; color: var(--muted); font-size: 0.78rem; }
 .sg-score { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
-.sgrow[open] > summary .sg-date { color: var(--blue); }
 .sgrow .boxsongs { list-style: none; margin: 0 0 0.6rem; padding: 0 0 0 0.6rem; border-left: 3px solid var(--rule); }
 .sgrow .boxsongs li:first-child { border-top: 0; }
 /* The note under a list sits clear of its last row. */
@@ -372,7 +372,6 @@ details.how + .chart { margin-top: 0.6rem; }
 .mix-bar { display: flex; gap: 2px; height: 1.6rem; border-radius: 4px; overflow: hidden; }
 .mix-seg { display: flex; align-items: center; justify-content: center; min-width: 0; font-style: normal; color: #fff; font-size: 0.74rem; overflow: hidden; }
 .mix-seg b { font-weight: 650; font-variant-numeric: tabular-nums; }
-.mixrow[open] > summary .mix-year { color: var(--blue); }
 .mix-table { width: 100%; max-width: 30rem; border-collapse: collapse; font-size: 0.9rem; margin: 0.2rem 0 0.8rem; }
 .prose .mix-table th, .prose .mix-table td { border: 0; border-top: 1px solid var(--rule); background: none; padding: 0.3rem 0.4rem; color: var(--ink); font-weight: 400; }
 .prose .mix-table thead th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; border-top: 0; }
@@ -758,7 +757,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   html[data-theme="dark"] .usebar .often, html[data-theme="dark"] .usekey .often::before { background: #cfdcec; }
   html[data-theme="dark"] .usebar .some, html[data-theme="dark"] .usekey .some::before { background: #6f93bd; }
   html[data-theme="dark"] .usebar .rare, html[data-theme="dark"] .usekey .rare::before { background: #3a4d63; }
-  html[data-theme="dark"] .mix-switch button[aria-pressed="true"] { background: #2e7ab8; color: #fff; }
+  html[data-theme="dark"] .mix-switch button[aria-pressed="true"] { background: #2a6fa8; color: #fff; }
   html[data-theme="dark"] .prose .mix-table th { background: none; }
   html[data-theme="dark"] .g-wait { background: #3a4757; color: #e3e8ef; }
   html[data-theme="dark"] .f1 { background: #338ced; } html[data-theme="dark"] .f2 { background: #e76624; } html[data-theme="dark"] .f3 { background: #00a888; }

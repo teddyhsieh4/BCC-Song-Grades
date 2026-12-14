@@ -13,6 +13,13 @@
      --tint: light blue wash for hover rows, notes, table heads, and code. */
   --tint: #eef3f8;
   --press: #e6edf5; /* pressed buttons, a step darker than --tint */
+  /* Grade label colors (option C, Dec 2026). Each label has a fill, the text on it (-ink),
+     and a slightly darker chip edge (-edge). Dark mode resets some of them in its own block below. */
+  --g-prefer: #c49a22; --g-prefer-ink: #3a2c08; --g-prefer-edge: #9a7818;
+  --g-strong: #17573a; --g-strong-ink: #ffffff; --g-strong-edge: #0f3f29;
+  --g-acceptable: #f0d374; --g-acceptable-ink: #5a3d08; --g-acceptable-edge: #c9a227;
+  --g-weak: #8a96a8; --g-weak-ink: #1c2430; --g-weak-edge: #6d7889;
+  --g-avoid: #b23a3a; --g-avoid-ink: #ffffff; --g-avoid-edge: #8a2a2a;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
@@ -100,11 +107,11 @@ select { color: var(--muted); }
   font-weight: 600;
 }
 .badge.wait { color: #5c6777; border-color: #c5ced8; background: #e8edf2; }
-.badge.prefer { color: #3a2c08; background: #d4af37; border-color: #8b6914; }
-.badge.strong { color: #fff; background: #1f6b45; border-color: #185536; }
-.badge.acceptable { color: #5a3d08; background: #f6ebb0; border-color: #c9a227; }
-.badge.weak { color: #fff; background: #5c6777; border-color: #4a5462; }
-.badge.avoid { color: #fff; background: #9b2c2c; border-color: #7a1f1f; }
+.badge.prefer { color: var(--g-prefer-ink); background: var(--g-prefer); border-color: var(--g-prefer-edge); }
+.badge.strong { color: var(--g-strong-ink); background: var(--g-strong); border-color: var(--g-strong-edge); }
+.badge.acceptable { color: var(--g-acceptable-ink); background: var(--g-acceptable); border-color: var(--g-acceptable-edge); }
+.badge.weak { color: var(--g-weak-ink); background: var(--g-weak); border-color: var(--g-weak-edge); }
+.badge.avoid { color: var(--g-avoid-ink); background: var(--g-avoid); border-color: var(--g-avoid-edge); }
 .grade-line {
   display: flex; align-items: center; flex-wrap: wrap; gap: 0.55rem;
   margin: 0.7rem 0 1.1rem;
@@ -215,21 +222,21 @@ details.how + .chart { margin-top: 0.6rem; }
 }
 .meter { background: #e4ebf2; height: 0.7rem; border-radius: 99px; overflow: hidden; }
 .meter > i { display: block; height: 100%; background: var(--navy); }
-.meter > i.prefer { background: #d4af37; }
-.meter > i.strong { background: #1f6b45; }
-.meter > i.acceptable { background: #e3b341; }
-.meter > i.weak { background: #5c6777; }
-.meter > i.avoid { background: #9b2c2c; }
+.meter > i.prefer { background: var(--g-prefer); }
+.meter > i.strong { background: var(--g-strong); }
+.meter > i.acceptable { background: var(--g-acceptable); }
+.meter > i.weak { background: var(--g-weak); }
+.meter > i.avoid { background: var(--g-avoid); }
 .barline .c { color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .barline .c .pct { color: var(--muted); font-size: 0.85em; display: inline-block; min-width: 2.6em; }
 /* Workhorses and hidden gems (Insights): one box per grade, built by insights.js. */
 .gradeboxes { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); align-items: start; gap: 0.8rem; margin: 1rem 0 2.2rem; }
 .gradebox { background: var(--paper); border: 1px solid var(--rule); border-top: 5px solid #c5ced8; border-radius: 8px; padding: 0.85rem 0.95rem 0.6rem; }
-.gradebox.prefer { border-top-color: #d4af37; }
-.gradebox.strong { border-top-color: #1f6b45; }
-.gradebox.acceptable { border-top-color: #e3b341; }
-.gradebox.weak { border-top-color: #5c6777; }
-.gradebox.avoid { border-top-color: #9b2c2c; }
+.gradebox.prefer { border-top-color: var(--g-prefer); }
+.gradebox.strong { border-top-color: var(--g-strong); }
+.gradebox.acceptable { border-top-color: var(--g-acceptable); }
+.gradebox.weak { border-top-color: var(--g-weak); }
+.gradebox.avoid { border-top-color: var(--g-avoid); }
 .gradebox-head { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
 .gradebox-n { font-size: 1.6rem; font-weight: 700; color: var(--navy); line-height: 1; font-variant-numeric: tabular-nums; }
 .gradebox-n small { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-left: 0.2rem; }
@@ -324,7 +331,6 @@ details.how + .chart { margin-top: 0.6rem; }
 .prose .xg-table thead th { text-align: center; vertical-align: bottom; padding-bottom: 0.2rem; }
 .prose .xg-table th.xg-corner { width: 9rem; text-align: left; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 400; }
 .xg-chip { display: inline-block; max-width: 100%; padding: 0.15rem 0.3rem; border-radius: 4px; font-size: 0.74rem; font-weight: 650; line-height: 1.15; hyphens: manual; color: #fff; }
-.xg-chip.g-prefer, .xg-chip.g-acceptable { color: #3a2c08; }
 .xg-chip.g-wait { color: #1c2430; }
 .prose .xg-table tbody th { text-align: left; font-weight: 600; color: var(--navy); line-height: 1.2; padding-right: 0.3rem; }
 .prose .xg-table tbody th small { display: block; font-weight: 400; color: var(--muted); font-size: 0.76rem; }
@@ -378,11 +384,11 @@ details.how + .chart { margin-top: 0.6rem; }
 .prose .mix-table thead th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; border-top: 0; }
 .prose .mix-table td { text-align: right; font-variant-numeric: tabular-nums; width: 4.5rem; }
 /* Grade colors match LABEL_META; family and era share one checked color-blind-safe set. */
-.g-prefer { background: #d4af37; color: #3a2c08; }
-.g-strong { background: #1f6b45; }
-.g-acceptable { background: #e3b341; color: #3a2c08; }
-.g-weak { background: #5c6777; }
-.g-avoid { background: #9b2c2c; }
+.g-prefer { background: var(--g-prefer); color: var(--g-prefer-ink); }
+.g-strong { background: var(--g-strong); color: var(--g-strong-ink); }
+.g-acceptable { background: var(--g-acceptable); color: var(--g-acceptable-ink); }
+.g-weak { background: var(--g-weak); color: var(--g-weak-ink); }
+.g-avoid { background: var(--g-avoid); color: var(--g-avoid-ink); }
 .g-wait { background: #c5ced8; color: #1c2430; }
 .f1 { background: #257de0; } .f2 { background: #f47230; color: #1c2430; } .f3 { background: #00b894; color: #1c2430; } .f4 { background: #f2a600; color: #1c2430; }
 .f5 { background: #ee7fac; color: #1c2430; } .f6 { background: #008a17; } .f7 { background: #6a4ce2; } .f8 { background: #ec4647; color: #1c2430; }
@@ -744,6 +750,9 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
     --gold: #c9a85a;
     --tint: #1f2a37;
     --press: #2a3747;
+    --g-prefer: #d4af37; --g-prefer-ink: #3a2c08; --g-prefer-edge: #8b6914;
+    --g-strong: #3d9a6b; --g-strong-ink: #10161f; --g-strong-edge: #2c7550;
+    --g-avoid: #d0605a; --g-avoid-ink: #10161f; --g-avoid-edge: #a8473f;
   }
   html[data-theme="dark"] header.site, html[data-theme="dark"] #gate { background: #1b365d; }
   /* The password button keeps church blue in dark mode; the lighter dark-mode blue was too faint under white text. */
@@ -760,11 +769,11 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   /* Default bars (family, era) lighten so they show on the dark page.
      Grade colors stay the label colors; this rule would otherwise win on specificity. */
   html[data-theme="dark"] .meter > i { background: #7fa3cf; }
-  html[data-theme="dark"] .meter > i.prefer { background: #d4af37; }
-  html[data-theme="dark"] .meter > i.strong { background: #1f6b45; }
-  html[data-theme="dark"] .meter > i.acceptable { background: #e3b341; }
-  html[data-theme="dark"] .meter > i.weak { background: #5c6777; }
-  html[data-theme="dark"] .meter > i.avoid { background: #9b2c2c; }
+  html[data-theme="dark"] .meter > i.prefer { background: var(--g-prefer); }
+  html[data-theme="dark"] .meter > i.strong { background: var(--g-strong); }
+  html[data-theme="dark"] .meter > i.acceptable { background: var(--g-acceptable); }
+  html[data-theme="dark"] .meter > i.weak { background: var(--g-weak); }
+  html[data-theme="dark"] .meter > i.avoid { background: var(--g-avoid); }
   html[data-theme="dark"] .meter > i.cat { background: var(--blue); }
   html[data-theme="dark"] .xg-cell { background: rgba(106, 169, 224, calc(var(--xg-a, 0.1) * 0.85)); }
   html[data-theme="dark"] .xg-cell.zero { background: none; }

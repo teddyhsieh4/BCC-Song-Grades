@@ -108,9 +108,9 @@ When a grade is published, the song page loads `reports/<slug>.md` and the row i
 
 ## Visual standard / design decisions
 
-Current look (Sept 2026): navy header `#1b365d`, page `#f5f7fa`, church blue `#2a6fa8` (kept for links and buttons), short gold rule, Source Sans 3. Left-aligned titles. Not cream paper, not burgundy italics (that copied another site and was rejected). Dark mode follows the device setting unless the visitor picks light or dark with the header switch (`theme.js`, saved on that device). Dark colors live in the `html[data-theme="dark"]` block in `style.css`; it keeps the navy header and the label colors.
+Current look (Sept 2026): navy header `#1b365d`, page `#f5f7fa`, church blue `#2a6fa8` (kept for links and buttons), short gold rule, Source Sans 3. Left-aligned titles. Not cream paper, not burgundy italics (that copied another site and was rejected). Dark mode follows the device setting unless the visitor picks light or dark with the header switch (`theme.js`, saved on that device). Dark colors live in the `html[data-theme="dark"]` block in `style.css`; it keeps the navy header, and resets the Excellent / Prefer, Strong, and Avoid label colors for the dark page.
 
-Overall labels share one color each in `lib/grades.js` (`LABEL_META`) and `style.css`. Label text is always shown. No A–F letters. Prefer gold `#d4af37` / `#3a2c08`. Strong forest `#1f6b45`. Acceptable amber `#e3b341`. Weak slate `#5c6777`. Avoid brick `#9b2c2c`. Ungraded cool gray. Song page puts the chip under the writers with an action line. Ask before changing any of this.
+Overall labels share one color each in `lib/grades.js` (`LABEL_META`) and `style.css`. Label text is always shown. No A–F letters. Colors are option C (Dec 2026), set once as `--g-*` names at the top of `style.css`. Light page: Prefer deeper gold `#c49a22` with dark brown text, Strong deeper forest `#17573a`, Acceptable pale gold `#f0d374` with brown text, Weak lighter slate `#8a96a8` with dark text, Avoid brighter brick `#b23a3a`. Dark page: Prefer `#d4af37`, Strong `#3d9a6b` and Avoid `#d0605a` with dark text; Acceptable and Weak stay the same. Ungraded cool gray. The gold header rule and focus ring are decoration and stay `#d4af37`. Song page puts the chip under the writers with an action line. Ask before changing any of this.
 
 ## Grading (summary)
 

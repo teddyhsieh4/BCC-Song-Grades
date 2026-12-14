@@ -12,7 +12,7 @@
      --paper: boxes and cards that sit on the page (lists, stats, buttons, dialogs).
      --tint: light blue wash for hover rows, notes, table heads, and code. */
   --tint: #eef3f8;
-  --press: #dce6f0; /* pressed buttons, a step darker than --tint */
+  --press: #e6edf5; /* pressed buttons, a step darker than --tint */
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }

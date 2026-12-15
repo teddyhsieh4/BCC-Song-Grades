@@ -19,7 +19,7 @@ None. Every item from the 16 Nov review is done.
 
 ## Rules learned the hard way
 
-1. **Cache numbers.** After any change to `app.js`, `insights.js`, `style.css`, `gate.js`, or `lib/grades.js`, raise the `?v=` number on every HTML page that loads that file, and keep one number per file across all pages. Current: style.css v=51, gate.js v=12, theme.js v=1, lib/grades.js v=15, app.js v=31, insights.js v=31.
+1. **Cache numbers.** After any change to `app.js`, `insights.js`, `style.css`, `gate.js`, `feedback.js`, or `lib/grades.js`, raise the `?v=` number on every HTML page that loads that file, and keep one number per file across all pages. Current: style.css v=52, gate.js v=12, theme.js v=1, feedback.js v=1, lib/grades.js v=15, app.js v=31, insights.js v=31.
 2. **Checks.** Run these before every pull request:
 
    ```

@@ -10,6 +10,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 - Rubric page
 - Insights page (grade mix, setlist history, most sung songs, family, era, and writers)
 - Song pages (identification now; grade reports as they are written)
+- A "Feedback?" link at the bottom of each page that sends notes to a private Google Sheet (setup: `docs/feedback/SETUP.md`)
 - `AGENTS.md` for coding tools, `RUBRIC.md` for the grading standard
 - `lib/grades.js` for shared labels and score rules
 - `scripts/validate.js` and `scripts/build-insights.js` for catalog checks
@@ -45,4 +46,4 @@ node scripts/build-insights.js
 
 Then hard-refresh the live site.
 
-When you change `style.css`, `gate.js`, `theme.js`, `app.js`, `insights.js`, or `lib/grades.js`, bump the `?v=` query on every HTML page that loads that file.
+When you change `style.css`, `gate.js`, `theme.js`, `feedback.js`, `app.js`, `insights.js`, or `lib/grades.js`, bump the `?v=` query on every HTML page that loads that file.

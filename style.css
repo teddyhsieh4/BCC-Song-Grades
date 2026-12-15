@@ -510,6 +510,33 @@ body.dialog-open { overflow: hidden; }
 .dialog .family-defs > div { padding: 0.75rem 0; }
 .dialog .family-defs dt, .dialog .family-defs dd { font-size: 0.98rem; }
 .kicker a { color: inherit; }
+/* Feedback link and form, added by feedback.js. Uses the .dialog box above. */
+.fb-line { margin: 0.4rem 0 0; }
+.fb-open {
+  font: inherit; color: var(--blue); background: none; border: 0;
+  padding: 0.5rem 0; min-height: 2.75rem; cursor: pointer;
+}
+.fb-open:hover { text-decoration: underline; }
+.fb-field { margin: 0.9rem 0 0; }
+.fb-field label { display: block; font-weight: 650; color: var(--navy); margin-bottom: 0.25rem; }
+.fb-hint { display: block; color: var(--muted); font-size: 0.9rem; margin: 0 0 0.3rem; }
+.fb-field select, .fb-field input, .fb-field textarea {
+  display: block; width: 100%; font: inherit; color: var(--ink); background: var(--paper);
+  border: 1px solid var(--rule); border-radius: 6px; padding: 0.55rem 0.7rem; min-height: 2.75rem;
+}
+.fb-field textarea { resize: vertical; min-height: 7rem; }
+.fb-sent-with { margin: 0.9rem 0 0; }
+/* Trap field for bots: off screen, never shown to people. */
+.fb-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.fb-status { min-height: 1.2em; margin: 0.6rem 0 0; }
+.fb-status.fb-err { color: var(--g-avoid); }
+.fb-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.7rem; }
+/* Church blue in both modes, like the password button, so the white text stays clear. */
+.fb-send {
+  font: inherit; font-weight: 650; background: #2a6fa8; color: #fff; border: 0; border-radius: 6px;
+  padding: 0.55rem 1.3rem; min-height: 2.5rem; cursor: pointer;
+}
+.fb-done .linkbtn { margin-top: 0.4rem; }
 footer { max-width: 980px; margin: 2.5rem auto 0; padding: 1.2rem 1.25rem 2rem; color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--rule); }
 #gate {
   position: fixed; inset: 0; background: var(--navy); z-index: 50;
@@ -728,10 +755,12 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   .linkbtn:enabled:hover, .show-all:enabled:hover, .xg-close:enabled:hover,
   .mix-switch button:enabled:not([aria-pressed="true"]):hover { background: var(--tint); }
   #gate button:enabled:hover { background: #235d8d; }
+  .fb-send:enabled:hover { background: #235d8d; }
 }
 .linkbtn:enabled:active, .show-all:enabled:active, .xg-close:enabled:active, .dialog-close:active,
 .mix-switch button:enabled:not([aria-pressed="true"]):active { background: var(--press); }
 #gate button:enabled:active { background: #1d4e77; }
+.fb-send:enabled:active { background: #1d4e77; }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 
 /* Dark mode. The early script in each page's <head> sets data-theme on <html>:

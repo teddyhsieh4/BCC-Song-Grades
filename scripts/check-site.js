@@ -11,7 +11,8 @@ const JS_FILES = [
   "app.js",
   "insights.js",
   "gate.js",
-  "theme.js"
+  "theme.js",
+  "feedback.js"
 ];
 
 const amp = String.fromCharCode(38);

@@ -26,7 +26,7 @@ function doPost(e) {
 
     // The trap field is hidden from people. Bots that fill it in, or that send
     // the form faster than a person could, get a normal-looking answer and no row.
-    if (data.website) return reply_(true);
+    if (data.trap) return reply_(true);
     if (!(Number(data.elapsed) >= 2000)) return reply_(true);
 
     var name = clean_(data.name, MAX.name);

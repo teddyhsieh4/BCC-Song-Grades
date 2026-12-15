@@ -94,9 +94,11 @@
     var email = field("Email (optional)", el("input", { id: "fb-email", name: "email", type: "email", autocomplete: "email", maxlength: String(MAX.email) }), "Only if you would like a reply.");
 
     // Trap field. People never see it; form-filling bots often fill it in.
+    // Its name and label avoid words (website, url, name, email) that browser
+    // autofill and password managers look for, so a person's autofill skips it.
     var trapWrap = el("div", { "class": "fb-trap", "aria-hidden": "true" });
-    trapWrap.appendChild(el("label", { "for": "fb-website" }, "Leave this empty"));
-    var trap = el("input", { id: "fb-website", name: "website", type: "text", tabindex: "-1", autocomplete: "off" });
+    trapWrap.appendChild(el("label", { "for": "fb-hp" }, "Leave this empty"));
+    var trap = el("input", { id: "fb-hp", name: "fb_hp", type: "text", tabindex: "-1", autocomplete: "off", "data-lpignore": "true", "data-1p-ignore": "true" });
     trapWrap.appendChild(trap);
     form.appendChild(trapWrap);
 
@@ -125,8 +127,20 @@
 
     var openedAt = 0;
     var sending = false;
+    var requestId = 0; // Bumped on every open and close, so a late answer to an old send is ignored.
+
+    function resetSend() {
+      sending = false;
+      sendBtn.disabled = false;
+      sendBtn.textContent = "Send";
+    }
 
     function open() {
+      // Never open over the password screen.
+      if (!document.documentElement.classList.contains("unlocked")) return;
+      requestId++;
+      resetSend();
+      trap.value = "";
       form.hidden = false;
       done.hidden = true;
       status.textContent = "";
@@ -140,8 +154,11 @@
 
     function close() {
       if (root.hidden) return;
+      requestId++;
+      resetSend();
       root.hidden = true;
-      document.body.classList.remove("dialog-open");
+      // Another pop-up (such as the family labels on Insights) may still be open.
+      if (!document.querySelector(".dialog-root:not([hidden])")) document.body.classList.remove("dialog-open");
       openBtn.setAttribute("aria-expanded", "false");
       openBtn.focus();
     }
@@ -158,28 +175,31 @@
     cancelBtn.addEventListener("click", close);
     doneClose.addEventListener("click", close);
     backdrop.addEventListener("click", close);
-    document.addEventListener("keydown", function (e) {
+    // Listens before the page's other key handlers, so Escape closes only this box
+    // and not a pop-up underneath it.
+    window.addEventListener("keydown", function (e) {
       if (root.hidden) return;
-      if (e.key === "Escape") { close(); return; }
+      if (e.key === "Escape") { e.stopPropagation(); close(); return; }
       if (e.key !== "Tab") return;
       // Keep Tab inside the box while it is open.
       var list = focusables();
       if (!list.length) return;
       var first = list[0];
       var last = list[list.length - 1];
-      if (e.shiftKey && (document.activeElement === first || document.activeElement === panel)) {
+      if (!panel.contains(document.activeElement)) {
+        e.preventDefault(); (e.shiftKey ? last : first).focus();
+      } else if (e.shiftKey && (document.activeElement === first || document.activeElement === panel)) {
         e.preventDefault(); last.focus();
       } else if (!e.shiftKey && document.activeElement === last) {
         e.preventDefault(); first.focus();
       }
-    });
+    }, true);
 
     function fail(text) {
-      sending = false;
-      sendBtn.disabled = false;
-      sendBtn.textContent = "Send";
+      resetSend();
       status.textContent = text || "The note did not send. Please try again in a minute.";
       status.className = "fb-status fb-err";
+      sendBtn.focus();
     }
 
     form.addEventListener("submit", function (e) {
@@ -197,6 +217,9 @@
       sendBtn.disabled = true;
       sendBtn.textContent = "Sending…";
       status.textContent = "";
+      // The focused Send button is now disabled; keep focus inside the box.
+      panel.focus();
+      var thisRequest = requestId;
 
       var payload = {
         reason: reason.value,
@@ -206,7 +229,7 @@
         page: pageName(),
         songId: songId(),
         device: device(),
-        website: trap.value,
+        trap: trap.value,
         elapsed: Date.now() - openedAt
       };
 
@@ -215,19 +238,18 @@
       fetch(FEEDBACK_URL, { method: "POST", body: JSON.stringify(payload) })
         .then(function (res) { return res.json(); })
         .then(function (data) {
+          if (thisRequest !== requestId) return; // The box was closed or reopened meanwhile.
           if (!data || !data.ok) {
             fail(data && data.error === "busy" ? "The form has taken as many notes as it can today. Please try again tomorrow." : null);
             return;
           }
-          sending = false;
-          sendBtn.disabled = false;
-          sendBtn.textContent = "Send";
+          resetSend();
           message.value = "";
           form.hidden = true;
           done.hidden = false;
           doneClose.focus();
         })
-        .catch(function () { fail(); });
+        .catch(function () { if (thisRequest === requestId) fail(); });
     });
   }
 

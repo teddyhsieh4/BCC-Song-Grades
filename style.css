@@ -512,6 +512,8 @@ body.dialog-open { overflow: hidden; }
 .kicker a { color: inherit; }
 /* Feedback link and form, added by feedback.js. Uses the .dialog box above. */
 .fb-line { margin: 0.4rem 0 0; }
+/* Hidden while the password screen shows, so it cannot be reached from behind it. */
+html:not(.unlocked) .fb-line { display: none; }
 .fb-open {
   font: inherit; color: var(--blue); background: none; border: 0;
   padding: 0.5rem 0; min-height: 2.75rem; cursor: pointer;

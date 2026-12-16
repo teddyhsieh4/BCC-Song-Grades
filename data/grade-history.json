@@ -3022,5 +3022,145 @@
       "congregationalUsefulness": 3
     },
     "note": "Teddy ruling Dec 7. Label Weak -> Avoid. Scores unchanged at 3/2/2/3/3. Bethel Music Publishing is on the copyright line."
+  },
+  {
+    "id": "yes-and-amen",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Avoid",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 18. Bethel Worship Publishing is on the copyright line, administered by Bethel Music Publishing. As a lyric it sings God's faithfulness and leaves out Christ's name and His cross."
+  },
+  {
+    "id": "there-is-a-fountain",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 18. Cowper text as the church sings it (Enfield arrangement). Every stanza ties Christ's blood to cleansing from sin, and the Lamb's death and the ransomed church are named."
+  },
+  {
+    "id": "our-god-saves",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 18. Gathers the church in the name of the triune God and says God saves, but never says from what or by what means."
+  },
+  {
+    "id": "praise-the-father-praise-the-son",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 18. Praises the triune God by name and says the Son came down to make the singer whole, told without the cross."
+  },
+  {
+    "id": "refiners-fire",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 18. A prayer for a pure heart from Malachi and Psalm 51 that never names Christ, the cross, or the Spirit, so the vow at its center has nothing under it."
+  },
+  {
+    "id": "the-steadfast-love-of-the-lord-as-we-gather",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 18. Graded as one medley. Lamentations 3:22-23 carries the teaching; neither chorus names Christ. Teddy kept accuracy at 4, Dec 15."
+  },
+  {
+    "id": "praise-to-the-lord-the-almighty",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 18. Four Winkworth stanzas plus a closing tag, as the church sings them (Common Courier arrangement). Christ is never named, so CE 2. Teddy kept the label at Strong, Dec 15."
+  },
+  {
+    "id": "the-new-doxology",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 18. Ken's doxology with Miller's stanzas and chorus; the cross is named. Teddy kept objectivity at 4 and the label at Strong, Dec 15."
+  },
+  {
+    "id": "the-power-of-the-cross",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 18. Tells the crucifixion in order and says what each part accomplished: Christ became sin, bore the wrath, and the church stands forgiven."
+  },
+  {
+    "id": "wonderful-merciful-savior",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 18. Names the Son, the Spirit, and the Father and what each does. The Lamb is named without His death."
   }
 ]

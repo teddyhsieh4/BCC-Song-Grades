@@ -4017,27 +4017,45 @@
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "Our God saves; Our God Saves; Our God Saves (C); Our God saves (C)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/our-god-saves.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "praise-the-father-praise-the-son",
     "title": "Praise the Father, Praise the Son",
     "writers": "Chris Tomlin / Ed Cash",
     "year": "2008",
-    "ccli": "5200120",
+    "ccli": "5203251",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 17,
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "Praise the Father, Praise the Son; Praise the Father Praise the Son (Bb); Praise the Father, Praise the Son (A); Praise the Father, Praise the Son (F)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Official CCLI is 5203251 (PraiseCharts, WorshipTogether). Catalog previously listed 5200120.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/praise-the-father-praise-the-son.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "praise-to-the-lord-the-almighty",
@@ -4051,10 +4069,19 @@
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "Praise to the Lord; Praise to the Lord, The Almighty; Praise to the Lord (E - F#); Praise to the Lord the Almighty D-E",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/praise-to-the-lord-the-almighty.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "psalm-90-satisfy-us-with-your-love",
@@ -4085,10 +4112,19 @@
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "Refiner's Fire; Refiner's Fire (E); Purify my heart",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/refiners-fire.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "rock-of-ages",
@@ -4233,17 +4269,26 @@
     "title": "The New Doxology",
     "writers": "Thomas Ken / Thomas Miller (Gateway)",
     "year": "2008",
-    "ccli": "5074429",
+    "ccli": "5075025",
     "family": "Modern hymn",
     "confidence": "High",
     "timesLogged": 14,
     "yearsSeen": "2019, 2020, 2021, 2023, 2024, 2025, 2026",
     "variants": "New Doxology; New Doxology (D)",
-    "notes": "Gateway addition to Ken doxology.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Gateway addition to Ken doxology. Official CCLI is 5075025 (PraiseCharts, Integrity Music). Catalog previously listed 5074429.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/the-new-doxology.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "the-old-rugged-cross",
@@ -4274,10 +4319,19 @@
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2026",
     "variants": "Power of the Cross; The Power of the Cross; Power of the Cross (C-D)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/the-power-of-the-cross.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "the-solid-rock-my-hope-is-built",
@@ -4317,10 +4371,19 @@
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2024, 2025, 2026",
     "variants": "As we gather/The steadfast love; As We Gather/Steadfast Love; As We Gather/Steadfast Love (D); As We Gather",
     "notes": "Logged as a medley.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1970\u20131979",
-    "report": null
+    "report": "reports/the-steadfast-love-of-the-lord-as-we-gather.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "the-wonderful-cross",
@@ -4351,10 +4414,19 @@
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "There is a Fountain; There is a Fountain (Enfield) (A); There is a Fountain (A)",
     "notes": "Enfield arrangement noted on one date.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/there-is-a-fountain.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "this-is-amazing-grace",
@@ -4540,34 +4612,52 @@
     "title": "Wonderful Merciful Savior",
     "writers": "Dawn Rodgers / Eric Wyse",
     "year": "1989",
-    "ccli": "3062936",
+    "ccli": "106879",
     "family": "Modern hymn",
     "confidence": "High",
     "timesLogged": 12,
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2026",
     "variants": "Wonderful Merciful Savior (C)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Official CCLI is 106879 (PraiseCharts). Catalog previously listed 3062936.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/wonderful-merciful-savior.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "yes-and-amen",
     "title": "Yes and Amen",
     "writers": "Chris McClarney / Nate Moore / Tony Brown (Housefires)",
     "year": "2016",
-    "ccli": "7041376",
+    "ccli": "7048885",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 22,
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "Yes and Amen; Yes and Amen (A)",
-    "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Official CCLI is 7048885 (PraiseCharts, Hymnary.org). Catalog previously listed 7041376.",
+    "status": "graded",
+    "recommendation": "Avoid",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/yes-and-amen.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "yet-not-i-but-through-christ-in-me",

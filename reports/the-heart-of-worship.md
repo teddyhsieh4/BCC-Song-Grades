@@ -5,7 +5,7 @@
 - **Slug:** the-heart-of-worship
 - **Catalog ID:** the-heart-of-worship
 - **Writers:** Matt Redman
-- **Year written:** 1999 (copyright year on PraiseCharts)
+- **Year written:** 1997 (catalog); the PraiseCharts copyright line reads 1999
 - **Arrangement year:** not on file
 - **Family:** Modern
 - **Era:** 1990–1999
@@ -155,7 +155,7 @@ The congregation never sings about the cross, the resurrection, forgiveness, gra
 
 ## Identification notes
 
-One song. Matt Redman, © 1999 Thankyou Music, CCLI 2296522, which matches the catalog and PraiseCharts. The PraiseCharts chart includes two short tags drawn from the pre-chorus. The catalog's year field is empty; 1999 is the copyright year on the chart. Variants include the key of D.
+One song. Matt Redman, © 1999 Thankyou Music, CCLI 2296522, which matches the catalog and PraiseCharts. The PraiseCharts chart includes two short tags drawn from the pre-chorus. The catalog gives 1997 as the year written; the PraiseCharts copyright line reads 1999. Variants include the key of D.
 
 ---
 

@@ -5,7 +5,7 @@
 - **Slug:** your-love-o-lord
 - **Catalog ID:** your-love-o-lord
 - **Writers:** Third Day / Brad Avery / Tai Anderson / David Carr / Mark Lee / Mac Powell
-- **Year written:** 1998 (copyright year on PraiseCharts)
+- **Year written:** 1999 (catalog); the PraiseCharts copyright line reads 1998
 - **Arrangement year:** not on file
 - **Family:** Modern
 - **Era:** 1990–1999

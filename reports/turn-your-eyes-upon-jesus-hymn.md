@@ -1,6 +1,6 @@
 # Turn Your Eyes Upon Jesus (hymn)
 
-**Source:** Helen H. Lemmel's text (1922), three stanzas and refrain, as printed in *Baptist Hymnal* (2008) #413, read 15 Dec 2026 on Hymnary.org. The grade covers all three stanzas and the refrain. See Identification notes on which stanzas the church sings.
+**Source:** Helen H. Lemmel's text (1922), three stanzas and refrain, as printed in *Baptist Hymnal* (2008) #413, read 15 Dec 2026 on Hymnary.org. The grade covers all three stanzas and the refrain, which Teddy confirmed the church sings.
 
 - **Slug:** turn-your-eyes-upon-jesus-hymn
 - **Catalog ID:** turn-your-eyes-upon-jesus-hymn
@@ -59,7 +59,7 @@ The first stanza meets the weary soul in the dark and points to the Savior. The 
 
 ## Lines you cannot cut
 
-“Through death into life everlasting / He passed, and we follow Him there” and “Over us sin no more hath dominion” are the lines the CE score depends on. “His perfect salvation to tell” gives the hymn its sending close. If the church sings only the refrain, the song keeps its call to look at Jesus and loses every statement of what He did. See Identification notes.
+“Through death into life everlasting / He passed, and we follow Him there” and “Over us sin no more hath dominion” are the lines the CE score depends on. “His perfect salvation to tell” gives the hymn its sending close. If the band ever sings only the refrain, the song keeps its call to look at Jesus and loses every statement of what He did.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never names the cross, never says Christ died for its sins, and
 
 ## Identification notes
 
-One hymn. Helen H. Lemmel wrote words and tune in 1922; CCLI 15946 matches the catalog. The catalog keeps this row apart from *Turn Your Eyes* (Sovereign Grace, CCLI 7123053), a rewrite with new verses, which is ungraded and not covered here. The church has no band chart on file for this row, so the grade assumes all three stanzas and the refrain. If the church usually sings the refrain alone, the CE score would fall to 3.
+One hymn. Helen H. Lemmel wrote words and tune in 1922; CCLI 15946 matches the catalog. The catalog keeps this row apart from *Turn Your Eyes* (Sovereign Grace, CCLI 7123053), a rewrite with new verses, which is ungraded and not covered here. The church has no band chart on file for this row. Teddy confirmed on 15 Dec 2026 that the church sings all three stanzas with the refrain.
 
 ---
 

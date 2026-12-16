@@ -93,11 +93,11 @@
   "recommendations": [
     {
       "name": "Excellent / Prefer",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Strong",
-      "count": 48
+      "count": 47
     },
     {
       "name": "Acceptable with notes",
@@ -115,11 +115,11 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 1026
+      "count": 1035
     },
     {
       "name": "Strong",
-      "count": 579
+      "count": 570
     },
     {
       "name": "Acceptable with notes",

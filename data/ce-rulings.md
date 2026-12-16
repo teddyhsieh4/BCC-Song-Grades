@@ -77,3 +77,7 @@ When a new five-score set has no published match, flag it for review. Do not tak
 - How Great Thou Art, It Is Well with My Soul, and O Great God rise to CE 5 at 5/5/4/4/5 and are Excellent. These results replace the earlier 4 Dec call that kept them at CE 4 and relabeled them Strong.
 - At the Cross (Love Ran Red) rises to CE 5 at 4/5/3/3/4 and becomes Strong. The Acceptable reason sentence is withdrawn.
 - You Are My King (Amazing Love) stays CE 5 at 5/5/4/4/5 and becomes Excellent, because every other song at that set is Excellent.
+
+## 16 Dec 2026 applications
+
+- Turn Your Eyes Upon Jesus (hymn) is CE 5, scores 5/5/4/4/5, Excellent. "Through death into life everlasting / He passed" states His death and the resurrection, and "sin no more hath dominion" names sin. The hymn never says He died for us, and a stated death still meets the first requirement for 5.

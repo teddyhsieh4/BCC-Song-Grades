@@ -25,9 +25,9 @@ A weary and troubled soul, with no light in the dark, is told there is light and
 
 ## Overall recommendation
 
-Strong
+Excellent / Prefer
 
-Use it freely, with the stanzas, as a call to look to Christ or as a sending song at the end of a service. The church has logged it 9 times across at least five years. The second stanza states Christ's death and His passage into life and says sin has lost its rule over His people, and the third sends the church out with the gospel. The main reason it stops short of Excellent is that it never says Christ died for sin or in our place.
+Prefer it, with the stanzas, as a call to look to Christ or as a sending song at the end of a service. The church has logged it 9 times across at least five years. The second stanza states Christ's death and His passage into life and says sin has lost its rule over His people, and the third sends the church out with the gospel. It never says Christ died for sin or in our place, so pair it with a song that does.
 
 ---
 
@@ -36,7 +36,7 @@ Use it freely, with the stanzas, as a call to look to Christ or as a sending son
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 5 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 5 |
@@ -108,9 +108,9 @@ The refrain draws on Hebrews 12:2 and 2 Corinthians 4:6, the glory of God in the
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-The hymn states Christ's death and His passage into everlasting life, names sin, and says sin no longer rules His people. That is well past the CE ruling's floor for 4. It does not reach 5 because it never states the cross or substitution: it says He died and rose, and never that He died for our sins or in our place.
+The hymn states Christ's death and His passage into everlasting life, names sin, and says sin no longer rules His people. Under the CE ruling, a stated death counts as the first requirement for 5, sin is named, and the resurrection supplies the result. Teddy confirmed the 5 on 16 Dec 2026. The hymn never says He died for our sins or in our place, and the setlist notes cover that gap.
 
 ---
 
@@ -161,4 +161,4 @@ One hymn. Helen H. Lemmel wrote words and tune in 1922; CCLI 15946 matches the c
 
 ## Why this overall label
 
-The hymn calls a weary soul to look at Jesus and then gives reasons to: His death and risen life, His people freed from sin's rule, and His word that does not fail. It is accurate, clear, and widely loved. It falls short of the top label because it never says Christ died for sin.
+The hymn calls a weary soul to look at Jesus and then gives reasons to: His death and risen life, His people freed from sin's rule, and His word that does not fail. It is accurate, clear, and widely loved, and it meets every part of the CE ruling for 5. Its one gap is that it never says Christ died for sin, which the rest of the hour can supply.

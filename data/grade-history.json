@@ -3162,5 +3162,145 @@
       "congregationalUsefulness": 4
     },
     "note": "Official grade. Song batch 18. Names the Son, the Spirit, and the Father and what each does. The Lamb is named without His death."
+  },
+  {
+    "id": "the-heart-of-worship",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 19. Names Jesus and calls Him King; nearly every line is about the singer's own worship. No work of Christ told. New score set, approved by Teddy."
+  },
+  {
+    "id": "the-wonderful-cross",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 19. Watts's stanzas state Christ's death; the band version never names sin or says why He died."
+  },
+  {
+    "id": "you-are-holy-prince-of-peace",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 19. A long list of Christ's titles (Emmanuel, I AM, Lamb, Redeemer) with no work of His told."
+  },
+  {
+    "id": "what-a-friend-we-have-in-jesus",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 19. A call to prayer that names Jesus as Savior and friend. Teddy ruled that \"All our sins and griefs to bear\" stays CE 3."
+  },
+  {
+    "id": "wonderful-maker",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 19. Creation and the coming of the Son side by side; the Son is sent and the cross named without saying why."
+  },
+  {
+    "id": "your-grace-is-enough",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 19. True lines on God's faithfulness; never names Christ."
+  },
+  {
+    "id": "turn-your-eyes-upon-jesus-hymn",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 19. Stanza 2 states Christ's death and risen life and sin's broken rule; no substitution. Teddy confirmed the church sings all three stanzas."
+  },
+  {
+    "id": "magnificent-marvelous-matchless-love",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 19. God's love from creation to the cross and resurrection, with sin and forgiveness named. Usefulness 4 for seven verses. New score set, approved by Teddy."
+  },
+  {
+    "id": "your-grace-finds-me",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Avoid",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 19. Avoid for the credit: PraiseCharts' copyright line lists SHOUT! Music Publishing (Hillsong). Teddy's call. On the lyric alone it would be Weak."
+  },
+  {
+    "id": "your-love-o-lord",
+    "date": "2026-12-15",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 19. Faithful paraphrase of Psalm 36:5-7; never names Christ, as with other psalm songs."
   }
 ]

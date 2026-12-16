@@ -4233,10 +4233,19 @@
     "yearsSeen": "2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026",
     "variants": "Heart of Worship; Heart of worship; Heart of Worship (D)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/the-heart-of-worship.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "the-lord-is-my-salvation",
@@ -4397,10 +4406,19 @@
     "yearsSeen": "2018, 2019, 2021, 2023, 2024, 2025, 2026",
     "variants": "The Wonderful Cross; Wonderful cross; The Wonderful Cross (D)",
     "notes": "Tomlin refrain added to Watts 'When I Survey' family. Grade as this text when titled The Wonderful Cross.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/the-wonderful-cross.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "there-is-a-fountain",
@@ -4534,10 +4552,19 @@
     "yearsSeen": "2019, 2021, 2023, 2025, 2026",
     "variants": "Turn Your Eyes Upon Jesus (Hymn); Turn Your Eyes Upon Jesus",
     "notes": "Keep distinct from Sovereign Grace rewrite.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1900\u20131969",
-    "report": null
+    "report": "reports/turn-your-eyes-upon-jesus-hymn.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "we-fall-down",
@@ -4568,10 +4595,19 @@
     "yearsSeen": "2018, 2019, 2021, 2022, 2023, 2024, 2025",
     "variants": "What a friend we have in Jesus; What a friend we have in Jesus (E); What a Friend We Have in Jesus (D)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/what-a-friend-we-have-in-jesus.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "when-i-survey-the-wondrous-cross",
@@ -4595,17 +4631,26 @@
     "title": "Wonderful Maker",
     "writers": "Chris Tomlin / Matt Redman",
     "year": "2002",
-    "ccli": "3472403",
+    "ccli": "3798627",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 10,
     "yearsSeen": "2018, 2019, 2020, 2021, 2022, 2024, 2026",
     "variants": "Wonderful Maker (G)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/wonderful-maker.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "wonderful-merciful-savior",
@@ -4716,17 +4761,26 @@
     "title": "You Are Holy (Prince of Peace)",
     "writers": "Marc Imboden / Tammi Rhoton",
     "year": "1994",
-    "ccli": "2338847",
+    "ccli": "2332149",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 11,
     "yearsSeen": "2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026",
     "variants": "You are Holy (Prince of Peace); You are Holy (Prince of peace); You are Holy (Prince of Peace) (F)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/you-are-holy-prince-of-peace.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "you-are-my-all-in-all",
@@ -4802,17 +4856,26 @@
     "title": "Your Grace Finds Me",
     "writers": "Matt Redman / Jonas Myrin",
     "year": "2013",
-    "ccli": "7000679",
+    "ccli": "7000686",
     "family": "Modern",
     "confidence": "High",
     "timesLogged": 6,
     "yearsSeen": "2018, 2019, 2021, 2025",
     "variants": "Your Grace Finds Me",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Avoid",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/your-grace-finds-me.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "your-grace-is-enough",
@@ -4826,10 +4889,19 @@
     "yearsSeen": "2018, 2019, 2021, 2022, 2023, 2024, 2025",
     "variants": "Your Grace is Enough; Your Grace is Enough (F)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/your-grace-is-enough.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "your-love-o-lord",
@@ -4843,10 +4915,19 @@
     "yearsSeen": "2018, 2019, 2022, 2023, 2024, 2025",
     "variants": "Your Love O Lord (E); Your love o Lord; Your love O Lord - E; Your Love Oh Lord",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/your-love-o-lord.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "your-will-be-done",
@@ -4887,10 +4968,19 @@
     "yearsSeen": "2019, 2020",
     "variants": "Magnificent, Marvelous, Matchless Love (Bb); Magnificent, marvelous, matchless",
     "notes": "\u00a9 2018 Getty Music Publishing (PraiseCharts). Teddy recalls the church learning it on its 2019 release.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/magnificent-marvelous-matchless-love.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-15",
+    "rubricVersion": "v1"
   },
   {
     "id": "how-great-is-your-love",

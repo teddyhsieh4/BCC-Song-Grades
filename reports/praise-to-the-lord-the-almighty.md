@@ -13,7 +13,7 @@
 - **Times logged (2018–Dec 2026):** 14
 - **Years seen:** 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 (at least nine years in this window)
 - **Setlist variants:** Praise to the Lord; Praise to the Lord, The Almighty; Praise to the Lord (E - F#); Praise to the Lord the Almighty D-E
-- **Publishers / association:** text public domain; tune LOBE DEN HERREN (1665, altered for Neander's text in 1680).
+- **Publishers / association:** text public domain; tune LOBE DEN HERREN (1665, altered for Neander's text in 1680). The church usually sings Common Courier's arrangement (*Your Heart Is the Sea*, 2017).
 
 ---
 
@@ -165,7 +165,7 @@ The congregation never names Jesus, sin, the cross, forgiveness, the resurrectio
 
 ## Identification notes
 
-One hymn. Neander published *Lobe den Herren* in 1680, and Winkworth's translation appeared in 1863. Hymnals differ on the stanzas. Many print the four graded here. Some replace stanza 3 with “Praise to the Lord, who hath fearfully, wondrously made thee,” and some add a Trinitarian doxology. The church chart should confirm which stanzas the band sings. If it includes a stanza that names the Father, Son, and Spirit, the CE score would rise from 2 to 3 under the Trinity ruling. The catalog lists CCLI 43073. SongSelect could not be reached for this batch, so that number is not yet confirmed. Keys on the variants run D to F-sharp. No arrangement year is on file.
+One hymn. Neander published *Lobe den Herren* in 1680, and Winkworth's translation appeared in 1863. Hymnals differ on the stanzas. Many print the four graded here. Some replace stanza 3 with “Praise to the Lord, who hath fearfully, wondrously made thee,” and some add a Trinitarian doxology. The church usually sings Common Courier's arrangement from the album *Your Heart Is the Sea* (2017), which the band describes as an arrangement of this hymn. This check could not read its verse list, so the grade uses the four usual stanzas, and the church chart should confirm them. If it includes a stanza that names the Father, Son, and Spirit, the CE score would rise from 2 to 3 under the Trinity ruling. The catalog lists CCLI 43073. SongSelect could not be reached for this batch, so that number is not yet confirmed. Keys on the variants run D to F-sharp. No arrangement year is on file.
 
 ---
 

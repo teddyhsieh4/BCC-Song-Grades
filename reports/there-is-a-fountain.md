@@ -13,7 +13,7 @@
 - **Times logged (2018–Dec 2026):** 19
 - **Years seen:** 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 (at least nine years in this window)
 - **Setlist variants:** There is a Fountain; There is a Fountain (Enfield) (A); There is a Fountain (A)
-- **Publishers / association:** text public domain. One setlist names an Enfield arrangement.
+- **Publishers / association:** text public domain. The church usually sings Enfield's arrangement (The Enfield Hymn Sessions, *Resolved Music, Vol. 1*).
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings the resurrection, Christ's reign, God's wrath, the 
 
 ## Identification notes
 
-One hymn. Cowper wrote it in 1772, and it appeared in the *Olney Hymns* in 1779. Most hymnals print the five stanzas graded here and leave out Cowper's sixth and seventh. Some printings change stanza 4's “E'er since” to “Ever since,” which does not change the sense. One setlist names an Enfield arrangement; this check did not find a published lead sheet for that arrangement, so the church chart should confirm which stanzas the band sings and whether it adds a refrain. The catalog lists CCLI 27707. SongSelect could not be reached for this batch, so that number is not yet confirmed.
+One hymn. Cowper wrote it in 1772, and it appeared in the *Olney Hymns* in 1779. Most hymnals print the five stanzas graded here and leave out Cowper's sixth and seventh. Some printings change stanza 4's “E'er since” to “Ever since,” which does not change the sense. The church usually sings Enfield's arrangement from *Resolved Music, Vol. 1*. This check could not read a lead sheet or lyric page for that recording, so the grade uses the five usual stanzas. The church chart should confirm which stanzas the band sings and whether it adds a refrain. The catalog lists CCLI 27707. SongSelect could not be reached for this batch, so that number is not yet confirmed.
 
 ---
 

@@ -110,7 +110,7 @@ The call to bring everything to God in prayer is Philippians 4:6 and 1 Peter 5:7
 
 ## Christ-Exalting and Gospel-Saturated: 3
 
-Jesus is the center of the hymn, named and called Savior. The one line that touches His work is “All our sins and griefs to bear.” In the hymn's own setting the line is about the burdens we bring Him in prayer, set side by side with griefs, and it does not state His death or say He bore sin in our place. Under the CE ruling, a Savior named as a title with no stated cross, death, or substitution stays at 3. If the line is read as Christ bearing our sins in the sense of 1 Peter 2:24, the score would be 4.
+Jesus is the center of the hymn, named and called Savior. The one line that touches His work is “All our sins and griefs to bear.” In the hymn's own setting the line is about the burdens we bring Him in prayer, set side by side with griefs, and it does not state His death or say He bore sin in our place. Under the CE ruling, a Savior named as a title with no stated cross, death, or substitution stays at 3. Teddy ruled on 15 Dec 2026 that the line stays at 3.
 
 ---
 

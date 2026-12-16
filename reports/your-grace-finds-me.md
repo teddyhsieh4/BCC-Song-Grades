@@ -25,15 +25,17 @@ God's grace is present in every part of the singer's life: at birth and at each 
 
 ## Overall recommendation
 
-Weak
+Avoid
 
-Do not feature it, and see Identification notes on the publisher credit, which could move it to Avoid. The church has logged it 6 times across at least four years. The song is warm and its pictures of daily life are well drawn. The main reason for the label is that it never names Christ, mentions the cross only as a point on a timeline, and treats the grace that gives sunrise to everyone and the grace that saves sinners as one thing.
+Do not use it. The reason is the credit line. PraiseCharts lists SHOUT! Music Publishing, Hillsong's publishing company, among the song's five publishers, and WorshipTogether tags the song with Hillsong. This church's rule is already written: a Hillsong name on the copyright or publisher line means Avoid. *10,000 Reasons* was kept off this list only because its current credits no longer name SHOUT!; this song's current PraiseCharts line still does. The church has logged it 6 times across at least four years.
+
+The scores below grade the words on their own. The overall label does not follow those scores. The Hillsong credit is why the label is Avoid. Read as a lyric, it would be Weak: it never names Christ, mentions the cross only as a point on a timeline, and treats the grace that gives sunrise to everyone and the grace that saves sinners as one thing.
 
 ---
 
 ## Alternative song suggestions
 
-The song wants to sing that God's grace reaches the singer at every point, from creation to eternity. Three songs the church already sings say what that grace did at the cross. One is not in the catalog.
+The song wants to sing that God's grace reaches the singer at every point, from creation to eternity. Three songs the church already sings say what that grace did at the cross, and none carries a banned credit. One is not in the catalog.
 
 **Already sung**
 
@@ -162,10 +164,10 @@ The congregation never names Jesus, sin as guilt, Christ's death, the resurrecti
 
 ## Setlist notes
 
-- **When it serves the sermon.** Rarely. If it is used at all, with a sermon on Psalm 139 or Matthew 5:43–48, where the subject is God's care for all.
+- **When it serves the sermon.** It does not; the credit takes it off the list. For a sermon on Psalm 139 or God's grace, use one of the alternatives above.
 - **Gaps the rest of the hour must cover.** Everything that makes grace saving: Christ, the cross as a death for sin, faith, and forgiveness.
 - **Diet sentence.** Six uses across four years. It adds God's care in daily life. It adds no gospel.
-- **What not to do.** Do not use it as the service's grace song. Prefer *Grace Alone* or *Grace*, which say what grace did.
+- **What not to do.** Do not schedule it. Use *Grace Alone* or *Grace*, which say what grace did.
 
 ---
 
@@ -173,10 +175,10 @@ The congregation never names Jesus, sin as guilt, Christ's death, the resurrecti
 
 One song. Matt Redman and Jonas Myrin, © 2013. PraiseCharts, WorshipTogether, and Hymnary.org all give CCLI 7000686; the catalog's 7000679 matches no listing found, so the published number is used here.
 
-The credits need a decision. PraiseCharts lists SHOUT! Music Publishing, Hillsong's publishing company, among the five publishers, and WorshipTogether tags the song with Hillsong. Hymnary.org's 2020 *Voices Together* entry lists Atlas Mountain Songs in place of SHOUT!. The church does not use Hillsong songs. *10,000 Reasons* was kept off the Avoid list because its current credit lines no longer name SHOUT!; here the current PraiseCharts line still does. If the credit counts, this song moves to Avoid and goes on the banned-credit list; if not, it stays Weak on the lyric. SongSelect was not checked, because it would not open in the cloud browser.
+The credit decides the label. PraiseCharts lists SHOUT! Music Publishing, Hillsong's publishing company, among the five publishers, and WorshipTogether tags the song with Hillsong. Hymnary.org's 2020 *Voices Together* entry lists Atlas Mountain Songs in place of SHOUT!. The church does not use Hillsong songs. *10,000 Reasons* was kept off the Avoid list because its current credit lines no longer name SHOUT!; here the current PraiseCharts line still does. Teddy ruled on 15 Dec 2026 that the credit counts, so the song is Avoid and goes on the banned-credit list. SongSelect was not checked, because it would not open in the cloud browser.
 
 ---
 
 ## Why this overall label
 
-The song draws a warm picture of God's kindness in every season of life and calls it grace. It never names Christ, names the cross without saying what happened there, and blurs the grace all people receive with the grace that saves. That is the calibration line for Weak, and the credit question may make it Avoid.
+PraiseCharts' current copyright line names SHOUT! Music Publishing, Hillsong's publisher, and this church does not use songs with that credit. As a lyric, it draws a warm picture of God's kindness in every season of life, never names Christ, and names the cross without saying what happened there. The alternatives above cover the same theme with Christ and the cross named.

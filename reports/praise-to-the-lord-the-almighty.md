@@ -1,6 +1,6 @@
 # Praise to the Lord, the Almighty
 
-**Source:** public-domain text of Joachim Neander's *Lobe den Herren* (1680) in Catherine Winkworth's English translation (*Chorale Book for England*, 1863). Text read 15 Dec 2026 against the hymnal printings indexed on Hymnary.org. The grade covers the four stanzas most American hymnals print: “the King of creation,” “who o'er all things so wondrously reigneth,” “who doth prosper thy work and defend thee,” and “O let all that is in me adore Him.”
+**Source:** public-domain text of Joachim Neander's *Lobe den Herren* (1680) in Catherine Winkworth's English translation (*Chorale Book for England*, 1863). Text read 15 Dec 2026 against the hymnal printings indexed on Hymnary.org. The grade covers the four stanzas most American hymnals print: “the King of creation,” “who o'er all things so wondrously reigneth,” “who doth prosper thy work and defend thee,” and “O let all that is in me adore Him.” The church sings these four in Common Courier's arrangement, which closes with a short added tag, “Praise to the Lord, praise Him.” The wording was confirmed on 16 Dec 2026 from the text the church sings.
 
 - **Slug:** praise-to-the-lord-the-almighty
 - **Catalog ID:** praise-to-the-lord-the-almighty
@@ -59,7 +59,7 @@ Stanza 1 calls the soul and the people to praise the King of creation. Stanzas 2
 
 ## Lines you cannot cut
 
-“Praise to the Lord, who o'er all things so wondrously reigneth” and “Hast thou not seen how thy desires e'er have been / Granted in what He ordaineth?” are the lines that hold the hymn's doctrine of providence. The second line is also the one most easily misheard: it says desires are granted in what God ordains, which is the opposite of prosperity teaching, since His will shapes the answer. Stanza 3's “who doth prosper thy work” should be read the same way. No line is false.
+“Praise to the Lord, who o'er all things so wondrously reigneth” and “Hast thou not seen how thy desires have been / Granted in what He ordaineth?” are the lines that hold the hymn's doctrine of providence. The second line is also the one most easily misheard: it says desires are granted in what God ordains, which is the opposite of prosperity teaching, since His will shapes the answer. Stanza 3's “who doth prosper thy work” should be read the same way. No line is false.
 
 ---
 
@@ -84,7 +84,7 @@ Stanza 1 calls the soul and the people to praise the King of creation. Stanzas 2
 
 ## Persons of the Trinity named
 
-No Person is named. God is “the Lord,” “the Almighty,” and “the King of creation.” Some hymnals add a doxology stanza that names the Trinity; the four stanzas graded here do not. Under the CE ruling, a song that never names Christ scores 2.
+No Person is named. God is “the Lord,” “the Almighty,” and “the King of creation.” Some hymnals add a doxology stanza that names the Trinity. The church's version does not, and its closing tag names no Person. Under the CE ruling, a song that never names Christ scores 2.
 
 ---
 
@@ -165,7 +165,7 @@ The congregation never names Jesus, sin, the cross, forgiveness, the resurrectio
 
 ## Identification notes
 
-One hymn. Neander published *Lobe den Herren* in 1680, and Winkworth's translation appeared in 1863. Hymnals differ on the stanzas. Many print the four graded here. Some replace stanza 3 with “Praise to the Lord, who hath fearfully, wondrously made thee,” and some add a Trinitarian doxology. The church usually sings Common Courier's arrangement from the album *Your Heart Is the Sea* (2017), which the band describes as an arrangement of this hymn. This check could not read its verse list, so the grade uses the four usual stanzas, and the church chart should confirm them. If it includes a stanza that names the Father, Son, and Spirit, the CE score would rise from 2 to 3 under the Trinity ruling. The catalog lists CCLI 43073. SongSelect could not be reached for this batch, so that number is not yet confirmed. Keys on the variants run D to F-sharp. No arrangement year is on file.
+One hymn. Neander published *Lobe den Herren* in 1680, and Winkworth's translation appeared in 1863. Hymnals differ on the stanzas. Many print the four graded here. Some replace stanza 3 with “Praise to the Lord, who hath fearfully, wondrously made thee,” and some add a Trinitarian doxology. The church sings Common Courier's arrangement from the album *Your Heart Is the Sea* (2017). The church's text, confirmed on 16 Dec 2026, is the four stanzas graded here plus a closing tag that repeats “Praise to the Lord, praise Him.” The tag adds no new claim, so the scores stand. If the band ever adds a stanza that names the Father, Son, and Spirit, the CE score would rise from 2 to 3 under the Trinity ruling. The catalog lists CCLI 43073. SongSelect could not be reached for this batch, so that number is not yet confirmed. Keys on the variants run D to F-sharp. No arrangement year is on file.
 
 ---
 

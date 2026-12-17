@@ -3302,5 +3302,145 @@
       "congregationalUsefulness": 5
     },
     "note": "Official grade. Song batch 19. Faithful paraphrase of Psalm 36:5-7; never names Christ, as with other psalm songs."
+  },
+  {
+    "id": "how-great-is-your-love",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 20. States His death for us and names the cross without naming Christ, so CE is capped at 4."
+  },
+  {
+    "id": "o-come-all-ye-faithful",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 20. Graded for the three stanzas the band sings; Teddy confirmed on 16 Dec 2026 that the band skips the God of God stanza. Incarnation only, CE 3."
+  },
+  {
+    "id": "tis-so-sweet-to-trust-in-jesus",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 20. Cleansing blood, sin named in stanza 3, and cleansing and life as the result give CE 5."
+  },
+  {
+    "id": "turn-your-eyes-sovereign-grace",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 20. Teddy ruled on 17 Dec 2026 that \"our measureless debt\" names our sin, so the second verse meets CE 5."
+  },
+  {
+    "id": "you-are-my-all-in-all",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 20. Names the Lamb taking our sin; no result is stated and the rising line has an unclear subject, so CE stays 4."
+  },
+  {
+    "id": "king-of-glory",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 20. New score set 3/3/4/3/3; Teddy approved Acceptable with notes on 17 Dec 2026. Confesses Jesus as King; the gospel is missing."
+  },
+  {
+    "id": "not-in-me",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 20. Jesus' death pays the debt, sin is named, and credited righteousness is sung in plain words."
+  },
+  {
+    "id": "psalm-90-satisfy-us-with-your-love",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 20. Faithful to Psalm 90; names God's wrath poured out on Jesus for sin, and the resurrection."
+  },
+  {
+    "id": "the-old-rugged-cross",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 20. Slain for lost sinners and died to pardon; the refrain centers on cherishing the cross."
+  },
+  {
+    "id": "oh-lord-youre-beautiful",
+    "date": "2026-12-16",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 20. Personal devotion that never names Christ or His work; alternatives listed in the report."
   }
 ]

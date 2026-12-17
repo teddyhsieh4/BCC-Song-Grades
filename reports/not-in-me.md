@@ -155,7 +155,7 @@ The congregation never sings of the incarnation, Christ's reign, His return, the
 
 ## Identification notes
 
-One hymn. Eric Schumacher and David L. Ward wrote words and tune in 2012, © Hymnicity (ThousandTongues.org). The catalog row has no CCLI number and is marked Medium. Hymnicity's own hymn page gives CCLI 7006013, so the catalog row can take that number. The hymn is printed in *Sing the Wonder* (2018) and *The Sing! Hymnal* (2025). All four logs are from 2019.
+One hymn. Eric Schumacher and David L. Ward wrote words and tune in 2012, © Hymnicity (ThousandTongues.org). The catalog row had no CCLI number and was marked Medium. Hymnicity's own hymn page gives CCLI 7006013, and the catalog row now carries that number. The hymn is printed in *Sing the Wonder* (2018) and *The Sing! Hymnal* (2025). All four logs are from 2019.
 
 ---
 

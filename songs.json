@@ -3827,10 +3827,19 @@
     "yearsSeen": "2018, 2019, 2022, 2024",
     "variants": "O come all ye faithful (F)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/o-come-all-ye-faithful.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "o-for-a-thousand-tongues-to-sing",
@@ -3948,10 +3957,19 @@
     "yearsSeen": "2019, 2020, 2026",
     "variants": "Oh Lord You're Beautiful",
     "notes": "Official CCLI is 14514 (PraiseCharts, Integrity Music, Hymnary.org). Catalog previously listed 14581.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/oh-lord-youre-beautiful.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "once-again",
@@ -4095,10 +4113,19 @@
     "yearsSeen": "2026",
     "variants": "Psalm 90 (Satisfy us)",
     "notes": "Official CCLI is 7177987 (PraiseCharts, The Worship Initiative). Catalog previously listed 7138598. Writer is Shane Barnard alone (PraiseCharts, MultiTracks); Joe Rigney removed 17 Dec 2026 with Teddy's approval.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2020\u20132025",
-    "report": null
+    "report": "reports/psalm-90-satisfy-us-with-your-love.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "refiners-fire",
@@ -4311,10 +4338,19 @@
     "yearsSeen": "2025, 2026",
     "variants": "Old Rugged Cross",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1900\u20131969",
-    "report": null
+    "report": "reports/the-old-rugged-cross.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "the-power-of-the-cross",
@@ -4501,10 +4537,19 @@
     "yearsSeen": "2019, 2023, 2024",
     "variants": "Tis So Sweet (F); Tis So Sweet (G)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/tis-so-sweet-to-trust-in-jesus.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "trust-and-obey",
@@ -4535,10 +4580,19 @@
     "yearsSeen": "2019, 2025, 2026",
     "variants": "Turn Your Eyes (SG); Turn Your Eyes - Sovereign Grace; Turn your eyes - Sov Grace Version; Turn Your Eyes Upon Jesus (sovereign grace tempo)",
     "notes": "Rewrite of 1922 hymn; grade as this text when SG is marked. Official CCLI is 7120053 (Sovereign Grace Music, PraiseCharts). Catalog previously listed 7123053.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/turn-your-eyes-sovereign-grace.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "turn-your-eyes-upon-jesus-hymn",
@@ -4794,10 +4848,19 @@
     "yearsSeen": "2018, 2022, 2023, 2024",
     "variants": "You are my all in all - E",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/you-are-my-all-in-all.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "you-are-my-king-amazing-love",
@@ -4994,10 +5057,19 @@
     "yearsSeen": "2018, 2019, 2020",
     "variants": "How Great is Your Love - G; How Great is Your Love (F)",
     "notes": "\u00a9 2017 Phil Wickham Music (PraiseCharts); recorded by Passion and on Wickham's Living Hope (2018).",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/how-great-is-your-love.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "king-of-glory",
@@ -5011,10 +5083,19 @@
     "yearsSeen": "2018, 2019, 2020, 2022",
     "variants": "King of Glory (Chris Tomlin); The King of Glory (E)",
     "notes": "Tomlin song (sheet once says \"King of Glory (Chris Tomlin)\").",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/king-of-glory.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "not-in-me",
@@ -5028,10 +5109,19 @@
     "yearsSeen": "2019",
     "variants": "",
     "notes": "\u00a9 2012 Hymnicity / ThousandTongues.org (Hymnary). Official CCLI is 7006013 (Hymnicity hymn page). Catalog previously had no number.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/not-in-me.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-16",
+    "rubricVersion": "v1"
   },
   {
     "id": "there-is-a-redeemer",

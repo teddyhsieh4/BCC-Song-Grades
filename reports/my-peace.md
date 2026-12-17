@@ -1,6 +1,6 @@
 # My Peace
 
-**Source:** Hymnary's index for the text (first line, writer, 1975 copyright to Sovereign Music UK, and its Scripture references, John 14:27 and Galatians 1:3–5) and the PraiseCharts listing for the CCLI number, read 17 Dec 2026. No published lyric page could be found online, so the grade rests on the short text in its commonly printed form: a stanza on Christ's peace, with matching stanzas on His joy and His love.
+**Source:** the church's SongSelect chord chart (key of E), with words, credits, copyright line, and CCLI number, read 17 Dec 2026, and Hymnary's index for the text's Scripture references (John 14:27 and Galatians 1:3–5). The chart has an intro, a verse on Christ's peace, an interlude, a verse on His love, and an ending that returns to both. The grade covers the whole chart.
 
 - **Slug:** my-peace
 - **Catalog ID:** my-peace
@@ -13,13 +13,13 @@
 - **Times logged (2018–Dec 2026):** 2
 - **Years seen:** 2021, 2022 (at least two years in this window)
 - **Setlist variants:** none on file
-- **Publishers / association:** Sovereign Music UK (© 1975).
+- **Publishers / association:** Sovereign Music UK (© 1975, 1980).
 
 ---
 
 ## Thesis
 
-Christ gives His people His peace, a peace the world cannot give or understand, and in the further stanzas His joy and His love in the same pattern.
+Christ gives His people His peace, a peace the world cannot give or understand, and in the second verse He gives His love in the same words.
 
 ---
 
@@ -69,7 +69,7 @@ The song is sung in the voice of Christ, speaking to “you.” The congregation
 
 ## How the text moves
 
-Each stanza follows the same pattern: Christ gives His gift, says the world cannot give it or understand it, and repeats the gift. The stanzas move from peace to joy to love without adding a new claim beyond the change of word.
+The intro and first verse give Christ's peace: a peace the world cannot give or understand, a peace “to know” and “to live.” The second verse repeats the same lines with love in place of peace, and the ending joins the two. Nothing new is claimed after the first verse beyond the change of word.
 
 ---
 
@@ -113,14 +113,14 @@ Yes. Without the reading beside it, a moralist or a member of another religion c
 ## Unbiblical, non-biblical, thin
 
 - **Unbiblical:** none.
-- **Non-biblical:** the joy and love stanzas copy the pattern of John 14:27 onto words Jesus did not use in that sentence; the ideas are in John 15:9–11, and the wording is the song's own.
-- **Thin:** the peace, joy, and love are named without saying what they are or how Christ secured them.
+- **Non-biblical:** the love verse copies the pattern of John 14:27 onto a word Jesus did not use in that sentence; the idea is in John 15:9, and the wording is the song's own. “Peace to know, peace to live” is a pleasant phrase that no text explains.
+- **Thin:** the peace and love are named without saying what they are or how Christ secured them.
 
 ---
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-The first stanza is John 14:27, nearly word for word, and the gift of joy and love echoes John 15:9–11. Galatians 1:3–5, which Hymnary lists, ties grace and peace to Christ who gave Himself for our sins, but the song does not say that. Lifting the promise out of the Upper Room without the speaker, the cross that followed, or the Spirit who brings it (John 14:26) leaves a true sentence that a room can hear as a general wish for calm.
+The first verse is John 14:27, nearly word for word, and the second verse's gift of love echoes John 15:9. Galatians 1:3–5, which Hymnary lists, ties grace and peace to Christ who gave Himself for our sins, but the song does not say that. Lifting the promise out of the Upper Room without the speaker, the cross that followed, or the Spirit who brings it (John 14:26) leaves a true sentence that a room can hear as a general wish for calm.
 
 ---
 
@@ -138,7 +138,7 @@ The song states a promise rather than a feeling, which is objective. But it is a
 
 ## Description of God’s Character: 2
 
-The song names no attribute of God. The giver is generous, and the gifts are peace, joy, and love, but God's holiness, justice, power, and mercy toward sinners are all absent.
+The song names no attribute of God. The giver is generous, and the gifts are peace and love, but God's holiness, justice, power, and mercy toward sinners are all absent.
 
 ---
 
@@ -171,7 +171,7 @@ The congregation never names Christ, the cross, sin, forgiveness, the resurrecti
 
 ## Identification notes
 
-This is one song. Catalog CCLI 38631 matches the PraiseCharts listing, and Hymnary gives the 1975 Sovereign Music UK copyright. No published lyric page was found online, so the number of stanzas the church sings should be confirmed. No setlist variant is on file.
+This is one song. The church's SongSelect chart confirms the catalog's writer (Keith Routledge) and CCLI 38631, and gives the copyright as 1975, 1980 Sovereign Music UK. The chart has two verses, on peace and love; it has no joy verse. No setlist variant is on file.
 
 ---
 

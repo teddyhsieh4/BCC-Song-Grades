@@ -81,3 +81,9 @@ When a new five-score set has no published match, flag it for review. Do not tak
 ## 16 Dec 2026 applications
 
 - Turn Your Eyes Upon Jesus (hymn) is CE 5, scores 5/5/4/4/5, Excellent. "Through death into life everlasting / He passed" states His death and the resurrection, and "sin no more hath dominion" names sin. The hymn never says He died for us, and a stated death still meets the first requirement for 5.
+
+## 17 Dec 2026 applications
+
+- Turn Your Eyes (Sovereign Grace) is CE 5, scores 5/5/5/4/5, Excellent. Teddy ruled that "our measureless debt was erased" names our sin, since Jesus calls sins debts in Matthew 6:12. A debt the singers owe, erased by the Son's death, meets the second requirement for 5 without the word sin.
+- King of Glory is CE 3, scores 3/3/4/3/3. No published song had that exact set. Teddy approved Acceptable with notes.
+- O Come All Ye Faithful is CE 3, scores 4/3/4/3/4, Acceptable with notes, in line with the other songs at that set. The grade covers the three stanzas the band sings, without the "God of God, Light of Light" stanza.

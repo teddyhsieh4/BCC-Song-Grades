@@ -3442,5 +3442,145 @@
       "congregationalUsefulness": 3
     },
     "note": "Official grade. Song batch 20. Personal devotion that never names Christ or His work; alternatives listed in the report."
+  },
+  {
+    "id": "shine-into-our-night",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 21. Confession of sin answered by the cross; Christ's death and victory named."
+  },
+  {
+    "id": "there-is-a-redeemer",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 21. Lamb for sinners slain and thanks to the Father for the Son and Spirit; no result of the death stated."
+  },
+  {
+    "id": "lord-i-lift-your-name-on-high",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 21. Cross, debt paid, and resurrection in one line; CE held at 4 because only Lord names Christ (Teddy's ruling)."
+  },
+  {
+    "id": "blessed-assurance",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 21. Purchase of God and washed in His blood; later stanzas devotional."
+  },
+  {
+    "id": "trust-and-obey",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 21. Call to trusting obedience from John 14-15; Christ's work never stated."
+  },
+  {
+    "id": "salvation-belongs-to-our-god",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 21. Revelation 7:10 ascription; the Lamb named without His death."
+  },
+  {
+    "id": "we-fall-down",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 21. Bowing before Jesus as the holy Lamb; no work of Christ stated."
+  },
+  {
+    "id": "o-holy-night",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 21. Names the world's sin and Christ as Saviour and King; no stated saving purpose; all three stanzas sung."
+  },
+  {
+    "id": "unchanging",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 21. God's faithfulness and eternity; never names Christ; alternatives listed in the report."
+  },
+  {
+    "id": "my-peace",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 21. John 14:27 in Christ's voice, two verses (peace, love); never names Christ; alternatives listed in the report."
   }
 ]

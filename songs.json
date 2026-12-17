@@ -4191,10 +4191,19 @@
     "yearsSeen": "2018, 2021, 2024",
     "variants": "Salvation belongs to our God",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/salvation-belongs-to-our-god.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "speak-o-lord",
@@ -4563,10 +4572,19 @@
     "yearsSeen": "2019, 2020, 2024",
     "variants": "Trust and obey",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/trust-and-obey.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "turn-your-eyes-sovereign-grace",
@@ -4632,10 +4650,19 @@
     "yearsSeen": "2018, 2023, 2024",
     "variants": "We fall down (D); We fall down - D; At the feet/ We fall down",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/we-fall-down.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "what-a-friend-we-have-in-jesus",
@@ -5135,10 +5162,19 @@
     "yearsSeen": "2018, 2019",
     "variants": "There is a Redeemer - C; There is a Redeemer - B",
     "notes": "\u00a9 1982 Birdwing Music / Ears to Hear Music (Hymnary).",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/there-is-a-redeemer.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "shine-into-our-night",
@@ -5152,10 +5188,19 @@
     "yearsSeen": "2018, 2020, 2021",
     "variants": "Shine Into Our Night (E)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/shine-into-our-night.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "blessed-assurance",
@@ -5169,10 +5214,19 @@
     "yearsSeen": "2019, 2020, 2021",
     "variants": "Blessed Assurance (hymn) (B)",
     "notes": "Public domain. CCLI 22324 per Integrity Worship.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/blessed-assurance.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "his-glory-and-my-good",
@@ -5220,10 +5274,19 @@
     "yearsSeen": "2018, 2021",
     "variants": "Unchanging - F",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/unchanging.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "all-the-earth",
@@ -5305,10 +5368,19 @@
     "yearsSeen": "2019, 2020",
     "variants": "O Holy Night (G)",
     "notes": "Public domain. No CCLI number found online; check SongSelect.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/o-holy-night.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "lord-i-lift-your-name-on-high",
@@ -5322,10 +5394,19 @@
     "yearsSeen": "2021, 2022",
     "variants": "Lord I Lift Your Name on High (G)",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/lord-i-lift-your-name-on-high.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "my-peace",
@@ -5338,11 +5419,20 @@
     "timesLogged": 2,
     "yearsSeen": "2021, 2022",
     "variants": "",
-    "notes": "\u00a9 1975 Sovereign Music UK (Hymnary). CCLI 38631 per PraiseCharts.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "\u00a9 1975, 1980 Sovereign Music UK. CCLI 38631 confirmed on the church's SongSelect chart.",
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1970\u20131979",
-    "report": null
+    "report": "reports/my-peace.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "jesus-we-enthrone-you",

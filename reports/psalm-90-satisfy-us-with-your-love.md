@@ -4,7 +4,7 @@
 
 - **Slug:** psalm-90-satisfy-us-with-your-love
 - **Catalog ID:** psalm-90-satisfy-us-with-your-love
-- **Writers:** Shane Barnard (PraiseCharts and MultiTracks; the catalog also lists Joe Rigney, see Identification notes)
+- **Writers:** Shane Barnard
 - **Year written:** 2020
 - **Arrangement year:** not on file
 - **Family:** Shane & Shane / Worship Initiative
@@ -155,7 +155,7 @@ The congregation never sings of repentance, Christ's reign or return, or justifi
 
 ## Identification notes
 
-One song, recorded by Shane & Shane on *Psalms, Hymns, and Spiritual Songs, Vol. 1* and on The Worship Initiative. PraiseCharts and The Worship Initiative both give CCLI 7177987. The catalog has 7138598, which matches no listing found, so the published number is used here. PraiseCharts and MultiTracks list Shane Barnard as the only writer; the catalog also lists Joe Rigney, and no source found lists him. This is a different song from *From Everlasting (Psalm 90)* (Sovereign Grace), which has its own catalog row.
+One song, recorded by Shane & Shane on *Psalms, Hymns, and Spiritual Songs, Vol. 1* and on The Worship Initiative. PraiseCharts and The Worship Initiative both give CCLI 7177987. The catalog has 7138598, which matches no listing found, so the published number is used here. PraiseCharts and MultiTracks list Shane Barnard as the only writer. The catalog used to add Joe Rigney, whom no source found lists, and Teddy approved removing him on 17 Dec 2026. This is a different song from *From Everlasting (Psalm 90)* (Sovereign Grace), which has its own catalog row.
 
 ---
 

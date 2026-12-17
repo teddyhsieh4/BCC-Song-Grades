@@ -27,7 +27,7 @@ On the night of the Savior's birth, a world long lost in sin and error receives 
 
 Acceptable with notes
 
-Use it at Christmas, ideally as a special song or with the congregation joining on the refrain, and set it beside a carol that names the cross. The church logged it 2 times, at Christmas 2019 and 2020. The first two stanzas are reverent and name the Savior, the King of Kings, and the world's sin. It is held to Acceptable because it never says why He came beyond being our friend in trials, and the third stanza describes His gospel as peace and His law as love in a way that can empty both words of the cross.
+Use it at Christmas, where the congregation sings all three stanzas, and set it beside a carol that names the cross. The church logged it 2 times, at Christmas 2019 and 2020. The first two stanzas are reverent and name the Savior, the King of Kings, and the world's sin. It is held to Acceptable because it never says why He came beyond being our friend in trials, and the third stanza describes His gospel as peace and His law as love in a way that can empty both words of the cross.
 
 ---
 
@@ -59,7 +59,7 @@ The first stanza moves from the starry night to the world's long sin, to hope br
 
 ## Lines you cannot cut
 
-The first stanza's “Long lay the world in sin and error pining” is the only line that names sin, and the second stanza's “The King of Kings lay thus in lowly manger” is the clearest line about who Jesus is. Keep both stanzas. If the band sings the third stanza, “His law is love and His gospel is peace” needs care: it is true that His law is summed up in love and His gospel brings peace, but the line can be heard as if the gospel were a message of social peace rather than reconciliation with God through the cross.
+The first stanza's “Long lay the world in sin and error pining” is the only line that names sin, and the second stanza's “The King of Kings lay thus in lowly manger” is the clearest line about who Jesus is. Keep both stanzas. The church sings the third stanza, so “His law is love and His gospel is peace” needs care: it is true that His law is summed up in love and His gospel brings peace, but the line can be heard as if the gospel were a message of social peace rather than reconciliation with God through the cross.
 
 ---
 
@@ -128,7 +128,7 @@ Christ is holy, kingly, humble in the manger, sympathetic to our weakness, power
 
 ## Congregational Usefulness and Clarity: 3
 
-The melody has a wide range and a high climax on “O night divine,” and most congregations listen to it more than they sing it. The church has logged it only at Christmas. The archaic diction (“pining,” “appear'd,” “raise we”) is understandable but dated. The congregation learns that Christ's birth answers the world's sin and that He is King and Lord, but not how He saves.
+The church sings all three stanzas together, and the room has logged it only at Christmas. The melody has a wide range and a high climax on “O night divine,” so a strong lead and a comfortable key matter. The archaic diction (“pining,” “appear'd,” “raise we”) is understandable but dated. The congregation learns that Christ's birth answers the world's sin and that He is King and Lord, but not how He saves.
 
 ---
 

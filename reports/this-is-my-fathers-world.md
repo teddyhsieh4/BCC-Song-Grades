@@ -1,6 +1,6 @@
 # This Is My Father's World
 
-**Source:** Maltbie D. Babcock's public-domain text (published 1901), in the three stanzas printed in Baptist Hymnal 2008 #46 on Hymnary, read 17 Dec 2026. The grade covers all three stanzas, including the third, which names Jesus.
+**Source:** Maltbie D. Babcock's public-domain text (published 1901), in the three stanzas printed in Baptist Hymnal 2008 #46 on Hymnary, read 17 Dec 2026. The grade covers all three stanzas, including the third, which names Jesus. Teddy confirmed on 17 Dec 2026 that the church sings all three.
 
 - **Slug:** this-is-my-fathers-world
 - **Catalog ID:** this-is-my-fathers-world
@@ -155,7 +155,7 @@ The congregation never names its sin, forgiveness, substitution, the resurrectio
 
 ## Identification notes
 
-This is the Babcock hymn. Some hymnals use a different third stanza that does not name Jesus; this grade assumes the church sings the stanza that does. Catalog CCLI 3165450 was not contradicted by any source read.
+This is the Babcock hymn. Some hymnals use a different third stanza that does not name Jesus; the church sings the stanza that does. Catalog CCLI 3165450 was not contradicted by any source read.
 
 ---
 

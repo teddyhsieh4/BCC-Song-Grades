@@ -115,7 +115,7 @@ Era goes by the approximate year the words were written, not the arrangement. A 
 - *He Is Worthy* (Nathan Stiff / David Zimmer, SGM, CCLI 7138112) is distinct from *Is He Worthy* (Peterson).
 - Create in Me a Clean Heart is CCLI 96927 (Bannister), not Keith Green’s 12996.
 - Make Us a Prayer is CCLI 855388 (Rita Springer / Vineyard).
-- Go Tell It has no CCLI. Habitation has no CCLI (Sovereign Grace family).
+- Go Tell It on the Mountain is CCLI 29080, the public domain listing on SongSelect. Habitation has no CCLI (Sovereign Grace family).
 
 ## Prose style
 

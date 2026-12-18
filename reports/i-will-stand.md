@@ -110,7 +110,7 @@ Lost and found is Luke 15:24 and 32. Singing of His love in His house echoes Psa
 
 ## Christ-Exalting and Gospel-Saturated: 3
 
-The cross is named as the place of mercy, but no death, blood, or sin borne is told there, and the one who died is never named: the song says only “Lord.” Under the church's CE rulings, a cross whose death is not told stays at 3, and the song cannot rise above that while Christ goes unnamed.
+The cross is named as the place of mercy, but no death, blood, or sin borne is told there, and the one who died is never named: the song says only “Lord.” Teddy ruled on 17 Dec 2026 that the cross named as the place where the lost singer finds mercy counts as Christ's work, so the song is scored under the exception for songs that never name Christ instead of dropping to 2. A cross whose death is not told stays at 3.
 
 ---
 

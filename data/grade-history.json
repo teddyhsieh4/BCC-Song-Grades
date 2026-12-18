@@ -3722,5 +3722,201 @@
       "congregationalUsefulness": 4
     },
     "note": "Official grade. Song batch 22. Creation as the Father's, God still the ruler, and Jesus who died; all three stanzas sung."
+  },
+  {
+    "id": "his-glory-and-my-good",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 23. The debt nailed to the cross, with the open arms there, and the Father's presence as the result; SongSelect line has no Shout! credit."
+  },
+  {
+    "id": "jerusalem",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Excellent / Prefer",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 23. The Lamb's cross, the empty tomb, and the new Jerusalem told in full."
+  },
+  {
+    "id": "great-are-you-lord",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. Every breath God's gift, so praise goes back to Him alone; Christ never named."
+  },
+  {
+    "id": "hallelujah-your-love-is-amazing",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. God's love praised as steady and amazing; Christ and its acts never named."
+  },
+  {
+    "id": "he-is-exalted",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. The exalted King praised; Christ never named."
+  },
+  {
+    "id": "jesus-we-enthrone-you",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. Jesus named as King, with praise pictured as building His throne; no work of His sung."
+  },
+  {
+    "id": "your-name-is-holy",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 23. Christ named as the I AM, the spotless Lamb, and God's Son; mercy for sin, no cross."
+  },
+  {
+    "id": "take-my-life-tomlin",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. Havergal's consecration stanzas with a new chorus; Christ and grace never named."
+  },
+  {
+    "id": "i-will-worship",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. Vows of worship and one claim that God alone is worthy; Christ never named."
+  },
+  {
+    "id": "joyful-joyful-we-adore-thee",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 23. Creation's praise, sin and forgiveness named, Christ only as Brother; all four stanzas graded."
+  },
+  {
+    "id": "all-heaven-declares",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 23. The risen Lord and the Lamb slain to reconcile man to God; sin not named."
+  },
+  {
+    "id": "this-world-is-not-my-home",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. Pilgrim hope and the Savior's pardon; no cross."
+  },
+  {
+    "id": "shepherd-of-my-soul",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 23. A prayer to the Shepherd of Psalm 23 and John 10; Christ never named."
+  },
+  {
+    "id": "because-he-lives",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 23. Verse 1 and chorus: Jesus died to buy our pardon and the empty grave proves He lives; pardon counts as naming sin."
   }
 ]

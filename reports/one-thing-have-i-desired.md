@@ -1,6 +1,6 @@
 # One Thing Have I Desired
 
-**Source:** Psalm 27:4 in the King James Version, which this chorus sets, with the credits from the Expository Songs listing (Stuart G. Scott, recorded by the Maranatha! Singers), read 17 Dec 2026. The full chorus text was not found online. The grade covers the words of Psalm 27:4.
+**Source:** BCC's SongSelect chart, sent by Teddy on 17 Dec 2026 (key of E): one verse and a chorus, both drawn from Psalm 27:4 in the King James wording, with nothing from 27:5. Credits from the chart: words and music by Stuart Scott, CCLI 37003, copyright 1984 CCCM Music and Universal Music - Brentwood Benson Publishing. The Expository Songs listing (Stuart G. Scott, recorded by the Maranatha! Singers) was also read 17 Dec 2026. The grade covers the whole chart.
 
 - **Slug:** one-thing-have-i-desired
 - **Catalog ID:** one-thing-have-i-desired
@@ -13,7 +13,7 @@
 - **Times logged (2018–Dec 2026):** 1
 - **Years seen:** 2021 (at least one year in this window)
 - **Setlist variants:** One thing have I desired - E
-- **Publishers / association:** Maranatha! Music / Calvary Chapel Music family.
+- **Publishers / association:** CCCM Music and Universal Music - Brentwood Benson Publishing (copyright line on the SongSelect chart). Recorded by the Maranatha! Singers.
 
 ---
 
@@ -53,7 +53,7 @@ One singer speaks as “I” and speaks about the Lord in the third person. It i
 
 ## How the text moves
 
-The chorus states one desire, then unfolds it in three parts: to dwell in the Lord's house all the days of life, to behold His beauty, and to inquire in His temple. It begins and ends in the same verse.
+The verse states one desire and the first part of it: to dwell in the Lord's house all the days of life. The chorus, sung twice, takes up the other two parts: to behold His beauty and to inquire in His temple. The whole song stays inside the same verse of the psalm.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never names Christ, the cross, sin, forgiveness, the resurrecti
 
 ## Identification notes
 
-This is one chorus. The catalog CCLI 37003 came from Teddy and was not contradicted by any source read. The full chorus text was not found online, so the grade assumes the chart sings Psalm 27:4 only. If the chart continues into Psalm 27:5 (hiding in His pavilion, set upon a rock), the report should be adjusted; the label would likely stay the same.
+This is one short song: a verse and a chorus that is sung twice. The church's SongSelect chart matches the catalog: Stuart Scott, CCLI 37003, copyright 1984. The chart stays within Psalm 27:4 and does not go on to hiding in His pavilion in 27:5.
 
 ---
 

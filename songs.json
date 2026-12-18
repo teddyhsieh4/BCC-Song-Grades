@@ -4529,10 +4529,19 @@
     "yearsSeen": "2025",
     "variants": "This Is My Father's World",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1900\u20131969",
-    "report": null
+    "report": "reports/this-is-my-fathers-world.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "tis-so-sweet-to-trust-in-jesus",
@@ -4702,10 +4711,19 @@
     "yearsSeen": "2024",
     "variants": "When I survey the wondrous Cross",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/when-i-survey-the-wondrous-cross.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "wonderful-maker",
@@ -5257,10 +5275,19 @@
     "yearsSeen": "2018",
     "variants": "Sweet Surrender",
     "notes": "Logged as \"Sweet Surrender\" on the 2018 sheet; Teddy confirmed it is this song.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/i-will-stand.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "unchanging",
@@ -5300,10 +5327,19 @@
     "yearsSeen": "2018, 2019",
     "variants": "All the earth - A#/B?",
     "notes": "Parachute Band song, CCLI 3287499 (PraiseCharts). Don Moen recorded a cover; cover artist does not change the song. Church chart words match.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/all-the-earth.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "firm-foundation",
@@ -5317,10 +5353,19 @@
     "yearsSeen": "2018",
     "variants": "",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/firm-foundation.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "the-victory",
@@ -5334,10 +5379,19 @@
     "yearsSeen": "2018, 2019",
     "variants": "The Victory - B",
     "notes": "From Wickham's Response (2011). CCLI 5990179 from Teddy; co-writers not confirmed online.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/the-victory.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-sing-praises",
@@ -5351,10 +5405,19 @@
     "yearsSeen": "2018, 2019",
     "variants": "I sing praises to your name (F#)",
     "notes": "\u00a9 1989 Integrity's Hosanna! Music (Hymnary). CCLI 17061 per Integrity Worship and PraiseCharts. Church chart matches this song.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/i-sing-praises.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "o-holy-night",
@@ -5632,11 +5695,20 @@
     "timesLogged": 1,
     "yearsSeen": "2021",
     "variants": "One thing have I desired - E",
-    "notes": "CCLI from Teddy.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "CCLI from Teddy. (c) 1984 CCCM Music | Universal Music - Brentwood Benson Publishing; CCLI 37003 confirmed on the church's SongSelect chart.",
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/one-thing-have-i-desired.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "shepherd-of-my-soul",
@@ -5667,10 +5739,19 @@
     "yearsSeen": "2021",
     "variants": "A mighty fortress is our God (A)",
     "notes": "Public domain. No CCLI number found online; check SongSelect.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "Before 1900 (hymns)",
-    "report": null
+    "report": "reports/a-mighty-fortress-is-our-god.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "matthew-11",
@@ -5684,10 +5765,19 @@
     "yearsSeen": "2026",
     "variants": "",
     "notes": "Original recording Waves Upon the Sand (1985); later on All Things New (2020). No CCLI number located. Teddy supplied the church chart.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/matthew-11.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "because-he-lives",

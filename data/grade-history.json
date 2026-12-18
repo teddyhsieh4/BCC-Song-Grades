@@ -3582,5 +3582,145 @@
       "congregationalUsefulness": 3
     },
     "note": "Official grade. Song batch 21. John 14:27 in Christ's voice, two verses (peace, love); never names Christ; alternatives listed in the report."
+  },
+  {
+    "id": "i-sing-praises",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 22. Praise of God's great name with most lines about the singer's own praising; Christ never named. Alternatives listed in the report."
+  },
+  {
+    "id": "the-victory",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 22. Blood shed, burial and resurrection told in order; our sin never named. New score set approved as Strong by Teddy."
+  },
+  {
+    "id": "all-the-earth",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 22. Call for all the earth to worship the Lord; Christ's work not stated."
+  },
+  {
+    "id": "firm-foundation",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 22. Christ as the firm foundation and rock; His work not told, and one line lifts Jeremiah 29:11."
+  },
+  {
+    "id": "i-will-stand",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 22. Lost and found under mercy at the cross, then a vow of surrender; Teddy ruled the cross line counts as Christ's work."
+  },
+  {
+    "id": "matthew-11",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 22. Jesus' invitation to the weary from Matthew 11; the burden and the cross never named. All three verses sung."
+  },
+  {
+    "id": "one-thing-have-i-desired",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Song batch 22. Psalm 27:4 sung in the King James words; Christ never named. Church chart confirmed."
+  },
+  {
+    "id": "when-i-survey-the-wondrous-cross",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 22. Watts's four usual stanzas; the Prince of glory died, but our sin and the result are not named."
+  },
+  {
+    "id": "a-mighty-fortress-is-our-god",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 3,
+      "objectivity": 5,
+      "godsCharacter": 5,
+      "congregationalUsefulness": 5
+    },
+    "note": "Official grade. Song batch 22. Hedge's four stanzas; Christ Jesus named as the one who fights for us, His cross not told."
+  },
+  {
+    "id": "this-is-my-fathers-world",
+    "date": "2026-12-17",
+    "action": "published",
+    "recommendation": "Strong",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. Song batch 22. Creation as the Father's, God still the ruler, and Jesus who died; all three stanzas sung."
   }
 ]

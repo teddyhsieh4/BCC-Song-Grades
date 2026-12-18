@@ -1,6 +1,6 @@
 # Because He Lives
 
-**Source:** credits on Hymnary.org and the song's publisher listing, read 17 Dec 2026. The full text was not shown on any page I could open, so this grade rests on the first verse and refrain as published in standard hymnals, paraphrased here. The church sings the first verse and the chorus at the weekly close (Teddy, 18 Dec 2026), and the grade covers only those. The second and third verses are not sung and are not graded.
+**Source:** credits on Hymnary.org and the song's publisher listing, read 17 Dec 2026. The full text was not shown on any page I could open, so this grade rests on the first verse and refrain as published in standard hymnals, paraphrased here. The church sings the first verse and the chorus at the weekly close (Teddy, 17 Dec 2026), and the grade covers only those. The second and third verses are not sung and are not graded.
 
 - **Slug:** because-he-lives
 - **Catalog ID:** because-he-lives
@@ -68,7 +68,7 @@ The verse line about His dying to buy our pardon carries the gospel, and the emp
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | Yes | Verse: God sent His Son |
-| Our sin named | Yes | Verse: pardon (counts as naming sin, per the church's 18 Dec 2026 ruling) |
+| Our sin named | Yes | Verse: pardon (counts as naming sin, per the church's 17 Dec 2026 ruling) |
 | Substitution stated | Yes | Verse: died to buy our pardon |
 | Wrath or curse | No | |
 | Cross | Implied | Verse: He died |
@@ -110,7 +110,7 @@ The Father sending the Son is John 3:16–17 and Galatians 4:4, and Jesus going 
 
 ## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus is named, His death for our pardon is stated, and His resurrection is sung. A pardon only makes sense where there is guilt, so the church counts it as naming sin, the same way it counts a measureless debt (Teddy, 18 Dec 2026). With Christ's death, our sin, and His resurrection all in one verse, it earns 5 under the church's CE rulings.
+Jesus is named, His death for our pardon is stated, and His resurrection is sung. A pardon only makes sense where there is guilt, so the church counts it as naming sin, the same way it counts a measureless debt (Teddy, 17 Dec 2026). With Christ's death, our sin, and His resurrection all in one verse, it earns 5 under the church's CE rulings.
 
 ---
 
@@ -162,7 +162,7 @@ The congregation never sings sin by name, repentance, the Spirit, or a corporate
 
 ## Identification notes
 
-This is the Gaithers' 1971 song. Catalog CCLI 16880 matches the publisher listing. The catalog's writer line names Bill and Gloria Gaither; Hymnary.org credits the text to both and the music to Bill. The catalog notes that it closes every Sunday service and is not counted in setlist totals. The church sings the first verse and chorus only (Teddy, 18 Dec 2026).
+This is the Gaithers' 1971 song. Catalog CCLI 16880 matches the publisher listing. The catalog's writer line names Bill and Gloria Gaither; Hymnary.org credits the text to both and the music to Bill. The catalog notes that it closes every Sunday service and is not counted in setlist totals. The church sings the first verse and chorus only (Teddy, 17 Dec 2026).
 
 ---
 

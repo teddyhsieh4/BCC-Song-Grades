@@ -1,9 +1,9 @@
 {
   "asOf": "18 Dec 2026",
   "uniqueSongs": 228,
-  "highConfidence": 220,
-  "graded": 214,
-  "notGraded": 14,
+  "highConfidence": 221,
+  "graded": 228,
+  "notGraded": 0,
   "setlistMentionsRaw": 2483,
   "timesLoggedSum": 2483,
   "families": [
@@ -93,19 +93,19 @@
   "recommendations": [
     {
       "name": "Excellent / Prefer",
-      "count": 63
+      "count": 65
     },
     {
       "name": "Strong",
-      "count": 58
+      "count": 61
     },
     {
       "name": "Acceptable with notes",
-      "count": 46
+      "count": 48
     },
     {
       "name": "Weak",
-      "count": 41
+      "count": 48
     },
     {
       "name": "Avoid",
@@ -115,27 +115,27 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 1049
+      "count": 1053
     },
     {
       "name": "Strong",
-      "count": 599
+      "count": 601
     },
     {
       "name": "Acceptable with notes",
-      "count": 383
+      "count": 385
     },
     {
       "name": "Weak",
-      "count": 308
+      "count": 315
     },
     {
       "name": "Avoid",
       "count": 129
     }
   ],
-  "loggedGraded": 2468,
-  "loggedNotGraded": 15,
+  "loggedGraded": 2483,
+  "loggedNotGraded": 0,
   "mostLogged": [
     {
       "title": "His Mercy Is More",

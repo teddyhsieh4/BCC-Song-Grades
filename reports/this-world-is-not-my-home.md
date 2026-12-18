@@ -68,7 +68,7 @@ The stanza about the Savior pardoning the singer is the only gospel line. Withou
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | No | |
-| Our sin named | Yes | The Savior's pardon (counts as naming sin, per the church's 18 Dec 2026 ruling) |
+| Our sin named | Yes | The Savior's pardon (counts as naming sin, per the church's 17 Dec 2026 ruling) |
 | Substitution stated | No | |
 | Wrath or curse | No | |
 | Cross | No | |

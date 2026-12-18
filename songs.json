@@ -5257,11 +5257,20 @@
     "timesLogged": 3,
     "yearsSeen": "2026",
     "variants": "",
-    "notes": "CityAlight\u2019s own chord chart and lead sheet (cityalight.com, 2024) print: \u00a9 2024 CityAlight Music (admin. Integrity Music), Shout! Music Publishing Australia. CCLI 7235691. The official CityAlight copyright line includes Shout! Music Publishing Australia, Hillsong\u2019s publisher, alongside CityAlight Music. PraiseCharts lists Ben Fielding (admin. Essential Music Publishing) instead of Shout!. Teddy chose to leave it ungraded for now (2026-12-07).",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "CityAlight\u2019s own chord chart and lead sheet (cityalight.com, 2024) print: \u00a9 2024 CityAlight Music (admin. Integrity Music), Shout! Music Publishing Australia. CCLI 7235691. PraiseCharts lists Ben Fielding (admin. Essential Music Publishing) instead of Shout!. Teddy left it ungraded on 2026-12-07, then checked SongSelect on 2026-12-17: its copyright line does not list Shout!, so the banned-credit rule does not apply.",
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2020\u20132025",
-    "report": null
+    "report": "reports/his-glory-and-my-good.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-will-stand",
@@ -5509,10 +5518,19 @@
     "yearsSeen": "2018",
     "variants": "Jesus We Enthrone You - G",
     "notes": "\u00a9 1980 Kingsway's Thankyou Music.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/jesus-we-enthrone-you.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "hallelujah-your-love-is-amazing",
@@ -5526,10 +5544,19 @@
     "yearsSeen": "2018",
     "variants": "Hallelujah (Your love is amazing) - F",
     "notes": "\u00a9 2000 Vineyard Songs.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/hallelujah-your-love-is-amazing.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "he-is-exalted",
@@ -5543,10 +5570,19 @@
     "yearsSeen": "2018",
     "variants": "He is exalted - E",
     "notes": "",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/he-is-exalted.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "great-are-you-lord",
@@ -5560,10 +5596,19 @@
     "yearsSeen": "2018",
     "variants": "",
     "notes": "All Sons & Daughters.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/great-are-you-lord.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "your-name-is-holy",
@@ -5577,10 +5622,19 @@
     "yearsSeen": "2018",
     "variants": "",
     "notes": "\u00a9 1999 Vineyard Songs (UK/Eire) per GIA listing.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/your-name-is-holy.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "take-my-life-tomlin",
@@ -5594,10 +5648,19 @@
     "yearsSeen": "2018",
     "variants": "Take My Life (Offering Song)",
     "notes": "Tomlin / Passion song, not the Havergal hymn (Teddy confirmed).",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
-    "report": null
+    "report": "reports/take-my-life-tomlin.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "i-will-worship",
@@ -5611,10 +5674,19 @@
     "yearsSeen": "2018",
     "variants": "You are worthy of my praise",
     "notes": "Logged as \"You are worthy of my praise\" (15 Sept 2018). \u00a9 1991 Shade Tree Music / Maranatha! Praise (Hymnary). CCLI 487976 per Hymnary and Integrity Worship.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1990\u20131999",
-    "report": null
+    "report": "reports/i-will-worship.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "joyful-joyful-we-adore-thee",
@@ -5628,10 +5700,19 @@
     "yearsSeen": "2019",
     "variants": "",
     "notes": "No CCLI number found online; check SongSelect.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1900\u20131969",
-    "report": null
+    "report": "reports/joyful-joyful-we-adore-thee.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "jerusalem",
@@ -5645,10 +5726,19 @@
     "yearsSeen": "2019",
     "variants": "Jerusalem - by Cityalight (in B)",
     "notes": "\u00a9 2014 CityAlight Music (PraiseCharts).",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Excellent / Prefer",
     "era": "2010\u20132019",
-    "report": null
+    "report": "reports/jerusalem.md",
+    "scores": {
+      "theologicalAccuracy": 5,
+      "christExalting": 5,
+      "objectivity": 5,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 5
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "all-heaven-declares",
@@ -5657,15 +5747,24 @@
     "year": "1987",
     "ccli": "120556",
     "family": "Chorus",
-    "confidence": "Medium",
+    "confidence": "High",
     "timesLogged": 1,
     "yearsSeen": "2019",
     "variants": "All heaven declares - G#",
-    "notes": "\u00a9 1987 Thankyou Music. CCLI 120556 per PraiseCharts; one other site ties that number to a different Richards song, so confirm on SongSelect.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "\u00a9 1987 Thankyou Music. CCLI 120556 per PraiseCharts and Worship Together.",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/all-heaven-declares.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 4,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "this-world-is-not-my-home",
@@ -5679,10 +5778,19 @@
     "yearsSeen": "2020",
     "variants": "",
     "notes": "\u00a9 1936, ren. 1964 Albert E. Brumley & Sons (Hymnary). No CCLI number found online; check SongSelect.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
     "era": "1900\u20131969",
-    "report": null
+    "report": "reports/this-world-is-not-my-home.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 3,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "one-thing-have-i-desired",
@@ -5722,10 +5830,19 @@
     "yearsSeen": "2021",
     "variants": "Shepherd of My Soul (D)",
     "notes": "\u00a9 1986 Maranatha! Praise (Hymnary). No CCLI number found online; check SongSelect.",
-    "status": "not-graded",
-    "recommendation": null,
+    "status": "graded",
+    "recommendation": "Weak",
     "era": "1980\u20131989",
-    "report": null
+    "report": "reports/shepherd-of-my-soul.md",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 2,
+      "congregationalUsefulness": 3
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   },
   {
     "id": "a-mighty-fortress-is-our-god",
@@ -5790,10 +5907,19 @@
     "timesLogged": 0,
     "yearsSeen": "",
     "variants": "",
-    "notes": "Closing song at every Sunday service, not chosen per setlist, so its setlist mentions are not counted (Teddy, 2026-12-07). The sheet lists it 45 times, mostly in 2018.",
-    "status": "not-graded",
-    "recommendation": null,
+    "notes": "Closing song at every Sunday service, not chosen per setlist, so its setlist mentions are not counted (Teddy, 2026-12-07). The sheet lists it 45 times, mostly in 2018. The band sings verse 1 and the chorus (Teddy, 2026-12-17).",
+    "status": "graded",
+    "recommendation": "Strong",
     "era": "1970\u20131979",
-    "report": null
+    "report": "reports/because-he-lives.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-17",
+    "rubricVersion": "v1"
   }
 ]

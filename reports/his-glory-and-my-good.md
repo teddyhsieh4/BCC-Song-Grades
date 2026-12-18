@@ -13,7 +13,7 @@
 - **Times logged (2018–Dec 2026):** 3
 - **Years seen:** 2026 (at least one year in this window)
 - **Setlist variants:** none on file
-- **Publishers / association:** CityAlight Music (admin. Integrity Music), with Ben Fielding's share listed under Essential Music Publishing on PraiseCharts. The SongSelect copyright line does not list Shout! Music Publishing (Teddy, 18 Dec 2026). See Identification notes.
+- **Publishers / association:** CityAlight Music (admin. Integrity Music), with Ben Fielding's share listed under Essential Music Publishing on PraiseCharts. The SongSelect copyright line does not list Shout! Music Publishing (Teddy, 17 Dec 2026). See Identification notes.
 
 ---
 
@@ -164,10 +164,10 @@ The congregation never sings the resurrection, the Spirit, repentance in so many
 
 ## Identification notes
 
-This is one song. The catalog lists Rich Thompson; PraiseCharts lists Ben Thompson, which is likely a listing error, since CityAlight's own chart is the catalog's source. The copyright line differs by source: CityAlight's own chart and lead sheet print CityAlight Music (admin. Integrity Music) and Shout! Music Publishing Australia, which is Hillsong's publisher, while PraiseCharts lists Ben Fielding under Essential Music Publishing. The church's rule judges a banned credit from the SongSelect line. Teddy left this song ungraded on 7 Dec 2026 for that reason, and on 18 Dec 2026 he checked SongSelect: its copyright line does not list Shout!, so the banned-credit rule does not apply.
+This is one song. The catalog lists Rich Thompson; PraiseCharts lists Ben Thompson, which is likely a listing error, since CityAlight's own chart is the catalog's source. The copyright line differs by source: CityAlight's own chart and lead sheet print CityAlight Music (admin. Integrity Music) and Shout! Music Publishing Australia, which is Hillsong's publisher, while PraiseCharts lists Ben Fielding under Essential Music Publishing. The church's rule judges a banned credit from the SongSelect line. Teddy left this song ungraded on 7 Dec 2026 for that reason, and on 17 Dec 2026 he checked SongSelect: its copyright line does not list Shout!, so the banned-credit rule does not apply.
 
 ---
 
 ## Why this overall label
 
-The lyric ties every claim about the Christian life to God's glory in Christ and to a debt cancelled at the cross, and its lines can be traced to their texts. It is Excellent on the text alone. The copyright question decides whether the church can use it.
+The lyric ties every claim about the Christian life to God's glory in Christ and to a debt cancelled at the cross, and its lines can be traced to their texts. It is Excellent, and its SongSelect copyright line carries no banned-ministry name.

@@ -1,6 +1,6 @@
 # Joyful, Joyful, We Adore Thee
 
-**Source:** Henry van Dyke's four stanzas as printed on Hymnary.org, read 17 Dec 2026. The hymn is set to HYMN TO JOY, adapted from Beethoven. Many hymnals print all four stanzas and some drop the third; the grade covers all four until the church confirms which it sings.
+**Source:** Henry van Dyke's four stanzas as printed on Hymnary.org, read 17 Dec 2026. The hymn is set to HYMN TO JOY, adapted from Beethoven. Many hymnals print all four stanzas and some drop the third. The church sang it once, at Christmas 2019, and which stanzas it used is not known (Teddy, 17 Dec 2026), so the grade covers all four.
 
 - **Slug:** joyful-joyful-we-adore-thee
 - **Catalog ID:** joyful-joyful-we-adore-thee
@@ -163,7 +163,7 @@ The congregation never sings the cross, the resurrection, the Spirit, repentance
 
 ## Identification notes
 
-This is van Dyke's text on Beethoven's tune; the catalog's single entry covers it. The catalog has no CCLI number, and none is added here. The church sang it at Christmas 2019. Which stanzas the church sings is not on file.
+This is van Dyke's text on Beethoven's tune; the catalog's single entry covers it. The catalog has no CCLI number, and none is added here. The church sang it at Christmas 2019. Which stanzas it used is not known, so all four are graded.
 
 ---
 

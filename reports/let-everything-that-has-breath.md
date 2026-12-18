@@ -37,7 +37,7 @@ The lyric is reaching for a call to all creation to praise God at all times. Thr
 
 **Already sung**
 
-**All Creatures of Our God and King** (St. Francis of Assisi, tr. William H. Draper, Hymn, CCLI 807667). Logged 9 times across at least four years. Sun, wind, fire, and the "dear mother earth" are each called to praise their Maker, and the hymn ends with praise to Father, Son, and Spirit.
+**All Creatures of Our God and King** (St. Francis of Assisi, tr. William H. Draper, Hymn, CCLI 1503). Logged 9 times across at least four years. Sun, wind, fire, and the "dear mother earth" are each called to praise their Maker, and the hymn ends with praise to Father, Son, and Spirit.
 
 **O for a Thousand Tongues to Sing** (Charles Wesley, Hymn, CCLI 1369). Logged 7 times across at least three years. It wants every tongue to praise and then says why: the name of Jesus that breaks the power of canceled sin and whose blood avails for the sinner.
 

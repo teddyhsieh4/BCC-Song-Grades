@@ -37,7 +37,7 @@ The lyric is reaching for God's steadfast, unchanging love that carries His peop
 
 **Already sung**
 
-- **The Love of God** (Frederick M. Lehman, Hymn, CCLI 18409, graded Excellent / Prefer). Sings the measureless love of God and says what it did: God gave His Son to win the guilty, and that love will stand when the earth passes away.
+- **The Love of God** (Frederick M. Lehman, Hymn, CCLI 18448, graded Excellent / Prefer). Sings the measureless love of God and says what it did: God gave His Son to win the guilty, and that love will stand when the earth passes away.
 - **Great Is Thy Faithfulness** (Thomas O. Chisholm / William M. Runyan, Hymn, CCLI 18723, graded Strong). Names God's unchanging faithfulness and compassion from Lamentations 3, with pardon for sin and strength for today.
 - **Christ the Sure and Steady Anchor** (Matt Boswell / Matt Papa, Modern hymn, CCLI 7045331, graded Excellent / Prefer). Gives the firm footing this song reaches for in Christ, who holds His people through storm and doubt because He bore their sin.
 

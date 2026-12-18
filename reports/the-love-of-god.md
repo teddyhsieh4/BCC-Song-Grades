@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** 1900–1969
-- **CCLI:** 18409
+- **CCLI:** 18448
 - **Times logged (2023–Sept 2026):** 8
 - **Years seen:** at least 2023, 2024, 2025, 2026
 - **Setlist variants:** The love of God; Love of God; The Love of God; The Love of God (B); The love of God (B)
@@ -157,7 +157,7 @@ The congregation never names the resurrection, the Spirit, or Christ’s present
 
 ## Identification notes
 
-This is one song. Text by Frederick M. Lehman, 1917. CCLI 18409. Public domain. The third stanza is based on an older poem. Variants on file are key differences only.
+This is one song. Text by Frederick M. Lehman, 1917. CCLI 18448, as on SongSelect. Public domain. The third stanza is based on an older poem. Variants on file are key differences only.
 
 ---
 

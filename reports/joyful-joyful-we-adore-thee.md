@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** 1900–1969
-- **CCLI:** not on file
+- **CCLI:** 25321
 - **Times logged (2018–Dec 2026):** 1
 - **Years seen:** 2019 (at least one year in this window)
 - **Setlist variants:** none on file
@@ -163,7 +163,7 @@ The congregation never sings the cross, the resurrection, the Spirit, repentance
 
 ## Identification notes
 
-This is van Dyke's text on Beethoven's tune; the catalog's single entry covers it. The catalog has no CCLI number, and none is added here. The church sang it at Christmas 2019. Which stanzas it used is not known, so all four are graded.
+This is van Dyke's text on Beethoven's tune; the catalog's single entry covers it. CCLI 25321, as on SongSelect (Ode To Joy). The church sang it at Christmas 2019. Which stanzas it used is not known, so all four are graded.
 
 ---
 

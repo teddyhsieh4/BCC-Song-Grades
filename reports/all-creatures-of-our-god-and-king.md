@@ -1,6 +1,6 @@
 # All Creatures of Our God and King
 
-**Source:** published lyrics of the version listed in the catalog (St. Francis of Assisi; tr. William H. Draper, 1225 / 1919, CCLI 807667). Text read 25 Oct 2026.
+**Source:** published lyrics of the version listed in the catalog (St. Francis of Assisi; tr. William H. Draper, 1225 / 1919, CCLI 1503). Text read 25 Oct 2026.
 
 - **Slug:** all-creatures-of-our-god-and-king
 - **Catalog ID:** all-creatures-of-our-god-and-king
@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
-- **CCLI:** 807667
+- **CCLI:** 1503
 - **Times logged (2023–Sept 2026):** 9
 - **Years seen:** at least four years (2023, 2024, 2025, 2026)
 - **Setlist variants:** All creatures of our God; All Creatures of Our God and King; All Creatures of our God; All Creatures; All Creatures of Our God & King; All Creatures (C - D); All creatures of our God and king (C-D)
@@ -155,7 +155,7 @@ The congregation never names its sin or the cross. Pair it with The Glory of the
 
 ## Identification notes
 
-One song. The catalog uses William Draper’s translation. Variants on file are key and capitalization differences. CCLI 807667 is the standard number for this text.
+One song. The catalog uses William Draper’s translation. Variants on file are key and capitalization differences. CCLI 1503 (SongSelect, Lasst Uns Erfreuen) is the number for this text.
 
 ---
 

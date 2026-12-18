@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
-- **CCLI:** 417241
+- **CCLI:** 22094
 - **Times logged (2018–Dec 2026):** 3
 - **Years seen:** 2019, 2020, 2024 (at least three years in this window)
 - **Setlist variants:** Trust and obey
@@ -155,7 +155,7 @@ The congregation never names sin, the cross of Christ, His death or resurrection
 
 ## Identification notes
 
-This is one hymn. Catalog CCLI 417241 is the number on the catalog row; the hymn is public domain. The one variant on file is the title in lower case.
+This is one hymn. CCLI 22094, as on SongSelect (When We Walk With The Lord); the hymn is public domain. The one variant on file is the title in lower case.
 
 ---
 

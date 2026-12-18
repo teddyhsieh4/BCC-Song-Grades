@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
-- **CCLI:** public domain text (catalog may list a specific arrangement number)
+- **CCLI:** 6578947
 - **Times logged (2023–Sept 2026):** 9
 - **Years seen:** at least 2023, 2024, 2025, 2026
 - **Setlist variants:** (key differences if present)

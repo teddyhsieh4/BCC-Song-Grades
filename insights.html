@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=52">
+  <link rel="stylesheet" href="style.css?v=53">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -67,11 +67,11 @@ try {
   <h2 class="hl-head">At a glance</h2>
   <ul class="hl-list" id="hl-list"></ul>
   </section>
-  <div class="stats">
+  <div class="stats" id="ins-stats">
     <div class="stat"><b id="n-songs">228</b><span>Unique songs</span></div>
     <div class="stat"><b id="n-graded">0</b><span>Graded so far</span></div>
     <div class="stat"><b id="n-sum">2483</b><span>Times sung (all songs)</span></div>
-    <div class="stat"><b id="n-notgraded">64</b><span>Not yet graded</span></div>
+    <div class="stat" id="stat-notgraded"><b id="n-notgraded">64</b><span>Not yet graded</span></div>
   </div>
   <h2>By overall grade</h2>
   <div class="mix-switch" role="group" aria-label="Count by">
@@ -86,7 +86,7 @@ try {
     <p class="chart-note">How our graded songs split by grade, weighted by how often we sing them.</p>
     <details class="how"><summary>How this is counted</summary><div class="how-body">
       <p>Each graded song counts once for every setlist it appears in, so the songs we sing most weigh most. Percentages are out of the <span id="n-logged-graded">2140</span> times graded songs were sung.</p>
-      <p>Songs not yet graded account for another <span id="n-logged-notgraded">343</span> of the <span id="n-logged-all">2483</span> times sung (<span id="n-logged-notgraded-pct">14%</span>), so this mix will shift as grading continues.</p>
+      <p id="logged-notgraded-note">Songs not yet graded account for another <span id="n-logged-notgraded">343</span> of the <span id="n-logged-all">2483</span> times sung (<span id="n-logged-notgraded-pct">14%</span>), so this mix will shift as grading continues.</p>
     </div></details>
     <div class="chart" id="grade-log-bars"></div>
   </div>
@@ -275,6 +275,6 @@ try {
 <script src="gate.js?v=12"></script>
 <script src="feedback.js?v=1"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="insights.js?v=31"></script>
+<script src="insights.js?v=32"></script>
 </body>
 </html>

@@ -27,7 +27,7 @@ The everlasting God has been our dwelling place since before the mountains were 
 
 Excellent / Prefer
 
-Feature it, especially with a sermon on Psalm 90, on the shortness of life, or on finding joy in God. The church first logged it in 2026 and sang it 3 times that fall. Keep the second verse every time: “The wrath of God / Poured out for sin / On Jesus crucified” is where the song carries Psalm 90's wrath to the cross. It earns Excellent because it sings the psalm faithfully and then answers its question about God's anger with the gospel, all in the voice of the whole church.
+Feature it, especially with a sermon on Psalm 90, on the shortness of life, or on finding joy in God. The church first logged it in 2026 and sang it 3 times that fall. Keep the second verse every time: “The wrath of God / Poured out for sin / On Jesus crucified” is where the song takes Psalm 90's wrath to the cross. It earns Excellent because it sings the psalm faithfully and then answers its question about God's anger with the gospel, all in the voice of the whole church.
 
 ---
 
@@ -59,7 +59,7 @@ The first verse sets God's eternity beside the shortness of our lives, as Psalm 
 
 ## Lines you cannot cut
 
-The second verse and its pre-chorus carry the gospel: “The wrath of God / Poured out for sin / On Jesus crucified,” “Our shelter is alive,” and “Because He lived / And died for us.” Without them the song is a faithful paraphrase of Psalm 90 that never reaches Christ. The bridge's “As You displayed amazing grace / In Jesus Christ for us” is the second place He is named.
+The second verse and its pre-chorus state the gospel: “The wrath of God / Poured out for sin / On Jesus crucified,” “Our shelter is alive,” and “Because He lived / And died for us.” Without them the song is a faithful paraphrase of Psalm 90 that never reaches Christ. The bridge's “As You displayed amazing grace / In Jesus Christ for us” is the second place He is named.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings of repentance, Christ's reign or return, or justifi
 
 ## Identification notes
 
-One song, recorded by Shane & Shane on *Psalms, Hymns, and Spiritual Songs, Vol. 1* and on The Worship Initiative. PraiseCharts and The Worship Initiative both give CCLI 7177987. The catalog has 7138598, which matches no listing found, so the published number is used here. PraiseCharts and MultiTracks list Shane Barnard as the only writer. The catalog used to add Joe Rigney, whom no source found lists, and Teddy approved removing him on 17 Dec 2026. This is a different song from *From Everlasting (Psalm 90)* (Sovereign Grace), which has its own catalog row.
+This is one song, recorded by Shane & Shane on *Psalms, Hymns, and Spiritual Songs, Vol. 1* and on The Worship Initiative. PraiseCharts and The Worship Initiative both give CCLI 7177987. The catalog listed 7138598 before this grade; that number matches no listing found, so the row now has the published number. PraiseCharts and MultiTracks list Shane Barnard as the only writer. The catalog used to add Joe Rigney, whom no source found lists, and Teddy approved removing him on 17 Dec 2026. This is a different song from *From Everlasting (Psalm 90)* (Sovereign Grace), which has its own catalog row.
 
 ---
 

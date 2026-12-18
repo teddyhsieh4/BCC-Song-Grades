@@ -155,10 +155,10 @@ The congregation never sings about sin, the cross, Christ's death or resurrectio
 
 ## Identification notes
 
-One song. Chris Tomlin and Jesse Reeves wrote it for *Arriving* (2004). Integrity Worship and PraiseCharts both give CCLI 4403588, which matches the catalog. Neither site prints the copyright line, so no publisher is named here until the SongSelect line is checked. No banned ministry appears on either site. It is distinct from other songs called *King of Glory*. The variant is in E.
+This is one song. Chris Tomlin and Jesse Reeves wrote it for *Arriving* (2004). Integrity Worship and PraiseCharts both give CCLI 4403588, which matches the catalog. Neither site prints the copyright line, so no publisher is named here until the SongSelect line is checked. No banned ministry appears on either site. It is distinct from other songs called *King of Glory*. The variant is in E.
 
 ---
 
 ## Why this overall label
 
-The song confesses that Jesus is the one King and Lord over everything and repeats Psalm 24's question, and that is worth singing. The verses are vague pictures, the gospel is missing, and the confession comes only in the bridge. That makes it usable now and then beside songs that carry the cross, which is Acceptable with notes.
+The song confesses that Jesus is the one King and Lord over everything and repeats Psalm 24's question, and that is worth singing. The verses are vague pictures, the gospel is missing, and the confession comes only in the bridge. That makes it usable now and then beside songs that sing the cross, which is Acceptable with notes.

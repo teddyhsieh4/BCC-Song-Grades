@@ -53,7 +53,7 @@ One singer speaks as “I” throughout and sings about God more than to Him. Th
 
 ## How the text moves
 
-The first verse sees the Father's glory in Jesus, and the second carries that sight into trials and unclear paths. The third verse goes to the cross, and the fourth turns to the singer's life now and the last day before the Father. The chorus stays the same, and by the end it has the cross behind it.
+The first verse sees the Father's glory in Jesus, and the second takes that sight into trials and unclear paths. The third verse goes to the cross, and the fourth turns to the singer's life now and the last day before the Father. The chorus stays the same, and by the end it has the cross behind it.
 
 ---
 
@@ -170,4 +170,4 @@ This is one song. The catalog lists Rich Thompson; PraiseCharts lists Ben Thomps
 
 ## Why this overall label
 
-The lyric ties every claim about the Christian life to God's glory in Christ and to a debt cancelled at the cross, and its lines can be traced to their texts. It is Excellent, and its SongSelect copyright line carries no banned-ministry name.
+The lyric ties every claim about the Christian life to God's glory in Christ and to a debt cancelled at the cross, and its lines can be traced to their texts. It is Excellent / Prefer, and its SongSelect copyright line carries no banned-ministry name.

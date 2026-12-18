@@ -27,7 +27,7 @@ Jesus shed His blood on the hill, tore the veil and opened a way, was laid in th
 
 Strong
 
-Use it at Easter and on Sundays when the sermon turns on the resurrection or 1 Corinthians 15. The church logged it twice, in 2018 and 2019, once on Easter Sunday. Both verses must stay, since the first carries the death and the second the burial and resurrection; the refrain alone says only that the victory is His. It is Strong because it tells the cross, burial, and resurrection plainly. It stops short of the top label because it never names the sin that made the sacrifice necessary or says what the death won for us beyond an open way.
+Use it at Easter and on Sundays when the sermon turns on the resurrection or 1 Corinthians 15. The church logged it twice, in 2018 and 2019, once on Easter Sunday. Both verses must stay, since the first tells the death and the second the burial and resurrection; the refrain alone says only that the victory is His. It is Strong because it tells the cross, burial, and resurrection plainly. It stops short of the top label because it never names the sin that made the sacrifice necessary or says what the death won for us beyond an open way.
 
 ---
 
@@ -59,7 +59,7 @@ The first verse is Good Friday: the blood on the hill, His wounds, the torn veil
 
 ## Lines you cannot cut
 
-The first verse carries the death. If the band drops it, the song becomes a resurrection song with no cross, and the score would fall. The line calling Him a “perfect sacrifice” is the only place the song says why He died, and it should stay.
+The first verse tells the death. If the band drops it, the song becomes a resurrection song with no cross, and the score would fall. The line calling Him a “perfect sacrifice” is the only place the song says why He died, and it should stay.
 
 ---
 

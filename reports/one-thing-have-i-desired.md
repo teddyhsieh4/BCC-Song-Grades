@@ -53,7 +53,7 @@ One singer speaks as “I” and speaks about the Lord in the third person. It i
 
 ## How the text moves
 
-The verse states one desire and the first part of it: to dwell in the Lord's house all the days of life. The chorus, sung twice, takes up the other two parts: to behold His beauty and to inquire in His temple. The whole song stays inside the same verse of the psalm.
+The verse states one desire and the first part of it: to dwell in the Lord's house all the days of life. The chorus, sung twice, takes up the other two parts: to behold His beauty and to inquire in His temple. The whole song keeps to one verse of the psalm.
 
 ---
 

@@ -59,7 +59,7 @@ The first verse says all heaven declares the risen Lord's glory and none can be 
 
 ## Lines you cannot cut
 
-The second verse line about the Lamb once slain to reconcile man to God carries the CE 4. Without it the song is a title of praise.
+The second verse line about the Lamb once slain to reconcile man to God earns the CE 4. Without it the song is a title of praise.
 
 ---
 
@@ -162,7 +162,7 @@ The congregation never sings sin, repentance, faith, the Spirit, or a corporate 
 
 ## Identification notes
 
-This is one song. The catalog's note flagged CCLI 120556 as unconfirmed because one site tied the number to another Richards song. Worship Together lists 120556 for this song, so the number stands, and confidence can be raised to High.
+This is one song. The catalog once flagged CCLI 120556 as unconfirmed because one site tied the number to another Richards song. Worship Together and PraiseCharts list 120556 for this song, and the catalog row is now marked High.
 
 ---
 

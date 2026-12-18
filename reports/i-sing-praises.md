@@ -150,7 +150,7 @@ The melody is simple and the words are few, so a room can sing it at once. It is
 
 ## Tone
 
-The tone is reverent and plain. Nothing in it is casual or overheated.
+The tone is reverent and plain.
 
 ---
 

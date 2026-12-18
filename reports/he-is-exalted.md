@@ -159,7 +159,7 @@ The song is short, well known, and easy to sing. The verse is in one singer's vo
 
 ## Tone
 
-The tone is reverent and plain. No line asks the room to confer on God what He already has.
+The tone is reverent and plain.
 
 ---
 

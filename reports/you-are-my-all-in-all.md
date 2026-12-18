@@ -27,7 +27,7 @@ Jesus is the singer's strength in weakness and the treasure worth seeking, and t
 
 Strong
 
-Use it as a short response after the Lord's Supper or a sermon on Christ's worth. The church logged it 4 times across at least four years. Sing both verses; the second holds the one line about what Christ did. It earns Strong because it names Jesus as the Lamb of God, says He took our sin, and calls Him worthy. It is brief and personal, so it serves best as one song among several that carry more of the gospel.
+Use it as a short response after the Lord's Supper or a sermon on Christ's worth. The church logged it 4 times across at least four years. Sing both verses; the second holds the one line about what Christ did. It earns Strong because it names Jesus as the Lamb of God, says He took our sin, and calls Him worthy. It is brief and personal, so it serves best as one song among several that say more of the gospel.
 
 ---
 
@@ -116,7 +116,7 @@ Jesus is named as the Lamb of God, and “Taking my sin” states that He took o
 
 ## Objectivity vs. Subjectivity: 3
 
-Almost every line is about what Jesus is to the singer: “my strength,” “the treasure that I seek,” “my all in all,” “You pick me up.” The chorus is an objective confession of His worth. The balance leans toward the singer's experience of Christ.
+Almost every line is about what Jesus is to the singer: “my strength,” “the treasure that I seek,” “my all in all,” “You pick me up.” The chorus is an objective confession of His worth. Most of the words are about the singer's experience of Christ.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings of His death in plain words, His resurrection clear
 
 ## Identification notes
 
-One song. Dennis Jernigan wrote it in 1991, © Shepherd's Heart Music (admin. PraiseCharts Publishing). PraiseCharts gives CCLI 825356, which matches the catalog. Many artists have recorded it, and the words are the same. The variant is in E.
+This is one song. Dennis Jernigan wrote it in 1991, © Shepherd's Heart Music (admin. PraiseCharts Publishing). PraiseCharts gives CCLI 825356, which matches the catalog. Many artists have recorded it, and the words are the same. The variant is in E.
 
 ---
 

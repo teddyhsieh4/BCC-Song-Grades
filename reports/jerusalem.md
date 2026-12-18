@@ -27,7 +27,7 @@ The song walks with Jesus from the crowd in Jerusalem to the cross, the grave, a
 
 Excellent / Prefer
 
-Use it freely, above all in Holy Week. The church logged it once, on Good Friday 2019. It tells the passion in order and says plainly why it happened: Jesus stood under God's wrath in the place of sinners. Sing every verse, because the story only reaches the resurrection and the throne in the last two.
+Use it freely, above all in Holy Week. The church logged it once, on Good Friday 2019. It tells the passion in order and says plainly why it happened: Jesus stood under God's wrath in the place of sinners. Sing every verse, because the resurrection and the throne come only in the fourth verse and the final chorus.
 
 ---
 
@@ -59,7 +59,7 @@ The first three verses follow the passion: the turning crowd, the road with the 
 
 ## Lines you cannot cut
 
-The third chorus, where He stands under God's wrath and shields sinners with His blood, is the line the grade depends on. Without it the song tells the suffering without its purpose. The fourth verse and last chorus carry the resurrection and the reign. No line is a problem.
+The third chorus, where He stands under God's wrath and shields sinners with His blood, is the line the grade depends on. Without it the song tells the suffering without its purpose. The fourth verse and last chorus tell the resurrection and the reign. No line is a problem.
 
 ---
 

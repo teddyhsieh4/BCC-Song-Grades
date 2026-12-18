@@ -27,7 +27,7 @@ Jesus is mine, and that is a settled assurance: the believer is an heir of salva
 
 Strong
 
-Use it regularly as a song of assurance, especially after a sermon on adoption, the new birth, or Christ's blood. The church logged it 3 times across at least three years, last in 2021. The first stanza carries nearly all of the doctrine, so never cut it. The second and third stanzas are warm and devotional and say little that the first has not. It earns Strong because the first stanza names Christ's purchase and blood and the Spirit's new birth in four lines, and it falls short of the top label because the rest of the hymn is the singer's experience more than God's work.
+Use it regularly as a song of assurance, especially after a sermon on adoption, the new birth, or Christ's blood. The church logged it 3 times across at least three years, last in 2021. The first stanza holds nearly all of the doctrine, so never cut it. The second and third stanzas are warm and devotional and say little that the first has not. It earns Strong because the first stanza names Christ's purchase and blood and the Spirit's new birth in four lines, and it falls short of the top label because the rest of the hymn is the singer's experience more than God's work.
 
 ---
 
@@ -122,7 +122,7 @@ The first stanza is objective: it states what is true of every believer. The res
 
 ## Description of God’s Character: 3
 
-God is merciful, loving, and good (“echoes of mercy, whispers of love,” “filled with His goodness”), and He is the one who purchases and gives new birth. His holiness, justice, and sovereignty are not named, and love and goodness carry most of the weight.
+God is merciful, loving, and good (“echoes of mercy, whispers of love,” “filled with His goodness”), and He is the one who purchases and gives new birth. His holiness, justice, and sovereignty are not named, and love and goodness are the attributes it dwells on.
 
 ---
 

@@ -161,4 +161,4 @@ This is one song: Adam's tune to Cappeau's French poem, in Dwight's English vers
 
 ## Why this overall label
 
-The first two stanzas reverently name the world's sin and Christ as Saviour and King, but the hymn never says why He came beyond friendship in trials, and the third stanza can turn the gospel into a message of social peace. It is usable at Christmas when another carol carries the cross.
+The first two stanzas reverently name the world's sin and Christ as Saviour and King, but the hymn never says why He came beyond friendship in trials, and the third stanza can turn the gospel into a message of social peace. It is usable at Christmas when another carol sings the cross.

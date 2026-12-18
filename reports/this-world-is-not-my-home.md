@@ -90,7 +90,7 @@ The Savior and the Lord are named, and the Savior is Christ. The Father and the 
 
 ## Could another worshiper sing this unchanged?
 
-Partly. A broad theist could sing about heaven as home. The Savior's pardon marks it as Christian, though it never names Christ.
+Partly. A broad theist could sing about heaven as home. The Savior's pardon marks it as Christian, though Christ is named only as the Savior.
 
 ---
 
@@ -104,13 +104,13 @@ Partly. A broad theist could sing about heaven as home. The Savior's pardon mark
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-The believer as a stranger and exile is Hebrews 11:13–16 and 1 Peter 2:11, citizenship in heaven is Philippians 3:20, and treasure laid up there is Matthew 6:19–21. The theme is biblical. The text leans on the singer's welcome and loved ones, where Scripture puts Christ at the center of the believer's hope (Philippians 1:23, 2 Corinthians 5:8).
+The believer as a stranger and exile is Hebrews 11:13–16 and 1 Peter 2:11, citizenship in heaven is Philippians 3:20, and treasure laid up there is Matthew 6:19–21. The theme is biblical. The text dwells on the singer's welcome and loved ones, where Scripture puts Christ at the center of the believer's hope (Philippians 1:23, 2 Corinthians 5:8).
 
 ---
 
 ## Christ-Exalting and Gospel-Saturated: 3
 
-The Savior's pardon is named, and the church counts a pardon as naming sin. His death and resurrection are not sung, and Christ is not named by name. Under the church's CE rulings, CE 4 needs the cross or substitution stated in a line, so a song that names the Savior's pardon without the cross scores 3.
+The Savior's pardon is named, and the church counts a pardon as naming sin. His death and resurrection are not sung, and Christ is named only by the title Savior. Under the church's CE rulings, CE 4 needs the cross or substitution stated in a line, so a song that names the Savior's pardon without the cross scores 3.
 
 ---
 
@@ -166,4 +166,4 @@ This is Brumley's song, built on an older folk refrain. Hymnary.org gives © 193
 
 ## Why this overall label
 
-The lyric sings a biblical hope and names the Savior's pardon, but it never names Christ or His work, and it is mostly about the singer's welcome home. The score set matches *I Will Stand*. It can be sung with a gospel song beside it.
+The lyric sings a biblical hope and names the Savior's pardon, but it names Christ only as the Savior and never says how the pardon was won, and it is mostly about the singer's welcome home. It can be sung with a gospel song beside it.

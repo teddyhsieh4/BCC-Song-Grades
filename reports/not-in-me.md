@@ -59,7 +59,7 @@ Each verse opens with a list of things that cannot save: sins avoided and virtue
 
 ## Lines you cannot cut
 
-“My righteousness is Jesus' life, / My debt was paid by Jesus' death” carries the gospel and is sung twice. “But Jesus died and rose again” is the only resurrection line. The lists of false hopes in each verse are what give the confession its force, so dropping the third verse loses both the resurrection and the warning against trusting separation from the world.
+“My righteousness is Jesus' life, / My debt was paid by Jesus' death” states the gospel and is sung twice. “But Jesus died and rose again” is the only resurrection line. The lists of false hopes in each verse are what give the confession its force, so dropping the third verse loses both the resurrection and the warning against trusting separation from the world.
 
 ---
 
@@ -122,7 +122,7 @@ The hymn is in the first person, and its claims are doctrinal: what cannot justi
 
 ## Description of God’s Character: 4
 
-God is merciful, and the hymn says where His mercy is found: “in Christ alone.” His justice is implied in the debt that had to be paid. Christ is righteous, sin-bearing, and risen. God's holiness, sovereignty, and majesty are not developed, and mercy carries most of the weight.
+God is merciful, and the hymn says where His mercy is found: “in Christ alone.” His justice is implied in the debt that had to be paid. Christ is righteous, sin-bearing, and risen. God's holiness, sovereignty, and majesty are not developed, and mercy is the attribute the hymn develops.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings of the incarnation, Christ's reign, His return, the
 
 ## Identification notes
 
-One hymn. Eric Schumacher and David L. Ward wrote words and tune in 2012, © Hymnicity (ThousandTongues.org). The catalog row had no CCLI number and was marked Medium. Hymnicity's own hymn page gives CCLI 7006013, and the catalog row now carries that number. The hymn is printed in *Sing the Wonder* (2018) and *The Sing! Hymnal* (2025). All four logs are from 2019.
+This is one hymn. Eric Schumacher and David L. Ward wrote words and tune in 2012, © Hymnicity (ThousandTongues.org). The catalog row had no CCLI number and was marked Medium. Hymnicity's own hymn page gives CCLI 7006013, and the catalog row now carries that number. The hymn is printed in *Sing the Wonder* (2018) and *The Sing! Hymnal* (2025). All four logs are from 2019.
 
 ---
 

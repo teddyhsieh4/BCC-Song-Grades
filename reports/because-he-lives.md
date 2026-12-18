@@ -59,7 +59,7 @@ The verse says God sent His Son, called Jesus, to love, heal, and forgive, and t
 
 ## Lines you cannot cut
 
-The verse line about His dying to buy our pardon carries the gospel, and the empty grave in the same verse grounds the chorus. Without the verse, the chorus is a testimony of personal hope with no death or pardon in it.
+The verse line about His dying to buy our pardon states the gospel, and the empty grave in the same verse grounds the chorus. Without the verse, the chorus is a testimony of personal hope with no death or pardon in it.
 
 ---
 
@@ -135,7 +135,7 @@ The picture is true and centered on Christ's life, but it is narrow.
 
 ## Congregational Usefulness and Clarity: 4
 
-The tune is known by nearly every evangelical congregation, and the chorus is easy. Ending every service on Christ's death and resurrection is a sound habit. The chorus is in one singer's voice, and its claims are ones every believer can make.
+The tune is widely known, and the chorus is easy. Ending every service on Christ's death and resurrection is a sound habit. The chorus is in one singer's voice, and its claims are ones every believer can make.
 
 ---
 
@@ -168,4 +168,4 @@ This is the Gaithers' 1971 song. Catalog CCLI 16880 matches the publisher listin
 
 ## Why this overall label
 
-The verse names Jesus, says He died to buy our pardon, and grounds the chorus's hope in His empty grave. Under the church's ruling that a pardon names sin, that is the full gospel line. The score set matches *My Jesus, I Love Thee*, so it earns Strong and stays a good weekly closer.
+The verse names Jesus, says He died to buy our pardon, and grounds the chorus's hope in His empty grave. Under the church's ruling that a pardon names sin, that is the full gospel line. That earns Strong, and it stays a good weekly closer.

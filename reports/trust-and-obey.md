@@ -161,4 +161,4 @@ This is one hymn. Catalog CCLI 417241 is the number on the catalog row; the hymn
 
 ## Why this overall label
 
-The hymn calls the church to trust and obey in words drawn from John 14 and 15, which suits this church, but it never says what Christ did, so the call to obedience has no stated ground in grace. That makes it usable with notes when the rest of the hour carries the gospel.
+The hymn calls the church to trust and obey in words drawn from John 14 and 15, which suits this church, but it never says what Christ did, so the call to obedience has no stated ground in grace. That makes it usable with notes when the rest of the hour sings the gospel.

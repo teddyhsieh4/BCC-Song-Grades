@@ -144,13 +144,13 @@ The song calls God worthy and King and mentions His throne. No other attribute i
 
 ## Congregational Usefulness and Clarity: 3
 
-The tune is easy and the words are plain. It is written for one voice, and a room that sings it learns that God deserves its worship, without learning why. Sung often, its vows would need the kind of disclaimer the rubric warns about.
+The tune is easy and the words are plain. It is written for one voice, and a room that sings it learns that God deserves its worship, without learning why. Sung often, it would need a word from the leader that these vows rest on what God has done.
 
 ---
 
 ## Tone
 
-The tone is sincere and devout. Nothing in it is casual.
+The tone is sincere and devout.
 
 ---
 

@@ -13,7 +13,7 @@
 - **Times logged (2018–Dec 2026):** 3
 - **Years seen:** 2026 (at least one year in this window)
 - **Setlist variants:** none on file
-- **Publishers / association:** CityAlight Music (admin. Integrity Music), with Ben Fielding's share listed under Essential Music Publishing on PraiseCharts. CityAlight's own chart prints Shout! Music Publishing Australia on the copyright line instead. See Identification notes.
+- **Publishers / association:** CityAlight Music (admin. Integrity Music), with Ben Fielding's share listed under Essential Music Publishing on PraiseCharts. The SongSelect copyright line does not list Shout! Music Publishing (Teddy, 18 Dec 2026). See Identification notes.
 
 ---
 
@@ -27,7 +27,7 @@ The glory of God that the Father shows in Jesus is also the believer's good, so 
 
 Excellent / Prefer
 
-Use it freely. The church has logged it three times, all in 2026, so the congregation is still learning it. Keep the third verse, which is the only place the cross is sung. The lyric joins God's glory and the Christian's good the way Romans 8:28 and 2 Corinthians 4:17 do, and it grounds that confidence in the cancelled debt of Colossians 2:14. This label stands on the lyric. If the SongSelect copyright line carries a banned-ministry name, the church's rule makes the song Avoid whatever its scores.
+Use it freely. The church has logged it three times, all in 2026, so the congregation is still learning it. Keep the third verse, which is the only place the cross is sung. The lyric joins God's glory and the Christian's good the way Romans 8:28 and 2 Corinthians 4:17 do, and it grounds that confidence in the cancelled debt of Colossians 2:14.
 
 ---
 
@@ -164,7 +164,7 @@ The congregation never sings the resurrection, the Spirit, repentance in so many
 
 ## Identification notes
 
-This is one song. The catalog lists Rich Thompson; PraiseCharts lists Ben Thompson, which is likely a listing error, since CityAlight's own chart is the catalog's source. The copyright line differs by source: CityAlight's own chart and lead sheet print CityAlight Music (admin. Integrity Music) and Shout! Music Publishing Australia, which is Hillsong's publisher, while PraiseCharts lists Ben Fielding under Essential Music Publishing. The church's rule judges a banned credit from the SongSelect line. Teddy left this song ungraded on 7 Dec 2026 for that reason.
+This is one song. The catalog lists Rich Thompson; PraiseCharts lists Ben Thompson, which is likely a listing error, since CityAlight's own chart is the catalog's source. The copyright line differs by source: CityAlight's own chart and lead sheet print CityAlight Music (admin. Integrity Music) and Shout! Music Publishing Australia, which is Hillsong's publisher, while PraiseCharts lists Ben Fielding under Essential Music Publishing. The church's rule judges a banned credit from the SongSelect line. Teddy left this song ungraded on 7 Dec 2026 for that reason, and on 18 Dec 2026 he checked SongSelect: its copyright line does not list Shout!, so the banned-credit rule does not apply.
 
 ---
 

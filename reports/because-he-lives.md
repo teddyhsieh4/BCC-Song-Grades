@@ -36,7 +36,7 @@ Keep it as the weekly closing song, sung as the church sings it now: the first v
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 4 |
+| Christ-Exalting and Gospel-Saturated | 5 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
@@ -68,7 +68,7 @@ The verse line about His dying to buy our pardon carries the gospel, and the emp
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | Yes | Verse: God sent His Son |
-| Our sin named | Implied | Verse: pardon |
+| Our sin named | Yes | Verse: pardon (counts as naming sin, per the church's 18 Dec 2026 ruling) |
 | Substitution stated | Yes | Verse: died to buy our pardon |
 | Wrath or curse | No | |
 | Cross | Implied | Verse: He died |
@@ -98,7 +98,7 @@ No. The Son sent by God, His death for pardon, and His empty grave are Christian
 
 - **Unbiblical:** none.
 - **Non-biblical:** none.
-- **Thin:** sin. The song says He died to buy our pardon but does not name the sin that needed pardoning.
+- **Thin:** what the guilt is. The song names our pardon, which implies sin, but never says what we were pardoned from.
 
 ---
 
@@ -108,9 +108,9 @@ The Father sending the Son is John 3:16–17 and Galatians 4:4, and Jesus going 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 4
+## Christ-Exalting and Gospel-Saturated: 5
 
-Jesus is named, His death for our pardon is stated, and His resurrection is sung. The song does not name our sin as sin, only the pardon. Under the church's CE rulings, CE 5 needs our sin named, so this earns 4.
+Jesus is named, His death for our pardon is stated, and His resurrection is sung. A pardon only makes sense where there is guilt, so the church counts it as naming sin, the same way it counts a measureless debt (Teddy, 18 Dec 2026). With Christ's death, our sin, and His resurrection all in one verse, it earns 5 under the church's CE rulings.
 
 ---
 
@@ -154,7 +154,7 @@ The congregation never sings sin by name, repentance, the Spirit, or a corporate
 ## Setlist notes
 
 - **When it serves the sermon.** Every Sunday as the closer; especially after 1 Corinthians 15, John 11, or John 14.
-- **Gaps the rest of the hour must cover.** Our sin; the set before it should name sin, so the pardon in the verse has its setting.
+- **Gaps the rest of the hour must cover.** What our sin is; the set before it should name sin plainly, so the pardon in the verse has its setting.
 - **Diet sentence.** Adds a weekly confession of Christ's death and resurrection as the ground of hope.
 - **What not to do.** Do not drop the verse to sing the chorus alone; the chorus without it never mentions His death.
 
@@ -168,4 +168,4 @@ This is the Gaithers' 1971 song. Catalog CCLI 16880 matches the publisher listin
 
 ## Why this overall label
 
-The verse names Jesus, says He died to buy our pardon, and grounds the chorus's hope in His empty grave. It does not name sin. The score set matches *Blessed Assurance*, so it earns Strong and stays a good weekly closer.
+The verse names Jesus, says He died to buy our pardon, and grounds the chorus's hope in His empty grave. Under the church's ruling that a pardon names sin, that is the full gospel line. The score set matches *My Jesus, I Love Thee*, so it earns Strong and stays a good weekly closer.

@@ -68,7 +68,7 @@ The stanza about the Savior pardoning the singer is the only gospel line. Withou
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | No | |
-| Our sin named | Implied | Pardon implies sin |
+| Our sin named | Yes | The Savior's pardon (counts as naming sin, per the church's 18 Dec 2026 ruling) |
 | Substitution stated | No | |
 | Wrath or curse | No | |
 | Cross | No | |
@@ -110,7 +110,7 @@ The believer as a stranger and exile is Hebrews 11:13–16 and 1 Peter 2:11, cit
 
 ## Christ-Exalting and Gospel-Saturated: 3
 
-The Savior's pardon is named, but His death and resurrection are not, and Christ is not named by name. Under the church's CE rulings, a song that names Christ's saving role without the cross scores 3.
+The Savior's pardon is named, and the church counts a pardon as naming sin. His death and resurrection are not sung, and Christ is not named by name. Under the church's CE rulings, CE 4 needs the cross or substitution stated in a line, so a song that names the Savior's pardon without the cross scores 3.
 
 ---
 

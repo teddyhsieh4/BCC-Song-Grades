@@ -142,7 +142,7 @@ The tune is known well beyond the church, and congregations sing it with ease. T
 
 ## Tone
 
-The tone is bright and festive. Nothing in it is casual.
+The tone is bright and festive.
 
 ---
 

@@ -27,7 +27,7 @@ The church is told to look at Jesus in four places: His face, full of glory and 
 
 Excellent / Prefer
 
-Feature it freely. The church logged it 4 times across at least three years, mostly in 2025 and 2026. Sing all four verses; together they walk the cross, the resurrection, and the return in order. The label rests on the second verse, where the Son of God “gave His life for us / And our measureless debt was erased,” and on the way each verse gives the room something specific to look at. It is a strong choice when the set needs one song that carries the whole story of Christ's work.
+Feature it freely. The church logged it 4 times across at least three years, mostly in 2025 and 2026. Sing all four verses; together they walk the cross, the resurrection, and the return in order. The label rests on the second verse, where the Son of God “gave His life for us / And our measureless debt was erased,” and on the way each verse gives the room something specific to look at. It is a strong choice when the set needs one song that tells the whole story of Christ's work.
 
 ---
 
@@ -59,7 +59,7 @@ The first verse is the familiar call to look at Jesus. The second goes to the cr
 
 ## Lines you cannot cut
 
-The second verse carries the gospel: “Where justice and mercy embraced / There the Son of God gave His life for us / And our measureless debt was erased.” If the band sings only the first verse and the chorus, the song keeps the call to look at Jesus and loses what He did. The third verse adds the resurrection and the end of the fear of death, and the fourth adds His return.
+The second verse states the gospel: “Where justice and mercy embraced / There the Son of God gave His life for us / And our measureless debt was erased.” If the band sings only the first verse and the chorus, the song keeps the call to look at Jesus and loses what He did. The third verse adds the resurrection and the end of the fear of death, and the fourth adds His return.
 
 ---
 
@@ -68,7 +68,7 @@ The second verse carries the gospel: “Where justice and mercy embraced / There
 | Element | Present? | Where, if present |
 |---|---|---|
 | Incarnation | No | |
-| Our sin named | Implied | “our measureless debt” is our guilt before God; the word sin is not used |
+| Our sin named | Yes | “our measureless debt,” which the church counts as naming sin (Teddy, 16 Dec 2026); the word sin is not used |
 | Substitution stated | Yes | “gave His life for us / And our measureless debt was erased” |
 | Wrath or curse | Implied | “Where justice and mercy embraced” |
 | Cross | Yes | “the hillside” where the Son of God gave His life |
@@ -110,7 +110,7 @@ Looking to Jesus is Hebrews 12:2. Justice and mercy meeting at the cross is Psal
 
 ## Christ-Exalting and Gospel-Saturated: 5
 
-The Son of God gives His life for us, and that is a stated death for us. Our debt is erased, which is a debt paid by someone else and a result beyond the act. The resurrection follows in verse 3. The one point to weigh is that the word sin is never used: the song names our guilt as “our measureless debt,” the word Jesus uses for sins in Matthew 6:12, and sets it beside “justice.” Read that way, all three requirements for 5 are met.
+The Son of God gives His life for us, and that is a stated death for us. Our debt is erased, which is a debt paid by someone else and a result beyond the act. The resurrection follows in verse 3. The one point to weigh is that the word sin is never used: the song names our guilt as “our measureless debt,” the word Jesus uses for sins in Matthew 6:12, and sets it beside “justice.” The church counts “measureless debt” as naming sin, so all three requirements for 5 are met.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never names its sin with that word, never sings of the incarnat
 
 ## Identification notes
 
-This is a separate song from *Turn Your Eyes Upon Jesus* (hymn), which has its own catalog row and report. Sovereign Grace Music and PraiseCharts both give CCLI 7120053. The catalog has 7123053, which matches no listing found, so the published number is used here. The first verse is Lemmel's public domain refrain; the other verses and the chorus are © 2019 Sovereign Grace. Setlist variants show it marked as the Sovereign Grace version, sometimes with a tempo note.
+This is a separate song from *Turn Your Eyes Upon Jesus* (hymn), which has its own catalog row and report. Sovereign Grace Music and PraiseCharts both give CCLI 7120053. The catalog listed 7123053 before this grade; that number matches no listing found, so the row now has the published number. The first verse is Lemmel's public domain refrain; the other verses and the chorus are © 2019 Sovereign Grace. Setlist variants show it marked as the Sovereign Grace version, sometimes with a tempo note.
 
 ---
 

@@ -27,7 +27,7 @@ The singer offers every part of life to the Lord: time, hands, feet, voice, mone
 
 Weak
 
-Use it rarely, and only as a response after a sermon that has already given the reason for the offering. The church logged it once, in 2018. Havergal's stanzas are a careful and biblical prayer of consecration, and nothing in them is false. The song never says why the singer belongs to the Lord, never names Christ, and never mentions grace, the cross, or sin, so the whole lyric is a vow with nothing under it.
+Use it rarely, and only as a response after a sermon that has already given the reason for the offering. The church logged it once, in 2018. Havergal's stanzas are a careful and biblical prayer of consecration, and nothing in them is false. The song never says why the singer belongs to the Lord, never names Christ, and never mentions grace, the cross, or sin, so the whole lyric is a vow with no gospel ground.
 
 ---
 
@@ -75,7 +75,7 @@ The verses move through the body, then the voice and goods and mind, then the wi
 
 ## Lines you cannot cut
 
-No single line carries the grade, because each verse does the same work. Havergal's line that the heart will be the Lord's royal throne is the one place He is described. No line is a problem.
+No single line decides the grade, because each verse does the same work. Havergal's line that the heart will be the Lord's royal throne is the one place He is described. No line is a problem.
 
 ---
 
@@ -120,7 +120,7 @@ Yes. A devout Jew or Muslim could sing a vow to give every part of life to God. 
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-Offering the body as a living sacrifice is Romans 12:1, and members of the body given as instruments of righteousness is Romans 6:13. Belonging wholly to the Lord is 1 Corinthians 6:19–20, and holding nothing back is Luke 14:33. Worship Together lists Psalm 16:9. Every one of those texts gives the reason first: “by the mercies of God,” “you were bought with a price.” The song keeps the offering and leaves out the mercy, so its vows are true and stand with no gospel under them.
+Offering the body as a living sacrifice is Romans 12:1, and members of the body given as instruments of righteousness is Romans 6:13. Belonging wholly to the Lord is 1 Corinthians 6:19–20, and holding nothing back is Luke 14:33. Worship Together lists Psalm 16:9. Every one of those texts gives the reason first: “by the mercies of God,” “you were bought with a price.” The song keeps the offering and leaves out the mercy, so its vows are true and stand with no gospel ground.
 
 ---
 
@@ -144,13 +144,13 @@ The Lord is called King, and His will is the measure of the singer's life. No at
 
 ## Congregational Usefulness and Clarity: 3
 
-Havergal's lines are clear and singable, and the chorus is easy. A congregation that sings it learns what consecration covers, from hands to will. It is a high vow in one singer's voice with no ground stated, which is the kind of song the rubric says needs a weekly reminder to sing only if you mean it.
+Havergal's lines are clear and singable, and the chorus is easy. A congregation that sings it learns what consecration covers, from hands to will. It is a high vow in one singer's voice with no ground stated, so a leader should say why the church can make it before it is sung.
 
 ---
 
 ## Tone
 
-The tone is reverent and earnest. Nothing is casual or overheated.
+The tone is reverent and earnest.
 
 ---
 

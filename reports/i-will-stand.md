@@ -59,7 +59,7 @@ The verse gives the reason: the singer was lost, is now found, and rests under m
 
 ## Lines you cannot cut
 
-The verse line about being lost and found under the mercy of the cross is the only gospel content, and it should never be dropped for a chorus-only version. If the band sings only the chorus, as the old setlist title suggests it may have, the song becomes a vow of surrender with nothing under it and would grade Weak.
+The verse line about being lost and found under the mercy of the cross is the only gospel content, and it should never be dropped for a chorus-only version. If the band sings only the chorus, as the old setlist title suggests it may have, the song becomes a vow of surrender with no gospel ground and would grade Weak.
 
 ---
 
@@ -116,7 +116,7 @@ The cross is named as the place of mercy, but no death, blood, or sin borne is t
 
 ## Objectivity vs. Subjectivity: 2
 
-Almost every line describes what the singer will do: stand, sing, lift hands, lift voice, surrender, give a life. The chorus is a present-tense vow of “sweet surrender” with only one clause of gospel grounding behind it, the kind of lyric the rubric says needs an “only sing if you mean it” caution.
+Almost every line describes what the singer will do: stand, sing, lift hands, lift voice, surrender, give a life. The chorus is a present-tense vow of “sweet surrender” with only one clause of gospel grounding behind it.
 
 ---
 
@@ -134,7 +134,7 @@ The song is short and easy to learn. It is written entirely for one voice, and a
 
 ## Tone
 
-The tone is warm and devotional. The phrase “sweet surrender” sets it, and it leans personal rather than corporate.
+The tone is warm and devotional. The phrase “sweet surrender” sets it, and it is personal rather than corporate.
 
 ---
 

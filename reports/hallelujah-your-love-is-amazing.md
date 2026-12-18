@@ -150,7 +150,7 @@ The refrain is easy, and the melody is well known. The voice is one person's, an
 
 ## Tone
 
-The tone is warm and personal. The second verse leans toward feeling more than the rest of the song can support.
+The tone is warm and personal. The second verse dwells on feeling more than the rest of the song can support.
 
 ---
 
@@ -177,4 +177,4 @@ This is one song. Catalog CCLI 3091812 matches PraiseCharts and Hymnary.org. The
 
 ## Why this overall label
 
-The lyric names one true attribute, God's steady love, and describes it only by how the singer experiences it. It never says what that love has done or names Christ, so it cannot carry the weight of a featured song.
+The lyric names one true attribute, God's steady love, and describes it only by how the singer experiences it. It never says what that love has done or names Christ, so it should not be a featured song.

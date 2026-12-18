@@ -37,15 +37,15 @@ The song is reaching for a renewed love for God, a desire to seek His face, and 
 
 **Already sung**
 
-**Knowing You (All I Once Held Dear)** (Graham Kendrick, Modern, CCLI 1045238). Logged 10 times across at least seven years. It counts everything as loss to gain Christ, longs to know the power of His risen life, and names the righteousness received by faith (Philippians 3:7–11).
+- **Knowing You (All I Once Held Dear)** (Graham Kendrick, Modern, CCLI 1045238, graded Strong). Logged 10 times across at least seven years. It counts everything as loss to gain Christ, longs to know the power of His risen life, and names the righteousness received by faith (Philippians 3:7–11).
 
-**Speak, O Lord** (Keith Getty / Stuart Townend, Getty, CCLI 4615235). Logged 18 times across at least nine years. It asks God to plant His truth deep in us and shape us in His likeness, which is the prayer of this song's bridge with the Word itself in view.
+- **Speak, O Lord** (Keith Getty / Stuart Townend, Getty, CCLI 4615235, graded Strong). Logged 18 times across at least nine years. It asks God to plant His truth deep in us and shape us in His likeness, which is the prayer of this song's bridge with the Word itself in view.
 
-**My Jesus, I Love Thee** (William R. Featherston / Adoniram J. Gordon, hymn, CCLI 27817). Logged 3 times across at least three years. It is a song of first love that gives its reason: “I love Thee because Thou hast first loved me / And purchased my pardon on Calvary's tree.”
+- **My Jesus, I Love Thee** (William R. Featherston / Adoniram J. Gordon, hymn, CCLI 27817, graded Strong). Logged 3 times across at least three years. It is a song of first love that gives its reason: “I love Thee because Thou hast first loved me / And purchased my pardon on Calvary's tree.”
 
 **Not yet logged**
 
-**Jesus, Thou Joy of Loving Hearts** (attrib. Bernard of Clairvaux, tr. Ray Palmer, 1858, hymn, public domain). Not in the catalog. It seeks Christ as the fount of life and the light of men, and asks Him to stay with His people and make their moments calm and bright. Its CCLI number should be confirmed on SongSelect before it is added.
+- **Jesus, Thou Joy of Loving Hearts** (attrib. Bernard of Clairvaux, tr. Ray Palmer, 1858, hymn, public domain). Not in the catalog. It seeks Christ as the fount of life and the light of men, and asks Him to stay with His people and make their moments calm and bright. Its CCLI number should be confirmed on SongSelect before it is added.
 
 ---
 
@@ -122,7 +122,7 @@ Yes. A Jew or a Muslim could sing every line to God. Nothing in the text names C
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-“Your face is all I seek” is Psalm 27:4 and 27:8, which Hymnary lists. “Your grace abounds to me” fits Romans 5:15. Asking for help to live the Word before speaking it fits James 1:22, and the first love that has cooled is Revelation 2:4–5. “Holy fear” is a good phrase. The song is true in its parts. It loses points because the lines lean on pictures, and the crown line is easy to read against Scripture's own promises of reward.
+“Your face is all I seek” is Psalm 27:4 and 27:8, which Hymnary lists. “Your grace abounds to me” fits Romans 5:15. Asking for help to live the Word before speaking it fits James 1:22, and the first love that has cooled is Revelation 2:4–5. “Holy fear” is a good phrase. The song is true in its parts. It loses points because the lines rely on pictures, and the crown line is easy to read against Scripture's own promises of reward.
 
 ---
 
@@ -152,7 +152,7 @@ The song is short and the melody is gentle and easy. It is a solo prayer in the 
 
 ## Tone
 
-The tone is tender and personal. “And when Your eyes are on this child” sets it. It stays reverent and leans toward private devotion.
+The tone is tender and personal. “And when Your eyes are on this child” sets it. It stays reverent and is closer to private devotion than to corporate praise.
 
 ---
 
@@ -173,7 +173,7 @@ The congregation never names Jesus or sings about sin, the cross, the resurrecti
 
 ## Identification notes
 
-One song. Keith Green wrote it in 1980. Integrity Worship, PraiseCharts, and Hymnary.org all give CCLI 14514. The catalog has 14581, which matches no listing found, so the published number is used here. PraiseCharts prints © 1980 Ears To Hear Music (admin. Capitol CMG Publishing), and Hymnary.org prints Birdwing Music / BMG Songs. Several artists have recorded it, and a cover recording does not change the credits.
+This is one song. Keith Green wrote it in 1980. Integrity Worship, PraiseCharts, and Hymnary.org all give CCLI 14514. The catalog listed 14581 before this grade; that number matches no listing found, so the row now has the published number. PraiseCharts prints © 1980 Ears To Hear Music (admin. Capitol CMG Publishing), and Hymnary.org prints Birdwing Music / BMG Songs. Several artists have recorded it, and a cover recording does not change the credits.
 
 ---
 

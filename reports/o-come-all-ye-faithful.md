@@ -27,7 +27,7 @@ The faithful are called to Bethlehem to see the newborn King of angels and to ad
 
 Acceptable with notes
 
-Use it at Christmas as the call to worship or the closing carol. The church logged it 4 times across at least four years, always on a Christmas Sunday. As the band sings it, the carol is an invitation, an angel chorus, and a greeting to the newborn Christ. “Word of the Father, now in flesh appearing” in the last stanza is the line that carries the doctrine and has to stay. The carol sings the birth and does not sing the cross, so the same service needs a song that says why He came. If the band adds back the “God of God, Light of Light” stanza, the grade should be checked again, since that stanza confesses the child as true God in the words of the Nicene Creed.
+Use it at Christmas as the call to worship or the closing carol. The church logged it 4 times across at least four years, always on a Christmas Sunday. As the band sings it, the carol is an invitation, an angel chorus, and a greeting to the newborn Christ. “Word of the Father, now in flesh appearing” in the last stanza is the line that states the doctrine and has to stay. The carol sings the birth and does not sing the cross, so the same service needs a song that says why He came. If the band adds back the “God of God, Light of Light” stanza, the grade should be checked again, since that stanza confesses the child as true God in the words of the Nicene Creed.
 
 ---
 
@@ -98,7 +98,7 @@ Mostly no. “Word of the Father, now in flesh appearing” confesses that the W
 
 - **Unbiblical:** none.
 - **Non-biblical:** “joyful and triumphant” is mood with no particular text behind it.
-- **Thin:** the first two stanzas are simple calls to worship, and the carol leans on the last stanza for its content.
+- **Thin:** the first two stanzas are simple calls to worship, and the carol depends on the last stanza for its content.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings about sin, the cross, the resurrection, repentance,
 
 ## Identification notes
 
-One carol. The Latin text is attributed to John Francis Wade, about 1743, and the common English is Frederick Oakeley's 1841 translation with later stanzas added in other hymnals. Some hymnals, including the Baptist Hymnal, leave out the “God of God, Light of Light” stanza, and Teddy said on 16 Dec 2026 that the band leaves it out too. The grade is for the three stanzas that remain. CCLI 31047 matches the catalog. The variant is in F.
+This is one carol. The Latin text is attributed to John Francis Wade, about 1743, and the common English is Frederick Oakeley's 1841 translation with later stanzas added in other hymnals. Some hymnals, including the Baptist Hymnal, leave out the “God of God, Light of Light” stanza, and Teddy said on 16 Dec 2026 that the band leaves it out too. The grade is for the three stanzas that remain. CCLI 31047 matches the catalog. The variant is in F.
 
 ---
 

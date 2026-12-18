@@ -74,7 +74,7 @@ The verse asks the Shepherd to take full control of the singer's life and lead b
 
 ## Lines you cannot cut
 
-No line carries the grade. The title phrase is the only description of who is being addressed. No line is a problem in itself.
+No line decides the grade. The title phrase is the only description of who is being addressed. No line is a problem in itself.
 
 ---
 

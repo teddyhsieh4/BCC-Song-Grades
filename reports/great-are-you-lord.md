@@ -113,14 +113,14 @@ Yes. A broad theist could sing every line. Light in darkness and restored hearts
 ## Unbiblical, non-biblical, thin
 
 - **Unbiblical:** none.
-- **Non-biblical:** the bones joining the song is a picture with a loose link to Psalm 35:10, which the lyric does not develop.
+- **Non-biblical:** none.
 - **Thin:** the verses. They name God's works in general terms (life, light, hope, restoration) without saying how He does them.
 
 ---
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-God as the source of life is John 5:26 and Acts 17:25, and breath as His gift is Genesis 2:7 and Job 33:4. Praise from all the earth is Psalm 66:4 and 96:1. The publisher also lists Isaiah 61:1, Luke 4:18, and John 1:5. Those texts are about the Messiah who binds up the brokenhearted and the light that shines in the darkness, and the song uses their words without that subject. The lines are true, but they borrow the gospel's vocabulary and leave out its content.
+God as the source of life is John 5:26 and Acts 17:25, and breath as His gift is Genesis 2:7 and Job 33:4. Praise from all the earth is Psalm 66:4 and 96:1, and bones that praise Him is Psalm 35:10. The publisher also lists Isaiah 61:1, Luke 4:18, and John 1:5. Those texts are about the Messiah who binds up the brokenhearted and the light that shines in the darkness, and the song uses their words without that subject. The lines are true, but they borrow the gospel's vocabulary and leave out its content.
 
 ---
 
@@ -132,7 +132,7 @@ Christ is never named or titled, and no work of His is sung. Under the church's 
 
 ## Objectivity vs. Subjectivity: 3
 
-The verses are statements about God, and the chorus and bridge describe the singers' praise. It says little about feeling, but the claims about God are general enough that the singers' response carries much of the song.
+The verses are statements about God, and the chorus and bridge describe the singers' praise. It says little about feeling, but the claims about God are general enough that the singers' response takes up much of the song.
 
 ---
 

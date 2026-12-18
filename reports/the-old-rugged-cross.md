@@ -59,7 +59,7 @@ The first stanza sets the scene and says the dearest and best was slain there fo
 
 ## Lines you cannot cut
 
-“For a world of lost sinners was slain” and “Jesus suffered and died, / To pardon and sanctify me” carry the gospel. If the band sings only the first stanza and the refrain, the death is stated without its purpose and the refrain's focus on the object takes over. The third stanza is the one that must stay.
+“For a world of lost sinners was slain” and “Jesus suffered and died, / To pardon and sanctify me” state the gospel. If the band sings only the first stanza and the refrain, the death is stated without its purpose and the refrain's focus on the object takes over. The third stanza is the one that must stay.
 
 ---
 
@@ -116,7 +116,7 @@ Glorying in the cross is Galatians 6:14, and enduring the cross and despising it
 
 ## Objectivity vs. Subjectivity: 3
 
-The stanzas tell what happened at the cross, and the refrain and fourth stanza are about the singer's love and loyalty: “I love that old cross,” “I'll cherish,” “I will cling,” “I will ever be true.” The balance leans to the singer's devotion.
+The stanzas tell what happened at the cross, and the refrain and fourth stanza are about the singer's love and loyalty: “I love that old cross,” “I'll cherish,” “I will cling,” “I will ever be true.” More of the words are about the singer's devotion than about the cross itself.
 
 ---
 
@@ -155,7 +155,7 @@ The congregation never sings of the resurrection, Christ's reign, repentance, fa
 
 ## Identification notes
 
-One hymn. George Bennard wrote the words and music in 1913; both are public domain. Hymnals print four stanzas with the refrain. CCLI 19722 matches the catalog. The three logs are Good Friday 2025 and two Friday Praise & Prayer gatherings.
+This is one hymn. George Bennard wrote the words and music in 1913; both are public domain. Hymnals print four stanzas with the refrain. CCLI 19722 matches the catalog. The three logs are Good Friday 2025 and two Friday Praise & Prayer gatherings.
 
 ---
 

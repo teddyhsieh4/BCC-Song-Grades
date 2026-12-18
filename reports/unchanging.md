@@ -75,7 +75,7 @@ The first two verses praise God's faithfulness and His promises that never fail.
 
 ## Lines you cannot cut
 
-The chorus line naming God as the one “who was and is and is to come” is the most specific line in the song, because it is the language of Revelation. No line is a problem, and no line carries the gospel, so cutting any verse makes no difference to the grade.
+The chorus line naming God as the one “who was and is and is to come” is the most specific line in the song, because it is the language of Revelation. No line is a problem, and no line states the gospel, so cutting any verse makes no difference to the grade.
 
 ---
 
@@ -138,7 +138,7 @@ The song is almost entirely declaration about God, and the “we” of the choru
 
 ## Description of God’s Character: 3
 
-God is unchanging, faithful, true to His promises, loving, gracious, holy, and eternal. Holiness is named once in the chorus. His justice, His wrath, His wisdom, and His sovereignty in salvation are absent, and love and faithfulness carry the song.
+God is unchanging, faithful, true to His promises, loving, gracious, holy, and eternal. Holiness is named once in the chorus. His justice, His wrath, His wisdom, and His sovereignty in salvation are absent, and love and faithfulness are the attributes it returns to.
 
 ---
 

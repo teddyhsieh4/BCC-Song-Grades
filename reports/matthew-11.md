@@ -59,7 +59,7 @@ The chorus is the invitation of Matthew 11:28–29. The first verse says the ble
 
 ## Lines you cannot cut
 
-The chorus carries the song, because it is Jesus' own invitation. The line about entering as we are, without a cheerful face, needs the chorus beside it, since on its own it can sound as if no change is asked. No single line changes the label.
+The chorus is the heart of the song, because it is Jesus' own invitation. The line about entering as we are, without a cheerful face, needs the chorus beside it, since on its own it can sound as if no change is asked. No single line changes the label.
 
 ---
 

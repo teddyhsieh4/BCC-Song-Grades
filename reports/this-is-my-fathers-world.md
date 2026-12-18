@@ -59,7 +59,7 @@ The first two stanzas look at creation: nature sings, His hand wrought the wonde
 
 ## Lines you cannot cut
 
-“That though the wrong seems oft so strong, / God is the ruler yet” and “Jesus who died shall be satisfied, / And earth and heaven be one” carry the gospel and the hope. If the band drops the third stanza, Christ is never named and the hymn would grade Acceptable with notes.
+“That though the wrong seems oft so strong, / God is the ruler yet” and “Jesus who died shall be satisfied, / And earth and heaven be one” state the gospel and the hope. If the band drops the third stanza, Christ is never named and the hymn would grade Acceptable with notes.
 
 ---
 
@@ -104,7 +104,7 @@ A nature-loving theist could sing the first two stanzas unchanged. The third sta
 
 ## Theological Accuracy and Biblical Fidelity: 4
 
-The title line rests on Psalm 24:1, and creation declaring its Maker's praise is Psalm 19:1–4 and Psalm 148. His hand working the wonders is Psalm 104. “God is the ruler yet” is Psalm 103:19, and “Jesus who died shall be satisfied” is Isaiah 53:11, where the Servant sees the fruit of His anguish and is satisfied. Earth and heaven made one is Ephesians 1:10 and Revelation 21:1–3. Those are real ties. The score is 4 because the creation stanzas lean on sense impressions (hearing Him pass, His speaking everywhere) that Scripture gives to creation's general witness rather than to His voice.
+The title line rests on Psalm 24:1, and creation declaring its Maker's praise is Psalm 19:1–4 and Psalm 148. His hand working the wonders is Psalm 104. “God is the ruler yet” is Psalm 103:19, and “Jesus who died shall be satisfied” is Isaiah 53:11, where the Servant sees the fruit of His anguish and is satisfied. Earth and heaven made one is Ephesians 1:10 and Revelation 21:1–3. Those are real ties. The score is 4 because the creation stanzas rely on sense impressions (hearing Him pass, His speaking everywhere) that Scripture gives to creation's general witness rather than to His voice.
 
 ---
 

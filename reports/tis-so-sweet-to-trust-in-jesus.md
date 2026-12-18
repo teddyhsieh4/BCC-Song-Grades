@@ -155,7 +155,7 @@ The congregation never sings about the cross by name, Christ's death, His resurr
 
 ## Identification notes
 
-One hymn. Louisa M. R. Stead wrote the text in 1882 and William J. Kirkpatrick the tune the same year; both are public domain. Most hymnals print four stanzas. CCLI 22609 matches the catalog. Variants are in F and G.
+This is one hymn. Louisa M. R. Stead wrote the text in 1882 and William J. Kirkpatrick the tune the same year; both are public domain. Most hymnals print four stanzas. CCLI 22609 matches the catalog. Variants are in F and G.
 
 ---
 

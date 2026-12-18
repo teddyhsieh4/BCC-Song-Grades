@@ -116,7 +116,7 @@ Jesus is named and called the foundation. The song never says why He is a founda
 
 ## Objectivity vs. Subjectivity: 3
 
-Every line is in the first person, but the claims are about Jesus and the Word rather than about the singer's feelings. The repeated “of this I'm sure” lines lean on the singer's confidence more than on what God has done.
+Every line is in the first person, but the claims are about Jesus and the Word rather than about the singer's feelings. The repeated “of this I'm sure” lines rest on the singer's confidence more than on what God has done.
 
 ---
 

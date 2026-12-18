@@ -137,13 +137,13 @@ The song is short, but it holds His holiness, power, and mercy together.
 
 ## Congregational Usefulness and Clarity: 4
 
-The song is short and easy to learn, and the titles are clear. A congregation that sings it learns that Christ is the I AM, the spotless Lamb, and the Son of God, and that His name brings mercy. It is too short to carry a set on its own.
+The song is short and easy to learn, and the titles are clear. A congregation that sings it learns that Christ is the I AM, the spotless Lamb, and the Son of God, and that His name brings mercy. It is too short to stand as the main song of a set.
 
 ---
 
 ## Tone
 
-The tone is reverent and quiet. Nothing in it is casual.
+The tone is reverent and quiet.
 
 ---
 

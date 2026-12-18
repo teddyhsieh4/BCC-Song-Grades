@@ -19,7 +19,7 @@
 
 ## Thesis
 
-God answered the singer's cry in the dark with mercy, bore his weakness and shame, and called him out. The One who came down from heaven in innocent perfection gave His life for us, and the cross has changed us. There has never been a God like this, and His love is great.
+God answered the singer's cry in the dark with mercy, bore the singer's weakness and shame, and called the singer out. The One who came down from heaven in innocent perfection gave His life for us, and the cross has changed us. There has never been a God like this, and His love is great.
 
 ---
 
@@ -59,7 +59,7 @@ The first two verses tell the rescue in the singer's terms: darkness, a cry, mer
 
 ## Lines you cannot cut
 
-“From the heights of heaven You stepped down to earth / Innocent perfection gave Your life for us” carries the whole gospel content of the song. If the band skips the pre-chorus after the second verse or runs the bridge in its place, the song is left with mercy, kindness, and a love that is great without saying what it did. “We have been changed by the pow'r of the cross” is the only mention of the cross.
+“From the heights of heaven You stepped down to earth / Innocent perfection gave Your life for us” holds the whole gospel content of the song. If the band skips the pre-chorus after the second verse or runs the bridge in its place, the song is left with mercy, kindness, and a love that is great without saying what it did. “We have been changed by the pow'r of the cross” is the only mention of the cross.
 
 ---
 
@@ -104,7 +104,7 @@ Not all of it. Someone outside the faith could sing the first two verses and the
 
 ## Theological Accuracy and Biblical Fidelity: 4
 
-The pre-chorus is accurate. “From the heights of heaven You stepped down to earth” is John 6:38, which the publishers list, and the sinless One giving His life for us is 1 Peter 3:18 and 2 Corinthians 5:21. “Into darkness Your mercy came” fits Colossians 1:13 and 1 Peter 2:9. The bridge, “There has never been, there will never be / A God like You,” is Isaiah 46:9. It loses a point because the verses lean on pictures such as “fields of grace” and on the singer calling out first, which leaves God's initiative in the rescue unclear.
+The pre-chorus is accurate. “From the heights of heaven You stepped down to earth” is John 6:38, which the publishers list, and the sinless One giving His life for us is 1 Peter 3:18 and 2 Corinthians 5:21. “Into darkness Your mercy came” fits Colossians 1:13 and 1 Peter 2:9. The bridge, “There has never been, there will never be / A God like You,” is Isaiah 46:9. It loses a point because the verses rely on pictures such as “fields of grace” and on the singer calling out first, which leaves God's initiative in the rescue unclear.
 
 ---
 
@@ -122,7 +122,7 @@ The pre-chorus and the bridge declare things about God. The verses tell the sing
 
 ## Description of God’s Character: 3
 
-God is merciful, kind, loving, and without equal, and He is innocent perfection come down from heaven. The song gives nothing of His holiness, justice, power over creation, or sovereignty, and love carries almost all the weight.
+God is merciful, kind, loving, and without equal, and He is innocent perfection come down from heaven. The song gives nothing of His holiness, justice, power over creation, or sovereignty, and love is almost the only attribute named.
 
 ---
 

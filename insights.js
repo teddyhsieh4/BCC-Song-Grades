@@ -68,6 +68,13 @@ async function init() {
   set("n-sum", d.timesLoggedSum);
   set("n-asof", d.asOf);
   set("n-notgraded", d.notGraded);
+  /* With every song graded, the "Not yet graded" box would only show 0.
+     Hide it, and let the other three boxes fill the row, until a song is ungraded again. */
+  const allGraded = !d.notGraded;
+  const notGradedBox = document.getElementById("stat-notgraded");
+  if (notGradedBox) notGradedBox.hidden = allGraded;
+  const statsRow = document.getElementById("ins-stats");
+  if (statsRow) statsRow.classList.toggle("stats-3", allGraded);
   const labelClass = (name) => {
     const meta = typeof BCC_GRADES !== "undefined" && BCC_GRADES.LABEL_META ? BCC_GRADES.LABEL_META[name] : null;
     return meta ? meta.cls : "";
@@ -89,6 +96,9 @@ async function init() {
   set("n-logged-notgraded", d.loggedNotGraded);
   set("n-logged-all", allLogs);
   set("n-logged-notgraded-pct", allLogs ? `${Math.round((d.loggedNotGraded / allLogs) * 100)}%` : "0%");
+  /* The note about ungraded songs only makes sense while some are ungraded. */
+  const notGradedNote = document.getElementById("logged-notgraded-note");
+  if (notGradedNote) notGradedNote.hidden = !d.loggedNotGraded;
 }
 
 /* One grade chart, two counts. Both are drawn on load; the switch shows one. */

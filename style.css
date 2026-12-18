@@ -72,6 +72,7 @@ h1 em { font-style: normal; color: var(--navy); font-weight: 650; }
 .lede { color: var(--muted); max-width: 38rem; margin: 0; font-size: 1.05rem; }
 hr.ornament { border: 0; height: 3px; background: var(--gold); width: 3rem; margin: 1.2rem 0 0; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; margin: 1.6rem 0 1.3rem; }
+.stats.stats-3 { grid-template-columns: repeat(3, 1fr); }
 .stat { text-align: left; padding: 0.85rem 0.95rem; background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; }
 .stat b { display: block; font-size: 1.55rem; font-weight: 650; color: var(--navy); }
 .stat span { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; }

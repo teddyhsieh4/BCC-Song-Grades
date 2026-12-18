@@ -1,6 +1,6 @@
 # Matthew 11 (Come Unto Me)
 
-**Source:** the chord chart of Wes Terasaki's song on GuitarTabsExplorer, read 17 Dec 2026, checked against the catalog note that Teddy supplied the church chart. The grade covers the chorus and three verses. No publisher page or CCLI listing was found.
+**Source:** the chord chart of Wes Terasaki's song on GuitarTabsExplorer, read 17 Dec 2026, checked against the catalog note that Teddy supplied the church chart. The grade covers the chorus and three verses; Teddy confirmed on 17 Dec 2026 that the church sings all three. No publisher page or CCLI listing was found.
 
 - **Slug:** matthew-11
 - **Catalog ID:** matthew-11
@@ -155,7 +155,7 @@ The congregation never names sin, the cross, forgiveness, the resurrection, repe
 
 ## Identification notes
 
-This is one song by Wes Terasaki. No CCLI number has been found online, so the catalog field stays blank and the row stays at Medium confidence. The chart read online has three verses; if the church chart has fewer, the grade should be checked against it.
+This is one song by Wes Terasaki. No CCLI number has been found online, so the catalog field stays blank and the row stays at Medium confidence. The chart read online has three verses, and Teddy confirmed the church sings all three.
 
 ---
 

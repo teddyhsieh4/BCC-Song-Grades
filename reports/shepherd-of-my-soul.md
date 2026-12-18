@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Chorus
 - **Era:** 1980–1989
-- **CCLI:** not on file
+- **CCLI:** 24054
 - **Times logged (2018–Dec 2026):** 1
 - **Years seen:** 2021 (at least one year in this window)
 - **Setlist variants:** Shepherd of My Soul (D)
@@ -170,7 +170,7 @@ The congregation never names Christ, the cross, sin, grace, the resurrection, th
 
 ## Identification notes
 
-This is Nystrom's 1986 chorus. No CCLI number is on file, and none is added here.
+This is Nystrom's 1986 chorus. CCLI 24054, as on SongSelect.
 
 ---
 

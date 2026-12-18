@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** 1900–1969
-- **CCLI:** 3165450
+- **CCLI:** 84733
 - **Times logged (2018–Dec 2026):** 1
 - **Years seen:** 2025 (at least one year in this window)
 - **Setlist variants:** This Is My Father's World
@@ -155,7 +155,7 @@ The congregation never names its sin, forgiveness, substitution, the resurrectio
 
 ## Identification notes
 
-This is the Babcock hymn. Some hymnals use a different third stanza that does not name Jesus; the church sings the stanza that does. Catalog CCLI 3165450 was not contradicted by any source read.
+This is the Babcock hymn. Some hymnals use a different third stanza that does not name Jesus; the church sings the stanza that does. CCLI 84733, as on SongSelect (Terra Beata).
 
 ---
 

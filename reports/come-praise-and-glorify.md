@@ -1,6 +1,6 @@
 # Come Praise and Glorify
 
-**Source:** published Sovereign Grace text (sovereigngracemusic.com; SongSelect CCLI 6167664). Read 2026-11-18. Catalog row lists CCLI 5886875; SongSelect number used below.
+**Source:** published Sovereign Grace text (sovereigngracemusic.com; SongSelect CCLI 6167664). Read 2026-11-18.
 
 - **Slug:** `come-praise-and-glorify`
 - **Catalog ID:** (row in Song Catalog)
@@ -183,7 +183,7 @@ The congregation never names the cross as blood or Calvary, never says wrath, bu
 
 ## Identification notes
 
-This is Tim Chester / Bob Kauflin, 2011, CCLI 6167664, from Sovereign Grace. The catalog row lists CCLI 5886875. SongSelect and the Sovereign Grace site use 6167664. Update the catalog row to the SongSelect number. Keys on file include A and A#.
+This is Tim Chester / Bob Kauflin, 2011, CCLI 6167664, from Sovereign Grace. Keys on file include A and A#.
 
 ---
 

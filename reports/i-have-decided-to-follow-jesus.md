@@ -39,7 +39,7 @@ The lyric is reaching for a life that follows Jesus, leaves the world, and keeps
 
 **Jesus, I My Cross Have Taken** (Henry F. Lyte, hymn, CCLI 3874967). Logged 6 times across at least four years (2023, 2024, 2025, 2026). The singer takes up the cross and leaves all else, and the hymn goes on with the Savior who keeps the singer.
 
-**Come Thou Fount of Every Blessing** (Robert Robinson, hymn, CCLI 3199992). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The singer is prone to wander and asks to be bound to the God who sought the singer.
+**Come Thou Fount of Every Blessing** (Robert Robinson, hymn, CCLI 6578947). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The singer is prone to wander and asks to be bound to the God who sought the singer.
 
 **In Christ Alone** (Keith Getty / Stuart Townend, Getty, CCLI 3350395). Logged 8 times across at least four years (2023, 2024, 2025, 2026). Following Christ is standing in him, and the song tells the cross, the wrath he bore, and the resurrection.
 

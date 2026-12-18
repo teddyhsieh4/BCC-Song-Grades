@@ -1,6 +1,6 @@
 # I Stand Amazed (How Marvelous)
 
-**Source:** public-domain text of Charles H. Gabriel (1905). Catalog lists CCLI 3462040; traditional sources list 25297. The church generally sings the original/traditional text, not the Tomlin arrangement. Read 2026-11-18.
+**Source:** public-domain text of Charles H. Gabriel (1905). CCLI 25297 (SongSelect). The church generally sings the original/traditional text, not the Tomlin arrangement. Read 2026-11-18.
 
 - **Slug:** `i-stand-amazed-how-marvelous`
 - **Catalog ID:** (row in Song Catalog)
@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file (original text)
 - **Family:** Hymn
 - **Era:** 1900–1969
-- **CCLI:** 3462040 (catalog); 25297 (traditional)
+- **CCLI:** 25297
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2023, 2024, 2025, 2026
 - **Setlist variants:** I stand amazed; I Stand Amazed; I Stand Amazed (F); I stand amazed (F)
@@ -184,7 +184,7 @@ The congregation never names the Father or the Spirit, the burial, or the resurr
 
 ## Identification notes
 
-This is Charles H. Gabriel, 1905. Catalog lists CCLI 3462040; traditional sources list 25297. The church generally sings the original text, not the Tomlin arrangement. Public domain text. Confirm the CCLI in SongSelect before the next catalog pass. The catalog row matches the published text. Keys on file include F.
+This is Charles H. Gabriel, 1905. CCLI 25297, as on SongSelect (I Stand Amazed, My Saviour's Love). The church generally sings the original text, not the Tomlin arrangement. Public domain text. The catalog row matches the published text. Keys on file include F.
 
 ---
 

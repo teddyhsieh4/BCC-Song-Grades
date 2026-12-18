@@ -41,7 +41,7 @@ The song wants to sing that God's grace reaches the singer at every point, from 
 
 - **Grace Alone** (Dustin Kensrue, Modern, CCLI 7004659, graded Excellent / Prefer). Logged 22 times. It follows grace from before the foundation of the world to the new birth, with the Father, the Son, and the Spirit each at work and the debt paid by Christ's blood.
 - **Grace** (Niki Shepherd / Jonny Robinson / Rich Thompson, CityAlight, CCLI 7073330, graded Excellent / Prefer). Logged 11 times. It says grace leads the sinner home from death to life by blood and not by merit, and reaches every tribe and nation.
-- **The Love of God** (Frederick M. Lehman, hymn, CCLI 18409, graded Excellent / Prefer). Logged 17 times. It sings the love that reaches the whole race, with God giving His Son and pardoning sin.
+- **The Love of God** (Frederick M. Lehman, hymn, CCLI 18448, graded Excellent / Prefer). Logged 17 times. It sings the love that reaches the whole race, with God giving His Son and pardoning sin.
 
 **Not yet logged**
 

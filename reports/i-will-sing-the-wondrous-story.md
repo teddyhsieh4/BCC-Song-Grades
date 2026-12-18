@@ -1,6 +1,6 @@
 # I Will Sing the Wondrous Story
 
-**Source:** published public-domain text of Francis H. Rowley's hymn (1886), from Hymnary.org's representative text and the *Baptist Hymnal* (1991, 2008). Lyrics read 28 Nov 2026. The grade covers the five stanzas and the refrain. CCLI 29418 is the catalog number and was not confirmed in this pass.
+**Source:** published public-domain text of Francis H. Rowley's hymn (1886), from Hymnary.org's representative text and the *Baptist Hymnal* (1991, 2008). Lyrics read 28 Nov 2026. The grade covers the five stanzas and the refrain. CCLI 47062 (SongSelect).
 
 - **Slug:** i-will-sing-the-wondrous-story
 - **Catalog ID:** i-will-sing-the-wondrous-story
@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
-- **CCLI:** 29418
+- **CCLI:** 47062
 - **Times logged (2023–Sept 2026):** 1
 - **Years seen:** 2023 (at least one year in this window)
 - **Setlist variants:** I will sing the wonderous story
@@ -155,7 +155,7 @@ The congregation never names sin as guilt, the resurrection, Christ's reign, God
 
 ## Identification notes
 
-One hymn. The church sings the original Rowley / Bilhorn hymn. The church sings stanza 2 as "Threw His loving arms around me, / Drew me back into His way." A 1937 British revision changes it to "Raised me up and gently led me / Back into the narrow way" and rewords stanza 5. That revision has its own CCLI number (2645726) and is the version heard on the Robin Mark and Stuart Townend recordings. It is not the text graded here. The setlist spelling "wonderous" is a typo. Keys are not on file. CCLI 29418 needs a SongSelect check. The other numbers found online for this title belong to newer settings.
+One hymn. The church sings the original Rowley / Bilhorn hymn. The church sings stanza 2 as "Threw His loving arms around me, / Drew me back into His way." A 1937 British revision changes it to "Raised me up and gently led me / Back into the narrow way" and rewords stanza 5. That revision has its own CCLI number (2645726) and is the version heard on the Robin Mark and Stuart Townend recordings. It is not the text graded here. The setlist spelling "wonderous" is a typo. Keys are not on file. CCLI 47062, as on SongSelect (Wondrous Story). The other numbers found online for this title belong to newer settings.
 
 ---
 

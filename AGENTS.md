@@ -38,12 +38,14 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `rubric.html` | Human-readable rubric |
 | `insights.html` | Insights in four tabs (Overview, What we sing, Over time, Where songs come from): highlights, grade mix, rotation, setlist history, family / era, and writer charts |
 | `song.html` | One song. Reads `?id=` from `songs.json` |
+| `ccli.html` | How CCLI works: what the license covers, where the fee goes, and a chart of which publishers BCC's reports point to |
 | `style.css` | Navy bulletin theme |
 | `gate.js` | Client-side password. Hash only. Never commit the plaintext |
 | `theme.js` | Light / dark switch in the header |
 | `feedback.js` | "Feedback?" link in each page footer and its pop-up form. Sends notes to the Apps Script web app named in `FEEDBACK_URL`; the link stays hidden while that is empty |
 | `app.js` | Catalog search and song page |
 | `insights.js` | Insights charts |
+| `ccli.js` | CCLI page: old-hymns count and publisher chart from `songs.json` and `data/setlists.json` |
 | `lib/grades.js` | Shared labels, score range, and status values |
 | `songs.json` | Identified songs. Source of truth on the site for identity plus published grade pointers |
 | `insights.json` | Generated summary counts. Do not hand-edit |
@@ -81,6 +83,8 @@ Relative URLs must work under `/BCC-Song-Grades/`. There is a `<base href="/BCC-
 
 Identity fields come from the church Sheet plus the band chord sheets: title, writers, year written, arrangement year, CCLI, family, variants, setlist counts, years seen.
 
+`copyrightAdmin` comes from the copyright line on the song's SongSelect page: the publishers or administrators named there, as a string or a list of strings, or `Public domain`. Leave it out when nobody has looked the song up. Do not fill it from memory, the writers field, or a guess.
+
 Era goes by the approximate year the words were written, not the arrangement. A translated or versified older text goes by the date of the original text (for example Praise to the Lord at 1680, All Creatures, Be Thou My Vision), unless the English is largely a new text, as with How Great Thou Art (Hine 1949, who wrote stanzas 3 and 4 himself). Ask Teddy before adding a new era.
 
 Grade fields come from the approved report: the five scores, overall label, lyric quotes, Scripture references, setlist notes, rubric version, grade date.
@@ -99,6 +103,7 @@ An export from the Sheet must not overwrite grade fields. A grade must not inven
 - The church chord sheet is preferred for identifying which text we grade. When no chart is on file, a confirmed published text of the same setting (CCLI + writers) is enough. Web lyrics may inform a draft only when CCLI and setting are already confirmed.
 - Do not put full copyrighted lyrics in the repo. Song pages and footers should keep saying so: CCLI does not cover a lyrics dump on this site; reports quote short lines only.
 - Do not invent CCLI numbers.
+- `copyrightAdmin` feeds the CCLI page chart and the CCLI royalties line on song pages only. The Avoid check still goes by the credit lines in `data/banned-ministries.json`, not by this field.
 - Hillsong, Elevation, and Bethel songs are never used. Do not add them.
 
 Published grades: a growing share of the catalog has an approved report. `insights.json` carries the current count (`graded`). A song without an approved report says so on its page.

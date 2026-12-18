@@ -479,11 +479,24 @@ function renderReport(md) {
   return { html: top + more, intro };
 }
 
+/* Song details: who CCLI credits when churches report this song (copyrightAdmin in songs.json,
+   from the SongSelect copyright line). Hidden until the field is filled. See ccli.html. */
+function royaltyRow(s) {
+  const raw = s.copyrightAdmin;
+  const list = (Array.isArray(raw) ? raw : raw == null ? [] : [raw]).map((x) => String(x).trim()).filter(Boolean);
+  if (!list.length) return "";
+  const body = list.length === 1 && list[0] === "Public domain"
+    ? "Public domain. No CCLI royalties are paid on it."
+    : `When churches report this song, CCLI credits its royalties to ${esc(list.join(" and "))}.`;
+  return `<div class="idwide"><dt>CCLI royalties</dt><dd>${body} <a href="ccli.html">How CCLI works</a></dd></div>`;
+}
+
 function songDetails(s, reportIntro) {
   return detailsBlock("Song details", `
     <dl class="idgrid">
       <div><dt>Year written</dt><dd>${esc(s.year || "None on file")}</dd></div>
       <div><dt>CCLI</dt><dd>${s.ccli ? esc(s.ccli) : "None on file"}</dd></div>
+      ${royaltyRow(s)}
       <div><dt>Times logged (2018–Dec 2026)</dt><dd>${s.timesLogged}</dd></div>
       <div><dt>Years seen</dt><dd>${esc(s.yearsSeen || "None on file")}</dd></div>
     </dl>
@@ -595,6 +608,7 @@ async function initSong() {
       <dl class="idgrid">
         <div><dt>Year written</dt><dd>${esc(s.year || "None on file")}</dd></div>
         <div><dt>CCLI</dt><dd>${s.ccli ? esc(s.ccli) : "None on file"}</dd></div>
+        ${royaltyRow(s)}
         <div><dt>Times logged (2018–Dec 2026)</dt><dd>${s.timesLogged}</dd></div>
         <div><dt>Years seen</dt><dd>${esc(s.yearsSeen || "None on file")}</dd></div>
       </dl>

@@ -159,6 +159,7 @@ article.page h1, article.page .lede { text-align: left; margin-left: 0; }
 .idgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem 1.4rem; margin: 1.4rem 0 1.8rem; font-size: 0.98rem; }
 .idgrid dt { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.4rem; }
 .idgrid dd { margin: 0; }
+.idgrid .idwide { grid-column: 1 / -1; }
 .chart { margin: 1.6rem 0 2.2rem; }
 .chart-note { color: var(--muted); font-size: 0.92rem; margin: -0.4rem 0 0; }
 .chart-note + .chart { margin-top: 1rem; }
@@ -752,6 +753,32 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   header.site nav a { padding: 0.6rem 0.28rem 0.45rem; font-size: 0.88rem; }
 }
 
+/* How CCLI Works page (ccli.html) */
+.ccli .asof { color: var(--muted); font-size: 0.92rem; margin-top: -0.2rem; }
+.ccli a.cite { font-size: 0.82em; white-space: nowrap; }
+.prose .fee-table { max-width: 34rem; }
+.prose .fee-table tbody th { font-weight: 600; background: none; color: var(--ink); }
+.ccli-flow { margin: 1.2rem 0 1.4rem; max-width: 44rem; }
+.ccli-flow svg { display: block; width: 100%; max-width: 22rem; height: auto; }
+.ccli-flow figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 0.6rem; }
+.flow-box { fill: var(--paper); stroke: var(--navy); stroke-width: 1.2; }
+.flow-bcc { fill: var(--tint); stroke: var(--gold); stroke-width: 2.5; }
+.flow-label { fill: var(--ink); font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 600; text-anchor: middle; }
+.flow-strong { font-size: 14px; }
+.flow-small { fill: var(--muted); font-size: 12px; font-weight: 400; }
+.flow-line { stroke: var(--muted); stroke-width: 1.5; }
+.flow-head { fill: var(--muted); }
+.prose ol.sources li { font-size: 0.95rem; margin: 0.35rem 0; overflow-wrap: anywhere; }
+.src-kind { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+.src-kind::before { content: "\00b7  "; }
+.meter > i.pub-tail { background: #9aa6b5; }
+.pub-songs { margin: 0 0 2rem; max-width: 44rem; }
+.pub-songs > summary { cursor: pointer; color: var(--blue); font-weight: 600; min-height: 2.75rem; display: flex; align-items: center; }
+.prose ul.pub-list { margin: 0.2rem 0 0.6rem; }
+.prose ul.pub-list li { font-size: 0.95rem; }
+.pub-also { color: var(--muted); font-size: 0.88rem; }
+.ccli .note p { margin: 0.4rem 0; }
+
 /* Button looks: a light wash on hover (pointer devices only, so phones do not keep it after a tap),
    a darker wash while pressed, and a faded look when a button is unavailable. */
 @media (hover: hover) {
@@ -807,6 +834,7 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   html[data-theme="dark"] .meter > i.weak { background: var(--g-weak); }
   html[data-theme="dark"] .meter > i.avoid { background: var(--g-avoid); }
   html[data-theme="dark"] .meter > i.cat { background: var(--blue); }
+  html[data-theme="dark"] .meter > i.pub-tail { background: #5c6777; }
   html[data-theme="dark"] .xg-cell { background: rgba(106, 169, 224, calc(var(--xg-a, 0.1) * 0.85)); }
   html[data-theme="dark"] .xg-cell.zero { background: none; }
   html[data-theme="dark"] .badge.cg-xmas { color: #cfdcec; background: none; border-color: #3a4757; }

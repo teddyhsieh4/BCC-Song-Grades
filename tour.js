@@ -268,6 +268,8 @@
   }
 
   // The fourth stop points at a song, so wait (briefly) for the list to draw.
+  // The list counts as drawn once it holds anything: songs, or the "No songs
+  // match" or load-error line (then the song stop is left out).
   // Only the newest wait goes ahead: a later call (such as the footer link)
   // cancels an earlier one, so the tour or welcome never opens twice.
   var waitTicket = 0;
@@ -276,7 +278,8 @@
     var tries = 0;
     (function check() {
       if (ticket !== waitTicket) return;
-      if (document.querySelector("#results .row") || tries++ > 40) fn();
+      var list = document.getElementById("results");
+      if ((list && list.firstElementChild) || tries++ > 40) fn();
       else setTimeout(check, 100);
     })();
   }

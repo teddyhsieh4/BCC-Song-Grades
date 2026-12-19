@@ -541,6 +541,51 @@ html:not(.unlocked) .fb-line { display: none; }
   padding: 0.55rem 1.3rem; min-height: 2.5rem; cursor: pointer;
 }
 .fb-done .linkbtn { margin-top: 0.4rem; }
+/* First-visit tour, added by tour.js. The welcome box uses the .dialog box above. */
+.tour-line { margin: 0; }
+html:not(.unlocked) .tour-line, html:not(.unlocked) .tour-nudge, html:not(.unlocked) .tour-layer { display: none; }
+.tour-replay { display: inline-block; padding: 0.5rem 0; min-height: 2.75rem; }
+.tour-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1rem; }
+.tour-next {
+  font: inherit; font-weight: 650; background: #2a6fa8; color: #fff; border: 0; border-radius: 6px;
+  padding: 0.55rem 1.3rem; min-height: 2.5rem; cursor: pointer;
+  display: inline-flex; align-items: center; text-decoration: none;
+}
+.tour-next:hover { text-decoration: none; color: #fff; }
+.tour-actions .linkbtn[hidden] { display: none; }
+.tour-skip { margin-left: auto; }
+/* The layer catches taps so the page stays still; the hole's wide shadow dims everything around the spot. */
+.tour-layer { position: fixed; inset: 0; z-index: 45; }
+.tour-hole {
+  position: fixed; border-radius: 8px; pointer-events: none;
+  box-shadow: 0 0 0 3px #d4af37, 0 0 0 9999px rgba(18, 28, 42, 0.55);
+}
+.tour-pop {
+  position: fixed; width: min(23rem, calc(100vw - 1.5rem));
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 10px;
+  box-shadow: 0 18px 40px rgba(18, 28, 42, 0.25);
+  padding: 1rem 1.1rem 1.1rem; outline: none;
+}
+.tour-pop h2 { margin: 0.1rem 0 0.35rem; font-size: 1.15rem; color: var(--navy); }
+.tour-pop p { margin: 0; }
+.tour-pop .tour-count { color: var(--muted); font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.tour-pop .tour-actions { margin-top: 0.9rem; }
+/* Phones: the tour box sits at the bottom of the screen, full width. */
+.tour-pop.tour-sheet { left: 0.75rem; right: 0.75rem; bottom: 0.75rem; top: auto; width: auto; }
+/* "New here?" line on a first visit to any page but the Catalog. */
+.tour-nudge {
+  position: fixed; left: 0.75rem; right: 0.75rem; bottom: 0.75rem; z-index: 30;
+  max-width: 40rem; margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--rule); border-left: 4px solid #d4af37; border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(18, 28, 42, 0.18);
+  padding: 0.7rem 0.9rem;
+}
+.tour-nudge p { margin: 0; font-weight: 650; color: var(--navy); }
+.tour-nudge .tour-actions { margin: 0; }
+body.nudging { padding-bottom: 7rem; }
 footer { max-width: 980px; margin: 2.5rem auto 0; padding: 1.2rem 1.25rem 2rem; color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--rule); }
 #gate {
   position: fixed; inset: 0; background: var(--navy); z-index: 50;
@@ -785,12 +830,12 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   .linkbtn:enabled:hover, .show-all:enabled:hover, .xg-close:enabled:hover,
   .mix-switch button:enabled:not([aria-pressed="true"]):hover { background: var(--tint); }
   #gate button:enabled:hover { background: #235d8d; }
-  .fb-send:enabled:hover { background: #235d8d; }
+  .fb-send:enabled:hover, .tour-next:hover { background: #235d8d; }
 }
 .linkbtn:enabled:active, .show-all:enabled:active, .xg-close:enabled:active, .dialog-close:active,
 .mix-switch button:enabled:not([aria-pressed="true"]):active { background: var(--press); }
 #gate button:enabled:active { background: #1d4e77; }
-.fb-send:enabled:active { background: #1d4e77; }
+.fb-send:enabled:active, .tour-next:active { background: #1d4e77; }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 
 /* Dark mode. The early script in each page's <head> sets data-theme on <html>:
@@ -857,7 +902,7 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   @page { margin: 1.6cm; }
   html, body { background: #fff !important; color: #000; }
   body { font-size: 11pt; }
-  header.site, footer, #gate, .crumb, .back-link, .prevnext, .pn-count, #toggle-all, .filters, .jump, .reset-filters { display: none !important; }
+  .tour-layer, .tour-nudge, .tour-welcome, header.site, footer, #gate, .crumb, .back-link, .prevnext, .pn-count, #toggle-all, .filters, .jump, .reset-filters { display: none !important; }
   .chart a.barline .label { color: inherit; text-decoration: none; }
   .wrap { max-width: none; padding: 0; }
   article.page { padding-top: 0; }

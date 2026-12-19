@@ -13,6 +13,7 @@ const JS_FILES = [
   "gate.js",
   "theme.js",
   "feedback.js",
+  "tour.js",
   "ccli.js"
 ];
 

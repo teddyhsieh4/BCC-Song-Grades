@@ -625,17 +625,24 @@ footer { max-width: 980px; margin: 2.5rem auto 0; padding: 1.2rem 1.25rem 2rem; 
 .reset-filters { flex: none; white-space: nowrap; }
 .reset-filters[hidden] { display: none !important; }
 
-/* Home page: search first. Songs show only after a search, filter, or sort.
-   The full list lives on its own page, Songs (songs.html). */
-.home .hero { padding-bottom: 0.4rem; }
-.home .controls .search-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.home .controls .search-row input { grid-column: 1 / -1; font-size: 1.1rem; padding: 0.8rem 0.95rem; }
-.home-facts { color: var(--muted); font-size: 0.95rem; margin: 0.8rem 0 0.4rem; }
-.home-facts a { white-space: nowrap; font-weight: 600; }
-.home-facts[hidden], .count-line[hidden] { display: none !important; }
+/* Catalog: the list waits behind Show all songs until someone taps it, searches, or filters.
+   The sort menu shows only while a list is showing. */
+.search-row [hidden], .catalog-toggle[hidden] { display: none !important; }
 .list.catalog:empty { display: none; }
-@media (max-width: 700px) {
-  .home .controls .search-row { grid-template-columns: 1fr 1fr; }
+.catalog-toggle {
+  flex: none; font: inherit; font-size: 0.95rem; font-weight: 600; white-space: nowrap;
+  min-height: 2.75rem; padding: 0.4rem 0.9rem; border-radius: 6px; cursor: pointer;
+  background: var(--paper); color: var(--blue); border: 1px solid var(--rule);
+}
+.catalog-toggle:hover { border-color: var(--blue); }
+.controls.list-off .count { display: none; }
+.controls.list-off .catalog-toggle {
+  flex: 1 1 auto; font-size: 1.05rem; font-weight: 650; padding: 0.75rem 1rem;
+  background: #2a6fa8; color: #fff; border-color: #2a6fa8;
+}
+.controls.list-off .catalog-toggle:hover { background: #235f91; border-color: #235f91; }
+@media (min-width: 701px) {
+  .controls.list-off .search-row { grid-template-columns: 2fr repeat(3, 1fr); }
 }
 
 /* Catalog rows: no number, title and grade on one line, one meta line */
@@ -792,6 +799,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
   .stat span { font-size: 0.7rem; letter-spacing: 0.02em; line-height: 1.25; display: block; }
   .controls .search-row { grid-template-columns: 1fr 1fr; gap: 0.4rem; }
   .controls .search-row input { grid-column: 1 / -1; }
+  .controls.list-off .search-row #status { grid-column: 1 / -1; }
   .controls .search-row select { padding: 0.45rem 0.5rem; font-size: 0.92rem; }
   .list.catalog .row { grid-template-columns: minmax(0, 1fr) auto; gap: 0.6rem; padding: 0.7rem 0.8rem; }
   .list.catalog .row .badge { grid-column: 2; justify-self: end; margin-top: 0.1rem; white-space: normal; text-align: center; max-width: 8.5rem; }
@@ -876,7 +884,7 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   html[data-theme="dark"] #gate button { background: #2a6fa8; }
   html[data-theme="dark"] header.site { box-shadow: 0 1px 0 #24466f; }
   /* Backgrounds follow --paper and --tint above. These boxes also switch to plain ink text in dark mode. */
-  html[data-theme="dark"] .stat, html[data-theme="dark"] .list, html[data-theme="dark"] .dialog, html[data-theme="dark"] .linkbtn, html[data-theme="dark"] .prevnext a, html[data-theme="dark"] .jump a,
+  html[data-theme="dark"] .stat, html[data-theme="dark"] .list, html[data-theme="dark"] .dialog, html[data-theme="dark"] .linkbtn, html[data-theme="dark"] .catalog-toggle, html[data-theme="dark"] .prevnext a, html[data-theme="dark"] .jump a,
   html[data-theme="dark"] input[type="search"], html[data-theme="dark"] input[type="password"], html[data-theme="dark"] select { color: var(--ink); }
   html[data-theme="dark"] textarea { background: var(--paper); color: var(--ink); }
   /* Kept as it looked before the color names: in dark mode the family and era grid headings carry the tint.
@@ -931,12 +939,4 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   .more-hide { display: revert !important; }
   .show-all-row, details.how > summary { display: none !important; }
   .how-body { border-left: 0; padding: 0; }
-}
-
-/* Phones: the five page links get their own row under the site name. */
-@media (max-width: 560px) {
-  header.site .bar { flex-wrap: wrap; row-gap: 0; padding-bottom: 0; }
-  header.site .theme-toggle { margin-left: auto; }
-  header.site nav { order: 3; flex: 1 0 100%; justify-content: space-between; }
-  header.site nav a { padding: 0.5rem 0.3rem 0.45rem; }
 }

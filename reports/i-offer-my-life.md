@@ -167,7 +167,7 @@ The congregation never names Jesus, sin, the cross, forgiveness, the resurrectio
 ## Setlist notes
 
 - **When it serves the sermon.** As a short response after a sermon on Romans 12:1–2, 1 Chronicles 29, stewardship, or a call to serve, and only when the message itself preached the mercies of God in Christ.
-- **Gaps the rest of the hour must cover.** Christ's death for sinners and the grace that makes an offering possible. Put a song that names the cross before it, such as *Jesus, Your Mercy* or *It Was Finished Upon That Cross*, so the people know why they are giving themselves away.
+- **Gaps the rest of the hour must cover.** Christ's death for sinners and the grace that makes an offering possible. Put a song that names the cross before it, such as *Jesus, Your Mercy* or *The Power of the Cross*, so the people know why they are giving themselves away.
 - **Diet sentence.** It adds a simple prayer of consecration that the room knows well. It adds nothing about Christ or the gospel, so it should be rare in a year's singing.
 - **What not to do.** Do not drop the bridge. Do not use it to open the service, where nothing has yet been said about God, or as an altar-call song. Do not loop the last chorus line ("Lord, I offer You my life") as a tag. Repeating the vow does not supply the reason the song leaves out.
 

@@ -177,7 +177,7 @@ The congregation never names Jesus, the cross, sin, forgiveness, or the resurrec
 This song is Weak. These notes are for the leader who still uses it now and then.
 
 - **When it serves the sermon.** After a sermon on Psalm 103, Psalm 146, or Lamentations 3:22–23, where the reasons have already been preached. Even then, the Sovereign Grace *Bless the Lord, O My Soul (Psalm 103)* does the same work better.
-- **Gaps the rest of the hour must cover.** Everything in the gospel. Put it only after the Scripture reading and a song that names Christ and the cross, such as *It Was Finished Upon That Cross* or *Jesus, Thank You*.
+- **Gaps the rest of the hour must cover.** Everything in the gospel. Put it only after the Scripture reading and a song that names Christ and the cross, such as *In Christ Alone* or *Jesus, Thank You*.
 - **Diet sentence.** It adds a short, warm resolve to praise God for life. It adds no gospel, so its place in the rotation should shrink.
 - **What not to do.** Do not use it as the Psalm 103 song in a service on that psalm. Do not open with it before anything has been said about Christ. Do not repeat the chorus at length, since it is the part that teaches least.
 

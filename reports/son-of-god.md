@@ -149,7 +149,7 @@ The congregation never says that he was crucified, buried, and raised, never nam
 ## Setlist notes
 
 - **When it serves the sermon.** Colossians 1, the blood, or the return, with the lamb line and the fourth verse left in. John 14:3 and 1 Peter 1:19 sit near those lines.
-- **Gaps the rest of the hour must cover.** The cross in plain words, and the resurrection. Pair it with *It Was Finished Upon That Cross* (logged 11 times) or *Hallelujah, What a Savior* (logged 6 times) so the blood is not left inside an altar of love.
+- **Gaps the rest of the hour must cover.** The cross in plain words, and the resurrection. Pair it with *Hallelujah, What a Savior* (logged 6 times) so the blood is not left inside an altar of love.
 - **Diet sentence.** Four times in at least four years, it adds a creator, a lamb, and a return. It never adds the empty tomb.
 - **What not to do.** Do not loop the chorus and the bridge and drop verse 2 and verse 4. Do not let “altar of love” replace “freedom's in Your blood.”
 

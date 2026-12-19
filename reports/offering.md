@@ -162,7 +162,7 @@ The congregation never names its own sin, never sings the cross or Christ's deat
 ## Setlist notes
 
 - **When it serves the sermon.** After a sermon on Hebrews 10:19–22, Hebrews 4:14–16, Isaiah 6, Psalm 24, or Revelation 4–5, where approaching a holy God by the blood of Christ is the point. It also works after the Lord's Supper, when the blood has just been named at the table. At Christmas, the Christmas version fits a sermon on Matthew 2 or Luke 2, since its added verse tells of the wise men and shepherds coming to worship.
-- **Gaps the rest of the hour must cover.** Sin, the cross, and the resurrection. Put a song that tells the gospel story before it, such as *It Was Finished Upon That Cross* or *Before the Throne of God Above*, so the people know what "Your blood" means when they sing it.
+- **Gaps the rest of the hour must cover.** Sin, the cross, and the resurrection. Put a song that tells the gospel story before it, such as *Before the Throne of God Above* or *In Christ Alone*, so the people know what "Your blood" means when they sing it.
 - **Diet sentence.** It adds a short song of approach and worship that names the blood as the way in. It never adds the story of the cross or the empty tomb, so it should not be a weekly fixture.
 - **What not to do.** Do not drop the verse or sing the chorus only. Do not end on a long loop of "I bring an offering to You," which repeats the singer's act and leaves the blood line far behind. Do not open the service with it before anything has been said about the gospel.
 

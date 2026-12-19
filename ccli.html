@@ -73,8 +73,8 @@ try {
 
   <h2 id="pays-for">What the license pays for</h2>
   <p>US copyright law exempts performing a religious song during worship at a place of worship <a class="cite" href="ccli.html#src-1">[1]</a>. Singing in a service needs no license and costs nothing.</p>
-  <p>CCLI’s Church Copyright License covers copying: displaying and printing lyrics, recording live services, and making the church’s own arrangements and translations <a class="cite" href="ccli.html#src-2">[2]</a>. The same section of the law also mentions the “display of a work” during services <a class="cite" href="ccli.html#src-1">[1]</a>, while CCLI lists displaying lyrics among what its license covers. How those two fit together is a legal question this page does not try to answer.</p>
-  <p>The yearly fee is set by the size of the congregation. Two of CCLI’s US list prices:</p>
+  <p>CCLI’s <strong>Church Copyright License</strong> covers copying: displaying and printing lyrics, recording live services, and making the church’s own arrangements and translations <a class="cite" href="ccli.html#src-2">[2]</a>. Its <strong>Streaming License</strong> is an add-on that covers broadcasting or posting those live worship services online <a class="cite" href="ccli.html#src-2">[2]</a>. The same section of the law also mentions the “display of a work” during services <a class="cite" href="ccli.html#src-1">[1]</a>, while CCLI lists displaying lyrics among what its license covers. How those two fit together is a legal question this page does not try to answer.</p>
+  <p>The yearly fee for each is set by the size of the congregation. Two of CCLI’s US list prices:</p>
   <table class="fee-table">
     <thead><tr><th scope="col">Congregation size</th><th scope="col">Church Copyright License</th><th scope="col">Streaming License</th></tr></thead>
     <tbody>
@@ -136,11 +136,11 @@ try {
     <li><strong>Songwriter:</strong> the person who wrote the words or the music.</li>
     <li><strong>Publisher:</strong> the company that owns or manages a song’s copyright. CCLI pays publishers and administrators, and they pay the songwriters <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-10">[10]</a>. CCLI does not pay through ASCAP or BMI <a class="cite" href="ccli.html#src-10">[10]</a>.</li>
     <li><strong>Administrator:</strong> a company that receives CCLI’s payments for songs and passes the right amounts on to their publishers <a class="cite" href="ccli.html#src-10">[10]</a>.</li>
-    <li><strong>Record label:</strong> the company that releases recordings. Capitol Christian Music Group is both a label company (it owns the Hillsong Music label) and a large song administrator, which is why its name shows up so often <a class="cite" href="ccli.html#src-11">[11]</a>.</li>
+    <li><strong>Record label:</strong> the company that releases recordings. Capitol Christian Music Group is both a label company (it owns the Hillsong Music label) and a large song administrator <a class="cite" href="ccli.html#src-11">[11]</a>. Those are separate roles. When Capitol CMG administers a song by writers like Chris Tomlin, the Gettys, or Sovereign Grace, a report for that song credits its copyright owners through Capitol CMG, not Hillsong.</li>
   </ul>
 
   <h2 id="where">Where the money goes</h2>
-  <p>Because the pool is split by every church’s reports, a church’s fee is not tied to the songs that church sings. BCC does not use Hillsong songs. Many other churches do, and their reports send part of the shared pool to the companies behind those songs. This follows from how CCLI describes reporting and payouts <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-7">[7]</a>. CCLI does not put it in these words.</p>
+  <p>Because the pool is split by every church’s reports, a church’s fee is not tied to the songs that church sings. BCC avoids songs tied to Hillsong, Elevation, and Bethel. Many other churches sing them, and their reports send part of the shared pool to the companies behind those songs. This follows from how CCLI describes reporting and payouts <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-7">[7]</a>. CCLI does not put it in these words.</p>
   <div class="note">
     <p><strong>A made-up example.</strong> These numbers are invented to show how a pooled split works. Say a church pays $600 a year, and 3% of all the song reports CCLI receives in a payout period are for one publisher’s songs. Leaving CCLI’s costs aside, about 3% of that church’s $600, or $18, follows those reports to that publisher, even if the church never sang one of its songs. The real shares are confidential <a class="cite" href="ccli.html#src-8">[8]</a>.</p>
   </div>
@@ -157,6 +157,7 @@ try {
   <details class="how"><summary>How this is counted</summary><div class="how-body">
     <p>Each song counts once for each service day we sang it, from <code>data/setlists.json</code>. Planning Center also counts a song once a week, so a day is close to what a report would carry.</p>
     <p>The publisher or administrator comes from each song’s SongSelect copyright line. When a song lists more than one, each use is split evenly among them, since the real shares are not public. Publishers with a small share are grouped under Other.</p>
+    <p>Percentages are out of all setlist uses, including public-domain songs and songs with no CCLI number. Those tail bars do not receive CCLI payouts, so each paid publisher’s share of royalty-bearing reports is slightly higher than its share of all singing.</p>
     <p id="pub-foot"></p>
   </div></details>
   <div class="mix-switch" role="group" aria-label="Song uses over">
@@ -185,9 +186,9 @@ try {
   <h2 id="no-number">Songs with no CCLI number</h2>
   <p>A song can lack a CCLI number for different reasons, and each one means something different. Singing the song in a service is still exempt in every case <a class="cite" href="ccli.html#src-1">[1]</a>. The question is only about projecting, printing, or streaming it.</p>
   <ul>
-    <li><strong>Public domain.</strong> Music published in the US before 1931 is generally in the public domain, words and notes alike, and can be copied freely <a class="cite" href="ccli.html#src-19">[19]</a>. No royalties are paid on it.</li>
+    <li><strong>Public domain.</strong> Music published in the US before 1931 is generally in the public domain, words and notes alike, and can be copied freely <a class="cite" href="ccli.html#src-19">[19]</a> (1931 works enter the public domain on January 1, 2027). No royalties are paid on it.</li>
     <li><strong>Under copyright, but the owner is not with CCLI.</strong> An independent writer who never signed up is one example. A CCLI license does not cover copying the song, and CCLI suggests asking the owner for permission <a class="cite" href="ccli.html#src-16">[16]</a> <a class="cite" href="ccli.html#src-17">[17]</a>. Only songs covered by a CCLI license can be reported, so none of the pool reaches that writer, however often churches sing the song.</li>
-    <li><strong>Owner unknown.</strong> CCLI licenses do not cover it. Copying it is at the church’s own discretion, and an owner who turns up later can charge for past use <a class="cite" href="ccli.html#src-18">[18]</a>.</li>
+    <li><strong>Owner unknown.</strong> CCLI licenses do not cover it. Copying it is at the church’s own risk, and an owner who turns up later can charge for past use <a class="cite" href="ccli.html#src-18">[18]</a>.</li>
     <li><strong>Covered, but the number is missing in the planning software.</strong> Planning Center leaves the song out of its reports, so the church’s use is never counted <a class="cite" href="ccli.html#src-15">[15]</a>.</li>
   </ul>
   <div class="note" id="old-hymns">
@@ -201,13 +202,14 @@ try {
     <li><strong>Its own song list.</strong> Public-domain words and tunes need no license to copy <a class="cite" href="ccli.html#src-19">[19]</a>, though a modern arrangement of them may <a class="cite" href="ccli.html#src-20">[20]</a>.</li>
     <li><strong>Not where the fee goes.</strong> A church cannot steer its fee toward or away from any publisher. Payouts follow everyone’s reports <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-7">[7]</a>.</li>
   </ul>
+  <p><strong>What this means for our Avoid list.</strong> Dropping Hillsong, Elevation, and Bethel songs does not stop a pooled CCLI fee from reaching them through other churches’ reports. Our Avoid rule is about what we put in the congregation’s mouth, and about not adding BCC’s own report credits to those ministries.</p>
 
   <h2 id="faq">Questions</h2>
   <ul class="faq">
-    <li><strong>Does singing a song cost money?</strong> No. Singing in worship is exempt <a class="cite" href="ccli.html#src-1">[1]</a>.</li>
-    <li><strong>Can a church choose where its fee goes?</strong> No. Payouts follow reports <a class="cite" href="ccli.html#src-6">[6]</a>.</li>
-    <li><strong>Does a church have to report?</strong> Yes, when CCLI picks it, or all the time with auto-reporting <a class="cite" href="ccli.html#src-13">[13]</a>.</li>
-    <li><strong>Does CCLI say how much Hillsong receives?</strong> No. What each owner receives is confidential <a class="cite" href="ccli.html#src-8">[8]</a>.</li>
+    <li><strong>Why is Capitol CMG at the top of BCC’s chart if it owns the Hillsong Music label?</strong> Capitol CMG Publishing administers songs for many unrelated writers and houses, including Chris Tomlin, the Gettys, and Sovereign Grace. Reporting those songs credits their owners through Capitol CMG, not Hillsong <a class="cite" href="ccli.html#src-10">[10]</a> <a class="cite" href="ccli.html#src-11">[11]</a>.</li>
+    <li><strong>Does avoiding Hillsong, Elevation, and Bethel songs stop CCLI from paying them?</strong> No. Because CCLI pools fees and splits them by every church’s reports, other churches’ reports still direct part of the pool to those publishers <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-7">[7]</a>. Avoiding those songs keeps BCC’s own reports from adding to their share and keeps their texts out of our services.</li>
+    <li><strong>Why do Bethel or Hillsong names still appear in past setlist data?</strong> A few songs sung in earlier years were later flagged Avoid after checking their SongSelect copyright lines. They remain in historical setlist counts so the record stays accurate.</li>
+    <li><strong>Would we still need a CCLI license if we only sang public-domain hymns?</strong> Singing in worship is exempt either way <a class="cite" href="ccli.html#src-1">[1]</a>, and copying public-domain words and tunes needs no license <a class="cite" href="ccli.html#src-19">[19]</a>. A license is only needed if the church projects, prints, records, or streams copyrighted songs or modern copyrighted arrangements of older hymns <a class="cite" href="ccli.html#src-2">[2]</a> <a class="cite" href="ccli.html#src-20">[20]</a>.</li>
   </ul>
 
   <h2 id="sources">Sources</h2>

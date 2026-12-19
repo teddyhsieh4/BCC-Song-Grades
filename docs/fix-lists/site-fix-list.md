@@ -19,16 +19,17 @@ None. Every item from the 16 Nov review is done.
 
 ## Rules learned the hard way
 
-1. **Cache numbers.** After any change to `app.js`, `insights.js`, `ccli.js`, `style.css`, `gate.js`, `feedback.js`, or `lib/grades.js`, raise the `?v=` number on every HTML page that loads that file, and keep one number per file across all pages. Current: style.css v=54, gate.js v=12, theme.js v=1, feedback.js v=1, lib/grades.js v=15, app.js v=32, insights.js v=31, ccli.js v=1.
+1. **Cache numbers.** After any change to `app.js`, `insights.js`, `ccli.js`, `style.css`, `gate.js`, `feedback.js`, or `lib/grades.js`, raise the `?v=` number on every HTML page that loads that file, and keep one number per file across all pages.
 2. **Checks.** Run these before every pull request:
 
    ```
    node scripts/validate.js songs.json
    node scripts/validate.js data/sample/songs.json
-   node scripts/build-insights.js
+   node scripts/validate-reports.js
+   node scripts/check-site.js
    ```
 
-   If `build-insights.js` changes only the `asOf` date, do not commit `insights.json`.
+   `node scripts/build-insights.js` rewrites `insights.json`, and its `asOf` becomes the day it runs. Run it only after changing `songs.json`, as `AGENTS.md` says.
 3. **`esc()`.** Do not rewrite the `esc()` helper in `app.js` or `insights.js` (see "Escape function" in `AGENTS.md`).
 4. **Class and element names.** The Insights chart bar class is `.meter`. Never add a plain `.bar` rule: `header.site .bar` is the site header, and a shared name once squashed it to 18px. Header menu styles are scoped to `header.site nav`; never write bare `nav` rules, because the song page's Previous / Next block is also a `<nav>`.
 5. **Same-page links** must include the file name (`rubric.html#red-flags`). The pages have `<base href="/BCC-Song-Grades/">`, which sends a bare `#red-flags` link to the catalog.

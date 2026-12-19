@@ -110,6 +110,38 @@ assetVersions.forEach((byVer, asset) => {
   );
 });
 
+// Committed images that no page, stylesheet, script, or doc uses. Review screenshots
+// belong on the pull request (see .github/pull_request_template.md), not in the repo,
+// where GitHub Pages serves them publicly.
+const IMAGE_RE = /\.(?:png|jpe?g|gif|svg|webp|ico)$/i;
+let tracked = null;
+try {
+  tracked = require("child_process")
+    .execFileSync("git", ["ls-files", "-z"], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })
+    .split("\0")
+    .filter(Boolean);
+} catch (err) {
+  tracked = null; // not a git checkout: skip this check
+}
+if (tracked) {
+  const images = tracked.filter((f) => IMAGE_RE.test(f));
+  if (images.length) {
+    const textFiles = tracked.filter((f) => !IMAGE_RE.test(f) && !/\.pdf$/i.test(f));
+    const blobs = textFiles.map((f) => {
+      try { return fs.readFileSync(path.join(root, f), "utf8"); } catch (err) { return ""; }
+    });
+    images.forEach((img) => {
+      const base = path.basename(img);
+      if (!blobs.some((b) => b.includes(base))) {
+        errors.push(
+          img + ": committed image is not used by any page, stylesheet, script, or doc. " +
+          "Delete it; put review screenshots on the pull request instead of committing them."
+        );
+      }
+    });
+  }
+}
+
 if (errors.length) {
   console.error("Site check failed (" + errors.length + " error(s)):");
   errors.forEach((e) => console.error(" -", e));

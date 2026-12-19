@@ -173,7 +173,7 @@
     });
   }
 
-  function initSwitch() {
+  function initSwitch(onChange) {
     var buttons = document.querySelectorAll(".mix-switch button[data-pub]");
     Array.prototype.forEach.call(buttons, function (btn) {
       btn.addEventListener("click", function () {
@@ -183,6 +183,7 @@
           var chart = $("pub-" + m);
           if (chart) chart.hidden = m !== mode;
         });
+        if (onChange) onChange(mode);
       });
     });
   }
@@ -198,8 +199,10 @@
     var yearRes = tally(byId, yearDays);
     drawChart($("pub-year"), yearRes);
     drawChart($("pub-all"), allRes);
-    drawSongLists($("pub-songs"), allRes, byId);
-    initSwitch();
+    drawSongLists($("pub-songs"), yearRes, byId);
+    initSwitch(function (mode) {
+      drawSongLists($("pub-songs"), mode === "all" ? allRes : yearRes, byId);
+    });
     var foot = $("pub-foot");
     if (foot) {
       var filled = songs.filter(function (s) { return admins(s).length; }).length;

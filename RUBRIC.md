@@ -28,7 +28,7 @@ Musical and audio analysis is out of scope.
 - Romanticized “Jesus is my boyfriend” language
 - Minimizing sin, repentance, or substitutionary atonement
 - A lyric centered on us more than on God
-- A banned-ministry credit: a Bethel, Hillsong, or Elevation name in the writer credits or on the copyright or publisher line, including as administrator of a co-writer's company (these ministries are never used). Judge it from the SongSelect (CCLI) copyright line. A writer's past or present tie to one of them does not count on its own. A former credit that is no longer listed does not count either.
+- A banned-ministry credit: a Bethel, Hillsong, or Elevation name in the writer credits or on the copyright or publisher line, including as administrator of a co-writer's company (these ministries are never used). Judge it from the SongSelect (CCLI) copyright line. The reason: the church's CCLI fee is the same whatever it sings, and each use the church reports sends a share of the royalty pool to the companies on that line. A writer's past or present tie to one of them does not count on its own. A former credit that is no longer listed does not count either.
 - Vague spiritual language a non-Christian could sing without tension
 - Easy-believeism, or “Savior only” language that separates faith from repentance and lordship
 - Invitation hooks that treat the gathered church mainly as an evangelistic crowd

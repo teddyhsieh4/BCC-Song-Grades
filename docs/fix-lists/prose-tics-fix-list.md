@@ -448,7 +448,9 @@ A search on 9 Dec 2026 compared the CCLI number in every report with the number 
 - Also check the `notes` field on the same `songs.json` row for the same leftover wording (for example, `amazing-grace` still says "Catalog 22000 and 4755360 could not be confirmed").
 - Same rule as Parts 1 to 4: no score, label, Scripture reference, or quoted lyric changes.
 
-### 5a. Catalog number is wrong (needs Teddy's OK, then a `catalog:` commit to `songs.json`)
+### 5a. Catalog number is wrong (done 18 Dec 2026)
+
+Teddy approved these on 18 Dec 2026. The `songs.json` rows and the reports now carry the SongSelect numbers below. The same pass fixed 15 more rows whose numbers were missing from SongSelect, opened a different song, or were blank: `all-glory-be-to-christ` 7008232, `all-creatures-of-our-god-and-king` 1503, `now-why-this-fear` 6167736, `the-love-of-god` 18448, `behold-the-lamb-communion-getty` 5003372, `turn-your-eyes-upon-jesus-hymn` 15960, `o-come-all-ye-faithful` 31054, `trust-and-obey` 22094, `this-is-my-fathers-world` 84733, `o-holy-night` 32015, `joyful-joyful-we-adore-thee` 25321, `a-mighty-fortress-is-our-god` 42964, `shepherd-of-my-soul` 24054, `come-thou-fount-of-every-blessing` 6578947, and `go-tell-it-on-the-mountain` 29080. `habitation-oh-lord-my-heart-longs-to-be`, `this-world-is-not-my-home`, and `matthew-11` were not found on SongSelect and stay blank.
 
 Checked on SongSelect 9 Dec 2026. In each case the old catalog number does not open a song on SongSelect, or opens a different song.
 
@@ -467,7 +469,7 @@ Notes on 5a:
 - Here Is Love: SongSelect also lists Matt Redman's arrangement (3287884). The report grades the plain Rees / Edwards text, so 526631 fits.
 - Wondrous Story: the report says 2645726 is the 1937 British revision. SongSelect lists 2645726 under Rowley alone, so leave that sentence as it is.
 
-**Still open: Come Thou Fount** (`come-thou-fount-of-every-blessing`, catalog 3199992, which is not on SongSelect). The plain hymn, 108389 (Nettleton, Robinson / Wyeth), does not have the closing verse "O that day when freed from sinning," and Teddy confirmed on 4 Dec 2026 that the band sings that verse. SongSelect's lyric search for that line returns 6578947 first, Bob Kauflin's setting (Kauflin / Wyeth / Robinson). SongSelect has no listing for the Norton Hall Band arrangement. Before changing the row, check the band's chart: if it prints a CCLI number, use that; if it is Kauflin's setting, use 6578947.
+**Come Thou Fount** (`come-thou-fount-of-every-blessing`): done. SongSelect has no listing for the Norton Hall Band arrangement, and the plain hymn (108389) lacks the closing verse "O that day when freed from sinning," which the band sings. Teddy chose Bob Kauflin's setting, 6578947 (Kauflin / Wyeth / Robinson), on 18 Dec 2026.
 
 ### 5b. Number confirmed on SongSelect; only the wording needs cleanup
 
@@ -493,7 +495,7 @@ Identification notes tell the history of an old catalog number ("The catalog lis
 
 ### 5d. Leave as they are
 
-- `go-tell-it-on-the-mountain` and `habitation-oh-lord-my-heart-longs-to-be` have no CCLI number on file, and `RUBRIC.md` says so. Keep "none."
+- `habitation-oh-lord-my-heart-longs-to-be` has no CCLI number on file, and `RUBRIC.md` says so. Keep "none." (`go-tell-it-on-the-mountain` now uses 29080, the public domain listing, as Teddy chose on 18 Dec 2026.)
 - CCLI numbers quoted for other songs in "Alternative song suggestions" all match their catalog rows.
 - The numbers in 5c were confirmed against PraiseCharts or the publisher when each report was written. On 9 Dec, 32 of the 50 were rechecked on SongSelect, one page at a time. All 32 open the right song, so the number stands (three writer credits differ; see the next bullet). SongSelect then began refusing lookups. These 18 are still to recheck: `jesus-lord-of-heaven` 4176073, `jesus-youre-the-sweetest-name-of-all` 24023, `lord-i-want-to-know-you-more` 20560, `not-to-us` 4046093, `unfailing-love` 4403227, `hallelujah-what-a-savior` 29530, `jesus-i-my-cross-have-taken` 3874967, `jesus-theres-no-one-like-you` 7096630, `king-forevermore-god-the-uncreated-one` 7057478, `let-my-words-be-few` 3040980, `lord-most-high` 2037688, `my-jesus-i-love-thee` 27817, `my-savior-my-god` 4592255, `my-worth-is-not-in-what-i-own` 7024758, `only-a-holy-god` 7073332, `the-glory-of-the-cross` 2986533, `the-lord-is-my-salvation` 7063694, `you-made-us-your-own` 5605079.
 - Writer credits that differ on SongSelect, for reference only (the CCLI number is right in each case): `i-will-trust-my-savior-jesus` also credits Jaywan Maxwell and Lucy Ann Bennett (Teddy decided on 18 Nov 2026 to leave the catalog writers as they are); `boldly-i-approach-the-art-of-celebration` credits "Rend Collective"; `i-have-decided-to-follow-jesus` credits "Unknown."

@@ -39,7 +39,7 @@ The lyric is reaching for a heart made true, and for God as the potter who shape
 
 **Rock of Ages** (Augustus Toplady / Thomas Hastings, hymn, CCLI 40588). Logged 6 times across at least four years (2023, 2024, 2025, 2026). The sinner flies to the cleft, and the cleansing is the blood and the water from Christ's side.
 
-**Come Thou Fount of Every Blessing** (Robert Robinson, hymn, CCLI 3199992). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The singer is prone to wander and asks to be bound to the God who sought the singer.
+**Come Thou Fount of Every Blessing** (Robert Robinson, hymn, CCLI 6578947). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The singer is prone to wander and asks to be bound to the God who sought the singer.
 
 **Jesus, Your Mercy** (Bob Kauflin / Jordan Kauflin / Nathan Stiff, Sovereign Grace, CCLI 7138116). Logged 14 times across at least four years (2023, 2024, 2025, 2026). Mercy is Jesus' mercy, and the song names the cross.
 

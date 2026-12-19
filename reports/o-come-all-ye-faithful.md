@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn / Christmas
 - **Era:** Before 1900 (hymns)
-- **CCLI:** 31047
+- **CCLI:** 31054
 - **Times logged (2018–Dec 2026):** 4
 - **Years seen:** 2018, 2019, 2022, 2024 (at least four years in this window, every time at Christmas)
 - **Setlist variants:** O come all ye faithful (F)
@@ -155,7 +155,7 @@ The congregation never sings about sin, the cross, the resurrection, repentance,
 
 ## Identification notes
 
-This is one carol. The Latin text is attributed to John Francis Wade, about 1743, and the common English is Frederick Oakeley's 1841 translation with later stanzas added in other hymnals. Some hymnals, including the Baptist Hymnal, leave out the “God of God, Light of Light” stanza, and Teddy said on 16 Dec 2026 that the band leaves it out too. The grade is for the three stanzas that remain. CCLI 31047 matches the catalog. The variant is in F.
+This is one carol. The Latin text is attributed to John Francis Wade, about 1743, and the common English is Frederick Oakeley's 1841 translation with later stanzas added in other hymnals. Some hymnals, including the Baptist Hymnal, leave out the “God of God, Light of Light” stanza, and Teddy said on 16 Dec 2026 that the band leaves it out too. The grade is for the three stanzas that remain. CCLI 31054, as on SongSelect (Adeste Fideles). The variant is in F.
 
 ---
 

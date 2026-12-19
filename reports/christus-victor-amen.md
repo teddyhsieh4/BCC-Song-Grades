@@ -1,6 +1,6 @@
 # Christus Victor (Amen)
 
-**Source:** published text of Bryan Fowler, Keith Getty, Kristyn Getty, Matt Boswell, and Matt Papa (2024). Catalog lists CCLI 7223136; published sources list 7245980. Read 2026-11-18.
+**Source:** published text of Bryan Fowler, Keith Getty, Kristyn Getty, Matt Boswell, and Matt Papa (2024). CCLI 7245980 (SongSelect). Read 2026-11-18.
 
 - **Slug:** `christus-victor-amen`
 - **Catalog ID:** (row in Song Catalog)
@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Getty
 - **Era:** 2020–2025
-- **CCLI:** 7223136 (catalog); 7245980 (published sources)
+- **CCLI:** 7245980
 - **Times logged (2023–Sept 2026):** 6
 - **Years seen:** 2025, 2026
 - **Setlist variants:** Christus Victor
@@ -184,7 +184,7 @@ The congregation never names the Spirit, the burial, or present intercession. It
 
 ## Identification notes
 
-This is Bryan Fowler, Keith Getty, Kristyn Getty, Matt Boswell, and Matt Papa, 2024. Catalog lists CCLI 7223136; published sources list 7245980. Confirm the CCLI in SongSelect before the next catalog pass. Family is Getty. The catalog row matches the published text in substance.
+This is Bryan Fowler, Keith Getty, Kristyn Getty, Matt Boswell, and Matt Papa, 2024. CCLI 7245980, as on SongSelect. Family is Getty. The catalog row matches the published text in substance.
 
 ---
 

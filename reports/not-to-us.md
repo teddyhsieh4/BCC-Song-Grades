@@ -37,7 +37,7 @@ The lyric is reaching for the glory of God’s name, a cross in front of the sin
 
 **Already sung**
 
-**All Glory Be to Christ** (Dustin Kensrue, modern hymn, CCLI 7004543). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The glory is given to Christ, and the song stays with his kingdom and his worth.
+**All Glory Be to Christ** (Dustin Kensrue, modern hymn, CCLI 7008232). Logged 9 times across at least four years (2023, 2024, 2025, 2026). The glory is given to Christ, and the song stays with his kingdom and his worth.
 
 **When I Survey the Wondrous Cross** (Isaac Watts, hymn, CCLI 27893). Logged once, in 2024. The cross is surveyed as the death on which the Prince of glory died, and the singer’s boast is that cross.
 

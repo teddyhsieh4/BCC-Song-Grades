@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Getty
 - **Era:** 2000–2009
-- **CCLI:** 5007588
+- **CCLI:** 5003372
 - **Times logged (2023–Sept 2026):** 7
 - **Years seen:** at least 2023, 2024, 2025, 2026
 - **Setlist variants:** Behold the Lamb (Communion); Behold the Lamb (Getty)
@@ -155,7 +155,7 @@ The congregation never names the Spirit. The main gospel elements are present.
 
 ## Identification notes
 
-This is one song. Text and music by Keith Getty, Kristyn Getty, and Stuart Townend, 2005/2006. CCLI 5007588. Getty. Distinct from other songs titled Behold the Lamb.
+This is one song. Text and music by Keith Getty, Kristyn Getty, and Stuart Townend, 2005/2006. CCLI 5003372, as on SongSelect. Getty. Distinct from other songs titled Behold the Lamb.
 
 ---
 

@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Sovereign Grace
 - **Era:** 2010–2019
-- **CCLI:** 6048875
+- **CCLI:** 6167736
 - **Times logged (2023–Sept 2026):** 7
 - **Years seen:** 2023, 2024, 2025, 2026 (at least four years in this window)
 - **Setlist variants:** Now why this fear; Now Why This Fear; Now why this fear (B)
@@ -155,7 +155,7 @@ The congregation never names the empty tomb or the Spirit. When the sermon needs
 
 ## Identification notes
 
-This is one song. Catalog CCLI 6048875 matches published SongSelect and Sovereign Grace sources. Original verses by Augustus Toplady (1772); music and additional words by Doug Plank (2011). Variants on file are title capitalization and key notes (B), not different texts. Arrangement year is not on file.
+This is one song. CCLI 6167736, as on SongSelect. Original verses by Augustus Toplady (1772); music and additional words by Doug Plank (2011). Variants on file are title capitalization and key notes (B), not different texts. Arrangement year is not on file.
 
 ---
 

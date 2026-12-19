@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** 1900–1969
-- **CCLI:** 15946
+- **CCLI:** 15960
 - **Times logged (2018–Dec 2026):** 9
 - **Years seen:** 2019, 2021, 2023, 2025, 2026 (at least five years in this window)
 - **Setlist variants:** Turn Your Eyes Upon Jesus (Hymn); Turn Your Eyes Upon Jesus
@@ -155,7 +155,7 @@ The congregation never names the cross, never says Christ died for its sins, and
 
 ## Identification notes
 
-One hymn. Helen H. Lemmel wrote words and tune in 1922; CCLI 15946 matches the catalog. The catalog keeps this row apart from *Turn Your Eyes* (Sovereign Grace, CCLI 7123053), a rewrite with new verses, which is ungraded and not covered here. The church has no band chart on file for this row. Teddy confirmed on 15 Dec 2026 that the church sings all three stanzas with the refrain.
+One hymn. Helen H. Lemmel wrote words and tune in 1922; CCLI 15960, as on SongSelect. The catalog keeps this row apart from *Turn Your Eyes* (Sovereign Grace, CCLI 7123053), a rewrite with new verses, which is ungraded and not covered here. The church has no band chart on file for this row. Teddy confirmed on 15 Dec 2026 that the church sings all three stanzas with the refrain.
 
 ---
 

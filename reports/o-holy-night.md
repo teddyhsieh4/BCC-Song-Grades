@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn / Christmas
 - **Era:** Before 1900 (hymns)
-- **CCLI:** not on file (see Identification notes)
+- **CCLI:** 32015
 - **Times logged (2018–Dec 2026):** 2
 - **Years seen:** 2019, 2020 (at least two years in this window, both at Christmas)
 - **Setlist variants:** O Holy Night (G)
@@ -155,7 +155,7 @@ The congregation never names the cross, substitution, forgiveness, the resurrect
 
 ## Identification notes
 
-This is one song: Adam's tune to Cappeau's French poem, in Dwight's English version. No CCLI number was found on Hymnary or in an online search, so the catalog field stays blank; do not invent one. If SongSelect lists the public-domain hymn, add its number then. The one variant on file is a key note (G).
+This is one song: Adam's tune to Cappeau's French poem, in Dwight's English version. CCLI 32015, as on SongSelect. The one variant on file is a key note (G).
 
 ---
 

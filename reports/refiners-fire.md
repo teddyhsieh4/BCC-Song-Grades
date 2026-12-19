@@ -41,7 +41,7 @@ The lyric is reaching for purity of heart, holiness, and a life given over to Go
 
 **Jesus, I My Cross Have Taken** (Henry F. Lyte / Bill Moore, hymn, CCLI 3874967). Logged 14 times across at least nine years. The believer leaves all to follow Christ, and the hymn names the cost and the Savior who makes it bearable. It is the consecration this chorus wants, sung with Christ in it.
 
-**Come Thou Fount of Every Blessing** (Robert Robinson, hymn, CCLI 3199992). Logged 25 times across at least nine years. “Prone to wander, Lord, I feel it” is honest about the heart, and “Here's my heart, O take and seal it” asks God to do the sealing. Its closing stanza looks to the day “when freed from sinning.”
+**Come Thou Fount of Every Blessing** (Robert Robinson, hymn, CCLI 6578947). Logged 25 times across at least nine years. “Prone to wander, Lord, I feel it” is honest about the heart, and “Here's my heart, O take and seal it” asks God to do the sealing. Its closing stanza looks to the day “when freed from sinning.”
 
 **Not yet logged**
 

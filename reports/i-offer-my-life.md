@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Modern
 - **Era:** 1990–1999
-- **CCLI:** 1375252 (publisher copyright line; catalog lists 165547, see Identification notes)
+- **CCLI:** 1375252
 - **Times logged (2023–Sept 2026):** 7
 - **Years seen:** 2023, 2024, 2025, 2026 (at least four years in this window)
 - **Setlist variants:** I Offer My Life; I offer my life; I offer my life - E; I Offer My Life (E)
@@ -177,7 +177,7 @@ The congregation never names Jesus, sin, the cross, forgiveness, the resurrectio
 
 This is one song: the 1994 Moen / Cloninger text, with two verses, a chorus, and a "What can we give" bridge. Every variant on file is a capitalization or a key note (E). It is a different song from Matt Redman's *I Will Offer Up My Life*, which the catalog lists separately.
 
-The catalog row lists CCLI 165547. The publisher's copyright line on PraiseCharts and the Lifeway Worship listing both give CCLI 1375252 for this song. SongSelect itself could not be checked from here. Confirm the number in SongSelect before the catalog row is changed.
+CCLI 1375252, as on SongSelect.
 
 ---
 

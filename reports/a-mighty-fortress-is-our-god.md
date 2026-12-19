@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Hymn
 - **Era:** Before 1900 (hymns)
-- **CCLI:** not on file
+- **CCLI:** 42964
 - **Times logged (2018–Dec 2026):** 1
 - **Years seen:** 2021 (at least one year in this window)
 - **Setlist variants:** A mighty fortress is our God (A)
@@ -164,7 +164,7 @@ The congregation never names its sin, the cross, Christ's death or resurrection,
 
 ## Identification notes
 
-This is the Hedge translation with Luther's tune. The catalog CCLI is blank. A PraiseCharts arrangement of this hymn lists CCLI 4669580, but that is a 2006 arrangement number, not the hymn text's, so it is not added. The church chart's number, if it shows one, would settle it.
+This is the Hedge translation with Luther's tune. CCLI 42964, as on SongSelect (Ein Feste Burg). A PraiseCharts arrangement of this hymn lists CCLI 4669580, which belongs to a 2006 arrangement.
 
 ---
 

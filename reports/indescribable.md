@@ -39,7 +39,7 @@ The lyric is reaching for God's greatness shown in creation. Three of these the 
 
 **How Great Thou Art** (Stuart K. Hine, Hymn, CCLI 14181). The stars and thunder lead to the greater wonder of the Son sent to die, and then to Christ's return.
 
-**All Creatures of Our God and King** (St. Francis of Assisi, tr. William H. Draper, Hymn, CCLI 807667). All creation is called to praise its Maker, ending in praise to the Father, Son, and Spirit.
+**All Creatures of Our God and King** (St. Francis of Assisi, tr. William H. Draper, Hymn, CCLI 1503). All creation is called to praise its Maker, ending in praise to the Father, Son, and Spirit.
 
 **Behold Our God** (Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge, Sovereign Grace, CCLI 5937510). Isaiah 40's questions about who has measured the oceans and counseled the Lord, then the same God seen in Christ who wore a crown of thorns.
 

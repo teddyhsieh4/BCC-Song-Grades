@@ -1,6 +1,6 @@
 # All Glory Be to Christ
 
-**Source:** published lyrics of the version listed in the catalog (Dustin Kensrue, 2012, CCLI 7004543). Text read 25 Oct 2026.
+**Source:** published lyrics of the version listed in the catalog (Dustin Kensrue, 2012, CCLI 7008232). Text read 25 Oct 2026.
 
 - **Slug:** all-glory-be-to-christ
 - **Catalog ID:** all-glory-be-to-christ
@@ -9,7 +9,7 @@
 - **Arrangement year:** not on file
 - **Family:** Modern hymn
 - **Era:** 2010–2019
-- **CCLI:** 7004543
+- **CCLI:** 7008232
 - **Times logged (2023–Sept 2026):** 9
 - **Years seen:** at least four years (2023, 2024, 2025, 2026)
 - **Setlist variants:** All Glory be to Christ; All Glory Be To Christ; All Glory be to Christ - D; All Glory be to Christ (D); All Glory be to Christ?; All glory be to Christ (D-E)
@@ -155,7 +155,7 @@ The congregation never names the wrath of God, the burial of Christ, or the resu
 
 ## Identification notes
 
-One song. CCLI 7004543 is the Kensrue text on the Auld Lang Syne tune. Variants on file are key, capitalization, and one question-mark title only. No arrangement year on file.
+One song. CCLI 7008232 (SongSelect) is the Kensrue text on the Auld Lang Syne tune. Variants on file are key, capitalization, and one question-mark title only. No arrangement year on file.
 
 ---
 

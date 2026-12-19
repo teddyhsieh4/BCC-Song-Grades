@@ -37,7 +37,7 @@ The lyric is reaching for praise, love toward God, and the exalting of his holy 
 
 **Already sung**
 
-**Come Praise and Glorify** (Tim Chester / Bob Kauflin, Sovereign Grace, CCLI 5886875). Logged 6 times across at least four years (2023, 2024, 2025, 2026). The praise names the Father’s blessing in Christ, redemption by sacrifice, and the Spirit’s seal.
+**Come Praise and Glorify** (Tim Chester / Bob Kauflin, Sovereign Grace, CCLI 6167664). Logged 6 times across at least four years (2023, 2024, 2025, 2026). The praise names the Father’s blessing in Christ, redemption by sacrifice, and the Spirit’s seal.
 
 **Holy, Holy, Holy** (Reginald Heber, hymn, CCLI 1156). Logged 6 times across at least four years (2023, 2024, 2025, 2026). The holy name is the thrice-holy Lord, and the church sings who he is.
 

@@ -102,7 +102,7 @@
   /* ---------- Welcome box (Catalog, first visit) ---------- */
 
   function showWelcome() {
-    if (running || anyDialogOpen()) return;
+    if (running || seen() || anyDialogOpen()) return;
     running = true;
     var box = el("div", { "class": "dialog-root tour-welcome" });
     var backdrop = el("div", { "class": "dialog-backdrop" });
@@ -268,9 +268,14 @@
   }
 
   // The fourth stop points at a song, so wait (briefly) for the list to draw.
+  // Only the newest wait goes ahead: a later call (such as the footer link)
+  // cancels an earlier one, so the tour or welcome never opens twice.
+  var waitTicket = 0;
   function whenCatalogReady(fn) {
+    var ticket = ++waitTicket;
     var tries = 0;
     (function check() {
+      if (ticket !== waitTicket) return;
       if (document.querySelector("#results .row") || tries++ > 40) fn();
       else setTimeout(check, 100);
     })();
@@ -307,7 +312,7 @@
     link.addEventListener("click", function (e) {
       if (!onCatalog()) return; // Other pages go to the Catalog, which starts it.
       e.preventDefault();
-      if (!running) startTour();
+      whenCatalogReady(function () { if (!running) startTour(); });
     });
     line.appendChild(link);
     footer.appendChild(line);

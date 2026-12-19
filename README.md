@@ -9,6 +9,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 - Catalog of 228 identified songs from setlists 2018 through Dec 2026
 - Rubric page
 - Insights page (grade mix, setlist history, most sung songs, family, era, and writers)
+- How CCLI works page (what the license covers, where the fee goes, and which publishers BCC's reports point to)
 - Song pages (identification now; grade reports as they are written)
 - A "Feedback?" link at the bottom of each page that sends notes to a private Google Sheet (setup: `docs/feedback/SETUP.md`)
 - `AGENTS.md` for coding tools, `RUBRIC.md` for the grading standard
@@ -46,4 +47,4 @@ node scripts/build-insights.js
 
 Then hard-refresh the live site.
 
-When you change `style.css`, `gate.js`, `theme.js`, `feedback.js`, `app.js`, `insights.js`, or `lib/grades.js`, bump the `?v=` query on every HTML page that loads that file.
+When you change `style.css`, `gate.js`, `theme.js`, `feedback.js`, `app.js`, `insights.js`, `ccli.js`, or `lib/grades.js`, bump the `?v=` query on every HTML page that loads that file.

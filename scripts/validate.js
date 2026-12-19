@@ -66,6 +66,13 @@ songs.forEach((s, i) => {
     else cclis.set(c, id);
   }
 
+  if (s.copyrightAdmin != null) {
+    const admins = Array.isArray(s.copyrightAdmin) ? s.copyrightAdmin : [s.copyrightAdmin];
+    if (!admins.length || admins.some((a) => typeof a !== "string" || !a.trim())) {
+      fail(i, id, "copyrightAdmin must be a non-empty string or a list of non-empty strings");
+    }
+  }
+
   if (s.status && grades.GRADE_STATUS.indexOf(s.status) === -1) {
     fail(i, id, "status must be not-graded or graded");
   }

@@ -1,5 +1,5 @@
 {
-  "_about": "A Bethel, Hillsong, or Elevation name on the copyright, publisher, or administrator line is a credit and means Avoid. A writer's ministry ties on their own do not count. songs.json has no publisher, copyright, or administrator field, so the credit line recorded on each avoid entry here is the source of truth. scripts/validate.js enforces those listed credits; it does not infer a credit from the writers or notes fields, because those fields also record writer ties, historical credits, and contrasts. Do not add a publisher field to songs.json from this check.",
+  "_about": "A Bethel, Hillsong, or Elevation name on the copyright, publisher, or administrator line is a credit and means Avoid. A writer's ministry ties on their own do not count. songs.json has a copyrightAdmin field for the CCLI page only; this check does not read it. The credit line recorded on each avoid entry here is the source of truth. scripts/validate.js enforces those listed credits; it does not infer a credit from the writers or notes fields, because those fields also record writer ties, historical credits, and contrasts. Do not fill copyrightAdmin from this check.",
   "avoid": [
     {
       "id": "build-my-life",

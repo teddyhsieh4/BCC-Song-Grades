@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+try {
+  var r = JSON.parse(localStorage.getItem("bcc-song-grades-remember") || "null");
+  if (sessionStorage.getItem("bcc-song-grades-ok") || (r && r.until > Date.now())) document.documentElement.classList.add("unlocked");
+} catch (e) {}
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>How CCLI Works · BCC Song Grades</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&display=swap" rel="stylesheet">
+  <base href="/BCC-Song-Grades/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>
+try {
+  var t = localStorage.getItem("bcc-song-grades-theme");
+  if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css?v=54">
+  <script src="theme.js?v=1" defer></script>
+</head>
+<body>
+<div id="gate">
+  <div class="card">
+    <p class="kicker">Staff access</p>
+    <h1>BCC Song <em>Grades</em></h1>
+    <p class="lede">For pastors and the musical worship team.</p>
+    <form id="gate-form">
+      <input id="pw" type="password" autocomplete="current-password" placeholder="Shared password" required>
+      <button type="submit">Enter</button>
+      <p class="err" id="gate-err"></p>
+    </form>
+  </div>
+</div>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html">BCC Song <span>Grades</span></a>
+    <nav>
+      <a href="index.html">Catalog</a>
+      <a href="rubric.html">Rubric</a>
+      <a href="insights.html">Insights</a>
+      <a class="active" href="ccli.html">CCLI</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<article class="page prose ccli">
+  <p class="kicker">Song licensing</p>
+  <h1>How CCLI works</h1>
+  <p class="lede">Singing a song in a worship service is free under US law. A CCLI license pays for copying songs: putting lyrics on a screen or in print, recording a service, or writing a new arrangement. The fees go into one shared pool, and the pool is split by the song reports of every church that holds a license. So part of any church’s fee can reach publishers whose songs that church never sings.</p>
+  <p class="asof">Facts checked December 14 and 15, 2026. Numbers in brackets point to the sources at the bottom of the page.</p>
+
+  <ul class="jump" aria-label="On this page">
+    <li><a href="ccli.html#pays-for">What the license pays for</a></li>
+    <li><a href="ccli.html#money">How the money moves</a></li>
+    <li><a href="ccli.html#where">Where the money goes</a></li>
+    <li><a href="ccli.html#our-reports">Where our reports point</a></li>
+    <li><a href="ccli.html#reports">When reports count</a></li>
+    <li><a href="ccli.html#no-number">No CCLI number</a></li>
+    <li><a href="ccli.html#controls">What a church controls</a></li>
+    <li><a href="ccli.html#faq">Questions</a></li>
+    <li><a href="ccli.html#sources">Sources</a></li>
+  </ul>
+
+  <h2 id="pays-for">What the license pays for</h2>
+  <p>US copyright law exempts performing a religious song during worship at a place of worship <a class="cite" href="ccli.html#src-1">[1]</a>. Singing in a service needs no license and costs nothing.</p>
+  <p>CCLI’s Church Copyright License covers copying: displaying and printing lyrics, recording live services, and making the church’s own arrangements and translations <a class="cite" href="ccli.html#src-2">[2]</a>. The same section of the law also mentions the “display of a work” during services <a class="cite" href="ccli.html#src-1">[1]</a>, while CCLI lists displaying lyrics among what its license covers. How those two fit together is a legal question this page does not try to answer.</p>
+  <p>The yearly fee is set by the size of the congregation. Two of CCLI’s US list prices:</p>
+  <table class="fee-table">
+    <thead><tr><th scope="col">Congregation size</th><th scope="col">Church Copyright License</th><th scope="col">Streaming License</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">500 to 999</th><td>$487 a year</td><td>$143 a year</td></tr>
+      <tr><th scope="row">1,000 to 1,499</th><td>$594 a year</td><td>$208 a year</td></tr>
+    </tbody>
+  </table>
+  <p class="chart-note">CCLI list prices from its US license page <a class="cite" href="ccli.html#src-2">[2]</a>, checked December 14, 2026. What BCC pays is not shown on this site.</p>
+
+  <h3>What the license does not cover</h3>
+  <ul>
+    <li><strong>Recorded music in a stream.</strong> Recording a service is covered when the music is live <a class="cite" href="ccli.html#src-2">[2]</a>. Playing pre-recorded music, artist tracks, or multitracks in a streamed service needs the separate Streaming Plus License <a class="cite" href="ccli.html#src-3">[3]</a> <a class="cite" href="ccli.html#src-4">[4]</a>.</li>
+    <li><strong>Practice recordings.</strong> Copying and sharing commercial recordings among the musicians for rehearsal is covered by a separate Rehearsal License <a class="cite" href="ccli.html#src-5">[5]</a>.</li>
+  </ul>
+
+  <h2 id="money">How the money moves</h2>
+  <p>Every church that holds a license reports the songs it copies <a class="cite" href="ccli.html#src-6">[6]</a>. Twice a year, CCLI pays the registered song owners based on those reports <a class="cite" href="ccli.html#src-7">[7]</a>. What each owner receives is confidential and depends on its contract and on how much its songs are used <a class="cite" href="ccli.html#src-8">[8]</a>.</p>
+  <figure class="ccli-flow">
+    <svg viewBox="0 0 320 404" role="img" aria-labelledby="flow-title flow-desc">
+      <title id="flow-title">How a CCLI fee moves</title>
+      <desc id="flow-desc">BCC’s fee and the fees of other license holders go into one shared pool at CCLI. The pool is split by every church’s song reports, then paid to publishers and administrators, who pay songwriters.</desc>
+      <defs>
+        <marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 z" class="flow-head"></path>
+        </marker>
+      </defs>
+      <rect class="flow-box flow-bcc" x="4" y="4" width="96" height="48" rx="6"></rect>
+      <text class="flow-label" x="52" y="25">BCC’s</text>
+      <text class="flow-label" x="52" y="42">fee</text>
+      <rect class="flow-box" x="112" y="4" width="96" height="48" rx="6"></rect>
+      <text class="flow-label" x="160" y="25">Another</text>
+      <text class="flow-label" x="160" y="42">church’s fee</text>
+      <rect class="flow-box" x="220" y="4" width="96" height="48" rx="6"></rect>
+      <text class="flow-label" x="268" y="25">Every other</text>
+      <text class="flow-label" x="268" y="42">license fee</text>
+      <line class="flow-line" x1="52" y1="52" x2="130" y2="92" marker-end="url(#flow-arrow)"></line>
+      <line class="flow-line" x1="160" y1="52" x2="160" y2="92" marker-end="url(#flow-arrow)"></line>
+      <line class="flow-line" x1="268" y1="52" x2="190" y2="92" marker-end="url(#flow-arrow)"></line>
+      <rect class="flow-box" x="30" y="94" width="260" height="52" rx="6"></rect>
+      <text class="flow-label flow-strong" x="160" y="116">One shared pool at CCLI</text>
+      <text class="flow-label flow-small" x="160" y="134">every license holder’s fee together</text>
+      <line class="flow-line" x1="160" y1="146" x2="160" y2="180" marker-end="url(#flow-arrow)"></line>
+      <rect class="flow-box" x="30" y="182" width="260" height="52" rx="6"></rect>
+      <text class="flow-label flow-strong" x="160" y="204">Split by all churches’ reports</text>
+      <text class="flow-label flow-small" x="160" y="222">BCC’s reports are one small part</text>
+      <line class="flow-line" x1="160" y1="234" x2="160" y2="268" marker-end="url(#flow-arrow)"></line>
+      <rect class="flow-box" x="30" y="270" width="260" height="44" rx="6"></rect>
+      <text class="flow-label flow-strong" x="160" y="297">Publishers and administrators</text>
+      <line class="flow-line" x1="160" y1="314" x2="160" y2="348" marker-end="url(#flow-arrow)"></line>
+      <rect class="flow-box" x="30" y="350" width="260" height="44" rx="6"></rect>
+      <text class="flow-label flow-strong" x="160" y="377">Songwriters</text>
+    </svg>
+    <figcaption>BCC pays one fee and sends one set of reports among those of every license holder. The split follows everyone’s reports, and BCC’s reports count only while BCC is reporting (see <a href="ccli.html#reports">When reports count</a>).</figcaption>
+  </figure>
+  <p>No current US CCLI page says what share of the fees is paid out and what share covers CCLI’s own costs. CCLI’s UK site says royalties there are based entirely on reports, with running costs taken out first under its contracts with song owners <a class="cite" href="ccli.html#src-9">[9]</a>. That describes the UK, and the US may differ.</p>
+
+  <h3>Who’s who</h3>
+  <ul>
+    <li><strong>Songwriter:</strong> the person who wrote the words or the music.</li>
+    <li><strong>Publisher:</strong> the company that owns or manages a song’s copyright. CCLI pays publishers and administrators, and they pay the songwriters <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-10">[10]</a>. CCLI does not pay through ASCAP or BMI <a class="cite" href="ccli.html#src-10">[10]</a>.</li>
+    <li><strong>Administrator:</strong> a company that receives CCLI’s payments for songs and passes the right amounts on to their publishers <a class="cite" href="ccli.html#src-10">[10]</a>.</li>
+    <li><strong>Record label:</strong> the company that releases recordings. Capitol Christian Music Group is both a label company (it owns the Hillsong Music label) and a large song administrator, which is why its name shows up so often <a class="cite" href="ccli.html#src-11">[11]</a>.</li>
+  </ul>
+
+  <h2 id="where">Where the money goes</h2>
+  <p>Because the pool is split by every church’s reports, a church’s fee is not tied to the songs that church sings. BCC does not use Hillsong songs. Many other churches do, and their reports send part of the shared pool to the companies behind those songs. This follows from how CCLI describes reporting and payouts <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-7">[7]</a>. CCLI does not put it in these words.</p>
+  <div class="note">
+    <p><strong>A made-up example.</strong> These numbers are invented to show how a pooled split works. Say a church pays $600 a year, and 3% of all the song reports CCLI receives in a payout period are for one publisher’s songs. Leaving CCLI’s costs aside, about 3% of that church’s $600, or $18, follows those reports to that publisher, even if the church never sang one of its songs. The real shares are confidential <a class="cite" href="ccli.html#src-8">[8]</a>.</p>
+  </div>
+  <p>What has been reported about the largest publishers:</p>
+  <ul>
+    <li>Capitol Christian Music Group claimed 60% of the top 10 worship songs used in churches. It owns the Hillsong Music label, and its artists include Chris Tomlin, Hillsong United, and Jesus Culture <a class="cite" href="ccli.html#src-11">[11]</a>.</li>
+    <li>A royalty listing for one popular worship song, “Lion and the Lamb,” said about $100,000 a year, two-thirds of its yearly profit, could come from CCLI <a class="cite" href="ccli.html#src-11">[11]</a>.</li>
+    <li>Hillsong has not released any new congregational songs since 2021 <a class="cite" href="ccli.html#src-12">[12]</a>. Its older songs still share in the pool whenever churches report them.</li>
+  </ul>
+
+  <section id="pub-section">
+  <h2 id="our-reports">Where BCC’s reports point</h2>
+  <p class="chart-note">The share of BCC’s song uses that would credit each publisher or administrator when BCC reports. It counts song uses. It does not show dollar amounts.</p>
+  <details class="how"><summary>How this is counted</summary><div class="how-body">
+    <p>Each song counts once for each service day we sang it, from <code>data/setlists.json</code>. Planning Center also counts a song once a week, so a day is close to what a report would carry.</p>
+    <p>The publisher or administrator comes from each song’s SongSelect copyright line. When a song lists more than one, each use is split evenly among them, since the real shares are not public. Publishers with a small share are grouped under Other.</p>
+    <p id="pub-foot"></p>
+  </div></details>
+  <div class="mix-switch" role="group" aria-label="Song uses over">
+    <button type="button" data-pub="year" aria-pressed="true">Last 12 months</button>
+    <button type="button" data-pub="all" aria-pressed="false">All time</button>
+  </div>
+  <div class="chart pub-chart" id="pub-year"><p class="empty">Loading…</p></div>
+  <div class="chart pub-chart" id="pub-all" hidden></div>
+  <details class="pub-songs"><summary>Which songs are in each bar</summary><div id="pub-songs"></div></details>
+  </section>
+
+  <h2 id="reports">When a church’s reports count</h2>
+  <p>A church’s song choices only shift the split during the periods when that church is reporting.</p>
+  <ul>
+    <li><strong>Reporting by hand:</strong> churches take turns. Every six months CCLI picks 20% of them, so each one reports about once every two and a half years <a class="cite" href="ccli.html#src-13">[13]</a>.</li>
+    <li><strong>Auto-reporting:</strong> planning software sends reports all the time. It covers the Church Copyright and Streaming licenses, but not Streaming Plus or Rehearsal <a class="cite" href="ccli.html#src-14">[14]</a>.</li>
+  </ul>
+  <h3>How auto-reporting works through Planning Center</h3>
+  <ol>
+    <li>A song goes into a Planning Center plan with its CCLI number attached.</li>
+    <li>Each Monday, Planning Center sends the past week’s songs to CCLI. It counts each song once a week and leaves out songs that have no CCLI number <a class="cite" href="ccli.html#src-15">[15]</a>.</li>
+    <li>Twice a year, CCLI splits the pool using those reports together with every other church’s <a class="cite" href="ccli.html#src-7">[7]</a>.</li>
+  </ol>
+  <p class="chart-note">Whether BCC has auto-reporting turned on, and which songs reach Planning Center with their numbers, is still being confirmed with church leadership. This section will be updated then.</p>
+
+  <h2 id="no-number">Songs with no CCLI number</h2>
+  <p>A song can lack a CCLI number for different reasons, and each one means something different. Singing the song in a service is still exempt in every case <a class="cite" href="ccli.html#src-1">[1]</a>. The question is only about projecting, printing, or streaming it.</p>
+  <ul>
+    <li><strong>Public domain.</strong> Music published in the US before 1931 is generally in the public domain, words and notes alike, and can be copied freely <a class="cite" href="ccli.html#src-19">[19]</a>. No royalties are paid on it.</li>
+    <li><strong>Under copyright, but the owner is not with CCLI.</strong> An independent writer who never signed up is one example. A CCLI license does not cover copying the song, and CCLI suggests asking the owner for permission <a class="cite" href="ccli.html#src-16">[16]</a> <a class="cite" href="ccli.html#src-17">[17]</a>. Only songs covered by a CCLI license can be reported, so none of the pool reaches that writer, however often churches sing the song.</li>
+    <li><strong>Owner unknown.</strong> CCLI licenses do not cover it. Copying it is at the church’s own discretion, and an owner who turns up later can charge for past use <a class="cite" href="ccli.html#src-18">[18]</a>.</li>
+    <li><strong>Covered, but the number is missing in the planning software.</strong> Planning Center leaves the song out of its reports, so the church’s use is never counted <a class="cite" href="ccli.html#src-15">[15]</a>.</li>
+  </ul>
+  <div class="note" id="old-hymns">
+    <p><strong>Old hymns at BCC.</strong> <span id="old-hymns-text">The catalog’s counts load here.</span></p>
+    <p>The year the words were written is not the same as copyright status. A new arrangement of a public-domain hymn, or one with an added chorus, is a new copyright <a class="cite" href="ccli.html#src-20">[20]</a>, so an old hymn sung from a modern arrangement may still be reported.</p>
+  </div>
+
+  <h2 id="controls">What a church controls</h2>
+  <ul>
+    <li><strong>Reporting.</strong> A church decides whether it auto-reports and how carefully its songs carry their CCLI numbers in its planning software <a class="cite" href="ccli.html#src-14">[14]</a> <a class="cite" href="ccli.html#src-15">[15]</a>.</li>
+    <li><strong>Its own song list.</strong> Public-domain words and tunes need no license to copy <a class="cite" href="ccli.html#src-19">[19]</a>, though a modern arrangement of them may <a class="cite" href="ccli.html#src-20">[20]</a>.</li>
+    <li><strong>Not where the fee goes.</strong> A church cannot steer its fee toward or away from any publisher. Payouts follow everyone’s reports <a class="cite" href="ccli.html#src-6">[6]</a> <a class="cite" href="ccli.html#src-7">[7]</a>.</li>
+  </ul>
+
+  <h2 id="faq">Questions</h2>
+  <ul class="faq">
+    <li><strong>Does singing a song cost money?</strong> No. Singing in worship is exempt <a class="cite" href="ccli.html#src-1">[1]</a>.</li>
+    <li><strong>Can a church choose where its fee goes?</strong> No. Payouts follow reports <a class="cite" href="ccli.html#src-6">[6]</a>.</li>
+    <li><strong>Does a church have to report?</strong> Yes, when CCLI picks it, or all the time with auto-reporting <a class="cite" href="ccli.html#src-13">[13]</a>.</li>
+    <li><strong>Does CCLI say how much Hillsong receives?</strong> No. What each owner receives is confidential <a class="cite" href="ccli.html#src-8">[8]</a>.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <p class="chart-note"><strong>Official</strong> means the law, CCLI, or the maker of the planning software. <strong>Reported</strong> means news, research, a library guide, or another company in the music business. Checked December 14 and 15, 2026. CCLI’s prices and help pages change, so these are worth checking again once a year.</p>
+  <ol class="sources">
+    <li id="src-1">17 U.S.C. § 110(3), Cornell Law School Legal Information Institute. <a href="https://www.law.cornell.edu/uscode/text/17/110">law.cornell.edu</a> <span class="src-kind">Official</span></li>
+    <li id="src-2">CCLI US, Church Copyright License. <a href="https://us.ccli.com/copyright-license/">us.ccli.com</a> <span class="src-kind">Official</span></li>
+    <li id="src-3">CCLI US Help, “What does the Streaming Plus License cover?” <a href="https://support-ccli-us.helpscoutdocs.com/article/1409-what-does-the-streaming-plus-license-cover">CCLI Help 1409</a> <span class="src-kind">Official</span></li>
+    <li id="src-4">CCLI US Help, “Can we include pre-recorded music when we live stream or upload our worship services?” <a href="https://support-ccli-us.helpscoutdocs.com/article/937-can-we-include-pre-recorded-music-when-we-live-stream-or-upload-our-worship-services">CCLI Help 937</a> <span class="src-kind">Official</span></li>
+    <li id="src-5">CCLI US, Rehearsal License. <a href="https://ccli.com/us/en/rehearsal-license">ccli.com</a> <span class="src-kind">Official</span></li>
+    <li id="src-6">CCLI US, song owners page. <a href="https://ccli.com/us/en/owners">ccli.com</a> <span class="src-kind">Official</span></li>
+    <li id="src-7">CCLI US Help, “When and how do song owners receive royalties?” <a href="https://support-ccli-us.helpscoutdocs.com/article/378-when-and-how-do-song-owners-receive-royalties">CCLI Help 378</a> <span class="src-kind">Official</span></li>
+    <li id="src-8">CCLI US Help, “How much does CCLI pay to publishers or songwriters?” <a href="https://support-ccli-us.helpscoutdocs.com/article/866-how-much-does-ccli-pay-to-publishers-or-songwriters">CCLI Help 866</a> <span class="src-kind">Official</span></li>
+    <li id="src-9">CCLI UK, the CCLI process. <a href="https://ccli.com/uk/en/ccli-process">ccli.com</a> <span class="src-kind">Official, UK only</span></li>
+    <li id="src-10">Worship Leader Research, “Following the worship money.” <a href="https://worshipleaderresearch.com/following-the-worship-money/">worshipleaderresearch.com</a> <span class="src-kind">Reported</span></li>
+    <li id="src-11">Kelsey Kramer McGinnis, Christianity Today, May/June 2023. <a href="https://christianitytoday.com/ct/2023/mayjune/worship-music-industry-business-song-royalties-ccli-ccmg.html">christianitytoday.com</a> <span class="src-kind">Reported</span></li>
+    <li id="src-12">Daniel Thornton, “Hillsong’s Swansong? On the Decline of Hillsong Within the Contemporary Congregational Song Genre,” <em>Religions</em> 16, no. 4 (2025): 427. <a href="https://www.mdpi.com/2077-1444/16/4/427">mdpi.com</a> <span class="src-kind">Reported, peer-reviewed</span></li>
+    <li id="src-13">CCLI US Help, “How often do I need to report?” <a href="https://support-ccli-us.helpscoutdocs.com/article/411-how-often-do-i-need-to-report">CCLI Help 411</a> <span class="src-kind">Official</span></li>
+    <li id="src-14">CCLI US, auto-reporting. <a href="https://ccli.com/us/en/auto-reporting">ccli.com</a> <span class="src-kind">Official</span></li>
+    <li id="src-15">Planning Center Help, CCLI reporting. <a href="https://help.planningcenter.com/en/ccli-reporting.html">help.planningcenter.com</a> <span class="src-kind">Official (software maker)</span></li>
+    <li id="src-16">CCLI US Help, “Can we use a song if it isn’t covered by CCLI?” <a href="https://support-ccli-us.helpscoutdocs.com/article/1356-can-we-use-a-song-if-it-isnt-covered-by-ccli">CCLI Help 1356</a> <span class="src-kind">Official</span></li>
+    <li id="src-17">CCLI US Help, “What do I need to do when the publisher is not covered by CCLI?” <a href="https://support-ccli-us.helpscoutdocs.com/article/1355-what-do-i-need-to-do-when-the-publisher-is-not-covered-by-ccli">CCLI Help 1355</a> <span class="src-kind">Official</span></li>
+    <li id="src-18">CCLI US Help, “Can we use songs if the owner is unknown?” <a href="https://support-ccli-us.helpscoutdocs.com/article/367-can-we-use-songs-if-the-owner-is-unknown">CCLI Help 367</a> <span class="src-kind">Official</span></li>
+    <li id="src-19">Emory Libraries, copyright for religious organizations. <a href="https://libraries.emory.edu/research/copyright/religious-organizations">libraries.emory.edu</a> <span class="src-kind">Reported</span></li>
+    <li id="src-20">Music Services, frequently asked questions. <a href="https://www.musicservices.com/faq/">musicservices.com</a> <span class="src-kind">Reported</span></li>
+  </ol>
+  <p class="chart-note">This page explains how licensing works in general. It is not legal advice. For a question about a particular song or use, ask CCLI or the song’s publisher.</p>
+</article>
+</main>
+<footer>Staff tool. Full lyrics stay off these pages; reports quote short lines only.</footer>
+<script src="gate.js?v=12"></script>
+<script src="feedback.js?v=1"></script>
+<script src="ccli.js?v=1"></script>
+</body>
+</html>

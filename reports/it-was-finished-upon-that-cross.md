@@ -13,7 +13,7 @@
 - **Times logged (2023–Sept 2026):** 11
 - **Years seen:** at least 2023, 2024, 2025, 2026
 - **Setlist variants:** (key differences only if present)
-- **Publishers / association:** CityAlight Music
+- **Publishers / association:** CityAlight Music. SongSelect lists Hillsong Publishing, LLC and Integrity Music as administrators (read 18 Dec 2026). See Overall recommendation.
 
 ---
 
@@ -25,9 +25,30 @@ Jesus finished the work on the cross. The curse is broken, the pardon is full, d
 
 ## Overall recommendation
 
-Excellent / Prefer
+Avoid
 
-Feature it, and keep every verse. It names the cross, the finished work, the broken curse, full pardon, imputed righteousness, and the resurrection in plain words. The church has sung it 11 times across at least four years of the 2023–2026 window.
+**For BCC leadership:** this song needs a decision from BCC leadership on how the church handles it. It is the one song in the catalog that is strong as a lyric and is Avoid only because of an administrator credit. Until leadership decides, the grade stays Avoid.
+
+The label comes from the credit line. SongSelect lists Hillsong Publishing, LLC as one of the song's two administrators, beside Integrity Music, so part of the royalty share from each use the church reports goes to Hillsong. This church's rule counts an administrator credit the same as a writer or publisher credit. Teddy applied the rule to this song on 19 Dec 2026.
+
+The scores below grade the words on their own. The overall label does not follow those scores. Read as a lyric, it would be Excellent / Prefer: it names the cross, the finished work, the broken curse, full pardon, imputed righteousness, and the resurrection in plain words. The church has sung it 11 times across at least four years of the 2023–2026 window.
+
+---
+
+## Alternative song suggestions
+
+The song wants to sing that Christ finished the work at the cross: the curse broken, the pardon full, and death defeated by the resurrection. Four songs the church already sings say the same things, and none carries a banned credit. One is not in the catalog.
+
+**Already sung**
+
+- **Before the Throne of God Above** (Charitie Lees Bancroft / Vikki Cook, hymn, CCLI 2306412, graded Excellent / Prefer). Logged 27 times. It sets the believer's standing on Christ's finished work: the sinless Savior died, the sinful soul is counted free, and the risen Christ pleads for His people before the Father.
+- **The Power of the Cross** (Keith Getty / Stuart Townend, Getty, CCLI 4490766, graded Excellent / Prefer). Logged 12 times. It sings Christ taking the blame and bearing the wrath in the sinner's place, the curse torn away, and the tomb opened in the resurrection.
+- **In Christ Alone** (Keith Getty / Stuart Townend, Getty, CCLI 3350395, graded Excellent / Prefer). Logged 30 times. It moves from the incarnation to the cross where the wrath of God was satisfied, then to the empty tomb and the believer's security in Christ.
+- **Jesus Paid It All** (Elvina Hall / John T. Grape, hymn, CCLI 22331, graded Excellent / Prefer). Logged 13 times. It confesses that the debt of sin is paid in full by Christ's blood, with nothing left for the sinner to add.
+
+**Not yet logged**
+
+- **There Is a Green Hill Far Away** (Cecil Frances Alexander, 1848, hymn, public domain; no SongSelect number confirmed). Not in the catalog. It tells of Christ's death outside the city wall and says plainly that He died to forgive and to make sinners good, the only one who could pay the price of sin.
 
 ---
 
@@ -155,10 +176,10 @@ The congregation never says “we” for most of the song and never names the Sp
 
 ## Identification notes
 
-This is one song. CCLI 7171907. Writers and year confirmed from CityAlight. Variants on file are key differences only, if present on the setlists.
+This is one song. CCLI 7171907. Writers and year confirmed from CityAlight. SongSelect, read 18 Dec 2026, lists Hillsong Publishing, LLC and Integrity Music as administrators. Variants on file are key differences only, if present on the setlists.
 
 ---
 
 ## Why this overall label
 
-The song states the cross, substitution, the broken curse, imputed righteousness, and the resurrection in plain words a congregation can sing. Each line ties to a text.
+SongSelect's current copyright line lists Hillsong Publishing, LLC as an administrator, and this church does not use songs with a Hillsong credit. As a lyric, the song states the cross, substitution, the broken curse, imputed righteousness, and the resurrection in plain words a congregation can sing, and each line ties to a text. BCC leadership is to decide how the church handles it. The alternatives above cover the same ground with no banned credit.

@@ -149,7 +149,7 @@ The congregation never says that the cross bore wrath, never says “blood,” a
 ## Setlist notes
 
 - **When it serves the sermon.** Acts 4:12, Philippians 2, Romans 8:31-39, or the uniqueness of God, with verse 2 left in.
-- **Gaps the rest of the hour must cover.** The wrath borne and the blood. Pair it with *Hallelujah, What a Savior* (logged 6 times) or *It Was Finished Upon That Cross* (logged 11 times) when the sermon is the cost of the cross.
+- **Gaps the rest of the hour must cover.** The wrath borne and the blood. Pair it with *Hallelujah, What a Savior* (logged 6 times) when the sermon is the cost of the cross.
 - **Diet sentence.** Five times in at least three years, it adds one cross, one saving name, a washing of sin, and the raising of the church from the grave. It never says the word wrath.
 - **What not to do.** Do not loop “higher” and “louder” and drop “one cross” and “wash our sin away.” Do not sing this as the Phil McHugh song. That is a different text and CCLI 12386.
 

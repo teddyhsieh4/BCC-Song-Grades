@@ -165,7 +165,7 @@ The congregation never confesses sin, the cross, the resurrection, God's holines
 ## Setlist notes
 
 - **When it serves the sermon.** Romans 12:1–2, Luke 9:23–26, Luke 14:25–33, Philippians 3:7–8, and sermons on discipleship or the cost of following Christ, placed after the sermon as a response.
-- **Gaps the rest of the hour must cover.** All of the gospel. If it is used, the song before it must preach the cross, such as *When I Survey the Wondrous Cross* or *It Was Finished Upon That Cross*.
+- **Gaps the rest of the hour must cover.** All of the gospel. If it is used, the song before it must preach the cross, such as *When I Survey the Wondrous Cross* or *In Christ Alone*.
 - **Diet sentence.** Two logs, both in 2026. It adds the call to surrender all to Christ. It never adds a reason for doing so.
 - **What not to do.** Do not open a service with it. Do not repeat the refrain as an extended altar-call tag.
 

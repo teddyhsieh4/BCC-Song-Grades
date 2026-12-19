@@ -142,7 +142,7 @@ Reverent and steady, the quiet confidence of someone who knows who is writing th
 
 ## What the congregation never says
 
-The congregation never says the name of Jesus, the cross, substitution, or the resurrection. Pair it with It Was Finished Upon That Cross when the service needs them.
+The congregation never says the name of Jesus, the cross, substitution, or the resurrection. Pair it with In Christ Alone when the service needs them.
 
 ---
 

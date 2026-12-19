@@ -151,7 +151,7 @@ The congregation never says the word wrath, never names the Father or the Spirit
 ## Setlist notes
 
 - **When it serves the sermon.** The birth, Isaiah 53, the resurrection and justification in Romans 4:25, the ascension, or the trumpet in 1 Corinthians 15. The chorus can serve any of those if the matching stanza is actually sung.
-- **Gaps the rest of the hour must cover.** The word wrath, when the sermon is the curse borne. Pair it with *In Christ Alone* (logged 8 times) or *It Was Finished Upon That Cross* (logged 11 times) on that morning. The song already carries birth, death, burial, resurrection, and return.
+- **Gaps the rest of the hour must cover.** The word wrath, when the sermon is the curse borne. Pair it with *In Christ Alone* (logged 8 times) on that morning. The song already carries birth, death, burial, resurrection, and return.
 - **Diet sentence.** Three times in at least three years, it adds the Son's course from the virgin birth to the trumpet, with justification in the chorus. It never says the word wrath.
 - **What not to do.** Do not end on “my example is He.” Do not drop the chorus to save time. Do not replace “took the nails from me” with a tag that only says “glorious day.”
 

@@ -276,8 +276,8 @@ if (isLive) {
 
 // Banned ministries (AGENTS.md, RUBRIC.md): a Bethel, Hillsong, or Elevation
 // name on the copyright, publisher, or administrator line is a credit and means Avoid.
-// A writer's ministry ties on their own do not count. songs.json has no publisher,
-// copyright, or administrator field, so data/banned-ministries.json records the
+// A writer's ministry ties on their own do not count. songs.json's copyrightAdmin
+// field feeds only the CCLI page, so data/banned-ministries.json records the
 // credit line and is the source of truth. This check does not infer a credit from
 // writers or notes, and it does not edit songs.json.
 if (isLive) {

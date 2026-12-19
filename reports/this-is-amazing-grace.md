@@ -41,7 +41,7 @@ The lyric is reaching for three things: Christ in the sinner's place, the cross 
 
 - **He Is Worthy** (Nathan Stiff / David Zimmer, Sovereign Grace, CCLI 7138112, graded Excellent / Prefer). Logged 14 times. It confesses the Word made flesh coming for rebels, the Lamb dying at Calvary to cancel the debt, and the same Lamb rising to reign. It covers the bridge's "worthy" theme with the gospel told in full.
 - **Jesus, Thank You** (Pat Sczebel, Sovereign Grace, CCLI 4475341, graded Excellent / Prefer). Logged 7 times. It is the same kind of song, a personal thanks to Jesus for the cross. It names what this lyric leaves out: the Father's wrath satisfied and the enemy made a friend.
-- **It Was Finished Upon That Cross** (Jonny Robinson / Rich Thompson / Nigel Hendroff, CityAlight, CCLI 7171907, graded Excellent / Prefer). Logged 11 times. It sings the curse broken, the pardon complete, and death defeated by the resurrection, with the singer clothed in Christ's righteousness.
+- **The Power of the Cross** (Keith Getty / Stuart Townend, Getty, CCLI 4490766, graded Excellent / Prefer). Logged 12 times. It sings Christ taking the blame and bearing the wrath in the sinner's place, the curse torn away, and the tomb opened in the resurrection.
 
 **Not yet logged**
 

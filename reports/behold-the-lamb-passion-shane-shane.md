@@ -153,7 +153,7 @@ The congregation never says the word wrath, never says “justified,” and neve
 ## Setlist notes
 
 - **When it serves the sermon.** The passion narratives, John 1:29, Romans 5:8-10, the resurrection, or the last day. Communion belongs with “Behold the Lamb” and the thanks for the cross. Easter belongs with the grave.
-- **Gaps the rest of the hour must cover.** The word wrath, if the sermon is propitiation in those terms. Pair it with *Before the Throne of God Above* (logged 8 times) or *It Was Finished Upon That Cross* (logged 11 times) when the text of the morning needs the curse named as curse.
+- **Gaps the rest of the hour must cover.** The word wrath, if the sermon is propitiation in those terms. Pair it with *Before the Throne of God Above* (logged 8 times) when the text of the morning needs the curse named as curse.
 - **Diet sentence.** Three times in one year, it adds a congregational look at the I AM on the cross, the church's own cursing, the shame he bore, the resurrection, and the reign. It never uses the word wrath.
 - **What not to do.** Do not keep “The Father's heart displayed for us” and drop “You bore our shame and paid the cost.” Do not skip “Our God has risen from the grave.” Do not treat this as the Getty communion hymn. That is a different text and a different catalog row.
 

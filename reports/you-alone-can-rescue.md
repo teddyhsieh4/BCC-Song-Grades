@@ -160,7 +160,7 @@ The congregation never sings the name of Jesus, never names the cross, the blood
 ## Setlist notes
 
 - **When it serves the sermon.** After a sermon on Ephesians 2:1–10, Romans 5:6–11, Luke 15 or 19:1–10, Jonah 2, or Psalm 49, where human inability and God's seeking grace are the point.
-- **Gaps the rest of the hour must cover.** The cross and the name of Christ. Put a song before it that tells how the rescue was done, such as *It Was Finished Upon That Cross*, *Before the Throne of God Above*, or *Jesus, Thank You*. Then "You alone can rescue" answers a gospel the room has already sung.
+- **Gaps the rest of the hour must cover.** The cross and the name of Christ. Put a song before it that tells how the rescue was done, such as *Before the Throne of God Above* or *Jesus, Thank You*. Then "You alone can rescue" answers a gospel the room has already sung.
 - **Diet sentence.** It adds a corporate confession that salvation belongs to God alone. It adds no account of the cross, so it should not be the main gospel song of a service.
 - **What not to do.** Do not use it as the only song about salvation in the set. Do not stretch the bridge into a long loop. "We lift up our eyes" sung many times gives the room little to learn.
 

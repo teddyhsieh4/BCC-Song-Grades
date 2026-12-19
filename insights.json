@@ -1,5 +1,5 @@
 {
-  "asOf": "18 Dec 2026",
+  "asOf": "19 Dec 2026",
   "uniqueSongs": 228,
   "highConfidence": 225,
   "graded": 228,
@@ -93,7 +93,7 @@
   "recommendations": [
     {
       "name": "Excellent / Prefer",
-      "count": 65
+      "count": 64
     },
     {
       "name": "Strong",
@@ -109,13 +109,13 @@
     },
     {
       "name": "Avoid",
-      "count": 6
+      "count": 7
     }
   ],
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 1053
+      "count": 1034
     },
     {
       "name": "Strong",
@@ -131,7 +131,7 @@
     },
     {
       "name": "Avoid",
-      "count": 129
+      "count": 148
     }
   ],
   "loggedGraded": 2483,

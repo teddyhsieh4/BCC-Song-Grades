@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=55">
+  <link rel="stylesheet" href="style.css?v=56">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -45,26 +45,21 @@ try {
   <div class="bar">
     <a class="brand" href="index.html">BCC Song <span>Grades</span></a>
     <nav>
-      <a class="active" href="index.html">Catalog</a>
+      <a class="active" href="index.html">Search</a>
+      <a href="songs.html">Songs</a>
       <a href="rubric.html">Rubric</a>
       <a href="insights.html">Insights</a>
       <a href="ccli.html">CCLI</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap home">
   <section class="hero">
     <p class="kicker">Berean Community Church</p>
     <h1>BCC Song <em>Grades</em></h1>
-    <p class="lede">This is the working catalog of songs BCC sings. Each report tests a lyric against Scripture, the way the Bereans tested teaching (Acts 17:11).</p>
+    <p class="lede">Find a song BCC sings and see how its lyric holds up against Scripture, the way the Bereans tested teaching (Acts 17:11).</p>
     <hr class="ornament">
   </section>
-  <div class="stats">
-    <div class="stat"><b id="stat-songs">228</b><span>Songs</span></div>
-    <div class="stat"><b id="stat-graded">0</b><span>Graded</span></div>
-    <div class="stat"><b id="stat-logs">2483</b><span>Setlist logs</span></div>
-    <div class="stat"><b>2018–26</b><span>Years covered</span></div>
-  </div>
   <div class="controls">
   <div class="search-row">
     <input id="q" type="search" placeholder="Search title, writer, CCLI, lyric note…">
@@ -88,6 +83,7 @@ try {
       <option value="lastsung">Longest unsung</option>
     </select>
   </div>
+  <p class="home-facts" id="home-facts"><span id="home-facts-text">228 songs, all graded, from 2483 setlist logs since 2018.</span> <a href="songs.html">See all songs</a></p>
   <div class="count-line">
     <p class="count" id="count" aria-live="polite"></p>
     <button type="button" class="linkbtn reset-filters" id="reset-filters" hidden>Reset filters</button>
@@ -98,8 +94,8 @@ try {
 <footer>Staff tool. Identified from setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="feedback.js?v=1"></script>
-<script src="tour.js?v=3"></script>
+<script src="tour.js?v=4"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="app.js?v=32"></script>
+<script src="app.js?v=33"></script>
 </body>
 </html>

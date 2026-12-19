@@ -264,6 +264,16 @@ function renderList(songs, lastSung) {
   `).join("");
 }
 
+/* Home page with nothing searched: no list, no count line, just the short facts line. */
+function showHomeIdle(idle) {
+  const host = $("#results");
+  const facts = $("#home-facts");
+  const countLine = $(".count-line");
+  if (facts) facts.hidden = !idle;
+  if (countLine) countLine.hidden = idle;
+  if (host && idle) host.innerHTML = "";
+}
+
 function applyFilters(all) {
   const q = ($("#q")?.value || "").trim().toLowerCase();
   const family = $("#family")?.value || "";
@@ -334,6 +344,11 @@ function fillSelect(sel, values, blank) {
 
 const CATALOG_STATE_KEY = "bcc-catalog-state";
 
+/* Two pages share the search and filters: the home page (index.html), which shows
+   songs only after a search or filter, and Songs (songs.html), which always lists every song. */
+function onHomePage() { return !!document.querySelector("main.home"); }
+function listPage() { return onHomePage() ? "index.html" : "songs.html"; }
+
 /* Keep search and filters in the address bar, and remember the list order for Previous / Next on song pages. */
 function rememberCatalog(fields, list) {
   const qs = new URLSearchParams();
@@ -343,9 +358,10 @@ function rememberCatalog(fields, list) {
     if (v && !(id === "sort" && v === "az")) qs.set(id, v);
   });
   const search = qs.toString() ? "?" + qs.toString() : "";
-  try { history.replaceState(null, "", "index.html" + search); } catch (err) { /* ignore */ }
+  const page = listPage();
+  try { history.replaceState(null, "", page + search); } catch (err) { /* ignore */ }
   try {
-    sessionStorage.setItem(CATALOG_STATE_KEY, JSON.stringify({ search, ids: list.map((s) => s.id) }));
+    sessionStorage.setItem(CATALOG_STATE_KEY, JSON.stringify({ page, search, ids: list.map((s) => s.id) }));
   } catch (err) { /* storage can be unavailable */ }
 }
 
@@ -382,8 +398,16 @@ async function initHome() {
     el.value = v;
   });
 
+  const home = onHomePage();
   const draw = () => {
     const how = $("#sort")?.value || "az";
+    /* The home page stays quiet until someone searches, filters, or sorts. */
+    if (home && !activeFilterParts().length) {
+      showHomeIdle(true);
+      rememberCatalog(FIELDS, []);
+      return;
+    }
+    if (home) showHomeIdle(false);
     const list = sortSongs(applyFilters(all), how, lastSung);
     renderList(list, how === "lastsung" ? lastSung : null);
     renderCount(list);
@@ -406,10 +430,20 @@ async function initHome() {
     if (el) el.addEventListener("input", draw);
     if (el) el.addEventListener("change", draw);
   });
+  const gradedCount = all.filter((s) => s.status === "graded").length;
+  const logCount = all.reduce((n, s) => n + (s.timesLogged || 0), 0);
+  const facts = $("#home-facts-text");
+  if (facts) {
+    facts.textContent = all.length + " songs, " +
+      (gradedCount === all.length ? "all graded" : gradedCount + " graded") +
+      ", from " + logCount.toLocaleString("en-US") + " setlist logs since 2018.";
+  }
   $("#stat-songs") && ($("#stat-songs").textContent = String(all.length));
   $("#stat-graded") && ($("#stat-graded").textContent = String(all.filter((s) => s.status === "graded").length));
   $("#stat-logs") && ($("#stat-logs").textContent = String(all.reduce((n, s) => n + (s.timesLogged || 0), 0)));
   draw();
+  const results = $("#results");
+  if (results) results.setAttribute("data-drawn", "1");
 }
 
 const PINNED_SECTIONS = ["Thesis", "Overall recommendation", "Alternative song suggestions", "Setlist notes"];
@@ -519,15 +553,26 @@ function wireToggleAll(root) {
   all().forEach((d) => d.addEventListener("toggle", sync));
 }
 
+/* The list page the reader came from: the home page search or Songs. Songs when unknown. */
+function catalogPage() {
+  const state = readCatalogState();
+  return state && (state.page === "index.html" || state.page === "songs.html") ? state.page : "songs.html";
+}
+
 function catalogHref() {
   const state = readCatalogState();
-  return "index.html" + (state && state.search ? state.search : "");
+  return catalogPage() + (state && state.search ? state.search : "");
+}
+
+function backLabel(short) {
+  if (catalogPage() === "index.html") return short ? "← Search" : "Back to your search";
+  return short ? "← All songs" : "Back to all songs";
 }
 
 function cameFromCatalog() {
   try {
     const ref = new URL(document.referrer);
-    return ref.origin === location.origin && /\/(index\.html)?$/.test(ref.pathname);
+    return ref.origin === location.origin && /\/((index|songs)\.html)?$/.test(ref.pathname);
   } catch (err) {
     return false;
   }
@@ -537,6 +582,7 @@ function cameFromCatalog() {
 function wireBackLinks(root) {
   $$("a[data-back]", root).forEach((a) => {
     a.setAttribute("href", catalogHref());
+    a.textContent = backLabel(a.hasAttribute("data-short"));
     a.addEventListener("click", (e) => {
       if (cameFromCatalog() && history.length > 1) {
         e.preventDefault();
@@ -560,7 +606,7 @@ function prevNext(all, song) {
       <span class="pn-dir">${dir === "prev" ? "← Previous" : "Next →"}</span>
       <span class="pn-title">${esc(s.title)}</span></a>` : "<span></span>";
   return `<nav class="prevnext" aria-label="More songs">${link(prev, "prev")}${link(next, "next")}</nav>
-    <p class="pn-count">${i + 1} of ${ids.length} in ${fromList ? "your catalog list" : "the catalog"}</p>`;
+    <p class="pn-count">${i + 1} of ${ids.length} in ${fromList ? "your list" : "all songs"}</p>`;
 }
 
 const LYRICS_NOTE = '<div class="note">This page does not reprint the full lyric. CCLI covers congregational use (service slides, SongSelect, printed charts), not a lyrics catalog on this site. Grade reports quote short lines for analysis only. Use SongSelect or a printed chart for the complete text.</div>';
@@ -585,12 +631,12 @@ async function initSong() {
   const all = await loadSongs();
   const s = all.find((x) => x.id === id);
   if (!s) {
-    host.innerHTML = '<p class="empty">That song is not in the list. <a href="index.html">Back to the catalog</a>.</p>';
+    host.innerHTML = '<p class="empty">That song is not in the list. <a href="songs.html">See all songs</a>.</p>';
     return;
   }
   document.title = s.title + " · BCC Song Grades";
   const head = `
-    <p class="crumb"><a data-back href="index.html">← Catalog</a></p>
+    <p class="crumb"><a data-back data-short href="songs.html">← All songs</a></p>
     <p class="kicker">${esc(s.family || "Song")}</p>
     <h1>${esc(s.title)}</h1>
     <p class="lede">${esc(s.writers)}</p>
@@ -617,7 +663,7 @@ async function initSong() {
       ${songNote(s)}
       ${LYRICS_NOTE}
       ${prevNext(all, s)}
-      <p class="back-link"><a data-back href="index.html">Back to the catalog</a></p>
+      <p class="back-link"><a data-back href="songs.html">Back to all songs</a></p>
     `;
     wireBackLinks(host);
     showSetlistLine(s);
@@ -631,7 +677,7 @@ async function initSong() {
     ${songDetails(s, report.intro)}
     ${LYRICS_NOTE}
     ${prevNext(all, s)}
-    <p class="back-link"><a data-back href="index.html">Back to the catalog</a></p>
+    <p class="back-link"><a data-back href="songs.html">Back to all songs</a></p>
   `;
   wireToggleAll(host);
   wireBackLinks(host);

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+try {
+  var r = JSON.parse(localStorage.getItem("bcc-song-grades-remember") || "null");
+  if (sessionStorage.getItem("bcc-song-grades-ok") || (r && r.until > Date.now())) document.documentElement.classList.add("unlocked");
+} catch (e) {}
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>All songs · BCC Song Grades</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&display=swap" rel="stylesheet">
+  <base href="/BCC-Song-Grades/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>
+try {
+  var t = localStorage.getItem("bcc-song-grades-theme");
+  if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css?v=56">
+  <script src="theme.js?v=1" defer></script>
+</head>
+<body>
+<div id="gate">
+  <div class="card">
+    <p class="kicker">Staff access</p>
+    <h1>BCC Song <em>Grades</em></h1>
+    <p class="lede">For pastors and the musical worship team.</p>
+    <form id="gate-form">
+      <input id="pw" type="password" autocomplete="current-password" placeholder="Shared password" required>
+      <button type="submit">Enter</button>
+      <p class="err" id="gate-err"></p>
+    </form>
+  </div>
+</div>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html">BCC Song <span>Grades</span></a>
+    <nav>
+      <a href="index.html">Search</a>
+      <a class="active" href="songs.html">Songs</a>
+      <a href="rubric.html">Rubric</a>
+      <a href="insights.html">Insights</a>
+      <a href="ccli.html">CCLI</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap songs">
+  <section class="hero">
+    <p class="kicker">Berean Community Church</p>
+    <h1>All songs</h1>
+    <p class="lede">Every song on file, with its grade. Tap a song for its full report.</p>
+  </section>
+  <div class="stats">
+    <div class="stat"><b id="stat-songs">228</b><span>Songs</span></div>
+    <div class="stat"><b id="stat-graded">0</b><span>Graded</span></div>
+    <div class="stat"><b id="stat-logs">2483</b><span>Setlist logs</span></div>
+    <div class="stat"><b>2018–26</b><span>Years covered</span></div>
+  </div>
+  <div class="controls">
+  <div class="search-row">
+    <input id="q" type="search" placeholder="Search title, writer, CCLI, lyric note…">
+    <select id="family" aria-label="Song family"></select>
+    <select id="era" aria-label="Era"></select>
+    <select id="status" aria-label="Grade">
+      <option value="">All statuses</option>
+      <option value="not-graded">Not yet graded</option>
+      <option value="graded">Graded</option>
+      <option value="Excellent / Prefer">Excellent / Prefer</option>
+      <option value="Strong">Strong</option>
+      <option value="Acceptable with notes">Acceptable with notes</option>
+      <option value="Weak">Weak</option>
+      <option value="Avoid">Avoid</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="az">A to Z</option>
+      <option value="logged">Most sung</option>
+      <option value="grade">Lowest grade first</option>
+      <option value="recent">Recently graded</option>
+      <option value="lastsung">Longest unsung</option>
+    </select>
+  </div>
+  <div class="count-line">
+    <p class="count" id="count" aria-live="polite"></p>
+    <button type="button" class="linkbtn reset-filters" id="reset-filters" hidden>Reset filters</button>
+  </div>
+  </div>
+  <div class="list catalog" id="results"></div>
+</main>
+<footer>Staff tool. Identified from setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
+<script src="gate.js?v=12"></script>
+<script src="feedback.js?v=1"></script>
+<script src="tour.js?v=4"></script>
+<script src="lib/grades.js?v=15"></script>
+<script src="app.js?v=33"></script>
+</body>
+</html>

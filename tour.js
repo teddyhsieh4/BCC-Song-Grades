@@ -1,8 +1,8 @@
 /* First-visit tour.
-   The first time someone opens the Catalog after the password screen, a welcome
-   box offers a short tour. The tour dims the page and points at the real search
-   box, grade filter, sort menu, a song, the page links, and the light / dark
-   switch, one at a time. Someone who first lands on another page (for example a
+   The first time someone opens the home page (Search) after the password screen,
+   a welcome box offers a short tour. The tour dims the page and points at the
+   real search box, grade filter, sort menu, the Songs tab, the page links, and
+   the light / dark switch, one at a time. Someone who first lands on another page (for example a
    song link that was texted to them) gets a small "New here?" line at the bottom
    instead, so they can read that page first.
    Skip or Done is saved on this device (localStorage), like the dark mode choice.
@@ -17,13 +17,13 @@
 
   var STOPS = [
     { find: "#q", title: "Search",
-      text: "Type a title, a writer, a CCLI number, or a word from a report." },
+      text: "Type a title, a writer, a CCLI number, or a word from a report. Matching songs show up right below." },
     { find: "#status", title: "Filter by grade",
       text: "Show only the songs with one grade, such as Strong or Avoid." },
     { find: "#sort", title: "Sort the list",
       text: "Put the most sung songs first, the lowest grades first, or the songs we have not sung in a while." },
-    { find: "#results .row", title: "Open a song", below: ".controls",
-      text: "Each song shows its grade. Tap a song for its full report, its five scores, and when we last sang it." },
+    { find: 'header.site nav a[href="songs.html"]', title: "Every song", top: true,
+      text: "Songs lists every song with its grade. Tap a song for its full report, its five scores, and when we last sang it." },
     { find: "header.site nav", title: "Other pages", top: true,
       text: "Rubric explains how songs are graded. Insights shows what we sing in charts. CCLI explains how the church’s song license works." },
     { find: "header.site .theme-toggle", title: "Light or dark", top: true,
@@ -55,7 +55,8 @@
   }
 
   function unlocked() { return root.classList.contains("unlocked"); }
-  function onCatalog() { return !!document.getElementById("results") && !!document.getElementById("q"); }
+  // The tour runs on the home page only. Songs (songs.html) shares its search box but gets the "New here?" line.
+  function onCatalog() { return !!document.querySelector("main.home") && !!document.getElementById("q"); }
   function catalogTourLink() { return "index.html?" + START_PARAM + "=1"; }
 
   function askedToStart() {
@@ -99,7 +100,7 @@
   var running = false;
   var returnFocus = null;
 
-  /* ---------- Welcome box (Catalog, first visit) ---------- */
+  /* ---------- Welcome box (home page, first visit) ---------- */
 
   function showWelcome() {
     if (running || seen() || anyDialogOpen()) return;
@@ -145,7 +146,7 @@
     go.focus();
   }
 
-  /* ---------- The tour itself (Catalog only) ---------- */
+  /* ---------- The tour itself (home page only) ---------- */
 
   function startTour() {
     if (running) return;
@@ -267,9 +268,9 @@
     show(0);
   }
 
-  // The fourth stop points at a song, so wait (briefly) for the list to draw.
-  // The list counts as drawn once it holds anything: songs, or the "No songs
-  // match" or load-error line (then the song stop is left out).
+  // Wait (briefly) for the page to fill in its search and filter menus first.
+  // app.js marks the list drawn (data-drawn) even when the home page shows no
+  // songs yet; a list that holds anything, such as a load-error line, counts too.
   // Only the newest wait goes ahead: a later call (such as the footer link)
   // cancels an earlier one, so the tour or welcome never opens twice.
   var waitTicket = 0;
@@ -279,7 +280,7 @@
     (function check() {
       if (ticket !== waitTicket) return;
       var list = document.getElementById("results");
-      if ((list && list.firstElementChild) || tries++ > 40) fn();
+      if ((list && (list.firstElementChild || list.hasAttribute("data-drawn"))) || tries++ > 40) fn();
       else setTimeout(check, 100);
     })();
   }
@@ -289,7 +290,7 @@
   function showNudge() {
     if (document.querySelector(".tour-nudge")) return;
     var bar = el("div", { "class": "tour-nudge", role: "region", "aria-label": "Site tour" });
-    bar.appendChild(el("p", null, "New here? Take a one-minute tour of the Catalog."));
+    bar.appendChild(el("p", null, "New here? Take a one-minute tour of the site."));
     var actions = el("div", { "class": "tour-actions" });
     var go = el("a", { "class": "tour-next", href: catalogTourLink() }, "Take the tour");
     var no = el("button", { type: "button", "class": "linkbtn" }, "No thanks");
@@ -313,7 +314,7 @@
     var line = el("p", { "class": "tour-line" });
     var link = el("a", { "class": "tour-replay", href: catalogTourLink() }, "Take the tour");
     link.addEventListener("click", function (e) {
-      if (!onCatalog()) return; // Other pages go to the Catalog, which starts it.
+      if (!onCatalog()) return; // Other pages go to the home page, which starts it.
       e.preventDefault();
       whenCatalogReady(function () { if (!running) startTour(); });
     });

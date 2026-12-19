@@ -34,7 +34,8 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 
 | File | Role |
 |---|---|
-| `index.html` | Catalog (default page) |
+| `index.html` | Home page, called Search in the top bar: search box and filters. Songs show only after a search, filter, or sort; with nothing chosen it shows one line of counts and a link to Songs |
+| `songs.html` | Songs: the full list of every song with the same search and filters, plus the four count boxes |
 | `rubric.html` | Human-readable rubric |
 | `insights.html` | Insights in four tabs (Overview, What we sing, Over time, Where songs come from): highlights, grade mix, rotation, setlist history, family / era, and writer charts |
 | `song.html` | One song. Reads `?id=` from `songs.json` |
@@ -43,8 +44,8 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `gate.js` | Client-side password. Hash only. Never commit the plaintext |
 | `theme.js` | Light / dark switch in the header |
 | `feedback.js` | "Feedback?" link in each page footer and its pop-up form. Sends notes to the Apps Script web app named in `FEEDBACK_URL`; the link stays hidden while that is empty |
-| `tour.js` | First-visit tour. On the Catalog, a welcome box offers a short tour that points at the search box, grade filter, sort menu, a song, the page links, and the light / dark switch. On any other page a first visit gets a small "New here?" line instead. Skip or Done is saved on that device (`bcc-song-grades-tour`); a "Take the tour" link in each page footer plays it again. Raise `TOUR_VERSION` after a big change so everyone sees it once more |
-| `app.js` | Catalog search and song page |
+| `tour.js` | First-visit tour. On the home page (Search), a welcome box offers a short tour that points at the search box, grade filter, sort menu, the Songs tab, the page links, and the light / dark switch. On any other page a first visit gets a small "New here?" line instead. Skip or Done is saved on that device (`bcc-song-grades-tour`); a "Take the tour" link in each page footer plays it again. Raise `TOUR_VERSION` after a big change so everyone sees it once more |
+| `app.js` | Search (home page), Songs list, and song page. Song page back links return to whichever of the two the reader came from, with the same search |
 | `insights.js` | Insights charts |
 | `ccli.js` | CCLI page: old-hymns count and publisher chart from `songs.json` and `data/setlists.json` |
 | `lib/grades.js` | Shared labels, score range, and status values |

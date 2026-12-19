@@ -6,7 +6,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 
 ## What is here
 
-- Catalog of 228 identified songs from setlists 2018 through Dec 2026
+- Catalog of 228 identified songs from setlists 2018 through Dec 2026: a search-first home page, and a Songs page that lists them all
 - Rubric page
 - Insights page (grade mix, setlist history, most sung songs, family, era, and writers)
 - How CCLI works page (what the license covers, where the fee goes, and which publishers BCC's reports point to)
@@ -19,7 +19,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 
 This folder is a static site. No build step. GitHub Pages serves the `main` branch from the repository root.
 
-Site files sit at that root (`index.html`, `style.css`, `gate.js`, `theme.js`, `app.js`, `songs.json`, `insights.json`). Supporting files live under `lib/`, `scripts/`, `data/`, `docs/`, and `reports/`.
+Site files sit at that root (`index.html`, `songs.html`, `style.css`, `gate.js`, `theme.js`, `app.js`, `songs.json`, `insights.json`). Supporting files live under `lib/`, `scripts/`, `data/`, `docs/`, and `reports/`.
 
 ## Lyrics
 

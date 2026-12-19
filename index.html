@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=57">
+  <link rel="stylesheet" href="style.css?v=58">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -45,22 +45,21 @@ try {
   <div class="bar">
     <a class="brand" href="index.html">BCC Song <span>Grades</span></a>
     <nav>
-      <a class="active" href="index.html">Search</a>
-      <a href="songs.html">Songs</a>
+      <a class="active" href="index.html">Catalog</a>
       <a href="rubric.html">Rubric</a>
       <a href="insights.html">Insights</a>
       <a href="ccli.html">CCLI</a>
     </nav>
   </div>
 </header>
-<main class="wrap home">
+<main class="wrap">
   <section class="hero">
     <p class="kicker">Berean Community Church</p>
     <h1>BCC Song <em>Grades</em></h1>
-    <p class="lede">Find a song BCC sings and see how its lyric holds up against Scripture, the way the Bereans tested teaching (Acts 17:11).</p>
+    <p class="lede">This is the working catalog of songs BCC sings. Each report tests a lyric against Scripture, the way the Bereans tested teaching (Acts 17:11).</p>
     <hr class="ornament">
   </section>
-  <div class="controls">
+  <div class="controls list-off">
   <div class="search-row">
     <input id="q" type="search" placeholder="Search title, writer, CCLI, lyric note…">
     <select id="family" aria-label="Song family"></select>
@@ -75,7 +74,7 @@ try {
       <option value="Weak">Weak</option>
       <option value="Avoid">Avoid</option>
     </select>
-    <select id="sort" aria-label="Sort">
+    <select id="sort" aria-label="Sort" hidden>
       <option value="az">A to Z</option>
       <option value="logged">Most sung</option>
       <option value="grade">Lowest grade first</option>
@@ -83,10 +82,10 @@ try {
       <option value="lastsung">Longest unsung</option>
     </select>
   </div>
-  <p class="home-facts" id="home-facts"><span id="home-facts-text">228 songs, all graded, from 2483 setlist logs since 2018.</span> <a href="songs.html">See all songs</a></p>
   <div class="count-line">
     <p class="count" id="count" aria-live="polite"></p>
     <button type="button" class="linkbtn reset-filters" id="reset-filters" hidden>Reset filters</button>
+    <button type="button" class="catalog-toggle" id="show-all" aria-controls="results" aria-expanded="false">Show all songs</button>
   </div>
   </div>
   <div class="list catalog" id="results"></div>
@@ -94,8 +93,8 @@ try {
 <footer>Staff tool. Identified from setlists, 2018 through Dec 2026. Full lyrics stay off these pages.</footer>
 <script src="gate.js?v=12"></script>
 <script src="feedback.js?v=1"></script>
-<script src="tour.js?v=4"></script>
+<script src="tour.js?v=5"></script>
 <script src="lib/grades.js?v=15"></script>
-<script src="app.js?v=34"></script>
+<script src="app.js?v=35"></script>
 </body>
 </html>

@@ -1,12 +1,13 @@
 // How CCLI Works page (ccli.html). Two parts are drawn from the data so they stay current:
 //  - "Where BCC's reports point": share of song uses by publisher or administrator
 //    (the copyrightAdmin field in songs.json), last 12 months or all time.
-//  - "Old hymns at BCC": songs with words written before 1931 and their share of uses.
+//  - "Old hymns at BCC": songs with words written before the current US public-domain cutoff
+//    and their share of uses.
 // Everything is built with createElement and textContent, so no song text is ever parsed as HTML.
 (function () {
   "use strict";
 
-  var CUTOFF = 1931; // US music published before 1931 is generally public domain (source 19 on the page)
+  var CUTOFF = new Date().getFullYear() - 95; // US 95-year term: in 2026 this is 1931; on Jan 1, 2027 it rolls to 1932
   var OTHER_SHARE = 0.03; // publishers under 3% of credits fold into Other
   var PUBLIC_DOMAIN = "Public domain";
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -63,9 +64,17 @@
     var year = asOf.slice(0, 4);
     var old = {};
     var oldCount = 0;
+    var pdCount = 0;
+    var modernCount = 0;
     songs.forEach(function (s) {
       var y = firstYear(s.year);
-      if (y !== null && y < CUTOFF) { old[s.id] = true; oldCount++; }
+      if (y !== null && y < CUTOFF) {
+        old[s.id] = true;
+        oldCount++;
+        var names = admins(s);
+        if (names.length === 1 && names[0] === PUBLIC_DOMAIN) pdCount++;
+        else if (names.some(function (n) { return n !== PUBLIC_DOMAIN; })) modernCount++;
+      }
     });
     var all = 0, allOld = 0, yr = 0, yrOld = 0;
     services.forEach(function (day) {
@@ -76,8 +85,18 @@
         if (inYear) { yr++; if (old[id]) yrOld++; }
       });
     });
+    var unknownCount = oldCount - pdCount - modernCount;
+    var hymnBits = [];
+    hymnBits.push(pdCount + (pdCount === 1 ? " is" : " are") + " listed as public domain on SongSelect");
+    hymnBits.push(modernCount + (modernCount === 1 ? " carries" : " carry") + " a modern arrangement or publisher credit");
+    if (unknownCount === 1) hymnBits.push("1 has not been looked up yet");
+    else if (unknownCount > 1) hymnBits.push(unknownCount + " have not been looked up yet");
+    var hymnNote = hymnBits.length === 1
+      ? hymnBits[0]
+      : hymnBits.slice(0, -1).join(", ") + ", and " + hymnBits[hymnBits.length - 1];
     host.textContent =
-      oldCount + " of the " + songs.length + " songs in the catalog have words written before " + CUTOFF + ". " +
+      oldCount + " of the " + songs.length + " songs in the catalog have words written before " + CUTOFF +
+      " (" + hymnNote + "). " +
       "In " + year + " so far they were " + fmt(yrOld) + " of " + fmt(yr) + " song uses (" + pct(yrOld, yr) + "), " +
       "and " + fmt(allOld) + " of " + fmt(all) + " since 2018 (" + pct(allOld, all) + "). " +
       "Each song counts once per service day, through the setlist update of " + fmtDate(asOf) + ".";
@@ -90,6 +109,7 @@
   function tally(byId, days) {
     var credit = {};
     var songsBy = {};
+    var songCounts = {};
     var total = 0;
     var missing = 0, missingSongs = {};
     var noNumber = 0, noNumberSongs = {};
@@ -98,6 +118,7 @@
         var s = byId[id];
         if (!s) return;
         total++;
+        songCounts[id] = (songCounts[id] || 0) + 1;
         var list = admins(s);
         if (!list.length) {
           if (s.ccli) { missing++; missingSongs[id] = true; }
@@ -129,7 +150,7 @@
     if (pd) { pd.tail = true; rows.push(pd); }
     if (noNumber > 0) rows.push({ name: "No CCLI number", count: noNumber, songs: noNumberSongs, tail: true });
     if (missing > 0) rows.push({ name: "Not looked up yet", count: missing, songs: missingSongs, tail: true });
-    return { rows: rows, total: total, missing: missing };
+    return { rows: rows, total: total, missing: missing, songCounts: songCounts };
   }
 
   function drawChart(host, result) {
@@ -159,7 +180,10 @@
       Object.keys(r.songs)
         .map(function (id) { return byId[id]; })
         .filter(Boolean)
-        .sort(function (a, b) { return (b.timesLogged || 0) - (a.timesLogged || 0) || a.title.localeCompare(b.title); })
+        .sort(function (a, b) {
+          var counts = result.songCounts || {};
+          return (counts[b.id] || 0) - (counts[a.id] || 0) || a.title.localeCompare(b.title);
+        })
         .forEach(function (s) {
           var li = el("li");
           var a = el("a", "", s.title);

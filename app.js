@@ -365,6 +365,12 @@ function rememberCatalog(fields, list) {
   } catch (err) { /* storage can be unavailable */ }
 }
 
+/* Quiet home page: no list to go back to, so song pages fall back to Songs. */
+function forgetCatalog() {
+  try { history.replaceState(null, "", "index.html"); } catch (err) { /* ignore */ }
+  try { sessionStorage.removeItem(CATALOG_STATE_KEY); } catch (err) { /* ignore */ }
+}
+
 function readCatalogState() {
   try {
     const raw = sessionStorage.getItem(CATALOG_STATE_KEY);
@@ -404,7 +410,7 @@ async function initHome() {
     /* The home page stays quiet until someone searches, filters, or sorts. */
     if (home && !activeFilterParts().length) {
       showHomeIdle(true);
-      rememberCatalog(FIELDS, []);
+      forgetCatalog();
       return;
     }
     if (home) showHomeIdle(false);

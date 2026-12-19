@@ -633,6 +633,7 @@ footer { max-width: 980px; margin: 2.5rem auto 0; padding: 1.2rem 1.25rem 2rem; 
 .home-facts { color: var(--muted); font-size: 0.95rem; margin: 0.8rem 0 0.4rem; }
 .home-facts a { white-space: nowrap; font-weight: 600; }
 .home-facts[hidden], .count-line[hidden] { display: none !important; }
+.list.catalog:empty { display: none; }
 @media (max-width: 700px) {
   .home .controls .search-row { grid-template-columns: 1fr 1fr; }
 }

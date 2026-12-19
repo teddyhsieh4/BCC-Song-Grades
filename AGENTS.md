@@ -43,6 +43,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `gate.js` | Client-side password. Hash only. Never commit the plaintext |
 | `theme.js` | Light / dark switch in the header |
 | `feedback.js` | "Feedback?" link in each page footer and its pop-up form. Sends notes to the Apps Script web app named in `FEEDBACK_URL`; the link stays hidden while that is empty |
+| `tour.js` | First-visit tour. On the Catalog, a welcome box offers a short tour that points at the search box, grade filter, sort menu, a song, the page links, and the light / dark switch. On any other page a first visit gets a small "New here?" line instead. Skip or Done is saved on that device (`bcc-song-grades-tour`); a "Take the tour" link in each page footer plays it again. Raise `TOUR_VERSION` after a big change so everyone sees it once more |
 | `app.js` | Catalog search and song page |
 | `insights.js` | Insights charts |
 | `ccli.js` | CCLI page: old-hymns count and publisher chart from `songs.json` and `data/setlists.json` |

@@ -45,7 +45,7 @@ Items 1 to 9 left Insights as one long page: 13 sections, about 19 screens of sc
 
 ## Open items (in order)
 
-Items 1 to 16 are done; see "Done" below. Nothing is open.
+Items 1 to 17 are done; see "Done" below. Nothing is open.
 
 
 ## Later ideas (not yet scoped)
@@ -93,6 +93,8 @@ Dropped on 8 Dec 2026, at Teddy's call: "Grade trend over the years: is the over
 Dropped on 13 Dec 2026, at Teddy's call: "Shared notes between Claude and Grok Bot." Connecting the two is not needed.
 
 ## Done
+
+- **17. First-visit tour** (Dec 2026, branch `feat/first-visit-tour`). Teddy's idea from 19 Dec 2026; of three ideas (a welcome card alone, a guided Catalog tour, a tip on each page) he chose the guided Catalog tour. `tour.js`: the first time someone opens the Catalog after the password screen, a welcome box offers "Show me around" or "Skip". The tour dims the page and points at six real things in turn: the search box, the grade filter, the sort menu, the first song, the page links in the header, and the light / dark switch, with Back, Next, Skip tour, and a "2 of 6" count. On phones (600px and narrower) the tour box sits at the bottom of the screen. Someone whose first visit lands on another page, such as a song link texted to them, gets a small "New here?" line at the bottom with "Take the tour" and "No thanks" instead of a pop-up. Skip, No thanks, the close button, Escape, or Done saves `bcc-song-grades-tour` in localStorage on that device, like the dark mode choice; nothing is sent anywhere. A new device, another browser, a private window, or cleared browser data shows it once more. Each page footer has a "Take the tour" link (`index.html?tour=1` from other pages). Raise `TOUR_VERSION` in `tour.js` after a big change to the tour so everyone sees it once more. Nothing shows over the password screen or in print.
 
 - **16. Feedback form** (Dec 2026, branch `feat/feedback-form`). Teddy's idea from 11 Dec 2026. Every page has a "Feedback?" link at the bottom (`feedback.js`) that opens a pop-up form, so the visitor stays on the page. The form asks what the note is about ("Something looks broken", "A song's grade or report", "Song details are wrong (writer, CCLI, year)", "Idea for the site", "Other"; a song page starts on the grade choice), the note, a name, and an optional email for a reply. Teddy decided on 15 Dec 2026 that a name is required. The page, the song `id`, and phone or computer go with the note, and the Sheet stamps the date. A thank-you line shows after sending. Notes go to a private Google Sheet, not GitHub issues, since this repo is public (decided 11 Dec 2026). A Google Apps Script web app attached to that Sheet (`docs/feedback/feedback-apps-script.gs`) adds each note as a row; the steps to set it up are in `docs/feedback/SETUP.md`. Its address sits in `FEEDBACK_URL` in `feedback.js`, and the link stays hidden while that is empty. That address is allowed under the `AGENTS.md` Sheet URL rule: it is not the Sheet's address, it can only add notes, and nobody can read the Sheet through it. Against bots and floods: a hidden trap field, a 2-second minimum, a 2,000-character limit, and at most 100 notes a day. Text that would run as a Sheets formula is stored as plain text. The rubric page gained a footer so the link has a place there.
 

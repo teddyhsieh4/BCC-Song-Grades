@@ -2,8 +2,8 @@
   "asOf": "20 Dec 2026",
   "uniqueSongs": 229,
   "highConfidence": 226,
-  "graded": 228,
-  "notGraded": 1,
+  "graded": 229,
+  "notGraded": 0,
   "setlistMentionsRaw": 2491,
   "timesLoggedSum": 2491,
   "families": [
@@ -101,7 +101,7 @@
     },
     {
       "name": "Acceptable with notes",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Weak",
@@ -123,7 +123,7 @@
     },
     {
       "name": "Acceptable with notes",
-      "count": 386
+      "count": 387
     },
     {
       "name": "Weak",
@@ -134,8 +134,8 @@
       "count": 148
     }
   ],
-  "loggedGraded": 2490,
-  "loggedNotGraded": 1,
+  "loggedGraded": 2491,
+  "loggedNotGraded": 0,
   "mostLogged": [
     {
       "title": "His Mercy Is More",

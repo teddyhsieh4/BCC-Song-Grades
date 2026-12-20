@@ -6313,7 +6313,18 @@
     "yearsSeen": "2026",
     "variants": "He shall reign forevermore",
     "notes": "Tomlin / Maher Christmas song from Adore: Christmas Songs of Worship (2015). CCLI 7050416 on WorshipTogether, PraiseCharts, and Essential Worship. First sung at Christmas 2026. Its SongSelect copyright line has not been read, so copyrightAdmin is left out.",
-    "status": "not-graded",
-    "era": "2010\u20132019"
+    "status": "graded",
+    "recommendation": "Acceptable with notes",
+    "era": "2010\u20132019",
+    "report": "reports/he-shall-reign-forevermore.md",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "gradeDate": "2026-12-20",
+    "rubricVersion": "v1"
   }
 ]

@@ -9,7 +9,7 @@
   // The web app address from Apps Script (Deploy > Manage deployments). It starts
   // with https://script.google.com/macros/s/ and ends with /exec.
   // While this is empty, the Feedback link stays hidden.
-  var FEEDBACK_URL = "";
+  var FEEDBACK_URL = "https://script.google.com/macros/s/AKfycbzxW8YPETcGxurOKadekR0XwCJ3JnZn708rzqJFFDDpvCXWLRae6CpLS6NQyEN6eO2e/exec";
 
   // Keep this list the same as REASONS in docs/feedback/feedback-apps-script.gs.
   var REASONS = [

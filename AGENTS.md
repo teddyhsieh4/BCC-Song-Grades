@@ -95,7 +95,7 @@ An export from the Sheet must not overwrite grade fields. A grade must not inven
 
 ## Data rules
 
-- Identification lives in `songs.json` (228 rows as of Dec 2026). Rows whose CCLI number or writers are not yet confirmed are marked Medium confidence. The rest are High.
+- Identification lives in `songs.json` (229 rows as of Dec 2026). Rows whose CCLI number or writers are not yet confirmed are marked Medium confidence. The rest are High.
 - `timesLogged` and `yearsSeen` count setlist uses from 2018 on, once per song per day, however many services or sets ran that day. Planned setlists dated after the last refresh are not counted. *Because He Lives* closes every Sunday service whatever the setlist, so its sheet mentions are not counted; its row says so.
 - `data/setlists.json` holds the day-by-day record behind those counts. It has one record per service day, including Friday Praise & Prayer, retreat sessions, and New Year's Eve, and each song appears once per day. `occasion` is one of `christmas`, `good-friday`, `easter`, `pp`, `retreat`, or `new-year`; a plain Sunday has none. Banned-ministry songs and *Because He Lives* are left out. No record is dated after `asOf`. `scripts/validate.js` checks that each song's days add up to `timesLogged` and that its years match `yearsSeen`, so change the file and those fields together, and only after Teddy agrees.
 - Give every song a permanent `id` that is not its title. Do not rename slugs once links exist.

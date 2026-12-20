@@ -6,7 +6,7 @@ Live site: https://teddyhsieh4.github.io/BCC-Song-Grades/
 
 ## What is here
 
-- Catalog of 228 identified songs from setlists 2018 through Dec 2026
+- Catalog of 229 identified songs from setlists 2018 through Dec 2026
 - Rubric page
 - Insights page (grade mix, setlist history, most sung songs, family, era, and writers)
 - How CCLI works page (what the license covers, where the fee goes, and which publishers BCC's reports point to)

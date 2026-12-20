@@ -1,15 +1,15 @@
 {
-  "asOf": "19 Dec 2026",
-  "uniqueSongs": 228,
-  "highConfidence": 225,
+  "asOf": "20 Dec 2026",
+  "uniqueSongs": 229,
+  "highConfidence": 226,
   "graded": 228,
-  "notGraded": 0,
-  "setlistMentionsRaw": 2483,
-  "timesLoggedSum": 2483,
+  "notGraded": 1,
+  "setlistMentionsRaw": 2491,
+  "timesLoggedSum": 2491,
   "families": [
     {
       "name": "Modern",
-      "count": 67
+      "count": 68
     },
     {
       "name": "Hymn",
@@ -79,7 +79,7 @@
     },
     {
       "name": "2010–2019",
-      "count": 51
+      "count": 52
     },
     {
       "name": "2020–2025",
@@ -115,27 +115,27 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 1034
+      "count": 1038
     },
     {
       "name": "Strong",
-      "count": 601
+      "count": 602
     },
     {
       "name": "Acceptable with notes",
-      "count": 385
+      "count": 386
     },
     {
       "name": "Weak",
-      "count": 315
+      "count": 316
     },
     {
       "name": "Avoid",
       "count": 148
     }
   ],
-  "loggedGraded": 2483,
-  "loggedNotGraded": 0,
+  "loggedGraded": 2490,
+  "loggedNotGraded": 1,
   "mostLogged": [
     {
       "title": "His Mercy Is More",
@@ -152,6 +152,13 @@
       "recommendation": "Excellent / Prefer"
     },
     {
+      "title": "In Christ Alone",
+      "id": "in-christ-alone",
+      "timesLogged": 31,
+      "writers": "Keith Getty / Stuart Townend",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
       "title": "All Glory Be to Christ",
       "id": "all-glory-be-to-christ",
       "timesLogged": 30,
@@ -164,13 +171,6 @@
       "timesLogged": 30,
       "writers": "Pat Barrett / Matt Redman / Brett Younker / Kirby Kaple / Karl Martin",
       "recommendation": "Avoid"
-    },
-    {
-      "title": "In Christ Alone",
-      "id": "in-christ-alone",
-      "timesLogged": 30,
-      "writers": "Keith Getty / Stuart Townend",
-      "recommendation": "Excellent / Prefer"
     },
     {
       "title": "Living Hope",
@@ -208,6 +208,13 @@
       "recommendation": "Excellent / Prefer"
     },
     {
+      "title": "Behold Our God",
+      "id": "behold-our-god",
+      "timesLogged": 27,
+      "writers": "Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge (Sovereign Grace)",
+      "recommendation": "Excellent / Prefer"
+    },
+    {
       "title": "He Is Our God",
       "id": "he-is-our-god",
       "timesLogged": 27,
@@ -219,13 +226,6 @@
       "id": "here-is-love-vast-as-the-ocean",
       "timesLogged": 27,
       "writers": "William Rees / Robert Lowry",
-      "recommendation": "Excellent / Prefer"
-    },
-    {
-      "title": "Behold Our God",
-      "id": "behold-our-god",
-      "timesLogged": 26,
-      "writers": "Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge (Sovereign Grace)",
       "recommendation": "Excellent / Prefer"
     },
     {

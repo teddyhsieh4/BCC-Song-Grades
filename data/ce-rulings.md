@@ -99,3 +99,7 @@ When a new five-score set has no published match, flag it for review. Do not tak
 - Joyful, Joyful, We Adore Thee is CE 3, scores 4/3/4/3/4, Acceptable with notes. Christ is named only as Brother, and sin and forgiveness are named without the cross. The grade covers all four stanzas, since Teddy is not sure which the church used.
 - Your Name Is Holy is CE 3, scores 4/3/4/4/4, Strong. The Lamb is a title only, and mercy for sin is named without the cross.
 - Jesus, We Enthrone You is CE 2, scores 3/2/3/2/3, Weak. Jesus is named, but only as King, with no work of His sung.
+
+## 20 Dec 2026 applications
+
+- He Shall Reign Forevermore is CE 3, scores 4/3/4/3/4, Acceptable with notes, in line with O Come All Ye Faithful and the other songs at that set. Christ is named as King, Creator, Messiah, and Savior. “Born for sacrifice” is a birth with a purpose attached and does not say what the sacrifice is for, so under the Hark! The Herald Angels Sing ruling it does not earn CE 4. The grade covers both verses, the chorus, and the bridge, which Teddy confirmed the band sings.

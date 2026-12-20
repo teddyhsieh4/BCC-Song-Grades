@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-20",
   "services": [
     {"date":"2018-02-04","songs":["in-his-time","o-great-god","let-everything-that-has-breath","not-to-us","i-will-glory-in-my-redeemer","only-a-holy-god","our-god-saves"]},
     {"date":"2018-02-11","songs":["my-delight","there-is-a-fountain","the-glory-of-the-cross","hallelujah-your-love-is-amazing","the-lord-is-my-salvation","he-knows-my-name","glories-of-calvary"]},
@@ -522,6 +522,8 @@
     {"date":"2026-11-15","songs":["undivided-heart","christ-our-hope-in-life-and-death","name-above-all-names","abide"]},
     {"date":"2026-11-22","songs":["you-made-us-your-own","come-behold-the-wondrous-mystery","his-glory-and-my-good","jesus-thank-you"]},
     {"date":"2026-11-29","songs":["bless-the-lord-o-my-soul-psalm-103-sovereign-grace","the-glory-of-the-cross","yet-not-i-but-through-christ-in-me","your-will-be-done"]},
-    {"date":"2026-12-06","songs":["no-higher-calling-down-at-your-feet","glories-of-calvary","ancient-of-days","behold-the-lamb-communion-getty","christus-victor-amen"]}
+    {"date":"2026-12-06","songs":["no-higher-calling-down-at-your-feet","glories-of-calvary","ancient-of-days","behold-the-lamb-communion-getty","christus-victor-amen"]},
+    {"date":"2026-12-13","songs":["i-offer-my-life","grace-alone","all-sufficient-merit","behold-our-god"]},
+    {"date":"2026-12-20","occasion":"christmas","songs":["offering","angels-we-have-heard-on-high","he-shall-reign-forevermore","in-christ-alone"]}
   ]
 }

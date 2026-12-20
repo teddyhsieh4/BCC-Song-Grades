@@ -3932,5 +3932,19 @@
       "congregationalUsefulness": 5
     },
     "note": "Official grade. Avoid for the credit: SongSelect lists Hillsong Publishing, LLC as an administrator. Teddy's call. On the lyric alone it would stay Excellent / Prefer. BCC leadership to decide how the church handles this song."
+  },
+  {
+    "id": "he-shall-reign-forevermore",
+    "date": "2026-12-20",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Official grade. New to the catalog at Christmas 2026. Whole song, bridge included (Teddy). Christ named as King, Creator, Messiah, and Savior; \u201cborn for sacrifice\u201d is a birth with a purpose and does not state the cross or sin, so CE stays 3."
   }
 ]

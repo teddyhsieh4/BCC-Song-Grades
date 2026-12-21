@@ -412,7 +412,6 @@ async function initHome() {
       toggle.hidden = filtered;
       toggle.textContent = showAll ? "Hide all songs" : "Show all " + all.length + " songs";
       toggle.setAttribute("aria-expanded", showAll && !filtered ? "true" : "false");
-      toggle.classList.toggle("is-open", showAll);
     }
     if (!listOn) {
       if (host) host.innerHTML = "";
@@ -453,9 +452,6 @@ async function initHome() {
     if (el) el.addEventListener("input", draw);
     if (el) el.addEventListener("change", draw);
   });
-  $("#stat-songs") && ($("#stat-songs").textContent = String(all.length));
-  $("#stat-graded") && ($("#stat-graded").textContent = String(all.filter((s) => s.status === "graded").length));
-  $("#stat-logs") && ($("#stat-logs").textContent = String(all.reduce((n, s) => n + (s.timesLogged || 0), 0)));
   draw();
   /* tour.js waits for this before it starts, even when no list is showing. */
   if (host) host.setAttribute("data-drawn", "1");

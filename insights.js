@@ -732,7 +732,7 @@ function drawSongAge() {
   const mean = uses.reduce((sum, a) => sum + a, 0) / uses.length;
   if (summary) {
     /* Rounding the median up or to nearest keeps "that old or younger" true. */
-    summary.innerHTML = "Average song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>. Half the songs we sang were that old or younger.";
+    summary.innerHTML = "Average song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>. At least half the songs we sang " + esc(when) + " were that old or younger.";
   }
   const setWord = (n) => n === 1 ? "set" : "sets";
   const allNew = inYear.filter((s) => s.songs.every((e) => e.words && e.words.year >= 2000)).length;
@@ -809,12 +809,14 @@ function saFacts() {
   if (christmas.length && rest.length) {
     items.push(`<b>Christmas and the rest:</b> the average song at a Christmas service is ${esc(saYears(saMedian(christmas)))} old, against ${esc(saYears(saMedian(rest)))} for every other set.`);
   }
-  /* Grades and age: each graded song once. For each grade, the newest year
-     that at least half its songs were written in or after, so "half were
-     written in 2011 or later" is true as written. */
+  /* Grades and age: each graded song in the catalog once, sung or not, so
+     the counts match the grade chart. For each grade, the newest year that
+     at least half its songs were written in or after, so "at least half
+     were written in 2011 or later" is true as written. */
   const grades = BCC_GRADES.OVERALL_LABELS.map((label) => {
-    const years = sung.filter((e) => e.song.status === "graded" && e.song.recommendation === label)
-      .map((e) => e.words.year).sort((a, b) => b - a);
+    const years = mixSongs.filter((s) => s.status === "graded" && s.recommendation === label)
+      .map((s) => BCC_GRADES.wordsYear(s)).filter(Boolean)
+      .map((w) => w.year).sort((a, b) => b - a);
     return { label, count: years.length, half: years[Math.ceil(years.length / 2) - 1] };
   }).filter((g) => g.count);
   if (grades.length) {
@@ -829,7 +831,7 @@ function saFacts() {
     const lead = newestYear === oldestYear
       ? "every grade has about the same mix of old and new songs."
       : "the " + names(newest) + " songs lean newest, and the " + names(oldest) + " songs lean oldest.";
-    const lines = grades.map((g) => `<li><span class="badge ${esc(BCC_GRADES.LABEL_META[g.label].cls)}">${esc(g.label)}</span>: ${g.count === 1 ? "our 1 song was" : "half of our " + g.count + " songs were"} written in ${esc(String(g.half))} or later</li>`);
+    const lines = grades.map((g) => `<li><span class="badge ${esc(BCC_GRADES.LABEL_META[g.label].cls)}">${esc(g.label)}</span>: ${g.count === 1 ? "our 1 song was" : "at least half of our " + g.count + " songs were"} written in ${esc(String(g.half))} or later</li>`);
     items.push(`<b>Grades and age:</b> ${esc(lead)}<ul class="sa-grade-ages">${lines.join("")}</ul>`);
   }
   /* The decade we sing most. */

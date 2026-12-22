@@ -729,7 +729,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
 .prose h2[id] { scroll-margin-top: 1rem; }
 
 /* Insights tabs. The tab row stays at the top while a tab scrolls, as the
-   Catalog controls do. Four equal columns on phones, so every tab shows. */
+   Catalog controls do. On phones the five tabs share the row, so every tab shows. */
 .ins-tabs {
   position: sticky; top: 0; z-index: 15;
   display: flex; gap: 0.2rem;
@@ -749,6 +749,7 @@ details.rsec > .rbody > :first-child { margin-top: 0; }
 .ins-panel[hidden] { display: none; }
 .ins-panel > .stats:first-child { margin-top: 1.2rem; }
 .ins-panel > h2:first-child { margin-top: 1.4rem; }
+.ins-panel > section:first-child > h2:first-child { margin-top: 1.4rem; }
 .ins-panel section[id], .ins-panel h2[id] { scroll-margin-top: 4.5rem; }
 
 /* At a glance: a short list of linked sentences at the top of Overview. */

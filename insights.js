@@ -1607,7 +1607,7 @@ function familyInfoDialog() {
    the page's <base> tag would send a bare "#tab" to the site root.
    Tab buttons follow the ARIA tab pattern: arrow keys, Home, and End move
    between tabs and open them. */
-const TAB_IDS = ["overview", "what-we-sing", "over-time", "where-songs-come-from"];
+const TAB_IDS = ["overview", "what-we-sing", "over-time", "where-songs-come-from", "age"];
 
 function initTabs() {
   const list = document.querySelector(".ins-tabs");

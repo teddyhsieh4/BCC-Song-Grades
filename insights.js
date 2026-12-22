@@ -696,7 +696,7 @@ function saRow(set) {
     </a></li>`;
   }).join("");
   return `<details class="sgrow">
-    <summary aria-label="${esc(sgDate(set.date) + (occ ? ", " + occ : "") + ": middle song " + saYears(set.age) + " old, " + span.toLowerCase())}">
+    <summary aria-label="${esc(sgDate(set.date) + (occ ? ", " + occ : "") + ": typical song " + saYears(set.age) + " old, " + span.toLowerCase())}">
       <span class="sg-date">${esc(sgDate(set.date))}<small>${esc(sub)}</small></span>
       <span class="sa-span">${esc(span)}</span>
       <span class="sg-score">${esc(age)}</span>
@@ -730,7 +730,8 @@ function drawSongAge() {
   const typical = saMedian(uses);
   const mean = uses.reduce((sum, a) => sum + a, 0) / uses.length;
   if (summary) {
-    summary.innerHTML = "Typical song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>";
+    /* Rounding the median up or to nearest keeps "that old or younger" true. */
+    summary.innerHTML = "Typical song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>. Half the songs we sang were that old or younger.";
   }
   const setWord = (n) => n === 1 ? "set" : "sets";
   const allNew = inYear.filter((s) => s.songs.every((e) => e.words && e.words.year >= 2000)).length;
@@ -757,8 +758,7 @@ function drawSongAge() {
 
 /* Five fun facts across every year of setlists: the oldest and newest
    songs we sing, how soon songs written since the setlists began reached
-   a set, Christmas sets against the rest, the middle year written for each
-   grade, and the decade we sing most. */
+   a set, Christmas sets against the rest, how new each grade's songs are, and the decade we sing most. */
 function saFacts() {
   const host = document.getElementById("sa-facts");
   if (!host) return;
@@ -808,14 +808,28 @@ function saFacts() {
   if (christmas.length && rest.length) {
     items.push(`<b>Christmas and the rest:</b> a typical song at a Christmas service is ${esc(saYears(saMedian(christmas)))} old, against ${esc(saYears(saMedian(rest)))} for every other set.`);
   }
-  /* Grades and age: each graded song once. */
+  /* Grades and age: each graded song once. For each grade, the newest year
+     that at least half its songs were written in or after, so "half were
+     written in 2011 or later" is true as written. */
   const grades = BCC_GRADES.OVERALL_LABELS.map((label) => {
-    const years = sung.filter((e) => e.song.status === "graded" && e.song.recommendation === label).map((e) => e.words.year);
-    return { label, years };
-  }).filter((g) => g.years.length);
+    const years = sung.filter((e) => e.song.status === "graded" && e.song.recommendation === label)
+      .map((e) => e.words.year).sort((a, b) => b - a);
+    return { label, count: years.length, half: years[Math.ceil(years.length / 2) - 1] };
+  }).filter((g) => g.count);
   if (grades.length) {
-    const parts = grades.map((g) => `<span class="badge ${esc(BCC_GRADES.LABEL_META[g.label].cls)}">${esc(g.label)}</span> ${esc(String(Math.round(saMedian(g.years))))}`);
-    items.push(`<b>Grades and age:</b> by grade, the middle year written is ${parts.join(", ")}.`);
+    const newestYear = Math.max(...grades.map((g) => g.half));
+    const oldestYear = Math.min(...grades.map((g) => g.half));
+    const names = (list) => {
+      const n = list.map((g) => g.label);
+      return n.length > 1 ? n.slice(0, -1).join(", ") + " and " + n[n.length - 1] : n[0];
+    };
+    const newest = grades.filter((g) => g.half === newestYear);
+    const oldest = grades.filter((g) => g.half === oldestYear);
+    const lead = newestYear === oldestYear
+      ? "every grade has about the same mix of old and new songs."
+      : "the " + names(newest) + " songs lean newest, and the " + names(oldest) + " songs lean oldest.";
+    const lines = grades.map((g) => `<li><span class="badge ${esc(BCC_GRADES.LABEL_META[g.label].cls)}">${esc(g.label)}</span>: ${g.count === 1 ? "our 1 song was" : "half of our " + g.count + " songs were"} written in ${esc(String(g.half))} or later</li>`);
+    items.push(`<b>Grades and age:</b> ${esc(lead)}<ul class="sa-grade-ages">${lines.join("")}</ul>`);
   }
   /* The decade we sing most. */
   const top = Object.keys(decades).sort((a, b) => decades[b] - decades[a])[0];

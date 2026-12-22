@@ -638,7 +638,8 @@ function initSetGrades() {
 
 /* Song age by set. A song's age is the year of the set minus the year its
    words were written (BCC_GRADES.wordsYear). A set's age is the median of
-   its songs' ages, so one very old hymn does not swamp a set. The typical
+   its songs' ages, shown as its "average age", so one very old hymn does not
+   swamp a set. The average
    song age is the median across every song use in the chosen year. Lists
    the most vintage and most modern sets, with the same Year dropdown and
    split rule as Setlist grades. */
@@ -696,7 +697,7 @@ function saRow(set) {
     </a></li>`;
   }).join("");
   return `<details class="sgrow">
-    <summary aria-label="${esc(sgDate(set.date) + (occ ? ", " + occ : "") + ": typical song " + saYears(set.age) + " old, " + span.toLowerCase())}">
+    <summary aria-label="${esc(sgDate(set.date) + (occ ? ", " + occ : "") + ": average age " + saYears(set.age) + ", " + span.toLowerCase())}">
       <span class="sg-date">${esc(sgDate(set.date))}<small>${esc(sub)}</small></span>
       <span class="sa-span">${esc(span)}</span>
       <span class="sg-score">${esc(age)}</span>
@@ -731,7 +732,7 @@ function drawSongAge() {
   const mean = uses.reduce((sum, a) => sum + a, 0) / uses.length;
   if (summary) {
     /* Rounding the median up or to nearest keeps "that old or younger" true. */
-    summary.innerHTML = "Typical song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>. Half the songs we sang were that old or younger.";
+    summary.innerHTML = "Average song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>. Half the songs we sang were that old or younger.";
   }
   const setWord = (n) => n === 1 ? "set" : "sets";
   const allNew = inYear.filter((s) => s.songs.every((e) => e.words && e.words.year >= 2000)).length;
@@ -752,7 +753,7 @@ function drawSongAge() {
   if (newEl) newEl.innerHTML = newSets.length ? newSets.map(saRow).join("") : `<p class="chart-note">No other sets to compare yet.</p>`;
   if (foot) {
     foot.textContent = "This covers " + uses.length + " songs sung in " + inYear.length + " " + setWord(inYear.length) + " " + when +
-      ". The plain average song age is " + saYears(mean) + ". Ties go to the more recent set.";
+      ". Adding up every age and dividing instead would give " + saYears(mean) + ". Ties go to the more recent set.";
   }
 }
 
@@ -806,7 +807,7 @@ function saFacts() {
   }
   /* Christmas against the rest. */
   if (christmas.length && rest.length) {
-    items.push(`<b>Christmas and the rest:</b> a typical song at a Christmas service is ${esc(saYears(saMedian(christmas)))} old, against ${esc(saYears(saMedian(rest)))} for every other set.`);
+    items.push(`<b>Christmas and the rest:</b> the average song at a Christmas service is ${esc(saYears(saMedian(christmas)))} old, against ${esc(saYears(saMedian(rest)))} for every other set.`);
   }
   /* Grades and age: each graded song once. For each grade, the newest year
      that at least half its songs were written in or after, so "half were

@@ -364,6 +364,7 @@ async function initMix() {
   initRotation();
   initCats();
   initSetGrades();
+  initSongAge();
   initGrids();
   initWriters();
   initHighlights();
@@ -633,6 +634,144 @@ function initSetGrades() {
     yearSel.addEventListener("change", drawSetGrades);
   }
   drawSetGrades();
+}
+
+/* Song age by set. A song's age is the year of the set minus the year its
+   words were written (BCC_GRADES.wordsYear). A set's age is the median of
+   its songs' ages, so one very old hymn does not swamp a set. The typical
+   song age is the median across every song use in the chosen year. Lists
+   the most vintage and most modern sets, with the same Year dropdown and
+   split rule as Setlist grades. */
+let saSets = [];
+
+function saMedian(nums) {
+  if (!nums.length) return 0;
+  const a = nums.slice().sort((x, y) => x - y);
+  const mid = Math.floor(a.length / 2);
+  return a.length % 2 ? a[mid] : (a[mid - 1] + a[mid]) / 2;
+}
+
+function saYears(n) {
+  const r = Math.round(n);
+  return r + (r === 1 ? " year" : " years");
+}
+
+function saBuild() {
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  return mixServices.map((day) => {
+    const year = String(day.date || "").slice(0, 4);
+    const sungIn = Number(year);
+    const songs = (day.songs || []).filter((id) => byId[id]).map((id) => {
+      const song = byId[id];
+      const words = BCC_GRADES.wordsYear(song);
+      return { song, words, age: words ? Math.max(0, sungIn - words.year) : null };
+    });
+    const dated = songs.filter((e) => e.age !== null);
+    const byYear = dated.slice().sort((a, b) => a.words.year - b.words.year);
+    return {
+      date: String(day.date || ""),
+      year,
+      occasion: day.occasion || "",
+      songs,
+      ages: dated.map((e) => e.age),
+      age: saMedian(dated.map((e) => e.age)),
+      oldest: byYear.length ? byYear[0].words.label : "",
+      newest: byYear.length ? byYear[byYear.length - 1].words.label : ""
+    };
+  }).filter((s) => s.ages.length && /^\d{4}$/.test(s.year));
+}
+
+function saRow(set) {
+  const occ = SG_OCCASION[set.occasion];
+  const n = set.songs.length;
+  const sub = (occ ? occ + " · " : "") + n + (n === 1 ? " song" : " songs");
+  const span = set.oldest === set.newest ? "Written " + set.oldest : "Written " + set.oldest + " to " + set.newest;
+  const age = Math.round(set.age);
+  const items = set.songs.map((e) => {
+    const s = e.song;
+    return `<li><a href="song.html?id=${encodeURIComponent(s.id)}">
+      <span class="t">${esc(s.title)}</span>
+      <span class="m">${esc(e.words ? e.words.label : "")}</span>
+    </a></li>`;
+  }).join("");
+  return `<details class="sgrow">
+    <summary aria-label="${esc(sgDate(set.date) + (occ ? ", " + occ : "") + ": middle song " + saYears(set.age) + " old, " + span.toLowerCase())}">
+      <span class="sg-date">${esc(sgDate(set.date))}<small>${esc(sub)}</small></span>
+      <span class="sa-span">${esc(span)}</span>
+      <span class="sg-score">${esc(age)}</span>
+    </summary>
+    <ul class="boxsongs cg-songs">${items}</ul>
+  </details>`;
+}
+
+function drawSongAge() {
+  const yearSel = document.getElementById("sa-year");
+  const year = yearSel ? yearSel.value : "";
+  const years = catYears();
+  const latest = years[years.length - 1];
+  const when = year ? (year === latest ? "in " + year + " so far" : "in " + year) : "across all years";
+  const inYear = saSets.filter((s) => !year || s.year === year);
+  const oldEl = document.getElementById("sa-old");
+  const newEl = document.getElementById("sa-new");
+  const summary = document.getElementById("sa-summary");
+  const extremes = document.getElementById("sa-extremes");
+  const foot = document.getElementById("sa-foot");
+  if (!inYear.length) {
+    if (oldEl) oldEl.innerHTML = "";
+    if (newEl) newEl.innerHTML = "";
+    if (summary) summary.textContent = "No sets " + when + " yet.";
+    if (extremes) extremes.textContent = "";
+    if (foot) foot.textContent = "";
+    return;
+  }
+  const uses = [];
+  inYear.forEach((s) => { s.ages.forEach((a) => uses.push(a)); });
+  const typical = saMedian(uses);
+  const mean = uses.reduce((sum, a) => sum + a, 0) / uses.length;
+  if (summary) {
+    summary.innerHTML = "Typical song age " + esc(when) + ": <b>" + esc(saYears(typical)) + "</b>";
+  }
+  const setWord = (n) => n === 1 ? "set" : "sets";
+  const allNew = inYear.filter((s) => s.songs.every((e) => e.words && e.words.year >= 2000)).length;
+  const allOld = inYear.filter((s) => s.songs.every((e) => e.words && e.words.year < 1970)).length;
+  if (extremes) {
+    extremes.textContent =
+      (allNew ? allNew + " of " + inYear.length + " " + setWord(inYear.length) : "None of the " + inYear.length + " " + setWord(inYear.length)) +
+      " had only songs written in 2000 or later, and " +
+      (allOld ? allOld + " had only songs written before 1970." : "none had only songs written before 1970.");
+  }
+  const newer = (a, b) => b.date.localeCompare(a.date);
+  const oldFirst = inYear.slice().sort((a, b) => b.age - a.age || newer(a, b));
+  /* With fewer than ten sets, split them so no set shows in both lists. */
+  const nOld = Math.min(SG_SHOW, Math.ceil(inYear.length / 2));
+  const oldSets = oldFirst.slice(0, nOld);
+  const newSets = oldFirst.slice(nOld).sort((a, b) => a.age - b.age || newer(a, b)).slice(0, SG_SHOW);
+  if (oldEl) oldEl.innerHTML = oldSets.map(saRow).join("");
+  if (newEl) newEl.innerHTML = newSets.length ? newSets.map(saRow).join("") : `<p class="chart-note">No other sets to compare yet.</p>`;
+  if (foot) {
+    foot.textContent = "This covers " + uses.length + " songs sung in " + inYear.length + " " + setWord(inYear.length) + " " + when +
+      ". The plain average song age is " + saYears(mean) + ". Ties go to the more recent set.";
+  }
+}
+
+function initSongAge() {
+  const section = document.getElementById("sa-section");
+  if (!section) return;
+  if (!mixServices || !mixSongs.length || typeof BCC_GRADES.wordsYear !== "function") {
+    section.hidden = true;
+    return;
+  }
+  saSets = saBuild();
+  const yearSel = document.getElementById("sa-year");
+  const years = catYears();
+  if (yearSel) {
+    const latest = years[years.length - 1];
+    yearSel.innerHTML = `<option value="">All years</option>` + years.map((y) =>
+      `<option value="${esc(y)}">${esc(y === latest ? y + " so far" : y)}</option>`).join("");
+    yearSel.addEventListener("change", drawSongAge);
+  }
+  drawSongAge();
 }
 
 /* Grades by family and era: two grids, one row per family or era, one

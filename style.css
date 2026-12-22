@@ -317,6 +317,9 @@ details.how + .chart { margin-top: 0.6rem; }
 }
 /* Song age by set (Insights). Same rows as Setlist grades; the middle column is the span of years. */
 #sa-section[hidden] { display: none; }
+.prose ul.sa-facts { margin: 0.3rem 0 1rem; padding-left: 1.1rem; max-width: 40rem; }
+.prose ul.sa-facts li { margin: 0 0 0.45rem; line-height: 1.4; }
+.sa-facts .badge { font-size: 0.75rem; }
 .sa-span { color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; line-height: 1.25; }
 /* Rotation health (Insights). Two plain song lists. */
 #rot-section[hidden] { display: none; }

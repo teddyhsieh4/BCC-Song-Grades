@@ -755,6 +755,78 @@ function drawSongAge() {
   }
 }
 
+/* Five fun facts across every year of setlists: the oldest and newest
+   songs we sing, how soon songs written since the setlists began reached
+   a set, Christmas sets against the rest, the middle year written for each
+   grade, and the decade we sing most. */
+function saFacts() {
+  const host = document.getElementById("sa-facts");
+  if (!host) return;
+  const byId = {};
+  mixSongs.forEach((song) => { byId[song.id] = song; });
+  const first = {};
+  const christmas = [];
+  const rest = [];
+  const decades = {};
+  let total = 0;
+  const startYear = Number(String((mixServices[0] || {}).date || "").slice(0, 4)) || null;
+  mixServices.forEach((day) => {
+    const sungIn = Number(String(day.date || "").slice(0, 4));
+    (day.songs || []).forEach((id) => {
+      const song = byId[id];
+      const words = BCC_GRADES.wordsYear(song);
+      if (!words || !sungIn) return;
+      if (!first[id] || String(day.date) < first[id]) first[id] = String(day.date);
+      const age = Math.max(0, sungIn - words.year);
+      (day.occasion === "christmas" ? christmas : rest).push(age);
+      const dec = words.year < 1900 ? "before 1900" : "the " + Math.floor(words.year / 10) * 10 + "s";
+      decades[dec] = (decades[dec] || 0) + 1;
+      total++;
+    });
+  });
+  const sung = Object.keys(first).map((id) => ({ song: byId[id], words: BCC_GRADES.wordsYear(byId[id]), first: first[id] }));
+  if (!sung.length) { host.innerHTML = ""; return; }
+  const link = (s) => `<a href="song.html?id=${encodeURIComponent(s.id)}">${esc(s.title)}</a>`;
+  const items = [];
+  /* Oldest and newest. Ties for newest go to the song we started singing most recently. */
+  const byAge = sung.slice().sort((a, b) => a.words.year - b.words.year || b.first.localeCompare(a.first));
+  const oldest = byAge[0];
+  const newestYear = byAge[byAge.length - 1].words.year;
+  const newest = byAge.filter((e) => e.words.year === newestYear).sort((a, b) => b.first.localeCompare(a.first))[0];
+  items.push(`<b>Oldest and newest:</b> the oldest song we sing is ${link(oldest.song)} (words ${esc(oldest.words.label)}), and the newest is ${link(newest.song)} (${esc(newest.words.label)}), first sung ${esc(sgDate(newest.first))}.`);
+  /* How fast new songs reach us: only songs written after the setlists began. */
+  if (startYear) {
+    const fresh = sung.filter((e) => e.words.year > startYear);
+    if (fresh.length) {
+      const lags = fresh.map((e) => Math.max(0, Number(e.first.slice(0, 4)) - e.words.year));
+      const lag = Math.round(saMedian(lags));
+      const same = lags.filter((l) => l === 0).length;
+      items.push(`<b>How fast new songs reach us:</b> of the ${fresh.length} songs written since ${startYear + 1}, half were in a set within ${lag === 0 ? "the year they came out" : esc(saYears(lag))}, and ${same} were sung the same year they came out.`);
+    }
+  }
+  /* Christmas against the rest. */
+  if (christmas.length && rest.length) {
+    items.push(`<b>Christmas and the rest:</b> a typical song at a Christmas service is ${esc(saYears(saMedian(christmas)))} old, against ${esc(saYears(saMedian(rest)))} for every other set.`);
+  }
+  /* Grades and age: each graded song once. */
+  const grades = BCC_GRADES.OVERALL_LABELS.map((label) => {
+    const years = sung.filter((e) => e.song.status === "graded" && e.song.recommendation === label).map((e) => e.words.year);
+    return { label, years };
+  }).filter((g) => g.years.length);
+  if (grades.length) {
+    const parts = grades.map((g) => `<span class="badge ${esc(BCC_GRADES.LABEL_META[g.label].cls)}">${esc(g.label)}</span> ${esc(String(Math.round(saMedian(g.years))))}`);
+    items.push(`<b>Grades and age:</b> by grade, the middle year written is ${parts.join(", ")}.`);
+  }
+  /* The decade we sing most. */
+  const top = Object.keys(decades).sort((a, b) => decades[b] - decades[a])[0];
+  if (top) {
+    const pct = Math.round((decades[top] / total) * 100);
+    const what = top === "before 1900" ? "songs written before 1900" : "songs written in " + top;
+    items.push(`<b>Our favorite decade:</b> ${esc(what)} make up ${pct}% of everything we sang (${decades[top].toLocaleString("en-US")} of ${total.toLocaleString("en-US")}).`);
+  }
+  host.innerHTML = items.map((h) => `<li>${h}</li>`).join("");
+}
+
 function initSongAge() {
   const section = document.getElementById("sa-section");
   if (!section) return;
@@ -763,6 +835,7 @@ function initSongAge() {
     return;
   }
   saSets = saBuild();
+  saFacts();
   const yearSel = document.getElementById("sa-year");
   const years = catYears();
   if (yearSel) {

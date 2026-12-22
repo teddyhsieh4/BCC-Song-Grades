@@ -25,7 +25,7 @@ try {
   document.documentElement.setAttribute("data-theme", t);
 } catch (e) {}
   </script>
-  <link rel="stylesheet" href="style.css?v=59">
+  <link rel="stylesheet" href="style.css?v=60">
   <script src="theme.js?v=1" defer></script>
 </head>
 <body>
@@ -186,9 +186,12 @@ try {
   <p class="chart-note">How old a set’s songs were on the day we sang them, in years; tap a set to see its songs.</p>
   <details class="how"><summary>How this is counted</summary><div class="how-body">
     <p>A song’s age is the year we sang it minus the year its words were written. An old hymn sung to a newer tune or arrangement counts by its words, as everywhere else on this site. <i>I Have Decided to Follow Jesus</i> has no known year and counts as 1950, when it was already in North American hymnals.</p>
+    <p>The fun facts cover every year of setlists. “Middle year written” works the same way as a set’s age: half the songs are older and half newer.</p>
     <p>A set’s age is the age of its middle song: half its songs are older and half are newer. The typical song age works the same way across every song we sang. A plain average would let one very old hymn swamp the rest, since <i>Be Thou My Vision</i> goes back to about the 700s.</p>
     <p id="sa-foot"></p>
   </div></details>
+  <h3 class="sg-head">Fun facts</h3>
+  <ul class="sa-facts" id="sa-facts"></ul>
   <div class="cat-filters">
     <label>Year <select id="sa-year"></select></label>
   </div>
@@ -296,6 +299,6 @@ try {
 <script src="feedback.js?v=2"></script>
 <script src="tour.js?v=5"></script>
 <script src="lib/grades.js?v=16"></script>
-<script src="insights.js?v=33"></script>
+<script src="insights.js?v=34"></script>
 </body>
 </html>

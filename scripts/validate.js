@@ -95,6 +95,14 @@ songs.forEach((s, i) => {
     );
   }
 
+  if (!grades.wordsYear(s)) {
+    fail(
+      i, id,
+      "year " + JSON.stringify(s.year) + " has no year the song-age charts can read. Put the year the words were written first, " +
+      "or add the song to WORDS_YEAR_BY_SONG in lib/grades.js."
+    );
+  }
+
   const scores = s.scores || {};
   grades.DIMENSIONS.forEach((dim) => {
     if (scores[dim.key] != null && !grades.isScore(scores[dim.key])) {

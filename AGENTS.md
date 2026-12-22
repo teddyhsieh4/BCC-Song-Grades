@@ -37,7 +37,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `index.html` | Catalog (default page). The song list stays hidden until someone taps "Show all songs" (it then reads "Hide all songs") or searches or filters, which shows the matches at once. The sort menu shows only while a list is showing. `?all=1` opens it with every song showing |
 | `songs.html` | Old address of a Songs tab (Dec 2026, folded back into the Catalog). It only sends visitors on to `index.html?all=1` |
 | `rubric.html` | Human-readable rubric |
-| `insights.html` | Insights in four tabs (Overview, What we sing, Over time, Where songs come from): highlights, grade mix, rotation, setlist history, family / era, and writer charts |
+| `insights.html` | Insights in five tabs (Overview, What we sing, Over time, Where songs come from, Age): highlights, grade mix, rotation, setlist history, family / era, writer charts, and song age by set |
 | `song.html` | One song. Reads `?id=` from `songs.json` |
 | `ccli.html` | How CCLI works: what the license covers, where the fee goes, and a chart of which publishers BCC's reports point to |
 | `style.css` | Navy bulletin theme |

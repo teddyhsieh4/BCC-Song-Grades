@@ -1368,15 +1368,18 @@ function initRotation() {
   }
 }
 
-/* At a glance: four sentences at the top of Overview, each linking to the
-   section that explains it. Teddy approved the wording on 8 Dec 2026. The
-   wording describes what we sing; it does not tell anyone what to sing.
-   Like Rotation health, everything follows asOf in data/setlists.json.
+/* At a glance: short sentences at the top of Overview, each linking to the
+   section or page that explains it. Teddy approved the original wording on
+   8 Dec 2026. The wording describes what we sing; it does not tell anyone
+   what to sing. Like Rotation health, everything follows asOf in
+   data/setlists.json.
    1. Share of times sung this year that were Excellent / Prefer or Strong,
       with last year's share.
-   2. Weak or Avoid songs in the 12-month top 10 (Rotation health).
-   3. Excellent / Prefer and Strong songs not sung in over a year.
-   4. New and Back counts for this year (Coming and going). */
+   2. Songs whose copyrightAdmin names Bethel, Hillsong, or Elevation, with
+      their share of logged uses and this year's uses. Links to ccli.html.
+   3. Weak or Avoid songs in the 12-month top 10 (Rotation health).
+   4. Excellent / Prefer and Strong songs not sung in over a year.
+   5. New and Back counts for this year (Coming and going). */
 const HL_GOOD = ["Excellent / Prefer", "Strong"];
 const HL_WEAK = ["Weak", "Avoid"];
 
@@ -1404,6 +1407,60 @@ function hlYearShare(year) {
   return total ? Math.round((good / total) * 100) : null;
 }
 
+/* copyrightAdmin is a string or a list of strings from the SongSelect line.
+   A Bethel, Hillsong, or Elevation name in that field is the credit this
+   bullet counts. Matching is case-insensitive. */
+const HL_BANNED_ADMIN = /bethel|hillsong|elevation/i;
+
+function hlAdminNames(song) {
+  const raw = song.copyrightAdmin;
+  if (raw == null) return [];
+  return (Array.isArray(raw) ? raw : [raw]).map((x) => String(x).trim()).filter(Boolean);
+}
+
+function hlHasBannedAdmin(song) {
+  return hlAdminNames(song).some((name) => HL_BANNED_ADMIN.test(name));
+}
+
+function hlBannedCreditItem(year, yearText) {
+  const banned = {};
+  let n = 0;
+  mixSongs.forEach((song) => {
+    if (!hlHasBannedAdmin(song)) return;
+    banned[song.id] = true;
+    n += 1;
+  });
+  let allUses = 0;
+  let bannedUses = 0;
+  let yearUses = 0;
+  mixServices.forEach((day) => {
+    const date = String(day.date || "");
+    if (date > mixAsOf) return;
+    const inYear = date.slice(0, 4) === String(year);
+    (day.songs || []).forEach((id) => {
+      allUses += 1;
+      if (!banned[id]) return;
+      bannedUses += 1;
+      if (inYear) yearUses += 1;
+    });
+  });
+  const pct = allUses ? Math.round((bannedUses / allUses) * 100) : 0;
+  const yearBit = yearUses === 0 ? "none in " + yearText : yearUses + " in " + yearText;
+  const verb = n === 1 ? "carries" : "carry";
+  return {
+    href: "ccli.html",
+    text: n + " of " + mixSongs.length + " songs " + verb +
+      " a Bethel, Hillsong, or Elevation credit (" + pct + "% of all logged uses; " + yearBit + ")."
+  };
+}
+
+function hlItemHref(href) {
+  /* Same-page hashes keep this page's path and query. A page link such as
+     ccli.html must stay a page link, or the <base> tag would not resolve it. */
+  if (/\.html(?:$|[?#])/i.test(href)) return href;
+  return location.pathname + location.search + "#" + href;
+}
+
 function initHighlights() {
   const section = document.getElementById("hl-section");
   const host = document.getElementById("hl-list");
@@ -1421,6 +1478,8 @@ function initHighlights() {
         (before === null ? "." : " (" + before + "% in " + (year - 1) + ").")
     });
   }
+
+  items.push(hlBannedCreditItem(year, yearText));
 
   const weak = rotSummary.top.filter((p) => p.song.status === "graded" && HL_WEAK.indexOf(p.song.recommendation) !== -1);
   items.push({
@@ -1452,12 +1511,12 @@ function initHighlights() {
     });
   }
 
-  /* Each link keeps this page's own path and query, so tapping it only
-     changes the hash and the tabs open the section without a reload.
-     A bare "#id" would follow the <base> tag to the site root. */
-  const here = location.pathname + location.search + "#";
+  /* Each same-page link keeps this page's own path and query, so tapping it
+     only changes the hash and the tabs open the section without a reload.
+     A bare "#id" would follow the <base> tag to the site root. A page link
+     such as ccli.html is left as a page link. */
   host.innerHTML = items.map((it) =>
-    `<li><a href="${esc(here + it.href)}"><span>${esc(it.text)}</span><span class="go" aria-hidden="true">›</span></a></li>`).join("");
+    `<li><a href="${esc(hlItemHref(it.href))}"><span>${esc(it.text)}</span><span class="go" aria-hidden="true">›</span></a></li>`).join("");
   section.hidden = false;
 }
 

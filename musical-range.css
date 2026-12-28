@@ -1,0 +1,58 @@
+.mr-page { --mr-track: #e4ebf2; }
+.mr-c1 { background: #1b4f80; color: #fff; }
+.mr-c2 { background: #f2a600; color: #1c2430; }
+.mr-c3 { background: #8fcfc0; color: #1c2430; }
+.mr-c4 { background: #8055a6; color: #fff; }
+.mr-c5 { background: #b8c1cc; color: #1c2430; }
+html[data-theme="dark"] .mr-page { --mr-track: #2c3846; }
+html[data-theme="dark"] .mr-c1 { background: #6aa9e0; color: #10161f; }
+html[data-theme="dark"] .mr-c4 { background: #b79add; color: #10161f; }
+
+.prose .mr-status { margin: 0.2rem 0 0.8rem; }
+.badge.mr-badge { display: inline-block; background: #f0d374; color: #3a2c08; border-color: #c49a22; }
+.mr-chart { margin: 1.5rem 0; padding: 1.15rem 1.2rem 1rem; background: var(--paper); border: 1px solid var(--rule); border-top: 3px solid #d4af37; border-radius: 6px; min-width: 0; }
+.mr-title { font-size: 1.1rem; font-weight: 650; color: var(--navy); line-height: 1.3; }
+.mr-note { font-size: 0.9rem; color: var(--muted); margin: 0.3rem 0 1rem; }
+.mr-foot { margin: 0.8rem 0 0; }
+.mr-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; margin: 0 0 0.8rem; font-size: 0.88rem; color: var(--ink); }
+.mr-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.mr-legend i { display: inline-block; flex: none; width: 0.75rem; height: 0.75rem; border-radius: 2px; }
+
+.mr-row { display: grid; grid-template-columns: 13rem minmax(0,1fr); gap: 0.8rem; align-items: center; padding: 0.38rem 0; font-size: 0.92rem; line-height: 1.3; }
+.mr-label { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.mr-label small { display: block; color: var(--muted); font-weight: 400; font-size: 0.78rem; }
+.mr-values { display: grid; gap: 0.3rem; min-width: 0; }
+.mr-value { display: grid; grid-template-columns: minmax(0,1fr) 9.2rem; gap: 0.8rem; align-items: center; }
+.mr-track { height: 0.85rem; background: var(--mr-track); border-radius: 3px; overflow: hidden; }
+.mr-track > i { display: block; height: 100%; border-radius: 3px; }
+.mr-count { font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 0.88rem; }
+.mr-axis { display: flex; justify-content: space-between; position: relative; border-top: 1px solid var(--rule); padding-top: 0.2rem; color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+
+.mr-stackrow { display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: 0.8rem; align-items: center; padding: 0.32rem 0; font-size: 0.92rem; line-height: 1.3; }
+.mr-stack { height: 1.8rem; gap: 1px; }
+.mr-seg { display: flex; align-items: center; justify-content: center; min-width: 0; overflow: hidden; font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.mr-seg b { font-weight: 650; white-space: nowrap; }
+.mr-details { margin-top: 0.7rem; }
+.mr-details summary { cursor: pointer; color: var(--blue); font-size: 0.9rem; font-weight: 600; padding: 0.35rem 0; }
+.mr-tablewrap { overflow-x: auto; }
+.prose .mr-tablewrap table { font-size: 0.85rem; margin: 0.6rem 0 0; }
+.prose .mr-tablewrap th, .prose .mr-tablewrap td { padding: 0.35rem 0.45rem; }
+.prose .mr-tablewrap td { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.prose .mr-back { margin-top: 2rem; }
+.prose .mr-back a, .prose .mr-entry a { text-decoration: underline; text-underline-offset: 0.15em; }
+.mr-entry { margin: 1rem 0 1.2rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.prose .mr-entry p { margin: 0; }
+.mr-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+@media (max-width: 640px) {
+ .mr-chart { padding: 0.9rem 0.75rem; }
+ .mr-row, .mr-stackrow { grid-template-columns: minmax(0,1fr); gap: 0.25rem; padding: 0.4rem 0; }
+ .mr-axisrow { padding-top: 0; }
+ .mr-axisrow > :first-child { display: none; }
+ .mr-value { grid-template-columns: minmax(0,1fr) 8.5rem; gap: 0.5rem; }
+ .mr-stack { height: 1.7rem; }
+}
+@media print {
+ .mr-chart { break-inside: avoid; }
+ .mr-c1,.mr-c2,.mr-c3,.mr-c4,.mr-c5 { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

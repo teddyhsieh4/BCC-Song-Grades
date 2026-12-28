@@ -4,7 +4,7 @@ Read this file first. Then read `RUBRIC.md` and `data/ce-rulings.md` before writ
 
 `CLAUDE.md` is one line pointing here. Other tools should do the same. Do not fork instructions into a second brief.
 
-This repo is a password-gated static staff site for Berean Community Church (Irvine). It helps pastors and the musical worship team identify the songs the church actually sings and grade those lyrics for theological richness, gospel clarity, and congregational use. Musical analysis is out of scope.
+This repo is a password-gated static staff site for Berean Community Church (Irvine). It helps pastors and the musical worship team identify the songs the church actually sings and grade those lyrics for theological richness, gospel clarity, and congregational use. Musical analysis is out of scope for grading. The separate BCC Musical Range page describes the music we have sung and does not affect grades.
 
 ## Who this is for
 
@@ -40,6 +40,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `insights.html` | Insights in five tabs (Overview, What we sing, Over time, Where songs come from, Age): highlights, grade mix, rotation, setlist history, family / era, writer charts, and song age by set |
 | `song.html` | One song. Reads `?id=` from `songs.json` |
 | `ccli.html` | How CCLI works: what the license covers, where the fee goes, and a chart of which publishers BCC's reports point to |
+| `musical-range.html` | BCC Musical Range (in progress), linked from Insights. Static charts with `musical-range.css` |
 | `style.css` | Navy bulletin theme |
 | `gate.js` | Client-side password. Hash only. Never commit the plaintext |
 | `theme.js` | Light / dark switch in the header |
@@ -55,6 +56,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/setlists.json` | One record per service day from the setlist sheet: date, song `id`s, optional `occasion`. `asOf` is the refresh date |
 | `data/banned-songs-sung.md` | Hillsong songs sung 2018 to 2020, before the ban. Kept out of `songs.json` and the counts |
 | `data/sample/` | Tiny fake catalog for local checks |
+| `data/musical-range/` | Fixed snapshot of musical style, tempo, key, meter, and lyrical posture. See its `README.md` |
 | `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, drifted `data/grade-history.json`, or `data/setlists.json` counts that disagree with `timesLogged` and `yearsSeen` |
 | `scripts/validate-reports.js` | Checks published `reports/*.md` files against `songs.json` |
 | `scripts/check-site.js` | Checks site JS syntax, `esc()` output, `<base>` tags, and matching `?v=` cache versions |

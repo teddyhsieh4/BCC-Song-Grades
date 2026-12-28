@@ -105,7 +105,7 @@ An export from the Sheet must not overwrite grade fields. A grade must not inven
 - The church chord sheet is preferred for identifying which text we grade. When no chart is on file, a confirmed published text of the same setting (CCLI + writers) is enough. Web lyrics may inform a draft only when CCLI and setting are already confirmed.
 - Do not put full copyrighted lyrics in the repo. Song pages and footers should keep saying so: CCLI does not cover a lyrics dump on this site; reports quote short lines only.
 - Do not invent CCLI numbers.
-- `copyrightAdmin` feeds the CCLI page chart and the CCLI royalties line on song pages only. The Avoid check still goes by the credit lines in `data/banned-ministries.json`, not by this field.
+- `copyrightAdmin` feeds the CCLI page chart, the CCLI royalties line on song pages, and the banned-credit bullet in "At a glance" on Insights only. The Avoid check still goes by the credit lines in `data/banned-ministries.json`, not by this field.
 - Hillsong, Elevation, and Bethel songs are never used. Do not add them.
 
 Published grades: a growing share of the catalog has an approved report. `insights.json` carries the current count (`graded`). A song without an approved report says so on its page.

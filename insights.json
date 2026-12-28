@@ -1,11 +1,11 @@
 {
-  "asOf": "20 Dec 2026",
+  "asOf": "28 Dec 2026",
   "uniqueSongs": 229,
   "highConfidence": 226,
   "graded": 229,
   "notGraded": 0,
-  "setlistMentionsRaw": 2491,
-  "timesLoggedSum": 2491,
+  "setlistMentionsRaw": 2495,
+  "timesLoggedSum": 2495,
   "families": [
     {
       "name": "Modern",
@@ -115,15 +115,15 @@
   "recommendationsByLogs": [
     {
       "name": "Excellent / Prefer",
-      "count": 1038
+      "count": 1040
     },
     {
       "name": "Strong",
-      "count": 602
+      "count": 603
     },
     {
       "name": "Acceptable with notes",
-      "count": 387
+      "count": 388
     },
     {
       "name": "Weak",
@@ -134,7 +134,7 @@
       "count": 148
     }
   ],
-  "loggedGraded": 2491,
+  "loggedGraded": 2495,
   "loggedNotGraded": 0,
   "mostLogged": [
     {
@@ -147,7 +147,7 @@
     {
       "title": "Christ the Sure and Steady Anchor",
       "id": "christ-the-sure-and-steady-anchor",
-      "timesLogged": 32,
+      "timesLogged": 33,
       "writers": "Matt Boswell / Matt Papa",
       "recommendation": "Excellent / Prefer"
     },

@@ -2,7 +2,7 @@
 name: Spotify Playlist Audio & Genre Audit
 description: Use this when auditing the musical genre breadth, tempo clustering, acoustic texture, and artist concentration of a public Spotify playlist using 30-second audio previews and local librosa analysis.
 metadata:
-  version: "1.3"
+  version: "1.4"
 ---
 
 # Spotify Playlist Audio & Genre Audit
@@ -39,6 +39,7 @@ If a track-embed fetch fails, retry with backoff, then mark the track as incompl
 ### 2. Download 30-second audio previews (cached)
 
 - Download each track's Spotify `audioPreview.url` into `<work_dir>/spotify_previews/<track_id>.mp3`. Skip a track only when that file already exists, is non-empty, can be decoded as audio, and was downloaded from the current preview URL. Delete and re-download an empty or undecodable file, and replace the file when the live preview URL changed. If a later run finds a Spotify preview for a track that previously used an iTunes fallback, download the Spotify preview and use that file from then on.
+- If the live Spotify preview URL is gone, or the replacement download fails, do not keep using the old Spotify `.mp3`. Treat that track as missing a Spotify preview on this run.
 - Fallback only for tracks missing a Spotify preview: query the public iTunes Search API (`https://itunes.apple.com/search?term=<title+artist>&entity=song&limit=5`), verify artist and track duration before accepting, and save the `.m4a` preview into `<work_dir>/previews/`. Apply the same empty-file and decode check before reusing an iTunes preview.
 
 Accept an iTunes fallback only when the credited artist matches and the listed duration is within a few seconds of the Spotify duration. If several candidates remain, leave the track unmatched rather than guessing.
@@ -57,7 +58,7 @@ Rate-limit downloads politely. Keep a small log of tracks with no usable preview
   - Optional: **major vs. minor mode / key estimate** via `librosa.feature.chroma_cqt` Krumhansl-Schmuckler template matching (reporting a confidence margin so ambiguous/modal tracks are flagged honestly).
 - Save `audio_features.json`.
 
-Analyze the preview file that was actually downloaded (Spotify `.mp3` first, iTunes `.m4a` only as fallback). Store the preview source, preview URL, and file identity next to the measured features. If a file cannot be decoded, delete it, try one fresh download, and record the failure only if the retry also fails.
+Analyze only the preview selected on this run: the current Spotify `.mp3` when that download matches the live preview URL, otherwise the iTunes `.m4a` fallback. Do not analyze a leftover Spotify file after the live preview URL disappeared or a replacement download failed. Store the preview source, preview URL, and file identity next to the measured features. If a file cannot be decoded, delete it, try one fresh download, and record the failure only if the retry also fails.
 
 Treat every BPM as an estimate from a 30-second clip. Keep the raw reading even when you also store a half-time-corrected value.
 
@@ -96,4 +97,4 @@ Caveats to state every time:
 
 ## Repeat runs
 
-Reuse `work_dir`. Re-fetch the live playlist length and URI list on every run. Update `playlist_tracks.json` to the live order and metadata. Reuse cached title, artist, duration, and release date for complete tracks, but refresh every live preview URL before downloading or analyzing. Fetch a full track embed for new or incomplete music tracks, and re-fetch a track embed when the playlist embed does not carry that track's current preview URL. Drop removed tracks from the audit set. Skip non-track items again without treating them as failures. Download missing or invalid previews, replace a preview file when its URL changed, and switch a track to its Spotify preview when one is now available. Re-analyze any track whose selected preview source, URL, or file changed, even if an older successful measurement is cached. Then rebuild the CSV, JSON, chart, and summary from the live playlist, not from an older cached track list.
+Reuse `work_dir`. Re-fetch the live playlist length and URI list on every run. Update `playlist_tracks.json` to the live order and metadata. Reuse cached title, artist, duration, and release date for complete tracks, but refresh every live preview URL before downloading or analyzing. Fetch a full track embed for new or incomplete music tracks, and re-fetch a track embed when the playlist embed does not carry that track's current preview URL. Drop removed tracks from the audit set. Skip non-track items again without treating them as failures. Download missing or invalid previews, replace a preview file when its URL changed, and switch a track to its Spotify preview when one is now available. If the live Spotify preview disappeared or the replacement download failed, stop using the old Spotify file and fall back or mark the track missing. Re-analyze any track whose selected preview source, URL, or file changed, even if an older successful measurement is cached. Then rebuild the CSV, JSON, chart, and summary from the live playlist, not from an older cached track list.

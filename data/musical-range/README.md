@@ -4,6 +4,8 @@ Data as of December 28, 2026. This folder holds the data behind [BCC Musical Ran
 
 The catalog snapshot is commit [e0661e6](https://github.com/teddyhsieh4/BCC-Song-Grades/commit/e0661e6): 229 songs, 525 services, and 2,495 times sung. The services run from February 4, 2018 through December 27, 2026, and include Christmas, Easter, Good Friday, Praise and Prayer, retreats, and New Year's Eve. Each song counts once per service day, as recorded in [data/setlists.json](../setlists.json). In these files, `uses` and `timesLogged` both mean the number of times a song was sung.
 
+On December 29, 2026 we corrected one song after the snapshot. Our *Great Are You Lord* is the Steve and Vikki Cook song (CCLI 26863), and the files had described the All Sons & Daughters song of the same title. The meter and posture files and the page now use the right song. Its meter is `Unverified` until someone records it. The style files still leave it unmatched, though playlist track 79, a Maranatha! medley, appears to include it.
+
 ## Files
 
 | Files | Contents |
@@ -20,7 +22,7 @@ Join playlist tracks across `genre_audit` and `genre_slices` by `position`. Join
 
 ### Style
 
-The recordings come from our playlist "BCC Worship". Of its 169 tracks, 166 match 164 catalog songs. We sang those songs 2,281 of the 2,495 times (91.4%). Three playlist tracks have no catalog match. Style figures describe the playlist recordings.
+The recordings come from our playlist "BCC Worship". Of its 169 tracks, 166 match 164 catalog songs. We sang those songs 2,281 of the 2,495 times (91.4%). Three playlist tracks are not matched to a catalog song. Style figures describe the playlist recordings.
 
 *Before the Throne of God Above* and *And Can It Be* each appear twice on the playlist. Both recordings count in track totals. For figures weighted by times sung, we used the earlier playlist position once. In `genre_audit`, both duplicate rows carry the song's full `timesLogged`, so count each `catalogId` only once when summing that file. In `genre_slices.csv`, the later duplicate and the unmatched tracks have `timesLogged` of 0.
 
@@ -30,7 +32,7 @@ The service figures in `slice2_within_sunday` include 507 services with at least
 
 ### Meter
 
-Meter comes from published charts, mostly PraiseCharts matched by CCLI number. Where charts disagreed or PraiseCharts had no match, we preferred the chart closest to our playlist recording. Other sources included Norton Hall Band, MultiTracks, SongSelect, publishers, and hymnals. We found a meter for 225 songs, which account for 99.5% of times sung. The other four songs are marked `Unverified` and remain in the totals.
+Meter comes from published charts, mostly PraiseCharts matched by CCLI number. Where charts disagreed or PraiseCharts had no match, we preferred the chart closest to our playlist recording. Other sources included Norton Hall Band, MultiTracks, SongSelect, publishers, and hymnals. We found a meter for 224 songs, which account for 99.4% of times sung. The other five songs are marked `Unverified` and remain in the totals.
 
 ### Lyrical posture
 

@@ -1,25 +1,25 @@
 # Great Are You Lord
 
-**Source:** text, credits, and Scripture references on the Integrity Worship song page and the PraiseCharts listing, read 17 Dec 2026. The song is two verses, a chorus, and a bridge; the grade covers all of it.
+**Source:** the church's chord chart, which names Steve and Vikki Cook as writers, read 29 Dec 2026. Credits checked against Hymnary and the PraiseCharts listing. The chart has one verse and one chorus, and the grade covers both.
 
 - **Slug:** great-are-you-lord
 - **Catalog ID:** great-are-you-lord
-- **Writers:** David Leonard / Jason Ingram / Leslie Jordan
-- **Year written:** 2012
+- **Writers:** Steve Cook / Vikki Cook
+- **Year written:** 1984
 - **Arrangement year:** not on file
-- **Family:** Modern
-- **Era:** 2010–2019
-- **CCLI:** 6460220
+- **Family:** Chorus
+- **Era:** 1980–1989
+- **CCLI:** 26863
 - **Times logged (2018–Dec 2026):** 1
 - **Years seen:** 2018 (at least one year in this window)
 - **Setlist variants:** none on file
-- **Publishers / association:** All Sons & Daughters. © 2012 Integrity's Alleluia! Music and Integrity's Praise! Music (admin. Integrity Music), Open Hands Music and So Essential Tunes (admin. Essential Music Publishing).
+- **Publishers / association:** Maranatha! Music (© 1984). The hymnals on Hymnary name The Copyright Company as administrator.
 
 ---
 
 ## Thesis
 
-God gives life and love, brings light into darkness, and restores broken hearts, and since every breath is His gift, the singers give their praise back to Him alone. The bridge pictures the whole earth, and even the singers' bones, joining the praise.
+The Lord is holy above all others, great, and true, so He alone deserves the singer's praise. The whole song is direct praise to God for who He is.
 
 ---
 
@@ -27,23 +27,23 @@ God gives life and love, brings light into darkness, and restores broken hearts,
 
 Weak
 
-Do not feature it. The church logged it once, in 2018. Every line is true, and the chorus gives a sound reason for praise: breath comes from God, so breath belongs to Him. The song never names Christ or says how God brings light and restores the broken, so the gospel words it borrows from Isaiah 61 and John 1 are left without the one who fulfills them.
+Do not feature it. The church logged it once, on 8 July 2018. Its best quality is that nearly every line is about God, and it returns to His holiness more than to anything else. It never says what His holiness means, what He has done, or who He is in Christ. If it is used, sing it once as a response after Isaiah 6 or Revelation 15 has been read, and follow it with a song that names the Son and the cross.
 
 ---
 
 ## Alternative song suggestions
 
-The lyric is reaching for praise to the God who gives life and brings light and hope into darkness. Three of these the church already sings. One is not in the catalog.
+The lyric is reaching for praise to the one holy God. Three of these the church already sings. One is not in the catalog.
 
 **Already sung**
 
-- **Praise to the Lord, the Almighty** (Joachim Neander, tr. Catherine Winkworth, Hymn, CCLI 43073, graded Strong). Calls all that has breath to praise the Lord and names His reign, His care, and His sustaining of His people.
-- **Shine Into Our Night** (Joel Sczebel, Sovereign Grace, CCLI 6167688, graded Excellent / Prefer). Asks Jesus Christ to shine into our darkness and names our sin and the death He died, so the light has a source.
+- **Holy Holy Holy** (Reginald Heber; tune by John B. Dykes, Hymn, CCLI 1156, graded Strong). Praises the triune God as holy, merciful, and mighty, and says that sinful people cannot see His glory.
+- **Only a Holy God** (Michael Farren / Dustin Smith / Jonny Robinson / Rich Thompson, CityAlight, CCLI 7073332, graded Excellent / Prefer). Asks who else commands the hosts of heaven and rules with justice, then says this holy God offered His only Son and invites us to call Him Father. The church sang both songs on 8 July 2018.
 - **Behold Our God** (Jonathan Baird / Meghan Baird / Ryan Baird / Stephen Altrogge, Sovereign Grace, CCLI 5937510, graded Excellent / Prefer). Praises God's greatness from Isaiah 40 and then names the Son who wore our sin and rose again.
 
 **Not yet logged**
 
-- **O Worship the King** (Robert Grant, Hymn, public domain; its SongSelect number is not yet confirmed). Not in the catalog. Psalm 104 set as praise to the God who made and sustains all things, with His mercy to “frail children of dust.” It does not name Christ, so pair it with a gospel song.
+- **Holy God, We Praise Thy Name** (Ignaz Franz, tr. Clarence Walworth, Hymn, public domain; its SongSelect number is not yet confirmed). Not in the catalog. An English setting of the Te Deum. It joins the angels and saints in calling God holy and confesses the Father, Son, and Spirit as one God.
 
 ---
 
@@ -53,29 +53,29 @@ The lyric is reaching for praise to the God who gives life and brings light and 
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
 | Christ-Exalting and Gospel-Saturated | 2 |
-| Objectivity vs. Subjectivity | 3 |
+| Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-12-17.
+Rubric version v1. Grade date 2026-12-29.
 
 ---
 
 ## Voice and addressee
 
-The singers speak as “we” and address God as “You” and “Lord” throughout. The verses describe what He does, and the chorus and bridge describe the singers' praise.
+One singer speaks to the Lord from start to finish. “My” appears twice in the verse, for the singer's praise and the singer's heart. The chorus has no “I” at all and speaks only of God.
 
 ---
 
 ## How the text moves
 
-Both verses list God's works of life, light, hope, and restoration and end on His greatness. The chorus turns to breath and praise, and the bridge widens the praise to the whole earth. The second verse adds little to the first, and nothing in the song moves past the opening claim.
+The verse calls the Lord most holy and says He alone is worthy of praise. The chorus adds that He is great and true, then returns to His holiness. The song ends with the same thought it began with.
 
 ---
 
 ## Lines you cannot cut
 
-The chorus about breath is the one line with a clear argument: life is His gift, so praise is owed to Him. No line is a problem, and none would change the label on its own.
+“You alone” in the verse is the strongest claim, because it says no one else deserves this praise. “Holy and true” in the chorus is the closest the song comes to a Bible text. No line is a problem, and the song is too short to drop any part.
 
 ---
 
@@ -92,7 +92,7 @@ The chorus about breath is the one line with a clear argument: life is His gift,
 | Resurrection | No | |
 | Reign / session | No | |
 | Repentance | No | |
-| Lordship | Implied | He is addressed as Lord |
+| Lordship | Implied | He is addressed as Lord throughout |
 | Present intercession | No | |
 | Justification / imputed righteousness | No | |
 
@@ -100,13 +100,13 @@ The chorus about breath is the one line with a clear argument: life is His gift,
 
 ## Persons of the Trinity named
 
-The song addresses “Lord” and “You.” Father, Son, and Spirit are not named, and Christ is never named or titled.
+The song says only “Lord” and “You.” It does not name the Father, the Son, or the Spirit. In Revelation 3:7 Jesus calls Himself holy and true. The song uses those words without saying whether they mean the Son.
 
 ---
 
 ## Could another worshiper sing this unchanged?
 
-Yes. A broad theist could sing every line. Light in darkness and restored hearts are gospel images in John 1 and Isaiah 61, but nothing in the lyric says who brings them, so nothing would stop another worshiper.
+Yes. A Jewish worshiper or a broad theist could sing every line to the God they have in mind. “You alone” rules out other gods, but nothing says who this Lord is.
 
 ---
 
@@ -114,25 +114,25 @@ Yes. A broad theist could sing every line. Light in darkness and restored hearts
 
 - **Unbiblical:** none.
 - **Non-biblical:** none.
-- **Thin:** the verses. They name God's works in general terms (life, light, hope, restoration) without saying how He does them.
+- **Thin:** both sections. They call God holy, great, worthy, and true without a work, a promise, or a reason beside any of those words.
 
 ---
 
 ## Theological Accuracy and Biblical Fidelity: 3
 
-God as the source of life is John 5:26 and Acts 17:25, and breath as His gift is Genesis 2:7 and Job 33:4. Praise from all the earth is Psalm 66:4 and 96:1, and bones that praise Him is Psalm 35:10. The publisher also lists Isaiah 61:1, Luke 4:18, and John 1:5. Those texts are about the Messiah who binds up the brokenhearted and the light that shines in the darkness, and the song uses their words without that subject. The lines are true, but they borrow the gospel's vocabulary and leave out its content.
+“Holy and true” is how the martyrs address the Lord in Revelation 6:10, and it is Christ's name for Himself in Revelation 3:7. Revelation 15:4 says to God, “you alone are holy.” His greatness and worthiness of praise are Psalm 145:3, and praise with the whole heart is Psalm 9:1. Every line is accurate. In those passages the praise comes with reasons: God judges, His righteous acts have been revealed, and His wonderful deeds are told. The song gives the praise and leaves out the reasons, so it teaches little of the texts behind it.
 
 ---
 
 ## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is never named or titled, and no work of His is sung. Under the church's CE rulings, a song that never names Christ scores 2.
+Christ is not named, and the song tells nothing He has done. “Lord” by itself does not name Him under the church's CE rulings, and a song that never names Him scores 2.
 
 ---
 
-## Objectivity vs. Subjectivity: 3
+## Objectivity vs. Subjectivity: 4
 
-The verses are statements about God, and the chorus and bridge describe the singers' praise. It says little about feeling, but the claims about God are general enough that the singers' response takes up much of the song.
+Most of the lyric states what is true of God. The singer's side is one line about singing with a whole heart, and there is no description of feelings. What it declares is true for the whole church on any Sunday.
 
 ---
 
@@ -140,48 +140,48 @@ The verses are statements about God, and the chorus and bridge describe the sing
 
 | Attribute | Where |
 |---|---|
-| Giver of life | V1, chorus |
-| Love | V1 |
-| Restorer of the broken | V1, V2 |
-| Greatness | Every verse |
+| Holiness | Verse and chorus |
+| Worthiness of praise | Verse and chorus |
+| Greatness | Chorus |
+| Truth | Chorus |
 
-His holiness, justice, and sovereignty are absent, and His love and restoring work are named without the means.
+Holiness gets the most attention, which is unusual and good for a short chorus. The song states that God is holy without describing that holiness, either as His separation from sin or as His majesty over creation. His justice, mercy, and love do not appear.
 
 ---
 
 ## Congregational Usefulness and Clarity: 3
 
-The corporate voice is welcome, and the chorus is easy to sing. What the congregation learns is that God gives life and deserves praise. The verses repeat themselves, and the song is long for how little it says.
+It is one verse and one chorus in simple words, so a congregation can learn it in one pass. People come away having told God that He is holy and that no one else is worthy. They do not learn why, and the verse is written for one voice.
 
 ---
 
 ## Tone
 
-The tone is warm and reverent. The bridge builds in intensity, with hearts and bones crying out, more than the words beneath it explain.
+The tone is quiet and reverent. “Most holy Lord” sets it, and the song keeps the singer's attention on God.
 
 ---
 
 ## What the congregation never says
 
-The congregation never names Christ, the cross, sin, forgiveness, the resurrection, the Spirit, or God's holiness and justice.
+The congregation never confesses the name of Jesus, sin, the cross, forgiveness, the resurrection, or anything God has done in creation or redemption.
 
 ---
 
 ## Setlist notes
 
-- **When it serves the sermon.** As a brief response after a creation text, Psalm 104, or Psalm 150.
-- **Gaps the rest of the hour must cover.** Who brings light and restores the broken, and how; *Shine Into Our Night* or *In Christ Alone*.
-- **Diet sentence.** Adds a corporate response of praise for life and breath. It never adds the gospel.
-- **What not to do.** Do not use the bridge as an extended build that stands in for a song with content.
+- **When it serves the sermon.** As a short response after a reading on God's holiness, such as Isaiah 6, Psalm 99, or Revelation 15.
+- **Gaps the rest of the hour must cover.** How sinners can come near a holy God; *Only a Holy God* or *Before the Throne of God Above*.
+- **Diet sentence.** Adds a brief confession that God alone is holy and worthy. It never adds a reason or the gospel.
+- **What not to do.** Do not use it as the main song on God's holiness, and do not repeat the chorus to fill time.
 
 ---
 
 ## Identification notes
 
-This is one song. Catalog CCLI 6460220 matches Integrity Worship and PraiseCharts.
+Several songs share this title. The church sang the Steve and Vikki Cook song, which Teddy confirmed on 29 Dec 2026 and the church's own chart supports. This page first graded the All Sons & Daughters song of the same name (David Leonard / Jason Ingram / Leslie Jordan, 2012, CCLI 6460220), because the setlist gives only the title. Hymnary and PraiseCharts both list the Cook song as CCLI 26863, and hymnals often print the title as “Great Are You, Lord.” Its SongSelect copyright line has not been read yet.
 
 ---
 
 ## Why this overall label
 
-The lyric is true and corporate, and its chorus makes one sound argument for praise. It uses gospel images without naming Christ or saying how God brings light and hope, so it teaches very little.
+Every line is true, and the song keeps its attention on God and His holiness. It names four things about Him without explaining any of them, and it never mentions Christ or anything God has done. That is enough for a brief response to a reading, and too little to teach a congregation who the holy God is.

@@ -5949,31 +5949,27 @@
   {
     "id": "great-are-you-lord",
     "title": "Great Are You Lord",
-    "writers": "David Leonard / Jason Ingram / Leslie Jordan",
-    "year": "2012",
-    "ccli": "6460220",
-    "copyrightAdmin": [
-      "Essential Music Publishing LLC",
-      "Integrity Music"
-    ],
-    "family": "Modern",
+    "writers": "Steve Cook / Vikki Cook",
+    "year": "1984",
+    "ccli": "26863",
+    "family": "Chorus",
     "confidence": "High",
     "timesLogged": 1,
     "yearsSeen": "2018",
     "variants": "",
-    "notes": "All Sons & Daughters.",
+    "notes": "Steve and Vikki Cook, \u00a9 1984 Maranatha! Music. CCLI 26863 per Hymnary and PraiseCharts. Teddy confirmed on 29 Dec 2026 that this is the song BCC sang on 8 July 2018. This row previously listed the All Sons & Daughters song of the same title (CCLI 6460220).",
     "status": "graded",
     "recommendation": "Weak",
-    "era": "2010\u20132019",
+    "era": "1980\u20131989",
     "report": "reports/great-are-you-lord.md",
     "scores": {
       "theologicalAccuracy": 3,
       "christExalting": 2,
-      "objectivity": 3,
+      "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-17",
+    "gradeDate": "2026-12-29",
     "rubricVersion": "v1"
   },
   {

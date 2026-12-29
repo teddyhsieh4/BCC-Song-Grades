@@ -3946,5 +3946,19 @@
       "congregationalUsefulness": 4
     },
     "note": "Official grade. New to the catalog at Christmas 2026. Whole song, bridge included (Teddy). Christ named as King, Creator, Messiah, and Savior; \u201cborn for sacrifice\u201d is a birth with a purpose and does not state the cross or sin, so CE stays 3."
+  },
+  {
+    "id": "great-are-you-lord",
+    "date": "2026-12-29",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Official grade. Regraded as the Steve and Vikki Cook song (CCLI 26863), which is the one BCC sang. The 17 Dec grade covered the All Sons & Daughters song of the same title. Praise to God as holy, great, worthy, and true; Christ never named."
   }
 ]

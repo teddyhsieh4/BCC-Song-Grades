@@ -25,9 +25,9 @@
     {
       "key": "adoration",
       "posture": "Adoration & Awe",
-      "songs": 44,
-      "songs_pct": 19.2,
-      "uses": 459,
+      "songs": 45,
+      "songs_pct": 19.7,
+      "uses": 460,
       "uses_pct": 18.4
     },
     {
@@ -41,9 +41,9 @@
     {
       "key": "praise",
       "posture": "Joyful Praise & Thanksgiving",
-      "songs": 37,
-      "songs_pct": 16.2,
-      "uses": 313,
+      "songs": 36,
+      "songs_pct": 15.7,
+      "uses": 312,
       "uses_pct": 12.5
     },
     {
@@ -535,9 +535,9 @@
       "avg_songs_per_service": 7.21,
       "primary_uses_pct": {
         "assurance": 45.7,
-        "adoration": 20.0,
+        "adoration": 20.2,
         "surrender": 16.1,
-        "praise": 13.4,
+        "praise": 13.1,
         "lament": 2.9,
         "confession": 1.9,
         "longing": 0.0
@@ -1320,16 +1320,16 @@
           "uses": 7
         },
         "adoration": {
-          "songs": 8,
-          "uses": 36
+          "songs": 9,
+          "uses": 37
         },
         "surrender": {
           "songs": 22,
           "uses": 143
         },
         "praise": {
-          "songs": 14,
-          "uses": 112
+          "songs": 13,
+          "uses": 111
         },
         "lament": {
           "songs": 1,
@@ -2572,11 +2572,11 @@
       "id": "great-are-you-lord",
       "title": "Great Are You Lord",
       "recommendation": "Weak",
-      "era": "2010\u20132019",
-      "family": "Modern",
+      "era": "1980\u20131989",
+      "family": "Chorus",
       "timesLogged": 1,
-      "primary_posture": "Joyful Praise & Thanksgiving",
-      "primary_key": "praise",
+      "primary_posture": "Adoration & Awe",
+      "primary_key": "adoration",
       "secondary_postures": "",
       "touches_confession": false,
       "touches_lament_or_trials": false,

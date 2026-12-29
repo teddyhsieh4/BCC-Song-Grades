@@ -31,9 +31,9 @@
     },
     {
       "meter": "6/8",
-      "songs": 17,
-      "songs_pct": 7.4,
-      "uses": 192,
+      "songs": 16,
+      "songs_pct": 7.0,
+      "uses": 191,
       "uses_pct": 7.7
     },
     {
@@ -66,17 +66,17 @@
     },
     {
       "meter": "Unverified",
-      "songs": 4,
-      "songs_pct": 1.7,
-      "uses": 13,
-      "uses_pct": 0.5
+      "songs": 5,
+      "songs_pct": 2.2,
+      "uses": 14,
+      "uses_pct": 0.6
     }
   ],
   "coverage": {
-    "verified_songs": 225,
-    "verified_songs_pct": 98.3,
-    "verified_uses": 2482,
-    "verified_uses_pct": 99.5,
+    "verified_songs": 224,
+    "verified_songs_pct": 97.8,
+    "verified_uses": 2481,
+    "verified_uses_pct": 99.4,
     "unverified_songs": [
       {
         "id": "habitation-oh-lord-my-heart-longs-to-be",
@@ -101,6 +101,12 @@
         "title": "Matthew 11 (Come Unto Me)",
         "uses": 1,
         "note": "Wes Terasaki. Church chart was supplied for the grade, but no time signature was recorded, and the public chord charts do not print one."
+      },
+      {
+        "id": "great-are-you-lord",
+        "title": "Great Are You Lord",
+        "uses": 1,
+        "note": "Steve and Vikki Cook / Maranatha! Music, 1984. The church's chart prints no time signature, and no meter has been recorded for this song yet. An earlier 6/8 reading belonged to the All Sons & Daughters song of the same title."
       }
     ]
   },
@@ -564,10 +570,10 @@
     {
       "id": "great-are-you-lord",
       "title": "Great Are You Lord",
-      "meter": "6/8",
+      "meter": "Unverified",
       "uses": 1,
       "recommendation": "Weak",
-      "sourceNote": "Catalog identifies All Sons & Daughters. Their charts 23953, 25089, and 28655 are 6/8. One Sonic Society 27191 is 4/4."
+      "sourceNote": "Steve and Vikki Cook / Maranatha! Music, 1984. The church's chart prints no time signature, and no meter has been recorded for this song yet. An earlier 6/8 reading belonged to the All Sons & Daughters song of the same title."
     },
     {
       "id": "he-is-exalted",
@@ -609,11 +615,11 @@
       "uses": 411,
       "uses_4_4": 314,
       "uses_4_4_pct": 76.4,
-      "uses_triple_compound": 85,
-      "uses_triple_compound_pct": 20.7,
+      "uses_triple_compound": 84,
+      "uses_triple_compound_pct": 20.4,
       "uses_2_4": 2,
       "uses_mixed": 5,
-      "uses_unverified": 5,
+      "uses_unverified": 6,
       "services_all_4_4": 8,
       "services_all_4_4_pct": 14.0,
       "services_with_triple_compound": 48,
@@ -942,10 +948,10 @@
           "uses_pct": 6.3
         },
         "6/8": {
-          "songs": 5,
-          "uses": 19,
-          "songs_pct": 10.4,
-          "uses_pct": 6.0
+          "songs": 4,
+          "uses": 18,
+          "songs_pct": 8.3,
+          "uses_pct": 5.7
         },
         "9/8": {
           "songs": 0,
@@ -972,10 +978,10 @@
           "uses_pct": 0.0
         },
         "Unverified": {
-          "songs": 0,
-          "uses": 0,
-          "songs_pct": 0.0,
-          "uses_pct": 0.0
+          "songs": 1,
+          "uses": 1,
+          "songs_pct": 2.1,
+          "uses_pct": 0.3
         }
       }
     },
@@ -3782,15 +3788,15 @@
     {
       "id": "great-are-you-lord",
       "title": "Great Are You Lord",
-      "writers": "David Leonard / Jason Ingram / Leslie Jordan",
-      "ccli": "6460220",
+      "writers": "Steve Cook / Vikki Cook",
+      "ccli": "26863",
       "recommendation": "Weak",
       "timesLogged": 1,
-      "meter": "6/8",
-      "matchStatus": "conflict",
+      "meter": "Unverified",
+      "matchStatus": "none",
       "basis": "resolved",
-      "confidence": "high",
-      "sourceNote": "Catalog identifies All Sons & Daughters. Their charts 23953, 25089, and 28655 are 6/8. One Sonic Society 27191 is 4/4."
+      "confidence": "none",
+      "sourceNote": "Steve and Vikki Cook / Maranatha! Music, 1984. The church's chart prints no time signature, and no meter has been recorded for this song yet. An earlier 6/8 reading belonged to the All Sons & Daughters song of the same title."
     },
     {
       "id": "hallelujah-your-love-is-amazing",

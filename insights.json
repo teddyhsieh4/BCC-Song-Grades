@@ -1,5 +1,5 @@
 {
-  "asOf": "28 Dec 2026",
+  "asOf": "29 Dec 2026",
   "uniqueSongs": 229,
   "highConfidence": 226,
   "graded": 229,
@@ -9,7 +9,7 @@
   "families": [
     {
       "name": "Modern",
-      "count": 68
+      "count": 67
     },
     {
       "name": "Hymn",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Chorus",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Modern hymn",
@@ -67,7 +67,7 @@
     },
     {
       "name": "1980–1989",
-      "count": 27
+      "count": 28
     },
     {
       "name": "1990–1999",
@@ -79,7 +79,7 @@
     },
     {
       "name": "2010–2019",
-      "count": 52
+      "count": 51
     },
     {
       "name": "2020–2025",

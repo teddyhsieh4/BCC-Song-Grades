@@ -1,170 +1,170 @@
-position,title,artist,artistGroup,catalogId,countsTowardTimesSung,timesLogged,recommendation,style,tempoFoldedBpm,estimatedKey,estimatedMode,bestCorr,bestOppositeMode,marginVsOppositeMode,ambiguous,chartCheck
-1,In Christ Alone,Keith & Kristyn Getty,Getty,in-christ-alone,True,31,Excellent / Prefer,Modern hymnody,68.0,G#,major,0.8201,G# minor,0.2728,False,
-2,"O Lord, My Rock and My Redeemer - Live","Integrity's Hosanna! Music, Sovereign Grace Music",Integrity's Hosanna! Music,o-lord-my-rock-and-my-redeemer,True,28,Excellent / Prefer,Modern hymnody,64.6,D,major,0.7421,A minor,0.2725,False,
-3,This Is Amazing Grace,Phil Wickham,Phil Wickham,this-is-amazing-grace,True,22,Avoid,Modern CCM,99.4,A#,major,0.916,G minor,0.2908,False,
-4,The Love of God,SGLA,Sovereign Grace,the-love-of-god,True,17,Excellent / Prefer,Modern hymnody,71.8,C,major,0.8521,E minor,0.1971,False,
-5,Speak O Lord,Keith & Kristyn Getty,Getty,speak-o-lord,True,18,Strong,Modern hymnody,61.5,G#,major,0.8392,C minor,0.1093,False,
-6,He Will Hold Me Fast,Norton Hall Band,Norton Hall Band,he-will-hold-me-fast,True,25,Excellent / Prefer,Modern hymnody,56.1,E,minor,0.9483,G major,0.221,False,Checked against published chord charts; not confirmed as a minor-key recording
-7,How Great Is Our God,Chris Tomlin,Chris Tomlin,how-great-is-our-god,True,15,Acceptable with notes,Modern CCM,76.0,C#,major,0.9257,C# minor,0.3204,False,
-8,The Power Of The Cross,Keith & Kristyn Getty,Getty,the-power-of-the-cross,True,12,Excellent / Prefer,Modern hymnody,56.1,A#,major,0.9469,G minor,0.3015,False,
-9,Everlasting God,Lincoln Brewster,Lincoln Brewster,everlasting-god,True,22,Weak,Modern CCM,56.1,B,major,0.877,G# minor,0.1465,False,
-10,At The Cross (Love Ran Red),Chris Tomlin,Chris Tomlin,at-the-cross-love-ran-red,True,12,Strong,Modern CCM,71.8,G#,major,0.7501,F minor,0.1962,False,
-11,Amazing Grace (My Chains Are Gone),Chris Tomlin,Chris Tomlin,amazing-grace-my-chains-are-gone,True,7,Strong,Modern hymnody,61.5,G,major,0.9687,E minor,0.3375,False,
-12,Holy Is The Lord - Arriving Album Version,Chris Tomlin,Chris Tomlin,holy-is-the-lord,True,7,Weak,Modern CCM,56.1,D#,major,0.6938,G minor,0.359,False,
-13,"10,000 Reasons (Bless The Lord) - Live",Matt Redman,Matt Redman,10-000-reasons-bless-the-lord,True,19,Weak,Modern CCM,71.8,G,major,0.9001,E minor,0.1843,False,
-14,Yes And Amen,Chris Tomlin,Chris Tomlin,yes-and-amen,True,22,Avoid,Modern CCM,76.0,B,minor,0.8454,D major,0.0048,True,Checked against published chord charts; not confirmed as a minor-key recording
-15,Your Grace Is Enough,Chris Tomlin,Chris Tomlin,your-grace-is-enough,True,10,Acceptable with notes,Modern CCM,58.8,A,major,0.8818,F# minor,0.3695,False,
-16,Forever,Chris Tomlin,Chris Tomlin,forever,True,8,Weak,Modern CCM,58.8,A#,major,0.8554,G minor,0.2747,False,
-17,I Stand Amazed (How Marvelous),"Passion, Chris Tomlin",Passion,i-stand-amazed-how-marvelous,True,17,Excellent / Prefer,Modern CCM,71.8,G#,major,0.8713,G# minor,0.2894,False,
-18,Unfailing Love,Chris Tomlin,Chris Tomlin,unfailing-love,True,5,Weak,Modern CCM,71.8,G#,major,0.8794,C minor,0.2378,False,
-19,God And God Alone,Chris Tomlin,Chris Tomlin,god-and-god-alone,True,12,Strong,Modern CCM,76.0,B,major,0.8958,G# minor,0.1916,False,
-20,The Glory of the Cross,"Sovereign Grace Music, Matt Papa",Sovereign Grace,the-glory-of-the-cross,True,18,Excellent / Prefer,Modern hymnody,76.0,G,major,0.8196,E minor,0.0919,True,
-21,The Wonderful Cross,"Chris Tomlin, Matt Redman",Chris Tomlin,the-wonderful-cross,True,11,Strong,Modern CCM,58.8,D,major,0.836,F# minor,0.1672,False,
-22,Before the Throne of God Above,"Sovereign Grace Music, Kristyn Getty",Sovereign Grace,before-the-throne-of-god-above,True,27,Excellent / Prefer,Modern hymnody,76.0,A#,major,0.8912,G minor,0.3209,False,
-23,He is Our God - Live,"Integrity's Hosanna! Music, Sovereign Grace Music",Integrity's Hosanna! Music,he-is-our-god,True,27,Strong,Modern hymnody,56.1,A#,major,0.7623,D minor,0.2726,False,
-24,Only a Holy God,CityAlight,CityAlight,only-a-holy-god,True,25,Excellent / Prefer,Modern hymnody,71.8,D,major,0.9735,B minor,0.2384,False,
-25,Build My Life,Housefires,Housefires,build-my-life,True,30,Avoid,Modern CCM,68.0,G,major,0.7319,A minor,0.0991,True,
-26,Enough,Chris Tomlin,Chris Tomlin,enough,True,11,Weak,Modern CCM,80.8,A,major,0.9464,A minor,0.3986,False,
-27,And Can It Be?,The Enfield Hymn Sessions,Enfield,and-can-it-be,True,5,Excellent / Prefer,Modern hymnody,61.5,G,major,0.9463,E minor,0.3075,False,
-28,My Savior My God,Aaron Shust,Aaron Shust,my-savior-my-god,True,4,Strong,Modern CCM,76.0,D,major,0.8528,F# minor,0.342,False,
-29,The Heart Of Worship,Matt Redman,Matt Redman,the-heart-of-worship,True,11,Acceptable with notes,Modern CCM,71.8,A#,major,0.8606,G minor,0.3516,False,
-30,Blessed Be Your Name,Matt Redman,Matt Redman,blessed-be-your-name,True,17,Acceptable with notes,Modern CCM,58.8,B,major,0.9366,G# minor,0.2453,False,
-31,Your Grace Finds Me - Live,Matt Redman,Matt Redman,your-grace-finds-me,True,6,Avoid,Modern CCM,76.0,A#,major,0.9168,G minor,0.2972,False,
-32,Praise to the Lord,Common Courier,Common Courier,praise-to-the-lord-the-almighty,True,14,Strong,Modern hymnody,68.0,E,major,0.9047,G# minor,0.279,False,
-33,Grace Alone (Live),"Northwest Collective, The Modern Post",Northwest Collective,grace-alone,True,23,Excellent / Prefer,Modern hymnody,76.0,G,major,0.7022,E minor,0.1456,False,
-34,Come Behold the Wondrous Mystery,Matt Boswell,Matt Boswell,come-behold-the-wondrous-mystery,True,26,Excellent / Prefer,Modern hymnody,76.0,E,major,0.8937,G# minor,0.279,False,
-35,How Can I Keep From Singing,Chris Tomlin,Chris Tomlin,how-can-i-keep-from-singing,True,11,Weak,Modern CCM,103.4,A#,major,0.8943,D minor,0.2841,False,
-36,All Creatures of Our God and King - Live,Sovereign Grace Music,Sovereign Grace,all-creatures-of-our-god-and-king,True,25,Strong,Modern hymnody,76.0,D,major,0.8961,B minor,0.2382,False,
-37,"Jesus, I My Cross Have Taken",The Enfield Hymn Sessions,Enfield,jesus-i-my-cross-have-taken,True,14,Strong,Modern hymnody,68.0,E,major,0.958,E minor,0.3754,False,
-38,Offering - Radio Mix,Paul Baloche,Paul Baloche,offering,True,17,Strong,Modern CCM,64.6,F,major,0.8696,A minor,0.2872,False,
-39,Hosanna (Praise Is Rising) - Radio Mix,Paul Baloche,Paul Baloche,hosanna-praise-is-rising,True,17,Weak,Modern CCM,56.1,G,major,0.8391,E minor,0.1318,False,
-40,You Alone Can Rescue,Matt Redman,Matt Redman,you-alone-can-rescue,True,24,Acceptable with notes,Modern CCM,76.0,B,major,0.8743,G# minor,0.2225,False,
-41,All Glory Be to Christ,Kings (MHM),Kings (MHM),all-glory-be-to-christ,True,30,Excellent / Prefer,Modern hymnody,61.5,F#,major,0.9052,D# minor,0.2771,False,
-42,"Jesus, Thank You","Sovereign Grace Music, Brook Hills Music",Sovereign Grace,jesus-thank-you,True,22,Excellent / Prefer,Modern hymnody,68.0,E,major,0.9517,C# minor,0.3243,False,
-43,Be Thou My Vision,Ascend The Hill,Ascend The Hill,be-thou-my-vision,True,13,Acceptable with notes,Modern hymnody,64.6,F#,major,0.7689,G# minor,0.249,False,
-44,O Great God,"Sovereign Grace Music, Matt Boswell",Sovereign Grace,o-great-god,True,21,Excellent / Prefer,Modern hymnody,107.7,D,major,0.8679,F# minor,0.3997,False,
-45,Come Praise and Glorify,Sovereign Grace Music,Sovereign Grace,come-praise-and-glorify,True,14,Excellent / Prefer,Modern hymnody,58.8,G,minor,0.8947,A# major,0.1467,False,Checked against published chord charts; not confirmed as a minor-key recording
-46,Behold The Lamb (Communion Hymn),Keith & Kristyn Getty,Getty,behold-the-lamb-communion-getty,True,13,Excellent / Prefer,Modern hymnody,71.8,D,major,0.8113,D minor,0.2183,False,
-47,My Hope Is Built / The Solid Rock,Norton Hall Band,Norton Hall Band,the-solid-rock-my-hope-is-built,True,20,Excellent / Prefer,Modern hymnody,76.0,D,major,0.8898,F# minor,0.316,False,
-48,Here Is Love - Live,"Passion, Matt Redman",Passion,here-is-love-vast-as-the-ocean,True,27,Excellent / Prefer,Modern CCM,86.2,G,major,0.8244,C minor,0.3223,False,
-49,Glorious Day (Living He Loved Me),Casting Crowns,Casting Crowns,glorious-day,True,9,Excellent / Prefer,Modern CCM,76.0,B,major,0.9517,G# minor,0.2562,False,
-50,I Will Glory In My Redeemer,The Enfield Hymn Sessions,Enfield,i-will-glory-in-my-redeemer,True,23,Excellent / Prefer,Modern hymnody,61.5,C,major,0.9071,A minor,0.1702,False,
-51,No Other Saviour,Starfield,Starfield,no-other-savior,True,20,Strong,Modern CCM,71.8,A,major,0.7969,C# minor,0.3866,False,
-52,Tis So Sweet,Jadon Lavik,Jadon Lavik,tis-so-sweet-to-trust-in-jesus,True,4,Strong,Acoustic / intimate,89.1,F,major,0.9393,D minor,0.2621,False,
-53,Son Of God,Starfield,Starfield,son-of-god,True,14,Acceptable with notes,Modern CCM,103.4,G#,major,0.7843,F minor,0.2109,False,
-54,It Is Well with My Soul,Audrey Assad,Audrey Assad,it-is-well-with-my-soul,True,15,Excellent / Prefer,Acoustic / intimate,68.0,B,major,0.9443,B minor,0.3779,False,
-55,Our God Saves,Brenton Brown,Brenton Brown,our-god-saves,True,17,Acceptable with notes,Modern CCM,95.7,D,major,0.9619,B minor,0.3534,False,
-56,Wonderful Merciful Savior,"Phillips, Craig & Dean","Phillips, Craig & Dean",wonderful-merciful-savior,True,12,Strong,Classic praise chorus,64.6,D,major,0.8888,F# minor,0.3737,False,
-57,God of Wonders,"Mac Powell, Danielle Young",Mac Powell,god-of-wonders,True,3,Weak,Modern CCM,107.7,A#,major,0.8026,C minor,0.1684,False,
-58,There Is A Redeemer,Keith Green,Keith Green,there-is-a-redeemer,True,3,Strong,Classic praise chorus,92.3,G,major,0.9626,B minor,0.3394,False,
-59,You Are My King (Amazing Love) - Live,Passion,Passion,you-are-my-king-amazing-love,True,21,Excellent / Prefer,Modern CCM,71.8,D,major,0.8716,D minor,0.302,False,
-60,Create In Me A Clean Heart,Keith Green,Keith Green,create-in-me-a-clean-heart,True,4,Acceptable with notes,Classic praise chorus,56.1,G,major,0.901,B minor,0.3078,False,
-61,Your Love Oh Lord (Psalm 36),Third Day,Third Day,your-love-o-lord,True,6,Strong,Modern CCM,89.1,G,major,0.8655,B minor,0.3006,False,
-62,You Are My All In All - Top 50 Praise Songs Album Version,Maranatha! Music,Maranatha!,you-are-my-all-in-all,True,4,Strong,Classic praise chorus,76.0,D,major,0.9281,F# minor,0.3703,False,
-63,Glorious Christ,Sovereign Grace Music,Sovereign Grace,glorious-christ,True,26,Excellent / Prefer,Modern hymnody,92.3,G,major,0.7136,B minor,0.0365,True,
-64,Wonderful Maker,Matt Redman,Matt Redman,wonderful-maker,True,10,Strong,Modern CCM,76.0,G,major,0.8339,E minor,0.1578,False,
-65,The Glories of Calvary,Sovereign Grace Music,Sovereign Grace,glories-of-calvary,True,19,Excellent / Prefer,Modern hymnody,56.1,A,major,0.8607,C# minor,0.3699,False,
-66,"Holy, Holy, Holy",Norton Hall Band,Norton Hall Band,holy-holy-holy,True,18,Strong,Modern hymnody,83.4,C,major,0.8792,A minor,0.144,False,
-67,We Fall Down,Passion,Passion,we-fall-down,True,3,Acceptable with notes,Modern CCM,71.8,F,major,0.8709,D minor,0.2425,False,
-68,Jesus Paid It All,Maranatha! Music,Maranatha!,jesus-paid-it-all,True,13,Excellent / Prefer,Classic praise chorus,76.0,A,major,0.9567,C# minor,0.3683,False,
-69,There Is A Fountain,The Enfield Hymn Sessions,Enfield,there-is-a-fountain,True,20,Excellent / Prefer,Modern hymnody,71.8,B,major,0.965,D# minor,0.4102,False,
-70,In His Time,Maranatha! Music,Maranatha!,in-his-time,True,4,Weak,Classic praise chorus,64.6,C,major,0.8842,A minor,0.1473,False,
-71,Grace and Peace,Sovereign Grace Music,Sovereign Grace,grace-and-peace,True,11,Excellent / Prefer,Modern hymnody,61.5,B,major,0.8361,G# minor,0.1791,False,
-72,Not To Us,Chris Tomlin,Chris Tomlin,not-to-us,True,5,Weak,Modern CCM,56.1,B,major,0.8758,E minor,0.349,False,
-73,All I Have Is Christ,"Sovereign Grace Music, Paul Baloche",Sovereign Grace,all-i-have-is-christ,True,28,Excellent / Prefer,Modern hymnody,107.7,C,major,0.905,A minor,0.219,False,
-74,How Firm A Foundation,Enfield,Enfield,how-firm-a-foundation,True,8,Strong,Modern hymnody,68.0,E,minor,0.9095,E major,0.1987,False,Checked against published chord charts; not confirmed as a minor-key recording
-75,You Are Holy (Prince Of Peace),Michael W. Smith,Michael W. Smith,you-are-holy-prince-of-peace,True,11,Strong,Classic praise chorus,103.4,G,major,0.9056,B minor,0.4093,False,
-76,"Oh Lord, You're Beautiful",Keith Green,Keith Green,oh-lord-youre-beautiful,True,3,Weak,Classic praise chorus,58.8,A,major,0.7836,C# minor,0.2459,False,
-77,My Life Is an Offering,Sovereign Grace Music,Sovereign Grace,my-life-is-an-offering,True,14,Acceptable with notes,Modern hymnody,58.8,D,major,0.9551,F# minor,0.3559,False,
-78,How Great Is Your Love (How High And How Wide) - Reprise,Bob Kauflin,Sovereign Grace,how-high-and-how-wide,True,3,Strong,Classic praise chorus,80.8,G,major,0.8789,G minor,0.3242,False,
-79,"Great Are You, Lord/Great Is Thy Name",Maranatha! Music,Maranatha!,,False,0,,Classic praise chorus,56.1,C,major,0.8766,A minor,0.2228,False,
-80,Living Hope,Phil Wickham,Phil Wickham,living-hope,True,30,Avoid,Modern CCM,71.8,D#,major,0.9309,D# minor,0.3103,False,
-81,Jesus Lord of Heaven,Phil Wickham,Phil Wickham,jesus-lord-of-heaven,True,9,Acceptable with notes,Modern CCM,56.1,D,major,0.9204,B minor,0.3897,False,
-82,Name Above All Names,Sovereign Grace Music,Sovereign Grace,name-above-all-names,True,21,Excellent / Prefer,Modern hymnody,76.0,E,major,0.9035,G# minor,0.3578,False,
-83,The Sweetest Name Of All,"Charlie LeBlanc, Integrity's Hosanna! Music",Charlie LeBlanc,jesus-youre-the-sweetest-name-of-all,True,5,Acceptable with notes,Classic praise chorus,99.4,F,major,0.8592,D minor,0.2076,False,
-84,Christ Is Risen,Phil Wickham,Phil Wickham,christ-is-risen,True,19,Avoid,Modern CCM,71.8,B,major,0.9488,D# minor,0.3465,False,
-85,The Father's Love,Sovereign Grace Music,Sovereign Grace,the-fathers-love,True,20,Excellent / Prefer,Modern hymnody,68.0,F,minor,0.7843,G# major,0.0918,True,Checked against published chord charts; not confirmed as a minor-key recording
-86,You Made Us Your Own,Sovereign Grace Music,Sovereign Grace,you-made-us-your-own,True,19,Excellent / Prefer,Modern hymnody,103.4,B,major,0.8616,G# minor,0.3526,False,
-87,He Knows My Name,Maranatha! Praise Band,Maranatha!,he-knows-my-name,True,5,Weak,Classic praise chorus,80.8,E,major,0.9196,E minor,0.3826,False,
-88,Happy Day,Tim Hughes,Tim Hughes,happy-day,True,7,Strong,Modern CCM,68.0,C,major,0.8673,A minor,0.3471,False,
-89,Christ the Sure and Steady Anchor (Live),"Matt Boswell, Boyce College Choir",Matt Boswell,christ-the-sure-and-steady-anchor,True,33,Excellent / Prefer,Modern hymnody,71.8,D,major,0.9855,B minor,0.3674,False,
-90,"Praise The Father, Praise The Son",Chris Tomlin,Chris Tomlin,praise-the-father-praise-the-son,True,17,Strong,Modern CCM,68.0,F,major,0.9596,A minor,0.407,False,
-91,Come Let Us Worship And Bow Down - The Silver Anniversary Album Version,Maranatha! Praise Band,Maranatha!,come-let-us-worship-and-bow-down,True,5,Acceptable with notes,Classic praise chorus,68.0,D,major,0.7331,F# minor,0.0878,True,
-92,Not In Me - Live,"Sovereign Grace Music, Bob Kauflin",Sovereign Grace,not-in-me,True,4,Excellent / Prefer,Modern hymnody,71.8,G,major,0.8998,E minor,0.2504,False,
-93,It Is Good To Praise The Lord,Maranatha! Praise Band,Maranatha!,it-is-good-to-praise-the-lord,True,13,Weak,Classic praise chorus,68.0,C,major,0.836,A minor,0.1669,False,
-94,How Great You Are,Sovereign Grace Music,Sovereign Grace,how-great-you-are,True,18,Excellent / Prefer,Modern hymnody,80.8,B,major,0.8781,D# minor,0.2644,False,
-95,Let My Words Be Few,Matt Redman,Matt Redman,let-my-words-be-few,True,8,Weak,Modern CCM,80.8,G,major,0.865,E minor,0.2465,False,
-96,Yet Not I but Through Christ in Me,CityAlight,CityAlight,yet-not-i-but-through-christ-in-me,True,29,Excellent / Prefer,Modern hymnody,71.8,C,major,0.9545,C minor,0.3847,False,
-97,My Worth Is Not In What I Own,"Keith & Kristyn Getty, Fernando Ortega",Getty,my-worth-is-not-in-what-i-own,True,17,Strong,Modern hymnody,64.6,C,major,0.8744,A minor,0.281,False,
-98,New Doxology,Gateway Worship,Gateway Worship,the-new-doxology,True,14,Strong,Modern CCM,58.8,G,major,0.9081,B minor,0.1786,False,
-99,How Great Thou Art - Live,"Paul Baloche, Integrity's Hosanna! Music",Paul Baloche,how-great-thou-art,True,18,Excellent / Prefer,Classic praise chorus,107.7,A#,major,0.8749,A# minor,0.3392,False,
-100,Forever Grateful,"Marty Nystrom, Integrity's Hosanna! Music",Marty Nystrom,forever-grateful,True,7,Strong,Classic praise chorus,71.8,A,major,0.9245,A minor,0.3867,False,
-101,God Is for Us,CityAlight,CityAlight,god-is-for-us,True,21,Strong,Modern hymnody,99.4,D#,major,0.9114,D# minor,0.3447,False,
-102,Come Thou Fount (I Will Sing),Chris Tomlin,Chris Tomlin,come-thou-fount-of-every-blessing,True,25,Excellent / Prefer,Modern CCM,68.0,D,major,0.82,D minor,0.3426,False,
-103,King Of Glory,Chris Tomlin,Chris Tomlin,king-of-glory,True,4,Acceptable with notes,Modern CCM,99.4,G,major,0.8528,E minor,0.2673,False,
-104,Humble King,Brenton Brown,Brenton Brown,humble-king,True,13,Acceptable with notes,Classic praise chorus,80.8,E,major,0.6562,F# minor,0.0309,True,
-105,Once Again,Matt Redman,Matt Redman,once-again,True,18,Acceptable with notes,Modern CCM,56.1,E,major,0.8725,G# minor,0.2047,False,
-106,As We Gather/The Steadfast Love Of The Lord - Medley,Maranatha! Music,Maranatha!,the-steadfast-love-of-the-lord-as-we-gather,True,15,Acceptable with notes,Classic praise chorus,71.8,D,major,0.9087,F# minor,0.2598,False,
-107,Nothing But the Blood,Shane & Shane,Shane & Shane,nothing-but-the-blood-hymn,True,4,Strong,Modern hymnody,76.0,C,major,0.9483,A minor,0.2215,False,
-108,I Will Trust My Saviour Jesus,CityAlight,CityAlight,i-will-trust-my-savior-jesus,True,16,Acceptable with notes,Modern hymnody,71.8,C,major,0.9186,A minor,0.281,False,
-109,For You Are Holy,Sovereign Grace Music,Sovereign Grace,for-you-are-holy,True,1,Acceptable with notes,Modern hymnody,107.7,D,major,0.8484,B minor,0.2127,False,
-110,No Higher Calling,Maranatha! Music,Maranatha!,no-higher-calling-down-at-your-feet,True,12,Weak,Classic praise chorus,61.5,C,major,0.8756,A minor,0.0659,True,
-111,I Offer My Life,Pure Worship,Pure Worship,i-offer-my-life,True,17,Weak,Classic praise chorus,71.8,F,major,0.8866,D minor,0.2323,False,
-112,"Jesus, There's No One Like You - Live",Sovereign Grace Music,Sovereign Grace,jesus-theres-no-one-like-you,True,10,Weak,Modern hymnody,71.8,E,major,0.8769,C# minor,0.2348,False,
-113,"Take My Hand, Precious Lord",Bart Millard,Bart Millard,,False,0,,Classic praise chorus,103.4,G#,major,0.8731,G# minor,0.331,False,
-114,Awesome Is The Lord Most High,Chris Tomlin,Chris Tomlin,awesome-is-the-lord-most-high,True,12,Weak,Modern CCM,68.0,A,major,0.9133,F# minor,0.2966,False,
-115,We Exalt Thee,"The Worship Initiative, Shane & Shane",Shane & Shane,,False,0,,Acoustic / intimate,68.0,D,major,0.8256,B minor,0.244,False,
-116,Christ Our Hope In Life And Death,"Keith & Kristyn Getty, Matt Papa, Sing!",Getty,christ-our-hope-in-life-and-death,True,22,Excellent / Prefer,Modern hymnody,103.4,F,major,0.9102,D minor,0.3843,False,
-117,Ancient of Days,CityAlight,CityAlight,ancient-of-days,True,24,Strong,Modern hymnody,76.0,C,major,0.901,A minor,0.1758,False,
-118,Knowing You Jesus,Graham Kendrick,Graham Kendrick,knowing-you-all-i-once-held-dear,True,10,Strong,Classic praise chorus,58.8,C,major,0.8813,A minor,0.3224,False,
-119,Grace - Live,"Keith & Kristyn Getty, CityAlight, Sing!",Getty,grace,True,11,Excellent / Prefer,Modern hymnody,95.7,A#,major,0.9679,G minor,0.3633,False,
-120,Great Is The Lord,Maranatha! Vocal Band,Maranatha!,great-is-the-lord,True,13,Weak,Classic praise chorus,64.6,A,major,0.8136,F# minor,0.0708,True,
-121,Jesus Messiah,"The Worship Initiative, Shane & Shane",Shane & Shane,jesus-messiah,True,15,Strong,Modern CCM,58.8,B,major,0.9101,B minor,0.2891,False,
-122,My Soul Will Wait (Psalm 62) - Live,Sovereign Grace Music,Sovereign Grace,my-soul-will-wait-psalm-62,True,17,Strong,Modern hymnody,107.7,D#,major,0.7885,G minor,0.0154,True,
-123,It Was Finished Upon That Cross,CityAlight,CityAlight,it-was-finished-upon-that-cross,True,19,Avoid,Modern hymnody,76.0,D#,major,0.9119,C minor,0.2272,False,
-124,Refiner's Fire,"The Worship Project, Brian Doerksen, TWP Band",The Worship Project,refiners-fire,True,15,Weak,Classic praise chorus,68.0,B,major,0.8336,G# minor,0.2423,False,
-125,God The Uncreated One (King Forevermore) - Live,"Keith & Kristyn Getty, Tommy Bailey, Sing!",Getty,king-forevermore-god-the-uncreated-one,True,21,Strong,Modern hymnody,68.0,A,minor,0.792,F major,0.0025,True,Checked against published chord charts; not confirmed as a minor-key recording
-126,From Everlasting (Psalm 90) - Live,Sovereign Grace Music,Sovereign Grace,from-everlasting-psalm-90,True,14,Strong,Modern hymnody,68.0,A#,major,0.9277,G minor,0.177,False,
-127,What a Friend We Have in Jesus,"The Worship Initiative, Shane & Shane, Hannah Hardin",Shane & Shane,what-a-friend-we-have-in-jesus,True,10,Acceptable with notes,Acoustic / intimate,58.8,F,major,0.8176,D minor,0.1864,False,
-128,Abide,"Dwell Songs, Aaron Williams",Dwell Songs,abide,True,19,Acceptable with notes,Modern hymnody,99.4,F#,major,0.6321,C# minor,0.0767,True,
-129,Your Will Be Done,CityAlight,CityAlight,your-will-be-done,True,16,Excellent / Prefer,Modern hymnody,71.8,C,major,0.6129,E minor,0.1257,False,
-130,"Jesus, Your Mercy - Live",Sovereign Grace Music,Sovereign Grace,jesus-your-mercy,True,14,Strong,Modern hymnody,71.8,A#,major,0.8505,G minor,0.1395,False,
-131,I Will Offer up My Life,The Worship Zone,The Worship Zone,i-will-offer-up-my-life,True,8,Acceptable with notes,Classic praise chorus,76.0,D,major,0.9809,B minor,0.3863,False,
-132,Turn Your Eyes Upon Jesus,Michael W. Smith,Michael W. Smith,turn-your-eyes-upon-jesus-hymn,True,9,Excellent / Prefer,Acoustic / intimate,58.8,A,minor,0.8612,C major,0.0306,True,Checked against published chord charts; not confirmed as a minor-key recording
-133,The Lord Is My Salvation,Shane & Shane,Shane & Shane,the-lord-is-my-salvation,True,22,Excellent / Prefer,Modern hymnody,64.6,C,major,0.944,A minor,0.4131,False,
-134,He is Worthy - Live,Sovereign Grace Music,Sovereign Grace,he-is-worthy,True,14,Excellent / Prefer,Modern hymnody,76.0,E,major,0.915,E minor,0.3007,False,
-135,Now Why This Fear,Sovereign Grace Music,Sovereign Grace,now-why-this-fear,True,18,Excellent / Prefer,Modern hymnody,76.0,B,major,0.8586,G# minor,0.2256,False,
-136,His Mercy Is More,"Matt Boswell, Matt Papa",Matt Boswell,his-mercy-is-more,True,39,Excellent / Prefer,Modern hymnody,61.5,F,major,0.9616,F minor,0.3606,False,
-137,In Remembrance Of Me,Cheri Keaggy,Cheri Keaggy,in-remembrance-of-me-do-this-in-remembrance,True,11,Acceptable with notes,Classic praise chorus,68.0,E,major,0.8839,C# minor,0.2658,False,
-138,Let Your Kingdom Come,Sovereign Grace Music,Sovereign Grace,let-your-kingdom-come,True,20,Strong,Modern hymnody,58.8,G#,major,0.9457,F minor,0.2961,False,
-139,All Things - Live,Sovereign Grace Music,Sovereign Grace,all-things,True,11,Acceptable with notes,Modern hymnody,71.8,D,major,0.6401,F# minor,0.0444,True,
-140,As the Deer,Shane & Shane,Shane & Shane,as-the-deer,True,23,Weak,Acoustic / intimate,103.4,E,major,0.8748,C# minor,0.0467,True,
-141,Behold Him,"Paul Baloche, Kim Walker-Smith",Paul Baloche,behold-him,True,12,Strong,Modern CCM,76.0,D#,major,0.8352,F minor,0.4268,False,
-142,Sacrifice of Love - Live,Vineyard Music,Vineyard Music,sacrifice-of-love,True,6,Strong,Classic praise chorus,61.5,D,major,0.8085,E minor,0.2345,False,
-143,O for a Thousand Tongues to Sing,Norton Hall Band,Norton Hall Band,o-for-a-thousand-tongues-to-sing,True,7,Excellent / Prefer,Modern hymnody,107.7,G,major,0.8948,E minor,0.1664,False,
-144,Rock of Ages,Nathan Drake,Nathan Drake,rock-of-ages,True,7,Excellent / Prefer,Modern hymnody,71.8,A#,major,0.8846,A# minor,0.1603,False,
-145,A Mighty Fortress,Matt Boswell,Matt Boswell,a-mighty-fortress-is-our-god,True,1,Strong,Modern hymnody,61.5,C,major,0.788,C minor,0.2561,False,
-146,Lord Most High,"Bob Fitts, Integrity's Hosanna! Music",Bob Fitts,lord-most-high,True,6,Weak,Classic praise chorus,71.8,E,major,0.8552,G# minor,0.2338,False,
-147,Christ Our Wisdom - Live,Sovereign Grace Music,Sovereign Grace,christ-our-wisdom,True,10,Excellent / Prefer,Modern hymnody,71.8,A#,major,0.9117,G minor,0.3968,False,
-148,There's No One Like You - Live,Vineyard Music,Vineyard Music,theres-no-one-like-you,True,8,Weak,Classic praise chorus,68.0,E,major,0.8465,G# minor,0.1836,False,
-149,Holy Holy Holy - Live,Larry Hampton,Larry Hampton,holy-holy-holy-vineyard,True,5,Weak,Classic praise chorus,76.0,D,major,0.8574,E minor,0.3004,False,
-150,"Hallelujah, What A Savior - Live","Jonathan Nah, Anna Prykhitko",Jonathan Nah,hallelujah-what-a-savior,True,6,Excellent / Prefer,Modern hymnody,71.8,G,major,0.8573,E minor,0.2605,False,
-151,Hail to the King,Vineyard Worship,Vineyard Worship,hail-to-the-king,True,9,Strong,Classic praise chorus,71.8,A,major,0.894,F# minor,0.217,False,
-152,Holy and Anointed One,"The Worship Initiative, Shane & Shane",Shane & Shane,holy-and-anointed-one,True,3,Acceptable with notes,Classic praise chorus,64.6,G,major,0.9089,E minor,0.3473,False,
-153,All Hail the Power of Jesus' Name,RYM Worship,RYM Worship,all-hail-the-power-of-jesus-name,True,10,Excellent / Prefer,Modern hymnody,92.3,F,major,0.9081,F minor,0.4207,False,
-154,He Will Be - Live,CityAlight,CityAlight,he-will-be,True,8,Acceptable with notes,Modern hymnody,68.0,A#,major,0.8398,G minor,0.1462,False,
-155,Turn Your Eyes - Live,Sovereign Grace Music,Sovereign Grace,turn-your-eyes-sovereign-grace,True,4,Excellent / Prefer,Modern hymnody,103.4,B,major,0.9683,G# minor,0.392,False,
-156,And Can It Be,Nathan Drake,Nathan Drake,and-can-it-be,False,0,Excellent / Prefer,Modern hymnody,64.6,G,major,0.86,G minor,0.2701,False,
-157,Here I Am To Worship - Live,"Passion, Chris Tomlin",Passion,here-i-am-to-worship,True,20,Strong,Modern CCM,76.0,E,major,0.7215,G# minor,0.1603,False,
-158,Is He Worthy (Live),Shane & Shane,Shane & Shane,is-he-worthy,True,5,Excellent / Prefer,Modern hymnody,71.8,D,major,0.8341,B minor,0.1232,False,
-159,Before the Throne of God Above - Live at WorshipGod,Sovereign Grace Music,Sovereign Grace,before-the-throne-of-god-above,False,0,Excellent / Prefer,Modern hymnody,61.5,C,major,0.8267,A minor,0.2449,False,
-160,Christus Victor (Amen) - Live,"Keith & Kristyn Getty, Cochren & Co., Sing!",Getty,christus-victor-amen,True,7,Excellent / Prefer,Modern hymnody,76.0,D,minor,0.8022,F major,0.052,True,Checked against published chord charts; not confirmed as a minor-key recording
-161,Great Is Thy Faithfulness,Thomas Roscoe,Thomas Roscoe,great-is-thy-faithfulness,True,7,Strong,Modern hymnody,71.8,C,major,0.7182,D minor,0.0059,True,
-162,Behold The Lamb - Live,"Passion, Kristian Stanfill",Passion,behold-the-lamb-passion-shane-shane,True,3,Excellent / Prefer,Modern CCM,76.0,C,major,0.852,A minor,0.3386,False,
-163,All Sufficient Merit,"Bryan Fowler, Shane & Shane",Bryan Fowler,all-sufficient-merit,True,6,Excellent / Prefer,Modern hymnody,71.8,A#,major,0.8336,G minor,0.0006,True,
-164,Behold Our God - Live at WorshipGod,Sovereign Grace Music,Sovereign Grace,behold-our-god,True,27,Excellent / Prefer,Modern hymnody,68.0,C,major,0.8142,E minor,0.2661,False,
-165,I Have Decided to Follow Jesus,Rock Springs Worship,Rock Springs Worship,i-have-decided-to-follow-jesus,True,5,Weak,Modern hymnody,68.0,A#,major,0.9005,G minor,0.1993,False,
-166,I Stand in Awe,"Sovereign Grace Music, Glenn Packiam",Sovereign Grace,i-stand-in-awe,True,6,Strong,Modern hymnody,71.8,A,major,0.8993,F# minor,0.2543,False,
-167,Psalm 90 (Satisfy Us with Your Love),Shane & Shane,Shane & Shane,psalm-90-satisfy-us-with-your-love,True,3,Excellent / Prefer,Modern hymnody,64.6,A#,major,0.9056,G minor,0.2901,False,
-168,I Surrender All,"Phillips, Craig & Dean","Phillips, Craig & Dean",i-surrender-all,True,3,Weak,Acoustic / intimate,68.0,D#,major,0.8859,G minor,0.2616,False,
-169,His Glory and My Good - Live,CityAlight,CityAlight,his-glory-and-my-good,True,3,Excellent / Prefer,Modern hymnody,68.0,E,major,0.8315,C# minor,0.0977,True,
+position,title,artist,artistGroup,catalogId,countsTowardTimesSung,timesLogged,recommendation,style
+1,In Christ Alone,Keith & Kristyn Getty,Getty,in-christ-alone,True,31,Excellent / Prefer,Modern hymnody
+2,"O Lord, My Rock and My Redeemer - Live","Integrity's Hosanna! Music, Sovereign Grace Music",Integrity's Hosanna! Music,o-lord-my-rock-and-my-redeemer,True,28,Excellent / Prefer,Modern hymnody
+3,This Is Amazing Grace,Phil Wickham,Phil Wickham,this-is-amazing-grace,True,22,Avoid,Modern CCM
+4,The Love of God,SGLA,Sovereign Grace,the-love-of-god,True,17,Excellent / Prefer,Modern hymnody
+5,Speak O Lord,Keith & Kristyn Getty,Getty,speak-o-lord,True,18,Strong,Modern hymnody
+6,He Will Hold Me Fast,Norton Hall Band,Norton Hall Band,he-will-hold-me-fast,True,25,Excellent / Prefer,Modern hymnody
+7,How Great Is Our God,Chris Tomlin,Chris Tomlin,how-great-is-our-god,True,15,Acceptable with notes,Modern CCM
+8,The Power Of The Cross,Keith & Kristyn Getty,Getty,the-power-of-the-cross,True,12,Excellent / Prefer,Modern hymnody
+9,Everlasting God,Lincoln Brewster,Lincoln Brewster,everlasting-god,True,22,Weak,Modern CCM
+10,At The Cross (Love Ran Red),Chris Tomlin,Chris Tomlin,at-the-cross-love-ran-red,True,12,Strong,Modern CCM
+11,Amazing Grace (My Chains Are Gone),Chris Tomlin,Chris Tomlin,amazing-grace-my-chains-are-gone,True,7,Strong,Modern hymnody
+12,Holy Is The Lord - Arriving Album Version,Chris Tomlin,Chris Tomlin,holy-is-the-lord,True,7,Weak,Modern CCM
+13,"10,000 Reasons (Bless The Lord) - Live",Matt Redman,Matt Redman,10-000-reasons-bless-the-lord,True,19,Weak,Modern CCM
+14,Yes And Amen,Chris Tomlin,Chris Tomlin,yes-and-amen,True,22,Avoid,Modern CCM
+15,Your Grace Is Enough,Chris Tomlin,Chris Tomlin,your-grace-is-enough,True,10,Acceptable with notes,Modern CCM
+16,Forever,Chris Tomlin,Chris Tomlin,forever,True,8,Weak,Modern CCM
+17,I Stand Amazed (How Marvelous),"Passion, Chris Tomlin",Passion,i-stand-amazed-how-marvelous,True,17,Excellent / Prefer,Modern CCM
+18,Unfailing Love,Chris Tomlin,Chris Tomlin,unfailing-love,True,5,Weak,Modern CCM
+19,God And God Alone,Chris Tomlin,Chris Tomlin,god-and-god-alone,True,12,Strong,Modern CCM
+20,The Glory of the Cross,"Sovereign Grace Music, Matt Papa",Sovereign Grace,the-glory-of-the-cross,True,18,Excellent / Prefer,Modern hymnody
+21,The Wonderful Cross,"Chris Tomlin, Matt Redman",Chris Tomlin,the-wonderful-cross,True,11,Strong,Modern CCM
+22,Before the Throne of God Above,"Sovereign Grace Music, Kristyn Getty",Sovereign Grace,before-the-throne-of-god-above,True,27,Excellent / Prefer,Modern hymnody
+23,He is Our God - Live,"Integrity's Hosanna! Music, Sovereign Grace Music",Integrity's Hosanna! Music,he-is-our-god,True,27,Strong,Modern hymnody
+24,Only a Holy God,CityAlight,CityAlight,only-a-holy-god,True,25,Excellent / Prefer,Modern hymnody
+25,Build My Life,Housefires,Housefires,build-my-life,True,30,Avoid,Modern CCM
+26,Enough,Chris Tomlin,Chris Tomlin,enough,True,11,Weak,Modern CCM
+27,And Can It Be?,The Enfield Hymn Sessions,Enfield,and-can-it-be,True,5,Excellent / Prefer,Modern hymnody
+28,My Savior My God,Aaron Shust,Aaron Shust,my-savior-my-god,True,4,Strong,Modern CCM
+29,The Heart Of Worship,Matt Redman,Matt Redman,the-heart-of-worship,True,11,Acceptable with notes,Modern CCM
+30,Blessed Be Your Name,Matt Redman,Matt Redman,blessed-be-your-name,True,17,Acceptable with notes,Modern CCM
+31,Your Grace Finds Me - Live,Matt Redman,Matt Redman,your-grace-finds-me,True,6,Avoid,Modern CCM
+32,Praise to the Lord,Common Courier,Common Courier,praise-to-the-lord-the-almighty,True,14,Strong,Modern hymnody
+33,Grace Alone (Live),"Northwest Collective, The Modern Post",Northwest Collective,grace-alone,True,23,Excellent / Prefer,Modern hymnody
+34,Come Behold the Wondrous Mystery,Matt Boswell,Matt Boswell,come-behold-the-wondrous-mystery,True,26,Excellent / Prefer,Modern hymnody
+35,How Can I Keep From Singing,Chris Tomlin,Chris Tomlin,how-can-i-keep-from-singing,True,11,Weak,Modern CCM
+36,All Creatures of Our God and King - Live,Sovereign Grace Music,Sovereign Grace,all-creatures-of-our-god-and-king,True,25,Strong,Modern hymnody
+37,"Jesus, I My Cross Have Taken",The Enfield Hymn Sessions,Enfield,jesus-i-my-cross-have-taken,True,14,Strong,Modern hymnody
+38,Offering - Radio Mix,Paul Baloche,Paul Baloche,offering,True,17,Strong,Modern CCM
+39,Hosanna (Praise Is Rising) - Radio Mix,Paul Baloche,Paul Baloche,hosanna-praise-is-rising,True,17,Weak,Modern CCM
+40,You Alone Can Rescue,Matt Redman,Matt Redman,you-alone-can-rescue,True,24,Acceptable with notes,Modern CCM
+41,All Glory Be to Christ,Kings (MHM),Kings (MHM),all-glory-be-to-christ,True,30,Excellent / Prefer,Modern hymnody
+42,"Jesus, Thank You","Sovereign Grace Music, Brook Hills Music",Sovereign Grace,jesus-thank-you,True,22,Excellent / Prefer,Modern hymnody
+43,Be Thou My Vision,Ascend The Hill,Ascend The Hill,be-thou-my-vision,True,13,Acceptable with notes,Modern hymnody
+44,O Great God,"Sovereign Grace Music, Matt Boswell",Sovereign Grace,o-great-god,True,21,Excellent / Prefer,Modern hymnody
+45,Come Praise and Glorify,Sovereign Grace Music,Sovereign Grace,come-praise-and-glorify,True,14,Excellent / Prefer,Modern hymnody
+46,Behold The Lamb (Communion Hymn),Keith & Kristyn Getty,Getty,behold-the-lamb-communion-getty,True,13,Excellent / Prefer,Modern hymnody
+47,My Hope Is Built / The Solid Rock,Norton Hall Band,Norton Hall Band,the-solid-rock-my-hope-is-built,True,20,Excellent / Prefer,Modern hymnody
+48,Here Is Love - Live,"Passion, Matt Redman",Passion,here-is-love-vast-as-the-ocean,True,27,Excellent / Prefer,Modern CCM
+49,Glorious Day (Living He Loved Me),Casting Crowns,Casting Crowns,glorious-day,True,9,Excellent / Prefer,Modern CCM
+50,I Will Glory In My Redeemer,The Enfield Hymn Sessions,Enfield,i-will-glory-in-my-redeemer,True,23,Excellent / Prefer,Modern hymnody
+51,No Other Saviour,Starfield,Starfield,no-other-savior,True,20,Strong,Modern CCM
+52,Tis So Sweet,Jadon Lavik,Jadon Lavik,tis-so-sweet-to-trust-in-jesus,True,4,Strong,Acoustic / intimate
+53,Son Of God,Starfield,Starfield,son-of-god,True,14,Acceptable with notes,Modern CCM
+54,It Is Well with My Soul,Audrey Assad,Audrey Assad,it-is-well-with-my-soul,True,15,Excellent / Prefer,Acoustic / intimate
+55,Our God Saves,Brenton Brown,Brenton Brown,our-god-saves,True,17,Acceptable with notes,Modern CCM
+56,Wonderful Merciful Savior,"Phillips, Craig & Dean","Phillips, Craig & Dean",wonderful-merciful-savior,True,12,Strong,Classic praise chorus
+57,God of Wonders,"Mac Powell, Danielle Young",Mac Powell,god-of-wonders,True,3,Weak,Modern CCM
+58,There Is A Redeemer,Keith Green,Keith Green,there-is-a-redeemer,True,3,Strong,Classic praise chorus
+59,You Are My King (Amazing Love) - Live,Passion,Passion,you-are-my-king-amazing-love,True,21,Excellent / Prefer,Modern CCM
+60,Create In Me A Clean Heart,Keith Green,Keith Green,create-in-me-a-clean-heart,True,4,Acceptable with notes,Classic praise chorus
+61,Your Love Oh Lord (Psalm 36),Third Day,Third Day,your-love-o-lord,True,6,Strong,Modern CCM
+62,You Are My All In All - Top 50 Praise Songs Album Version,Maranatha! Music,Maranatha!,you-are-my-all-in-all,True,4,Strong,Classic praise chorus
+63,Glorious Christ,Sovereign Grace Music,Sovereign Grace,glorious-christ,True,26,Excellent / Prefer,Modern hymnody
+64,Wonderful Maker,Matt Redman,Matt Redman,wonderful-maker,True,10,Strong,Modern CCM
+65,The Glories of Calvary,Sovereign Grace Music,Sovereign Grace,glories-of-calvary,True,19,Excellent / Prefer,Modern hymnody
+66,"Holy, Holy, Holy",Norton Hall Band,Norton Hall Band,holy-holy-holy,True,18,Strong,Modern hymnody
+67,We Fall Down,Passion,Passion,we-fall-down,True,3,Acceptable with notes,Modern CCM
+68,Jesus Paid It All,Maranatha! Music,Maranatha!,jesus-paid-it-all,True,13,Excellent / Prefer,Classic praise chorus
+69,There Is A Fountain,The Enfield Hymn Sessions,Enfield,there-is-a-fountain,True,20,Excellent / Prefer,Modern hymnody
+70,In His Time,Maranatha! Music,Maranatha!,in-his-time,True,4,Weak,Classic praise chorus
+71,Grace and Peace,Sovereign Grace Music,Sovereign Grace,grace-and-peace,True,11,Excellent / Prefer,Modern hymnody
+72,Not To Us,Chris Tomlin,Chris Tomlin,not-to-us,True,5,Weak,Modern CCM
+73,All I Have Is Christ,"Sovereign Grace Music, Paul Baloche",Sovereign Grace,all-i-have-is-christ,True,28,Excellent / Prefer,Modern hymnody
+74,How Firm A Foundation,Enfield,Enfield,how-firm-a-foundation,True,8,Strong,Modern hymnody
+75,You Are Holy (Prince Of Peace),Michael W. Smith,Michael W. Smith,you-are-holy-prince-of-peace,True,11,Strong,Classic praise chorus
+76,"Oh Lord, You're Beautiful",Keith Green,Keith Green,oh-lord-youre-beautiful,True,3,Weak,Classic praise chorus
+77,My Life Is an Offering,Sovereign Grace Music,Sovereign Grace,my-life-is-an-offering,True,14,Acceptable with notes,Modern hymnody
+78,How Great Is Your Love (How High And How Wide) - Reprise,Bob Kauflin,Sovereign Grace,how-high-and-how-wide,True,3,Strong,Classic praise chorus
+79,"Great Are You, Lord/Great Is Thy Name",Maranatha! Music,Maranatha!,,False,0,,Classic praise chorus
+80,Living Hope,Phil Wickham,Phil Wickham,living-hope,True,30,Avoid,Modern CCM
+81,Jesus Lord of Heaven,Phil Wickham,Phil Wickham,jesus-lord-of-heaven,True,9,Acceptable with notes,Modern CCM
+82,Name Above All Names,Sovereign Grace Music,Sovereign Grace,name-above-all-names,True,21,Excellent / Prefer,Modern hymnody
+83,The Sweetest Name Of All,"Charlie LeBlanc, Integrity's Hosanna! Music",Charlie LeBlanc,jesus-youre-the-sweetest-name-of-all,True,5,Acceptable with notes,Classic praise chorus
+84,Christ Is Risen,Phil Wickham,Phil Wickham,christ-is-risen,True,19,Avoid,Modern CCM
+85,The Father's Love,Sovereign Grace Music,Sovereign Grace,the-fathers-love,True,20,Excellent / Prefer,Modern hymnody
+86,You Made Us Your Own,Sovereign Grace Music,Sovereign Grace,you-made-us-your-own,True,19,Excellent / Prefer,Modern hymnody
+87,He Knows My Name,Maranatha! Praise Band,Maranatha!,he-knows-my-name,True,5,Weak,Classic praise chorus
+88,Happy Day,Tim Hughes,Tim Hughes,happy-day,True,7,Strong,Modern CCM
+89,Christ the Sure and Steady Anchor (Live),"Matt Boswell, Boyce College Choir",Matt Boswell,christ-the-sure-and-steady-anchor,True,33,Excellent / Prefer,Modern hymnody
+90,"Praise The Father, Praise The Son",Chris Tomlin,Chris Tomlin,praise-the-father-praise-the-son,True,17,Strong,Modern CCM
+91,Come Let Us Worship And Bow Down - The Silver Anniversary Album Version,Maranatha! Praise Band,Maranatha!,come-let-us-worship-and-bow-down,True,5,Acceptable with notes,Classic praise chorus
+92,Not In Me - Live,"Sovereign Grace Music, Bob Kauflin",Sovereign Grace,not-in-me,True,4,Excellent / Prefer,Modern hymnody
+93,It Is Good To Praise The Lord,Maranatha! Praise Band,Maranatha!,it-is-good-to-praise-the-lord,True,13,Weak,Classic praise chorus
+94,How Great You Are,Sovereign Grace Music,Sovereign Grace,how-great-you-are,True,18,Excellent / Prefer,Modern hymnody
+95,Let My Words Be Few,Matt Redman,Matt Redman,let-my-words-be-few,True,8,Weak,Modern CCM
+96,Yet Not I but Through Christ in Me,CityAlight,CityAlight,yet-not-i-but-through-christ-in-me,True,29,Excellent / Prefer,Modern hymnody
+97,My Worth Is Not In What I Own,"Keith & Kristyn Getty, Fernando Ortega",Getty,my-worth-is-not-in-what-i-own,True,17,Strong,Modern hymnody
+98,New Doxology,Gateway Worship,Gateway Worship,the-new-doxology,True,14,Strong,Modern CCM
+99,How Great Thou Art - Live,"Paul Baloche, Integrity's Hosanna! Music",Paul Baloche,how-great-thou-art,True,18,Excellent / Prefer,Classic praise chorus
+100,Forever Grateful,"Marty Nystrom, Integrity's Hosanna! Music",Marty Nystrom,forever-grateful,True,7,Strong,Classic praise chorus
+101,God Is for Us,CityAlight,CityAlight,god-is-for-us,True,21,Strong,Modern hymnody
+102,Come Thou Fount (I Will Sing),Chris Tomlin,Chris Tomlin,come-thou-fount-of-every-blessing,True,25,Excellent / Prefer,Modern CCM
+103,King Of Glory,Chris Tomlin,Chris Tomlin,king-of-glory,True,4,Acceptable with notes,Modern CCM
+104,Humble King,Brenton Brown,Brenton Brown,humble-king,True,13,Acceptable with notes,Classic praise chorus
+105,Once Again,Matt Redman,Matt Redman,once-again,True,18,Acceptable with notes,Modern CCM
+106,As We Gather/The Steadfast Love Of The Lord - Medley,Maranatha! Music,Maranatha!,the-steadfast-love-of-the-lord-as-we-gather,True,15,Acceptable with notes,Classic praise chorus
+107,Nothing But the Blood,Shane & Shane,Shane & Shane,nothing-but-the-blood-hymn,True,4,Strong,Modern hymnody
+108,I Will Trust My Saviour Jesus,CityAlight,CityAlight,i-will-trust-my-savior-jesus,True,16,Acceptable with notes,Modern hymnody
+109,For You Are Holy,Sovereign Grace Music,Sovereign Grace,for-you-are-holy,True,1,Acceptable with notes,Modern hymnody
+110,No Higher Calling,Maranatha! Music,Maranatha!,no-higher-calling-down-at-your-feet,True,12,Weak,Classic praise chorus
+111,I Offer My Life,Pure Worship,Pure Worship,i-offer-my-life,True,17,Weak,Classic praise chorus
+112,"Jesus, There's No One Like You - Live",Sovereign Grace Music,Sovereign Grace,jesus-theres-no-one-like-you,True,10,Weak,Modern hymnody
+113,"Take My Hand, Precious Lord",Bart Millard,Bart Millard,,False,0,,Classic praise chorus
+114,Awesome Is The Lord Most High,Chris Tomlin,Chris Tomlin,awesome-is-the-lord-most-high,True,12,Weak,Modern CCM
+115,We Exalt Thee,"The Worship Initiative, Shane & Shane",Shane & Shane,,False,0,,Acoustic / intimate
+116,Christ Our Hope In Life And Death,"Keith & Kristyn Getty, Matt Papa, Sing!",Getty,christ-our-hope-in-life-and-death,True,22,Excellent / Prefer,Modern hymnody
+117,Ancient of Days,CityAlight,CityAlight,ancient-of-days,True,24,Strong,Modern hymnody
+118,Knowing You Jesus,Graham Kendrick,Graham Kendrick,knowing-you-all-i-once-held-dear,True,10,Strong,Classic praise chorus
+119,Grace - Live,"Keith & Kristyn Getty, CityAlight, Sing!",Getty,grace,True,11,Excellent / Prefer,Modern hymnody
+120,Great Is The Lord,Maranatha! Vocal Band,Maranatha!,great-is-the-lord,True,13,Weak,Classic praise chorus
+121,Jesus Messiah,"The Worship Initiative, Shane & Shane",Shane & Shane,jesus-messiah,True,15,Strong,Modern CCM
+122,My Soul Will Wait (Psalm 62) - Live,Sovereign Grace Music,Sovereign Grace,my-soul-will-wait-psalm-62,True,17,Strong,Modern hymnody
+123,It Was Finished Upon That Cross,CityAlight,CityAlight,it-was-finished-upon-that-cross,True,19,Avoid,Modern hymnody
+124,Refiner's Fire,"The Worship Project, Brian Doerksen, TWP Band",The Worship Project,refiners-fire,True,15,Weak,Classic praise chorus
+125,God The Uncreated One (King Forevermore) - Live,"Keith & Kristyn Getty, Tommy Bailey, Sing!",Getty,king-forevermore-god-the-uncreated-one,True,21,Strong,Modern hymnody
+126,From Everlasting (Psalm 90) - Live,Sovereign Grace Music,Sovereign Grace,from-everlasting-psalm-90,True,14,Strong,Modern hymnody
+127,What a Friend We Have in Jesus,"The Worship Initiative, Shane & Shane, Hannah Hardin",Shane & Shane,what-a-friend-we-have-in-jesus,True,10,Acceptable with notes,Acoustic / intimate
+128,Abide,"Dwell Songs, Aaron Williams",Dwell Songs,abide,True,19,Acceptable with notes,Modern hymnody
+129,Your Will Be Done,CityAlight,CityAlight,your-will-be-done,True,16,Excellent / Prefer,Modern hymnody
+130,"Jesus, Your Mercy - Live",Sovereign Grace Music,Sovereign Grace,jesus-your-mercy,True,14,Strong,Modern hymnody
+131,I Will Offer up My Life,The Worship Zone,The Worship Zone,i-will-offer-up-my-life,True,8,Acceptable with notes,Classic praise chorus
+132,Turn Your Eyes Upon Jesus,Michael W. Smith,Michael W. Smith,turn-your-eyes-upon-jesus-hymn,True,9,Excellent / Prefer,Acoustic / intimate
+133,The Lord Is My Salvation,Shane & Shane,Shane & Shane,the-lord-is-my-salvation,True,22,Excellent / Prefer,Modern hymnody
+134,He is Worthy - Live,Sovereign Grace Music,Sovereign Grace,he-is-worthy,True,14,Excellent / Prefer,Modern hymnody
+135,Now Why This Fear,Sovereign Grace Music,Sovereign Grace,now-why-this-fear,True,18,Excellent / Prefer,Modern hymnody
+136,His Mercy Is More,"Matt Boswell, Matt Papa",Matt Boswell,his-mercy-is-more,True,39,Excellent / Prefer,Modern hymnody
+137,In Remembrance Of Me,Cheri Keaggy,Cheri Keaggy,in-remembrance-of-me-do-this-in-remembrance,True,11,Acceptable with notes,Classic praise chorus
+138,Let Your Kingdom Come,Sovereign Grace Music,Sovereign Grace,let-your-kingdom-come,True,20,Strong,Modern hymnody
+139,All Things - Live,Sovereign Grace Music,Sovereign Grace,all-things,True,11,Acceptable with notes,Modern hymnody
+140,As the Deer,Shane & Shane,Shane & Shane,as-the-deer,True,23,Weak,Acoustic / intimate
+141,Behold Him,"Paul Baloche, Kim Walker-Smith",Paul Baloche,behold-him,True,12,Strong,Modern CCM
+142,Sacrifice of Love - Live,Vineyard Music,Vineyard Music,sacrifice-of-love,True,6,Strong,Classic praise chorus
+143,O for a Thousand Tongues to Sing,Norton Hall Band,Norton Hall Band,o-for-a-thousand-tongues-to-sing,True,7,Excellent / Prefer,Modern hymnody
+144,Rock of Ages,Nathan Drake,Nathan Drake,rock-of-ages,True,7,Excellent / Prefer,Modern hymnody
+145,A Mighty Fortress,Matt Boswell,Matt Boswell,a-mighty-fortress-is-our-god,True,1,Strong,Modern hymnody
+146,Lord Most High,"Bob Fitts, Integrity's Hosanna! Music",Bob Fitts,lord-most-high,True,6,Weak,Classic praise chorus
+147,Christ Our Wisdom - Live,Sovereign Grace Music,Sovereign Grace,christ-our-wisdom,True,10,Excellent / Prefer,Modern hymnody
+148,There's No One Like You - Live,Vineyard Music,Vineyard Music,theres-no-one-like-you,True,8,Weak,Classic praise chorus
+149,Holy Holy Holy - Live,Larry Hampton,Larry Hampton,holy-holy-holy-vineyard,True,5,Weak,Classic praise chorus
+150,"Hallelujah, What A Savior - Live","Jonathan Nah, Anna Prykhitko",Jonathan Nah,hallelujah-what-a-savior,True,6,Excellent / Prefer,Modern hymnody
+151,Hail to the King,Vineyard Worship,Vineyard Worship,hail-to-the-king,True,9,Strong,Classic praise chorus
+152,Holy and Anointed One,"The Worship Initiative, Shane & Shane",Shane & Shane,holy-and-anointed-one,True,3,Acceptable with notes,Classic praise chorus
+153,All Hail the Power of Jesus' Name,RYM Worship,RYM Worship,all-hail-the-power-of-jesus-name,True,10,Excellent / Prefer,Modern hymnody
+154,He Will Be - Live,CityAlight,CityAlight,he-will-be,True,8,Acceptable with notes,Modern hymnody
+155,Turn Your Eyes - Live,Sovereign Grace Music,Sovereign Grace,turn-your-eyes-sovereign-grace,True,4,Excellent / Prefer,Modern hymnody
+156,And Can It Be,Nathan Drake,Nathan Drake,and-can-it-be,False,0,Excellent / Prefer,Modern hymnody
+157,Here I Am To Worship - Live,"Passion, Chris Tomlin",Passion,here-i-am-to-worship,True,20,Strong,Modern CCM
+158,Is He Worthy (Live),Shane & Shane,Shane & Shane,is-he-worthy,True,5,Excellent / Prefer,Modern hymnody
+159,Before the Throne of God Above - Live at WorshipGod,Sovereign Grace Music,Sovereign Grace,before-the-throne-of-god-above,False,0,Excellent / Prefer,Modern hymnody
+160,Christus Victor (Amen) - Live,"Keith & Kristyn Getty, Cochren & Co., Sing!",Getty,christus-victor-amen,True,7,Excellent / Prefer,Modern hymnody
+161,Great Is Thy Faithfulness,Thomas Roscoe,Thomas Roscoe,great-is-thy-faithfulness,True,7,Strong,Modern hymnody
+162,Behold The Lamb - Live,"Passion, Kristian Stanfill",Passion,behold-the-lamb-passion-shane-shane,True,3,Excellent / Prefer,Modern CCM
+163,All Sufficient Merit,"Bryan Fowler, Shane & Shane",Bryan Fowler,all-sufficient-merit,True,6,Excellent / Prefer,Modern hymnody
+164,Behold Our God - Live at WorshipGod,Sovereign Grace Music,Sovereign Grace,behold-our-god,True,27,Excellent / Prefer,Modern hymnody
+165,I Have Decided to Follow Jesus,Rock Springs Worship,Rock Springs Worship,i-have-decided-to-follow-jesus,True,5,Weak,Modern hymnody
+166,I Stand in Awe,"Sovereign Grace Music, Glenn Packiam",Sovereign Grace,i-stand-in-awe,True,6,Strong,Modern hymnody
+167,Psalm 90 (Satisfy Us with Your Love),Shane & Shane,Shane & Shane,psalm-90-satisfy-us-with-your-love,True,3,Excellent / Prefer,Modern hymnody
+168,I Surrender All,"Phillips, Craig & Dean","Phillips, Craig & Dean",i-surrender-all,True,3,Weak,Acoustic / intimate
+169,His Glory and My Good - Live,CityAlight,CityAlight,his-glory-and-my-good,True,3,Excellent / Prefer,Modern hymnody

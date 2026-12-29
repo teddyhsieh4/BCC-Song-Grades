@@ -56,7 +56,7 @@ GitHub Pages, `main` branch, site root. No bundler. No framework.
 | `data/setlists.json` | One record per service day from the setlist sheet: date, song `id`s, optional `occasion`. `asOf` is the refresh date |
 | `data/banned-songs-sung.md` | Hillsong songs sung 2018 to 2020, before the ban. Kept out of `songs.json` and the counts |
 | `data/sample/` | Tiny fake catalog for local checks |
-| `data/musical-range/` | Fixed snapshot of musical style, tempo, key, meter, and lyrical posture. See its `README.md` |
+| `data/musical-range/` | Fixed snapshot of musical style, meter, and lyrical posture. See its `README.md` |
 | `scripts/validate.js` | Fails on bad scores, labels, missing ids, duplicate CCLI, stale `insights.json`, drifted `data/grade-history.json`, or `data/setlists.json` counts that disagree with `timesLogged` and `yearsSeen` |
 | `scripts/validate-reports.js` | Checks published `reports/*.md` files against `songs.json` |
 | `scripts/check-site.js` | Checks site JS syntax, `esc()` output, `<base>` tags, and matching `?v=` cache versions |

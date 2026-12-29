@@ -13,7 +13,7 @@
       "2026-12-27"
     ]
   },
-  "method": "Meter was taken from PraiseCharts CCLI matches when those agreed. Conflicts and unmatched songs were resolved from BCC's Spotify reference arrangement when present, otherwise from the canonical congregational chart, Norton Hall Band lead sheet, MultiTracks listing, hymnal MIDI, or a publisher page that prints the time signature. Choral SATB medleys were not allowed to override the congregational meter. Unverified is used only where no source printed or stated a meter.",
+  "method": "Meter was taken from PraiseCharts CCLI matches when those agreed. Conflicts and unmatched songs were resolved from the arrangement on BCC's playlist when present, otherwise from the canonical congregational chart, Norton Hall Band lead sheet, MultiTracks listing, hymnal MIDI, or a publisher page that prints the time signature. Choral SATB medleys were not allowed to override the congregational meter. Unverified is used only where no source printed or stated a meter.",
   "breakdown": [
     {
       "meter": "4/4",
@@ -82,13 +82,13 @@
         "id": "habitation-oh-lord-my-heart-longs-to-be",
         "title": "Habitation/Oh Lord My Heart Longs to Be",
         "uses": 5,
-        "note": "No PraiseCharts candidate, no Spotify reference, and no chart found that prints a time signature for Mark Altrogge's Habitation."
+        "note": "No PraiseCharts candidate, no playlist recording, and no chart found that prints a time signature for Mark Altrogge's Habitation."
       },
       {
         "id": "sacrifice-of-love",
         "title": "Sacrifice of Love",
         "uses": 6,
-        "note": "John Barnett / Vineyard. Chord charts were found, but none printed a time signature, and no Spotify meter source was available."
+        "note": "John Barnett / Vineyard. Chord charts were found, but none printed a time signature."
       },
       {
         "id": "one-thing-have-i-desired",
@@ -119,7 +119,7 @@
       "meter": "3/4",
       "uses": 33,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Studio PraiseCharts 27043 and 73761 are 3/4. Getty MultiTracks listing is 3/4. SongBPM for Matt Boswell reports 3 beats per bar. One YouTube live chart (79514, Sing! Global 2020) is 4/4, and the Boswell studio MultiTracks page is labeled 6/8. BCC Spotify reference is the 2017 Messenger Hymns Live single, not the 2020 live chart. Assigned 3/4."
+      "sourceNote": "Studio PraiseCharts 27043 and 73761 are 3/4. Getty MultiTracks listing is 3/4. SongBPM for Matt Boswell reports 3 beats per bar. One YouTube live chart (79514, Sing! Global 2020) is 4/4, and the Boswell studio MultiTracks page is labeled 6/8. BCC playlist recording is the 2017 Messenger Hymns Live single, not the 2020 live chart. Assigned 3/4."
     },
     {
       "id": "in-christ-alone",
@@ -135,7 +135,7 @@
       "meter": "3/4",
       "uses": 28,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "BCC Spotify reference is Sovereign Grace / Paul Baloche. Matching chart 25772 is 3/4, and 7 of 8 CCLI-matched non-choral charts are 3/4. Getty live 73433 is a 4/4 outlier."
+      "sourceNote": "BCC playlist recording is Sovereign Grace / Paul Baloche. Matching chart 25772 is 3/4, and 7 of 8 CCLI-matched non-choral charts are 3/4. Getty live 73433 is a 4/4 outlier."
     },
     {
       "id": "before-the-throne-of-god-above",
@@ -143,7 +143,7 @@
       "meter": "3/4",
       "uses": 27,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "BCC Spotify reference is Sovereign Grace / Kristyn Getty. Chart 25773 and the Vikki Cook chart 1022 are 3/4. Tommy Walker 27448 and a Lifeway SATB chart are 4/4 and were not used."
+      "sourceNote": "BCC playlist recording is Sovereign Grace / Kristyn Getty. Chart 25773 and the Vikki Cook chart 1022 are 3/4. Tommy Walker 27448 and a Lifeway SATB chart are 4/4 and were not used."
     },
     {
       "id": "here-is-love-vast-as-the-ocean",
@@ -151,7 +151,7 @@
       "meter": "3/4",
       "uses": 27,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Getty and Reawaken charts are 3/4. Spotify reference is Passion / Matt Redman."
+      "sourceNote": "Getty and Reawaken charts are 3/4. Playlist recording is Passion / Matt Redman."
     },
     {
       "id": "come-behold-the-wondrous-mystery",
@@ -167,7 +167,7 @@
       "meter": "3/4",
       "uses": 25,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Chris Tomlin Come Thou Fount (I Will Sing) is 3/4. Catalog says the church mostly sings NHB or a plain hymn. Spotify reference is Tomlin."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Chris Tomlin Come Thou Fount (I Will Sing) is 3/4. Catalog says the church mostly sings NHB or a plain hymn. Playlist recording is Tomlin."
     },
     {
       "id": "he-will-hold-me-fast",
@@ -175,7 +175,7 @@
       "meter": "Mixed / Changing",
       "uses": 25,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "BCC Spotify reference is Norton Hall Band, My Hope and Stay: Hymns Project, Vol. II. The NHB lead sheet alternates 3/2 and 2/2. Shane & Shane is often 3/4 and Getty simplified charts are 4/4. Classified by the NHB arrangement."
+      "sourceNote": "BCC playlist recording is Norton Hall Band, My Hope and Stay: Hymns Project, Vol. II. The NHB lead sheet alternates 3/2 and 2/2. Shane & Shane is often 3/4 and Getty simplified charts are 4/4. Classified by the NHB arrangement."
     },
     {
       "id": "only-a-holy-god",
@@ -183,7 +183,7 @@
       "meter": "9/8",
       "uses": 25,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "BCC Spotify reference is CityAlight. CityAlight charts, including 73275, are 9/8. Shane & Shane 74583 is labeled 6/8, and Here Be Lions 71476 is 4/4. Assigned the CityAlight 9/8."
+      "sourceNote": "BCC playlist recording is CityAlight. CityAlight charts, including 73275, are 9/8. Shane & Shane 74583 is labeled 6/8, and Here Be Lions 71476 is 4/4. Assigned the CityAlight 9/8."
     },
     {
       "id": "ancient-of-days",
@@ -199,7 +199,7 @@
       "meter": "3/4",
       "uses": 23,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Vikki Cook preview 20340 is in 3/4. Sovereign Grace chart 74941 is 3/4. SongBPM for the Enfield recording reports 3 beats per bar. Spotify reference is Enfield."
+      "sourceNote": "Vikki Cook preview 20340 is in 3/4. Sovereign Grace chart 74941 is 3/4. SongBPM for the Enfield recording reports 3 beats per bar. Playlist recording is Enfield."
     },
     {
       "id": "christ-our-hope-in-life-and-death",
@@ -223,7 +223,7 @@
       "meter": "3/4",
       "uses": 20,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Sovereign Grace chart 74938 is 3/4. Norton Hall Band lead sheet is 3/4. Spotify reference is Norton Hall Band."
+      "sourceNote": "Sovereign Grace chart 74938 is 3/4. Norton Hall Band lead sheet is 3/4. Playlist recording is Norton Hall Band."
     },
     {
       "id": "abide",
@@ -327,7 +327,7 @@
       "meter": "3/4",
       "uses": 13,
       "recommendation": "Acceptable with notes",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Austin Stone is 3/4. Spotify reference is Ascend The Hill. A choral medley in 4/4 was not used. Maskil has a 4/4 listing, not followed."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Austin Stone is 3/4. Playlist recording is Ascend The Hill. A choral medley in 4/4 was not used. Maskil has a 4/4 listing, not followed."
     },
     {
       "id": "great-is-the-lord",
@@ -431,7 +431,7 @@
       "meter": "3/4",
       "uses": 7,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4. Spotify reference is Norton Hall Band. Sovereign Grace chart 74939 metadata was other; NHB is the BCC arrangement."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4. Playlist recording is Norton Hall Band. Sovereign Grace chart 74939 metadata was other; NHB is the BCC arrangement."
     },
     {
       "id": "rock-of-ages",
@@ -439,7 +439,7 @@
       "meter": "3/4",
       "uses": 7,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4, and the NHB tab states Time Signature 3/4. Spotify reference is Nathan Drake, Reawaken Hymns of the Son. MultiTracks Reawaken Rock of Ages is 3/4. Traditional PraiseCharts 8193 prints 6/4, and several modern charts are 4/4. Assigned 3/4 for the Reawaken/NHB congregational setting."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4, and the NHB tab states Time Signature 3/4. Playlist recording is Nathan Drake, Reawaken Hymns of the Son. MultiTracks Reawaken Rock of Ages is 3/4. Traditional PraiseCharts 8193 prints 6/4, and several modern charts are 4/4. Assigned 3/4 for the Reawaken/NHB congregational setting."
     },
     {
       "id": "all-sufficient-merit",
@@ -463,7 +463,7 @@
       "meter": "Unverified",
       "uses": 6,
       "recommendation": "Strong",
-      "sourceNote": "John Barnett / Vineyard. Chord charts were found, but none printed a time signature, and no Spotify meter source was available."
+      "sourceNote": "John Barnett / Vineyard. Chord charts were found, but none printed a time signature."
     },
     {
       "id": "habitation-oh-lord-my-heart-longs-to-be",
@@ -471,7 +471,7 @@
       "meter": "Unverified",
       "uses": 5,
       "recommendation": "Acceptable with notes",
-      "sourceNote": "No PraiseCharts candidate, no Spotify reference, and no chart found that prints a time signature for Mark Altrogge's Habitation."
+      "sourceNote": "No PraiseCharts candidate, no playlist recording, and no chart found that prints a time signature for Mark Altrogge's Habitation."
     },
     {
       "id": "not-in-me",
@@ -479,7 +479,7 @@
       "meter": "3/4",
       "uses": 4,
       "recommendation": "Excellent / Prefer",
-      "sourceNote": "Hymnicity / Grace lead sheet is 3/4. Spotify reference is Sovereign Grace / Bob Kauflin live."
+      "sourceNote": "Hymnicity / Grace lead sheet is 3/4. Playlist recording is Sovereign Grace / Bob Kauflin live."
     },
     {
       "id": "turn-your-eyes-sovereign-grace",
@@ -495,7 +495,7 @@
       "meter": "9/8",
       "uses": 3,
       "recommendation": "Strong",
-      "sourceNote": "Public-domain Crosby/Knapp hymn, no Spotify reference and no arrangement note. Cyber Hymnal ASSURANCE MIDI is 9/8. Musicnotes Knapp edition is 9/8. Maskil hymnal entries are 9/8. Modern settings differ: Sovereign Grace MultiTracks is 4/4; Austin Stone and CityAlight are 6/8. Assigned hymnal 9/8."
+      "sourceNote": "Public-domain Crosby/Knapp hymn, no playlist recording and no arrangement note. Cyber Hymnal ASSURANCE MIDI is 9/8. Musicnotes Knapp edition is 9/8. Maskil hymnal entries are 9/8. Modern settings differ: Sovereign Grace MultiTracks is 4/4; Austin Stone and CityAlight are 6/8. Assigned hymnal 9/8."
     },
     {
       "id": "come-all-ye-unfaithful",
@@ -527,7 +527,7 @@
       "meter": "6/8",
       "uses": 3,
       "recommendation": "Strong",
-      "sourceNote": "Traditional Bennard hymn. Cyber Hymnal MIDI is 6/8. Musicnotes Bennard editions are 6/8. MultiTracks Reawaken and Worship Zone label modern arrangements 3/4. No Spotify reference, so the hymnal 6/8 was used."
+      "sourceNote": "Traditional Bennard hymn. Cyber Hymnal MIDI is 6/8. Musicnotes Bennard editions are 6/8. MultiTracks Reawaken and Worship Zone label modern arrangements 3/4. No playlist recording, so the hymnal 6/8 was used."
     },
     {
       "id": "trust-and-obey",
@@ -559,7 +559,7 @@
       "meter": "12/8",
       "uses": 2,
       "recommendation": "Acceptable with notes",
-      "sourceNote": "Musicnotes Adam edition is 12/8. Cyber Hymnal MIDI is marked 4/4, which does not match the usual compound notation. Chris Tomlin MultiTracks is 6/8. No Spotify reference. Assigned traditional 12/8."
+      "sourceNote": "Musicnotes Adam edition is 12/8. Cyber Hymnal MIDI is marked 4/4, which does not match the usual compound notation. Chris Tomlin MultiTracks is 6/8. No playlist recording. Assigned traditional 12/8."
     },
     {
       "id": "great-are-you-lord",
@@ -575,7 +575,7 @@
       "meter": "6/8",
       "uses": 1,
       "recommendation": "Weak",
-      "sourceNote": "Twila Paris 2245 and Shane & Shane 28248 are 6/8. Twila Paris 1067 is a 4/4 outlier. No Spotify reference."
+      "sourceNote": "Twila Paris 2245 and Shane & Shane 28248 are 6/8. Twila Paris 1067 is a 4/4 outlier. No playlist recording."
     },
     {
       "id": "indescribable",
@@ -583,7 +583,7 @@
       "meter": "6/8",
       "uses": 1,
       "recommendation": "Weak",
-      "sourceNote": "No Spotify reference. CCLI 4403076 charts are mostly 6/8, including Chris Tomlin / Passion 2161. Shane & Shane preview 28269 prints 4/4, and Dennis Jernigan 20684 is 4/4. Assigned the majority 6/8."
+      "sourceNote": "No playlist recording. CCLI 4403076 charts are mostly 6/8, including Chris Tomlin / Passion 2161. Shane & Shane preview 28269 prints 4/4, and Dennis Jernigan 20684 is 4/4. Assigned the majority 6/8."
     },
     {
       "id": "matthew-11",
@@ -1060,7 +1060,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Studio PraiseCharts 27043 and 73761 are 3/4. Getty MultiTracks listing is 3/4. SongBPM for Matt Boswell reports 3 beats per bar. One YouTube live chart (79514, Sing! Global 2020) is 4/4, and the Boswell studio MultiTracks page is labeled 6/8. BCC Spotify reference is the 2017 Messenger Hymns Live single, not the 2020 live chart. Assigned 3/4."
+      "sourceNote": "Studio PraiseCharts 27043 and 73761 are 3/4. Getty MultiTracks listing is 3/4. SongBPM for Matt Boswell reports 3 beats per bar. One YouTube live chart (79514, Sing! Global 2020) is 4/4, and the Boswell studio MultiTracks page is labeled 6/8. BCC playlist recording is the 2017 Messenger Hymns Live single, not the 2020 live chart. Assigned 3/4."
     },
     {
       "id": "in-christ-alone",
@@ -1138,7 +1138,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "BCC Spotify reference is Sovereign Grace / Paul Baloche. Matching chart 25772 is 3/4, and 7 of 8 CCLI-matched non-choral charts are 3/4. Getty live 73433 is a 4/4 outlier."
+      "sourceNote": "BCC playlist recording is Sovereign Grace / Paul Baloche. Matching chart 25772 is 3/4, and 7 of 8 CCLI-matched non-choral charts are 3/4. Getty live 73433 is a 4/4 outlier."
     },
     {
       "id": "o-lord-my-rock-and-my-redeemer",
@@ -1164,7 +1164,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "BCC Spotify reference is Sovereign Grace / Kristyn Getty. Chart 25773 and the Vikki Cook chart 1022 are 3/4. Tommy Walker 27448 and a Lifeway SATB chart are 4/4 and were not used."
+      "sourceNote": "BCC playlist recording is Sovereign Grace / Kristyn Getty. Chart 25773 and the Vikki Cook chart 1022 are 3/4. Tommy Walker 27448 and a Lifeway SATB chart are 4/4 and were not used."
     },
     {
       "id": "behold-our-god",
@@ -1190,7 +1190,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Sovereign Grace chart 70590 is 4/4. Spotify reference is Sovereign Grace live."
+      "sourceNote": "Sovereign Grace chart 70590 is 4/4. Playlist recording is Sovereign Grace live."
     },
     {
       "id": "here-is-love-vast-as-the-ocean",
@@ -1203,7 +1203,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Getty and Reawaken charts are 3/4. Spotify reference is Passion / Matt Redman."
+      "sourceNote": "Getty and Reawaken charts are 3/4. Playlist recording is Passion / Matt Redman."
     },
     {
       "id": "come-behold-the-wondrous-mystery",
@@ -1242,7 +1242,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 4/4. Spotify reference is Sovereign Grace live. PraiseCharts candidate meter is 4/4."
+      "sourceNote": "Norton Hall Band lead sheet is 4/4. Playlist recording is Sovereign Grace live. PraiseCharts candidate meter is 4/4."
     },
     {
       "id": "come-thou-fount-of-every-blessing",
@@ -1255,7 +1255,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Chris Tomlin Come Thou Fount (I Will Sing) is 3/4. Catalog says the church mostly sings NHB or a plain hymn. Spotify reference is Tomlin."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Chris Tomlin Come Thou Fount (I Will Sing) is 3/4. Catalog says the church mostly sings NHB or a plain hymn. Playlist recording is Tomlin."
     },
     {
       "id": "he-will-hold-me-fast",
@@ -1268,7 +1268,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "BCC Spotify reference is Norton Hall Band, My Hope and Stay: Hymns Project, Vol. II. The NHB lead sheet alternates 3/2 and 2/2. Shane & Shane is often 3/4 and Getty simplified charts are 4/4. Classified by the NHB arrangement."
+      "sourceNote": "BCC playlist recording is Norton Hall Band, My Hope and Stay: Hymns Project, Vol. II. The NHB lead sheet alternates 3/2 and 2/2. Shane & Shane is often 3/4 and Getty simplified charts are 4/4. Classified by the NHB arrangement."
     },
     {
       "id": "only-a-holy-god",
@@ -1281,7 +1281,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "BCC Spotify reference is CityAlight. CityAlight charts, including 73275, are 9/8. Shane & Shane 74583 is labeled 6/8, and Here Be Lions 71476 is 4/4. Assigned the CityAlight 9/8."
+      "sourceNote": "BCC playlist recording is CityAlight. CityAlight charts, including 73275, are 9/8. Shane & Shane 74583 is labeled 6/8, and Here Be Lions 71476 is 4/4. Assigned the CityAlight 9/8."
     },
     {
       "id": "ancient-of-days",
@@ -1346,7 +1346,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Vikki Cook preview 20340 is in 3/4. Sovereign Grace chart 74941 is 3/4. SongBPM for the Enfield recording reports 3 beats per bar. Spotify reference is Enfield."
+      "sourceNote": "Vikki Cook preview 20340 is in 3/4. Sovereign Grace chart 74941 is 3/4. SongBPM for the Enfield recording reports 3 beats per bar. Playlist recording is Enfield."
     },
     {
       "id": "christ-our-hope-in-life-and-death",
@@ -1463,7 +1463,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Sovereign Grace chart 20702 is 4/4. Maskil lists CCLI 5937668 as 4/4. Spotify reference is Sovereign Grace, Risen."
+      "sourceNote": "Sovereign Grace chart 20702 is 4/4. Maskil lists CCLI 5937668 as 4/4. Playlist recording is Sovereign Grace, Risen."
     },
     {
       "id": "o-great-god",
@@ -1541,7 +1541,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "SongBPM for Starfield No Other Saviour reports 4 beats per bar. Spotify reference is Starfield, The Saving One. No PraiseCharts chart."
+      "sourceNote": "SongBPM for Starfield No Other Saviour reports 4 beats per bar. Playlist recording is Starfield, The Saving One. No PraiseCharts chart."
     },
     {
       "id": "the-fathers-love",
@@ -1554,7 +1554,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Sovereign Grace chart 9326 is 4/4, and Spanish SG chart 25742 prints 4/4. Not Townend's How Deep the Father's Love. Spotify reference is Sovereign Grace."
+      "sourceNote": "Sovereign Grace chart 9326 is 4/4, and Spanish SG chart 25742 prints 4/4. Not Townend's How Deep the Father's Love. Playlist recording is Sovereign Grace."
     },
     {
       "id": "the-solid-rock-my-hope-is-built",
@@ -1567,7 +1567,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Sovereign Grace chart 74938 is 3/4. Norton Hall Band lead sheet is 3/4. Spotify reference is Norton Hall Band."
+      "sourceNote": "Sovereign Grace chart 74938 is 3/4. Norton Hall Band lead sheet is 3/4. Playlist recording is Norton Hall Band."
     },
     {
       "id": "there-is-a-fountain",
@@ -1580,7 +1580,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 4/4. Spotify reference is Enfield. Maskil is 4/4."
+      "sourceNote": "Norton Hall Band lead sheet is 4/4. Playlist recording is Enfield. Maskil is 4/4."
     },
     {
       "id": "10-000-reasons-bless-the-lord",
@@ -1593,7 +1593,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "BCC Spotify reference is Matt Redman live. Matt Redman and Passion charts are 4/4. The 6/8 listing is a PraiseCharts gospel arrangement, not the Redman recording."
+      "sourceNote": "BCC playlist recording is Matt Redman live. Matt Redman and Passion charts are 4/4. The 6/8 listing is a PraiseCharts gospel arrangement, not the Redman recording."
     },
     {
       "id": "abide",
@@ -1749,7 +1749,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Sovereign Grace / Matt Papa chart 25785 and SG chart 4971 are 4/4. Spotify reference is Sovereign Grace / Matt Papa."
+      "sourceNote": "Sovereign Grace / Matt Papa chart 25785 and SG chart 4971 are 4/4. Playlist recording is Sovereign Grace / Matt Papa."
     },
     {
       "id": "undivided-heart",
@@ -1814,7 +1814,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 4/4. Spotify reference is Passion / Chris Tomlin. Maskil is 4/4."
+      "sourceNote": "Norton Hall Band lead sheet is 4/4. Playlist recording is Passion / Chris Tomlin. Maskil is 4/4."
     },
     {
       "id": "my-soul-will-wait-psalm-62",
@@ -1892,7 +1892,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "Spotify reference is SGLA, Be Thou My Vision EP. SongBPM for SGLA The Love of God reports 4 beats per bar. Maskil has both a 4/4 and a 3/4 Lehman setting. Reawaken MultiTracks is 3/4; Worship Initiative and Rock Springs are 4/4. Assigned 4/4 for the SGLA reference."
+      "sourceNote": "Playlist recording is SGLA, Be Thou My Vision EP. SongBPM for SGLA The Love of God reports 4 beats per bar. Maskil has both a 4/4 and a 3/4 Lehman setting. Reawaken MultiTracks is 3/4; Worship Initiative and Rock Springs are 4/4. Assigned 4/4 for the SGLA recording."
     },
     {
       "id": "i-will-trust-my-savior-jesus",
@@ -2035,7 +2035,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Catalog says the church sings the Indelible Grace / Bill Moore setting. Spotify reference is Enfield. KhmerChords Enfield chart prints Time 4/4. SongBPM for Enfield reports 4 beats per bar. Traditional HYFRYDOL is 3/4 and was not used."
+      "sourceNote": "Catalog says the church sings the Indelible Grace / Bill Moore setting. Playlist recording is Enfield. KhmerChords Enfield chart prints Time 4/4. SongBPM for Enfield reports 4 beats per bar. Traditional HYFRYDOL is 3/4 and was not used."
     },
     {
       "id": "jesus-your-mercy",
@@ -2087,7 +2087,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "WorshipTabs Starfield Son of God prints 4/4. SongBPM for Starfield Son of God reports 4 beats per bar. Spotify reference is Starfield, Beauty in the Broken. Other PraiseCharts Son of God hits are different songs."
+      "sourceNote": "WorshipTabs Starfield Son of God prints 4/4. SongBPM for Starfield Son of God reports 4 beats per bar. Playlist recording is Starfield, Beauty in the Broken. Other PraiseCharts Son of God hits are different songs."
     },
     {
       "id": "the-new-doxology",
@@ -2113,7 +2113,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Austin Stone is 3/4. Spotify reference is Ascend The Hill. A choral medley in 4/4 was not used. Maskil has a 4/4 listing, not followed."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4. MultiTracks Austin Stone is 3/4. Playlist recording is Ascend The Hill. A choral medley in 4/4 was not used. Maskil has a 4/4 listing, not followed."
     },
     {
       "id": "behold-the-lamb-communion-getty",
@@ -2321,7 +2321,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Sovereign Grace chart 24205 is 4/4. Spotify reference is Sovereign Grace."
+      "sourceNote": "Sovereign Grace chart 24205 is 4/4. Playlist recording is Sovereign Grace."
     },
     {
       "id": "how-can-i-keep-from-singing",
@@ -2347,7 +2347,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Musicnotes MN0060761, Cheri Keaggy In Remembrance of Me, Time Signature 4/4. SongBPM also reports 4 beats per bar. Spotify reference is Cheri Keaggy."
+      "sourceNote": "Musicnotes MN0060761, Cheri Keaggy In Remembrance of Me, Time Signature 4/4. SongBPM also reports 4 beats per bar. Playlist recording is Cheri Keaggy."
     },
     {
       "id": "the-heart-of-worship",
@@ -2399,7 +2399,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Tune CORONATION. Cyber Hymnal MIDI is 4/4. MultiTracks Shane & Shane is 4/4. Spotify reference is RYM Worship. Choral medleys were not used."
+      "sourceNote": "Tune CORONATION. Cyber Hymnal MIDI is 4/4. MultiTracks Shane & Shane is 4/4. Playlist recording is RYM Worship. Choral medleys were not used."
     },
     {
       "id": "christ-our-wisdom",
@@ -2607,7 +2607,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Catalog notes the Enfield arrangement. SongBPM for Enfield How Firm A Foundation reports 4 beats per bar. Norton Hall Band lead sheet is 4/4. Spotify reference is Enfield."
+      "sourceNote": "Catalog notes the Enfield arrangement. SongBPM for Enfield How Firm A Foundation reports 4 beats per bar. Norton Hall Band lead sheet is 4/4. Playlist recording is Enfield."
     },
     {
       "id": "i-will-offer-up-my-life",
@@ -2620,7 +2620,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Published chord chart prints Time 4/4. Maskil is 4/4. SongBPM for Matt Redman reports 4 beats per bar. Spotify reference is The Worship Zone."
+      "sourceNote": "Published chord chart prints Time 4/4. Maskil is 4/4. SongBPM for Matt Redman reports 4 beats per bar. Playlist recording is The Worship Zone."
     },
     {
       "id": "let-my-words-be-few",
@@ -2659,7 +2659,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "Vineyard Eddie Espinosa song. MultiTracks Vineyard Worship No One Like You is 4/4. Spotify reference is Vineyard Music live."
+      "sourceNote": "Vineyard Eddie Espinosa song. MultiTracks Vineyard Worship No One Like You is 4/4. Playlist recording is Vineyard Music live."
     },
     {
       "id": "amazing-grace-my-chains-are-gone",
@@ -2750,7 +2750,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4. Spotify reference is Norton Hall Band. Sovereign Grace chart 74939 metadata was other; NHB is the BCC arrangement."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4. Playlist recording is Norton Hall Band. Sovereign Grace chart 74939 metadata was other; NHB is the BCC arrangement."
     },
     {
       "id": "rock-of-ages",
@@ -2763,7 +2763,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band lead sheet is 3/4, and the NHB tab states Time Signature 3/4. Spotify reference is Nathan Drake, Reawaken Hymns of the Son. MultiTracks Reawaken Rock of Ages is 3/4. Traditional PraiseCharts 8193 prints 6/4, and several modern charts are 4/4. Assigned 3/4 for the Reawaken/NHB congregational setting."
+      "sourceNote": "Norton Hall Band lead sheet is 3/4, and the NHB tab states Time Signature 3/4. Playlist recording is Nathan Drake, Reawaken Hymns of the Son. MultiTracks Reawaken Rock of Ages is 3/4. Traditional PraiseCharts 8193 prints 6/4, and several modern charts are 4/4. Assigned 3/4 for the Reawaken/NHB congregational setting."
     },
     {
       "id": "all-sufficient-merit",
@@ -2841,7 +2841,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "none",
-      "sourceNote": "John Barnett / Vineyard. Chord charts were found, but none printed a time signature, and no Spotify meter source was available."
+      "sourceNote": "John Barnett / Vineyard. Chord charts were found, but none printed a time signature."
     },
     {
       "id": "your-grace-finds-me",
@@ -2880,7 +2880,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Tune SAGINA. Cyber Hymnal MIDI is 4/4. MultiTracks Reawaken is 4/4. Spotify references include Enfield and Nathan Drake. A Compassion Hymn SATB medley in 3/4 was not used."
+      "sourceNote": "Tune SAGINA. Cyber Hymnal MIDI is 4/4. MultiTracks Reawaken is 4/4. Playlist recordings include Enfield and Nathan Drake. A Compassion Hymn SATB medley in 3/4 was not used."
     },
     {
       "id": "angels-we-have-heard-on-high",
@@ -2893,7 +2893,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Musicnotes traditional French carol edition is 4/4. MultiTracks Reawaken is 4/4. Maskil is 4/4. The Worship Initiative listing is 12/8, a different arrangement. No Spotify reference."
+      "sourceNote": "Musicnotes traditional French carol edition is 4/4. MultiTracks Reawaken is 4/4. Maskil is 4/4. The Worship Initiative listing is 12/8, a different arrangement. No playlist recording."
     },
     {
       "id": "as-we-seek-jesus-draw-me-close",
@@ -2932,7 +2932,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "none",
-      "sourceNote": "No PraiseCharts candidate, no Spotify reference, and no chart found that prints a time signature for Mark Altrogge's Habitation."
+      "sourceNote": "No PraiseCharts candidate, no playlist recording, and no chart found that prints a time signature for Mark Altrogge's Habitation."
     },
     {
       "id": "hark-the-herald-angels-sing",
@@ -3010,7 +3010,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Spotify reference is Rock Springs Worship. MultiTracks Rock Springs listing is 4/4. Cyber Hymnal MIDI is 4/4."
+      "sourceNote": "Playlist recording is Rock Springs Worship. MultiTracks Rock Springs listing is 4/4. Cyber Hymnal MIDI is 4/4."
     },
     {
       "id": "is-he-worthy",
@@ -3101,7 +3101,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "Brown Bannister / Integrity setting. Spotify reference is the Keith Green recording of the same text. SongBPM and WorshipTabs for that recording are 4/4. Scripture Hymnal chart 85427 is 4/4."
+      "sourceNote": "Brown Bannister / Integrity setting. Playlist recording is the Keith Green recording of the same text. SongBPM and WorshipTabs for that recording are 4/4. Scripture Hymnal chart 85427 is 4/4."
     },
     {
       "id": "in-his-time",
@@ -3153,7 +3153,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Hymnicity / Grace lead sheet is 3/4. Spotify reference is Sovereign Grace / Bob Kauflin live."
+      "sourceNote": "Hymnicity / Grace lead sheet is 3/4. Playlist recording is Sovereign Grace / Bob Kauflin live."
     },
     {
       "id": "nothing-but-the-blood-what-can-wash-away-my-sin",
@@ -3257,7 +3257,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "Public-domain Crosby/Knapp hymn, no Spotify reference and no arrangement note. Cyber Hymnal ASSURANCE MIDI is 9/8. Musicnotes Knapp edition is 9/8. Maskil hymnal entries are 9/8. Modern settings differ: Sovereign Grace MultiTracks is 4/4; Austin Stone and CityAlight are 6/8. Assigned hymnal 9/8."
+      "sourceNote": "Public-domain Crosby/Knapp hymn, no playlist recording and no arrangement note. Cyber Hymnal ASSURANCE MIDI is 9/8. Musicnotes Knapp edition is 9/8. Maskil hymnal entries are 9/8. Modern settings differ: Sovereign Grace MultiTracks is 4/4; Austin Stone and CityAlight are 6/8. Assigned hymnal 9/8."
     },
     {
       "id": "boldly-i-approach-the-art-of-celebration",
@@ -3491,7 +3491,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "Traditional Bennard hymn. Cyber Hymnal MIDI is 6/8. Musicnotes Bennard editions are 6/8. MultiTracks Reawaken and Worship Zone label modern arrangements 3/4. No Spotify reference, so the hymnal 6/8 was used."
+      "sourceNote": "Traditional Bennard hymn. Cyber Hymnal MIDI is 6/8. Musicnotes Bennard editions are 6/8. MultiTracks Reawaken and Worship Zone label modern arrangements 3/4. No playlist recording, so the hymnal 6/8 was used."
     },
     {
       "id": "there-is-a-redeemer",
@@ -3686,7 +3686,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "Musicnotes Adam edition is 12/8. Cyber Hymnal MIDI is marked 4/4, which does not match the usual compound notation. Chris Tomlin MultiTracks is 6/8. No Spotify reference. Assigned traditional 12/8."
+      "sourceNote": "Musicnotes Adam edition is 12/8. Cyber Hymnal MIDI is marked 4/4, which does not match the usual compound notation. Chris Tomlin MultiTracks is 6/8. No playlist recording. Assigned traditional 12/8."
     },
     {
       "id": "stir-up-a-hunger",
@@ -3738,7 +3738,7 @@
       "matchStatus": "none",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Norton Hall Band and Matt Boswell charts are 4/4. Spotify reference is Matt Boswell."
+      "sourceNote": "Norton Hall Band and Matt Boswell charts are 4/4. Playlist recording is Matt Boswell."
     },
     {
       "id": "all-heaven-declares",
@@ -3816,7 +3816,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "high",
-      "sourceNote": "Twila Paris 2245 and Shane & Shane 28248 are 6/8. Twila Paris 1067 is a 4/4 outlier. No Spotify reference."
+      "sourceNote": "Twila Paris 2245 and Shane & Shane 28248 are 6/8. Twila Paris 1067 is a 4/4 outlier. No playlist recording."
     },
     {
       "id": "he-shall-reign-forevermore",
@@ -3855,7 +3855,7 @@
       "matchStatus": "conflict",
       "basis": "resolved",
       "confidence": "medium",
-      "sourceNote": "No Spotify reference. CCLI 4403076 charts are mostly 6/8, including Chris Tomlin / Passion 2161. Shane & Shane preview 28269 prints 4/4, and Dennis Jernigan 20684 is 4/4. Assigned the majority 6/8."
+      "sourceNote": "No playlist recording. CCLI 4403076 charts are mostly 6/8, including Chris Tomlin / Passion 2161. Shane & Shane preview 28269 prints 4/4, and Dennis Jernigan 20684 is 4/4. Assigned the majority 6/8."
     },
     {
       "id": "jerusalem",

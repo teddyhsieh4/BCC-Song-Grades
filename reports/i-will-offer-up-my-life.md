@@ -37,11 +37,11 @@ Use it sparingly, and only when the rest of the set has already named the gospel
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
 | Christ-Exalting and Gospel-Saturated | 5 |
-| Objectivity vs. Subjectivity | 2 |
+| Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-10-28.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -114,9 +114,9 @@ Not the whole song. The second verse needs the one who died on a cross and defea
 
 ---
 
-## Objectivity vs. Subjectivity: 2
+## Objectivity vs. Subjectivity: 3
 
-Most of the song is first-person vow and offering: “I will offer up my life,” “in surrender I must give my every part,” “receive the sacrifice of a broken heart.” Those large present-tense promises are not well grounded in the rest of the song, which is why this is a 2. The second verse supplies objective claims about the cross, and then the song returns to the debt of love.
+Most of the song is first-person vow and offering: “I will offer up my life,” “in surrender I must give my every part,” “receive the sacrifice of a broken heart.” Those are large present-tense promises. The second verse grounds them in the cross: “Even death on a cross,” “You've paid the great cost,” and “There defeated my sin.” A vow that rests on a stated cross is scored 3, and the weight of the vows keeps the score there.
 
 ---
 
@@ -161,4 +161,4 @@ This is one song. The catalog CCLI was updated to the SongSelect number, 1083764
 
 ## Why this overall label
 
-The second verse names the cross and the opened gates, but the rest of the song is personal vows of surrender that the lyric does not ground well. It is useful as a response after the gospel has been sung elsewhere.
+The second verse names the cross and the opened gates, and it gives the personal vows of surrender their ground. Most of the song is still the singer's offering. It is useful as a response after the gospel has been sung elsewhere.

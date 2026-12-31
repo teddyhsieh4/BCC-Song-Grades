@@ -163,4 +163,4 @@ This is the Zach Jones song from the Sovereign Grace album *Awesome God* (2004).
 
 ## Why this overall label
 
-*Holy, Holy, Holy* (Heber) is Strong, with Christ-Exalting at 2 and the other four scores at 5. It works Isaiah 6 and Revelation 4 through. This song’s scores are 4s. The verses list attributes from several texts. Christ is unnamed, and so is the way a holy God receives sinners. Use it beside the gospel, with both verses kept.
+This song’s scores are 4s. The verses list attributes from several texts. Christ is unnamed, and so is the way a holy God receives sinners. Use it beside the gospel, with both verses kept.

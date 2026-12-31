@@ -128,7 +128,7 @@ Verse 1 plus the first half of the chorus (“all glory and honor… be to Your 
 
 **Chorus and bridge.** “No one could rival Your glory and fame” is Isaiah 42:8 and 48:11. “We lift high the Name of Jesus” is Philippians 2:9–11. “Holy, holy, Lord Almighty / none beside You” is Isaiah 6:3, Revelation 4:8, and Isaiah 45:5–6.
 
-The lyric reads these texts in their ordinary sense. The one compression is “canceling our debt” without naming whose justice required the debt. That is why Christ-exalting stays a 4. Accuracy itself stays a 5.
+The lyric reads these texts in their ordinary sense. The one compression is “canceling our debt” without naming whose justice required the debt. Accuracy itself stays a 5.
 
 ---
 
@@ -211,4 +211,4 @@ Printed SGM originals are often in E. Several BCC labels are E or Eb.
 
 ## Why this overall label
 
-The hymn is dense on the Son’s holiness and on the events of the gospel, and a step short of stating substitution and wrath. That keeps one category at 4. The whole song still belongs in regular use.
+The hymn is dense on the Son’s holiness and on the events of the gospel, from the Word made flesh to the Lamb who died and rose to reign. Every score is 5, so it belongs in regular use.

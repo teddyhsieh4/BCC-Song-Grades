@@ -837,31 +837,31 @@
     "uniqueArtistGroups": 21
    },
    "Strong": {
-    "songs": 44,
-    "uses": 543,
+    "songs": 43,
+    "uses": 532,
     "styleSongs": {
      "Modern hymnody": 20,
      "Modern CCM": 14,
-     "Classic praise chorus": 9,
+     "Classic praise chorus": 8,
      "Acoustic / intimate": 1
     },
     "styleSongsPct": {
-     "Modern hymnody": 45.5,
-     "Modern CCM": 31.8,
-     "Classic praise chorus": 20.5,
+     "Modern hymnody": 46.5,
+     "Modern CCM": 32.6,
+     "Classic praise chorus": 18.6,
      "Acoustic / intimate": 2.3
     },
     "styleUses": {
      "Modern hymnody": 297,
      "Modern CCM": 177,
-     "Classic praise chorus": 65,
+     "Classic praise chorus": 54,
      "Acoustic / intimate": 4
     },
     "styleUsesPct": {
-     "Modern hymnody": 54.7,
-     "Modern CCM": 32.6,
-     "Classic praise chorus": 12.0,
-     "Acoustic / intimate": 0.7
+     "Modern hymnody": 55.8,
+     "Modern CCM": 33.3,
+     "Classic praise chorus": 10.2,
+     "Acoustic / intimate": 0.8
     },
     "artistGroupsSongs": {
      "Sovereign Grace": 7,
@@ -882,7 +882,6 @@
      "Maranatha!": 1,
      "Matt Redman": 1,
      "Norton Hall Band": 1,
-     "Michael W. Smith": 1,
      "Tim Hughes": 1,
      "Gateway Worship": 1,
      "Marty Nystrom": 1,
@@ -894,8 +893,8 @@
      "Thomas Roscoe": 1
     },
     "coreSixSongs": 17,
-    "coreSixSongsPct": 38.6,
-    "coreSixUsesPct": 44.6,
+    "coreSixSongsPct": 39.5,
+    "coreSixUsesPct": 45.5,
     "coreSixBreakdownSongs": {
      "Sovereign Grace": 7,
      "Getty": 3,
@@ -904,48 +903,49 @@
      "Enfield": 2,
      "Shane & Shane": 2
     },
-    "top3ArtistShareSongsPct": 34.1,
-    "uniqueArtistGroups": 28
+    "top3ArtistShareSongsPct": 34.9,
+    "uniqueArtistGroups": 27
    },
    "Acceptable with notes": {
-    "songs": 27,
-    "uses": 298,
+    "songs": 26,
+    "uses": 290,
     "styleSongs": {
      "Modern hymnody": 7,
-     "Modern CCM": 11,
-     "Classic praise chorus": 8,
+     "Modern CCM": 9,
+     "Classic praise chorus": 9,
      "Acoustic / intimate": 1
     },
     "styleSongsPct": {
-     "Modern hymnody": 25.9,
-     "Modern CCM": 40.7,
-     "Classic praise chorus": 29.6,
-     "Acoustic / intimate": 3.7
+     "Modern hymnody": 26.9,
+     "Modern CCM": 34.6,
+     "Classic praise chorus": 34.6,
+     "Acoustic / intimate": 3.8
     },
     "styleUses": {
      "Modern hymnody": 82,
-     "Modern CCM": 142,
-     "Classic praise chorus": 64,
+     "Modern CCM": 123,
+     "Classic praise chorus": 75,
      "Acoustic / intimate": 10
     },
     "styleUsesPct": {
-     "Modern hymnody": 27.5,
-     "Modern CCM": 47.7,
-     "Classic praise chorus": 21.5,
+     "Modern hymnody": 28.3,
+     "Modern CCM": 42.4,
+     "Classic praise chorus": 25.9,
      "Acoustic / intimate": 3.4
     },
     "artistGroupsSongs": {
      "Matt Redman": 4,
-     "Chris Tomlin": 3,
      "Sovereign Grace": 3,
      "Brenton Brown": 2,
      "Maranatha!": 2,
      "CityAlight": 2,
      "Shane & Shane": 2,
+     "Chris Tomlin": 1,
      "Ascend The Hill": 1,
      "Starfield": 1,
      "Keith Green": 1,
      "Passion": 1,
+     "Michael W. Smith": 1,
      "Phil Wickham": 1,
      "Charlie LeBlanc": 1,
      "Dwell Songs": 1,
@@ -953,8 +953,8 @@
      "Cheri Keaggy": 1
     },
     "coreSixSongs": 7,
-    "coreSixSongsPct": 25.9,
-    "coreSixUsesPct": 21.1,
+    "coreSixSongsPct": 26.9,
+    "coreSixUsesPct": 21.7,
     "coreSixBreakdownSongs": {
      "Sovereign Grace": 3,
      "Getty": 0,
@@ -963,38 +963,38 @@
      "Enfield": 0,
      "Shane & Shane": 2
     },
-    "top3ArtistShareSongsPct": 37.0,
-    "uniqueArtistGroups": 16
+    "top3ArtistShareSongsPct": 34.6,
+    "uniqueArtistGroups": 17
    },
    "Weak": {
-    "songs": 27,
-    "uses": 270,
+    "songs": 29,
+    "uses": 289,
     "styleSongs": {
      "Modern hymnody": 2,
-     "Modern CCM": 12,
+     "Modern CCM": 14,
      "Classic praise chorus": 11,
      "Acoustic / intimate": 2
     },
     "styleSongsPct": {
-     "Modern hymnody": 7.4,
-     "Modern CCM": 44.4,
-     "Classic praise chorus": 40.7,
-     "Acoustic / intimate": 7.4
+     "Modern hymnody": 6.9,
+     "Modern CCM": 48.3,
+     "Classic praise chorus": 37.9,
+     "Acoustic / intimate": 6.9
     },
     "styleUses": {
      "Modern hymnody": 15,
-     "Modern CCM": 128,
+     "Modern CCM": 147,
      "Classic praise chorus": 101,
      "Acoustic / intimate": 26
     },
     "styleUsesPct": {
-     "Modern hymnody": 5.6,
-     "Modern CCM": 47.4,
-     "Classic praise chorus": 37.4,
-     "Acoustic / intimate": 9.6
+     "Modern hymnody": 5.2,
+     "Modern CCM": 50.9,
+     "Classic praise chorus": 34.9,
+     "Acoustic / intimate": 9.0
     },
     "artistGroupsSongs": {
-     "Chris Tomlin": 7,
+     "Chris Tomlin": 9,
      "Maranatha!": 5,
      "Matt Redman": 2,
      "Lincoln Brewster": 1,
@@ -1012,8 +1012,8 @@
      "Phillips, Craig & Dean": 1
     },
     "coreSixSongs": 2,
-    "coreSixSongsPct": 7.4,
-    "coreSixUsesPct": 12.2,
+    "coreSixSongsPct": 6.9,
+    "coreSixUsesPct": 11.4,
     "coreSixBreakdownSongs": {
      "Sovereign Grace": 1,
      "Getty": 0,
@@ -1022,7 +1022,7 @@
      "Enfield": 0,
      "Shane & Shane": 1
     },
-    "top3ArtistShareSongsPct": 51.9,
+    "top3ArtistShareSongsPct": 55.2,
     "uniqueArtistGroups": 16
    },
    "Avoid": {
@@ -1075,10 +1075,10 @@
    }
   },
   "catalogSongsByGrade": {
-   "Weak": 48,
-   "Acceptable with notes": 49,
+   "Weak": 52,
+   "Acceptable with notes": 46,
    "Excellent / Prefer": 64,
-   "Strong": 61,
+   "Strong": 60,
    "Avoid": 7
   },
   "note": "Core six = Sovereign Grace (incl. SGLA, Bob Kauflin), Getty, CityAlight, Matt Boswell, Enfield, Shane & Shane (incl. The Worship Initiative), by lead credited artist."

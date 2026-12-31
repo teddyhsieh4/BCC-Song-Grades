@@ -1242,16 +1242,16 @@
     },
     {
       "recommendation": "Strong",
-      "songs": 61,
-      "uses": 603,
+      "songs": 60,
+      "uses": 592,
       "by_primary": {
         "assurance": {
           "songs": 24,
           "uses": 182
         },
         "adoration": {
-          "songs": 17,
-          "uses": 226
+          "songs": 16,
+          "uses": 215
         },
         "surrender": {
           "songs": 6,
@@ -1277,24 +1277,24 @@
     },
     {
       "recommendation": "Acceptable with notes",
-      "songs": 49,
-      "uses": 388,
+      "songs": 46,
+      "uses": 377,
       "by_primary": {
         "assurance": {
-          "songs": 12,
-          "uses": 119
+          "songs": 10,
+          "uses": 116
         },
         "adoration": {
           "songs": 10,
-          "uses": 42
+          "uses": 38
         },
         "surrender": {
           "songs": 13,
           "uses": 122
         },
         "praise": {
-          "songs": 8,
-          "uses": 54
+          "songs": 7,
+          "uses": 50
         },
         "lament": {
           "songs": 3,
@@ -1312,24 +1312,24 @@
     },
     {
       "recommendation": "Weak",
-      "songs": 48,
-      "uses": 316,
+      "songs": 52,
+      "uses": 338,
       "by_primary": {
         "assurance": {
-          "songs": 2,
-          "uses": 7
+          "songs": 4,
+          "uses": 10
         },
         "adoration": {
-          "songs": 9,
-          "uses": 37
+          "songs": 10,
+          "uses": 52
         },
         "surrender": {
           "songs": 22,
           "uses": 143
         },
         "praise": {
-          "songs": 13,
-          "uses": 111
+          "songs": 14,
+          "uses": 115
         },
         "lament": {
           "songs": 1,
@@ -2299,7 +2299,7 @@
     {
       "id": "firm-foundation",
       "title": "Firm Foundation",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "era": "1990\u20131999",
       "family": "Chorus",
       "timesLogged": 2,
@@ -3047,7 +3047,7 @@
     {
       "id": "how-great-is-our-god",
       "title": "How Great Is Our God",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "era": "2000\u20132009",
       "family": "Modern",
       "timesLogged": 15,
@@ -3761,7 +3761,7 @@
     {
       "id": "king-of-glory",
       "title": "King of Glory",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "era": "2000\u20132009",
       "family": "Modern",
       "timesLogged": 4,
@@ -3965,7 +3965,7 @@
     {
       "id": "matthew-11",
       "title": "Matthew 11 (Come Unto Me)",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "era": "1980\u20131989",
       "family": "Chorus",
       "timesLogged": 1,
@@ -5223,7 +5223,7 @@
     {
       "id": "you-are-holy-prince-of-peace",
       "title": "You Are Holy (Prince of Peace)",
-      "recommendation": "Strong",
+      "recommendation": "Acceptable with notes",
       "era": "1990\u20131999",
       "family": "Modern",
       "timesLogged": 11,

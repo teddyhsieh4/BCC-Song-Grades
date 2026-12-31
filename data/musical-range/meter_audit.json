@@ -596,7 +596,7 @@
       "title": "Matthew 11 (Come Unto Me)",
       "meter": "Unverified",
       "uses": 1,
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "sourceNote": "Wes Terasaki. Church chart was supplied for the grade, but no time signature was recorded, and the public chord charts do not print one."
     },
     {
@@ -822,31 +822,31 @@
     },
     {
       "recommendation": "Strong",
-      "songs": 61,
-      "uses": 603,
+      "songs": 60,
+      "uses": 592,
       "by_meter": {
         "4/4": {
-          "songs": 47,
-          "uses": 445,
-          "songs_pct": 77.0,
-          "uses_pct": 73.8
+          "songs": 46,
+          "uses": 434,
+          "songs_pct": 76.7,
+          "uses_pct": 73.3
         },
         "3/4": {
           "songs": 7,
           "uses": 94,
-          "songs_pct": 11.5,
-          "uses_pct": 15.6
+          "songs_pct": 11.7,
+          "uses_pct": 15.9
         },
         "6/8": {
           "songs": 4,
           "uses": 46,
-          "songs_pct": 6.6,
-          "uses_pct": 7.6
+          "songs_pct": 6.7,
+          "uses_pct": 7.8
         },
         "9/8": {
           "songs": 1,
           "uses": 3,
-          "songs_pct": 1.6,
+          "songs_pct": 1.7,
           "uses_pct": 0.5
         },
         "12/8": {
@@ -858,7 +858,7 @@
         "2/4": {
           "songs": 1,
           "uses": 9,
-          "songs_pct": 1.6,
+          "songs_pct": 1.7,
           "uses_pct": 1.5
         },
         "Mixed / Changing": {
@@ -870,33 +870,33 @@
         "Unverified": {
           "songs": 1,
           "uses": 6,
-          "songs_pct": 1.6,
+          "songs_pct": 1.7,
           "uses_pct": 1.0
         }
       }
     },
     {
       "recommendation": "Acceptable with notes",
-      "songs": 49,
-      "uses": 388,
+      "songs": 46,
+      "uses": 377,
       "by_meter": {
         "4/4": {
-          "songs": 40,
-          "uses": 319,
-          "songs_pct": 81.6,
-          "uses_pct": 82.2
+          "songs": 38,
+          "uses": 309,
+          "songs_pct": 82.6,
+          "uses_pct": 82.0
         },
         "3/4": {
           "songs": 4,
           "uses": 41,
-          "songs_pct": 8.2,
-          "uses_pct": 10.6
+          "songs_pct": 8.7,
+          "uses_pct": 10.9
         },
         "6/8": {
           "songs": 1,
           "uses": 19,
-          "songs_pct": 2.0,
-          "uses_pct": 4.9
+          "songs_pct": 2.2,
+          "uses_pct": 5.0
         },
         "9/8": {
           "songs": 0,
@@ -907,7 +907,7 @@
         "12/8": {
           "songs": 1,
           "uses": 2,
-          "songs_pct": 2.0,
+          "songs_pct": 2.2,
           "uses_pct": 0.5
         },
         "2/4": {
@@ -923,35 +923,35 @@
           "uses_pct": 0.0
         },
         "Unverified": {
-          "songs": 3,
-          "uses": 7,
-          "songs_pct": 6.1,
-          "uses_pct": 1.8
+          "songs": 2,
+          "uses": 6,
+          "songs_pct": 4.3,
+          "uses_pct": 1.6
         }
       }
     },
     {
       "recommendation": "Weak",
-      "songs": 48,
-      "uses": 316,
+      "songs": 52,
+      "uses": 338,
       "by_meter": {
         "4/4": {
-          "songs": 38,
-          "uses": 266,
-          "songs_pct": 79.2,
-          "uses_pct": 84.2
+          "songs": 41,
+          "uses": 287,
+          "songs_pct": 78.8,
+          "uses_pct": 84.9
         },
         "3/4": {
           "songs": 4,
           "uses": 20,
-          "songs_pct": 8.3,
-          "uses_pct": 6.3
+          "songs_pct": 7.7,
+          "uses_pct": 5.9
         },
         "6/8": {
           "songs": 4,
           "uses": 18,
-          "songs_pct": 8.3,
-          "uses_pct": 5.7
+          "songs_pct": 7.7,
+          "uses_pct": 5.3
         },
         "9/8": {
           "songs": 0,
@@ -962,8 +962,8 @@
         "12/8": {
           "songs": 1,
           "uses": 11,
-          "songs_pct": 2.1,
-          "uses_pct": 3.5
+          "songs_pct": 1.9,
+          "uses_pct": 3.3
         },
         "2/4": {
           "songs": 0,
@@ -978,10 +978,10 @@
           "uses_pct": 0.0
         },
         "Unverified": {
-          "songs": 1,
-          "uses": 1,
-          "songs_pct": 2.1,
-          "uses_pct": 0.3
+          "songs": 2,
+          "uses": 2,
+          "songs_pct": 3.8,
+          "uses_pct": 0.6
         }
       }
     },
@@ -1931,7 +1931,7 @@
       "title": "How Great Is Our God",
       "writers": "Chris Tomlin / Ed Cash / Jesse Reeves",
       "ccli": "4348399",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "timesLogged": 15,
       "meter": "4/4",
       "matchStatus": "clean",
@@ -2386,7 +2386,7 @@
       "title": "You Are Holy (Prince of Peace)",
       "writers": "Marc Imboden / Tammi Rhoton",
       "ccli": "2332149",
-      "recommendation": "Strong",
+      "recommendation": "Acceptable with notes",
       "timesLogged": 11,
       "meter": "4/4",
       "matchStatus": "clean",
@@ -3127,7 +3127,7 @@
       "title": "King of Glory",
       "writers": "Chris Tomlin / Jesse Reeves",
       "ccli": "4403588",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "timesLogged": 4,
       "meter": "4/4",
       "matchStatus": "clean",
@@ -3582,7 +3582,7 @@
       "title": "Firm Foundation",
       "writers": "Nancy Gordon / Jamie Harvill",
       "ccli": "1355753",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "timesLogged": 2,
       "meter": "4/4",
       "matchStatus": "none",
@@ -3907,7 +3907,7 @@
       "title": "Matthew 11 (Come Unto Me)",
       "writers": "Wes Terasaki",
       "ccli": "",
-      "recommendation": "Acceptable with notes",
+      "recommendation": "Weak",
       "timesLogged": 1,
       "meter": "Unverified",
       "matchStatus": "none",

@@ -25,9 +25,9 @@ God is holy, mighty, and worthy of praise, and the singer promises to follow, li
 
 ## Overall recommendation
 
-Strong
+Acceptable with notes
 
-Use it as it is, as a call to worship or a response of devotion, with the titles section kept in. The church has logged it 11 times across at least eight years, and the two-part form gives the room something to do together that few songs offer. The titles section is a long, scriptural confession of who Christ is. The main reason it is not higher is that every title stands alone: the song never says what the Lamb or the Redeemer did.
+Use it now and then, as a call to worship or a response of devotion, with the titles section kept in. The church has logged it 11 times across at least eight years, and the two-part form gives the room something to do together that few songs offer. The titles section is a long, scriptural confession of who Christ is. The main reason it is not higher is that every title stands alone: the song never says what the Lamb or the Redeemer did.
 
 ---
 
@@ -36,12 +36,12 @@ Use it as it is, as a call to worship or a response of devotion, with the titles
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
 
-Rubric version v1. Grade date 2026-12-15.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +108,9 @@ The titles are used rightly. The Great I AM is John 8:58, the Lamb is John 1:29 
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Christ is the subject of the song, and His names carry it. No work of His is told: no birth beyond the title Emmanuel, no cross, no death, no resurrection. Under the CE ruling, Lamb or Savior used only as a title stays at 2 or 3. The number and weight of the titles, and the direct address to Christ by name, earn the 3.
+Christ is the subject of the song, and His names carry it. No work of His is told: no birth beyond the title Emmanuel, no cross, no death, no resurrection. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2, however many titles it gives Him.
 
 ---
 
@@ -161,4 +161,4 @@ One song. Marc Imboden and Tammi Rhoton, © 1994 Imboden Music and Martha Jo Pub
 
 ## Why this overall label
 
-The song names Christ again and again, by titles drawn from all of Scripture, and gives the room a two-part form it sings well. The doctrine in those titles is true and broad. It reaches Strong by the breadth of what it says about who God is, and stays there because it never tells what Christ has done.
+The song names Christ again and again, by titles drawn from all of Scripture, and gives the room a two-part form it sings well. The doctrine in those titles is true and broad. The titles say a great deal about who Christ is. He is named again and again, and none of His work is told, so the song is Acceptable with notes and needs a song beside it that tells the cross.

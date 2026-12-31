@@ -36,12 +36,12 @@ Use it as a brief response of adoration after a reading from Revelation 4 and 5,
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-12-17.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +108,9 @@ Casting crowns before the throne is Revelation 4:10–11. The threefold “holy�
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The song names Jesus and gives Him the worship due to God, which is a real confession of His deity. The Lamb appears only as a title, and nothing is said of His cross or resurrection. Under the church's reading, that is capped at 3.
+The song names Jesus and gives Him the worship due to God, which is a real confession of His deity. The Lamb appears only as a title, and nothing is said of His cross or resurrection. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2.
 
 ---
 

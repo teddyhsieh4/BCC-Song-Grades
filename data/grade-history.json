@@ -3960,5 +3960,173 @@
       "congregationalUsefulness": 3
     },
     "note": "Official grade. Regraded as the Steve and Vikki Cook song (CCLI 26863), which is the one BCC sang. The 17 Dec grade covered the All Sons & Daughters song of the same title. Praise to God as holy, great, worthy, and true; Christ never named."
+  },
+  {
+    "id": "firm-foundation",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Jesus named, none of His work told. Scores now 3/2/3/3/3. Label Acceptable with notes -> Weak."
+  },
+  {
+    "id": "matthew-11",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Jesus named, none of His work told. Scores now 3/2/3/3/3. Label Acceptable with notes -> Weak."
+  },
+  {
+    "id": "king-of-glory",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Jesus named as King, none of His work told. Scores now 3/2/4/3/3. Label Acceptable with notes -> Weak. Replaces the 17 Dec approval of Acceptable with notes at 3/3/4/3/3."
+  },
+  {
+    "id": "how-great-is-our-god",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Weak",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy Dec 31: How Great Is Our God should be Weak. Reverts the 4 Dec recalibration. Christ-Exalting 3 -> 2: Christ named by title, none of His work told. Scores now 3/2/3/3/3. Label Acceptable with notes -> Weak."
+  },
+  {
+    "id": "the-heart-of-worship",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 2,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Jesus named, none of His work told. Scores now 4/2/2/3/4. Label unchanged: Acceptable with notes. New score set; flag for Teddy."
+  },
+  {
+    "id": "all-the-earth",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Jesus named by title, none of His work told. Scores now 4/2/3/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "we-fall-down",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Jesus and the Lamb named, none of His work told. Scores now 4/2/3/3/3. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "salvation-belongs-to-our-god",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: the Lamb named as a title, none of His work told. Scores now 4/2/4/3/4. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "you-are-holy-prince-of-peace",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Teddy CE default Dec 31. Christ-Exalting 3 -> 2: Christ's titles, none of His work told. Scores now 4/2/3/4/4. Label Strong -> Acceptable with notes."
+  },
+  {
+    "id": "joy-to-the-world",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 3,
+      "objectivity": 3,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 3
+    },
+    "note": "Consistency review Dec 31. Christ-Exalting 2 -> 3: the Lord is come and the Savior reigns, the incarnation and reign told as in the other Christmas carols. Scores now 4/3/3/4/3. Label unchanged: Acceptable with notes. New score set; flag for Teddy."
+  },
+  {
+    "id": "amazing-grace",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 4,
+      "christExalting": 2,
+      "objectivity": 4,
+      "godsCharacter": 4,
+      "congregationalUsefulness": 4
+    },
+    "note": "Consistency review Dec 31. Objectivity 3 -> 4: one person's testimony about God's grace, and a one-person story usually stops at 4. Scores now 4/2/4/4/4. Label unchanged: Acceptable with notes."
+  },
+  {
+    "id": "i-will-offer-up-my-life",
+    "date": "2026-12-31",
+    "action": "published",
+    "recommendation": "Acceptable with notes",
+    "scores": {
+      "theologicalAccuracy": 3,
+      "christExalting": 5,
+      "objectivity": 3,
+      "godsCharacter": 3,
+      "congregationalUsefulness": 3
+    },
+    "note": "Consistency review Dec 31. Objectivity 2 -> 3: the vows rest on the cross named in the second verse. Scores now 3/5/3/3/3. Label unchanged: Acceptable with notes. New score set; flag for Teddy."
   }
 ]

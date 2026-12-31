@@ -1,5 +1,5 @@
 {
-  "asOf": "29 Dec 2026",
+  "asOf": "31 Dec 2026",
   "uniqueSongs": 229,
   "highConfidence": 226,
   "graded": 229,
@@ -97,15 +97,15 @@
     },
     {
       "name": "Strong",
-      "count": 61
+      "count": 60
     },
     {
       "name": "Acceptable with notes",
-      "count": 49
+      "count": 46
     },
     {
       "name": "Weak",
-      "count": 48
+      "count": 52
     },
     {
       "name": "Avoid",
@@ -119,15 +119,15 @@
     },
     {
       "name": "Strong",
-      "count": 603
+      "count": 592
     },
     {
       "name": "Acceptable with notes",
-      "count": 388
+      "count": 377
     },
     {
       "name": "Weak",
-      "count": 316
+      "count": 338
     },
     {
       "name": "Avoid",

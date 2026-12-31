@@ -34,7 +34,7 @@ These stay at or below CE 3:
 - The resurrection without the cross or substitution.
 - The Son sent or given with no stated purpose.
 
-Title-only and incarnation-only songs stay at 2 or 3, unless a rule above raises them.
+Incarnation-only songs stay at 2 or 3, unless a rule above raises them. A song that names Christ, by name or by title, and tells none of His work defaults to CE 2 (Teddy, 31 Dec 2026). A song that names the Trinity and tells no work of the Son still receives CE 3, unless that song also names Christ by name or by a title of its own and tells none of His work, in which case the default of 2 applies.
 
 ## Christ never named, and the Trinity
 
@@ -103,3 +103,27 @@ When a new five-score set has no published match, flag it for review. Do not tak
 ## 20 Dec 2026 applications
 
 - He Shall Reign Forevermore is CE 3, scores 4/3/4/3/4, Acceptable with notes, in line with O Come All Ye Faithful and the other songs at that set. Christ is named as King, Creator, Messiah, and Savior. “Born for sacrifice” is a birth with a purpose attached and does not say what the sacrifice is for, so under the Hark! The Herald Angels Sing ruling it does not earn CE 4. The grade covers both verses, the chorus, and the bridge, which Teddy confirmed the band sings.
+
+## 31 Dec 2026 applications
+
+Teddy ruled on 31 Dec 2026 that a song that names Christ but tells none of His work defaults to CE 2. These grades follow that ruling.
+
+- Firm Foundation is CE 2, scores 3/2/3/3/3, and moves from Acceptable with notes to Weak. Jesus is named as the foundation, and nothing is said of what He did to become it.
+- Matthew 11 (Come Unto Me) is CE 2, scores 3/2/3/3/3, and moves from Acceptable with notes to Weak. Jesus is named and speaks His invitation, and nothing is said of His death or resurrection.
+- King of Glory is CE 2, scores 3/2/4/3/3, and moves from Acceptable with notes to Weak. This replaces the 17 Dec approval of Acceptable with notes at 3/3/4/3/3. Jesus is named as the one King, and the song never says what the King did.
+- How Great Is Our God is CE 2, scores 3/2/3/3/3, and moves from Acceptable with notes back to Weak. This reverts the 4 Dec change from CE 2 to CE 3. Christ is named by title as the Lion and the Lamb, and His work is not told. The Trinity line does not raise it, and it remains the calibration example of Weak.
+- The Heart of Worship is CE 2, scores 4/2/2/3/4, and stays Acceptable with notes. No published song had that exact set, so it is flagged for Teddy.
+- All the Earth is CE 2, scores 4/2/3/3/3, and stays Acceptable with notes. Jesus is named by title, and His work as Savior is not told.
+- We Fall Down is CE 2, scores 4/2/3/3/3, and stays Acceptable with notes. The Lamb appears only as a title, and nothing is said of His cross or resurrection.
+- Salvation Belongs to Our God is CE 2, scores 4/2/4/3/4, and stays Acceptable with notes. The Lamb is named as a title with no stated death.
+- You Are Holy (Prince of Peace) is CE 2, scores 4/2/3/4/4, and moves from Strong to Acceptable with notes. No other published song has the set 4/2/3/4/4, and the consistency-check formula suggests Acceptable with notes. Christ is named by many titles, and no work of His is told.
+
+Checked against the same ruling and left unchanged:
+
+- My Delight, the Doxology, and Holy, Holy, Holy name the Trinity and tell no work of the Son. They stay CE 3 under the Trinity ruling. The 4 Dec changes to those three were made on that ground.
+- Your Name Is Holy stays CE 3, because it sings mercy for sin found in His name.
+- How Firm a Foundation stays CE 3. Jesus is named as the refuge, and the hymn is built on God's promises to those who flee to Him.
+- Humble King stays CE 3, because it sings His service in washing feet.
+- Ancient of Days stays CE 3, because it sings His reign and the coming face to face.
+- Speak, O Lord stays CE 3. It is a prayer for the Word, and Christ is named once.
+- Joy to the World (Tomlin setting) rises from CE 2 to CE 3, scores 4/3/3/4/3, and stays Acceptable with notes. "The Lord is come" and "the Savior reigns" tell His coming and His reign, as the other Christmas carols tell His birth. No published song had that exact set, so it is flagged for Teddy.

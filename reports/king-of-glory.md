@@ -25,9 +25,25 @@ The congregation is told to lift its gaze and hands and to tell everyone how gre
 
 ## Overall recommendation
 
-Acceptable with notes
+Weak
 
-Use it sparingly as an opening song when the sermon is on Christ's kingship or Psalm 24, and make sure the cross is sung elsewhere in the set. The church logged it 4 times across at least four years, last in 2022. The bridge is the reason to keep it: “There is one King / He is Jesus” is a clear confession. The verses are pictures more than statements, and the song never says what the King did, which keeps it from Strong.
+Do not feature it. If it is sung, use it as an opening song when the sermon is on Christ's kingship or Psalm 24, and make sure the cross is sung elsewhere in the set. The church logged it 4 times across at least four years, last in 2022. The bridge is the reason to keep it: “There is one King / He is Jesus” is a clear confession. The verses are pictures more than statements, and the song never says what the King did.
+
+---
+
+## Alternative song suggestions
+
+The lyric is reaching for Jesus as the King of glory, the one Lord over everything. Two of these the church has already sung, and one is not in the catalog.
+
+**Already sung**
+
+**All Hail the Power of Jesus' Name** (Edward Perronet / John Rippon, hymn, CCLI 25400). Logged 10 times across at least eight years. It crowns Jesus Lord of all, and “ye ransomed from the fall” ties His crown to the ransom He paid.
+
+**Before the Throne of God Above** (Charitie Lees Bancroft / Vikki Cook, hymn, CCLI 2306412). Logged 27 times across at least nine years (2018 through 2026). The risen and ascended Christ pleads for His people because He died, and the hymn names Him as the King who saves.
+
+**Not yet logged**
+
+**Crown Him with Many Crowns** (Matthew Bridges / Godfrey Thring, hymn, CCLI 23938). Not in the catalog. It begins with “the Lamb upon His throne” and praises Him “who died for thee” and who “died and rose on high,” so the King's glory is tied to His death and resurrection.
 
 ---
 
@@ -36,12 +52,12 @@ Use it sparingly as an opening song when the sermon is on Christ's kingship or P
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-12-16.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +124,9 @@ The chorus is Psalm 24:8: “Who is this King of glory? The Lord, strong and mig
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Jesus is named as King and Lord over everything, and the love that came down points toward the incarnation. There is no cross, no death, no sin, and no resurrection. “The redeemed” describes the singers and does not say who paid or how. Under the standing ruling, a song with Christ's titles and no stated work stays at 2 or 3, and the confession that Jesus is the one Lord puts it at 3.
+Jesus is named as King and Lord over everything, and the love that came down points toward the incarnation. There is no cross, no death, no sin, and no resurrection. “The redeemed” describes the singers and does not say who paid or how. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2.
 
 ---
 
@@ -161,4 +177,4 @@ This is one song. Chris Tomlin and Jesse Reeves wrote it for *Arriving* (2004). 
 
 ## Why this overall label
 
-The song confesses that Jesus is the one King and Lord over everything and repeats Psalm 24's question, and that is worth singing. The verses are vague pictures, the gospel is missing, and the confession comes only in the bridge. That makes it usable now and then beside songs that sing the cross, which is Acceptable with notes.
+The song confesses that Jesus is the one King and Lord over everything and repeats Psalm 24's question, and that is worth singing. The verses are vague pictures, the gospel is missing, and the confession comes only in the bridge. Jesus is named as the one King, and none of His work is told, so the song is Weak. It can be sung only beside songs that tell the cross.

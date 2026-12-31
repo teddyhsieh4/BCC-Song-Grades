@@ -36,12 +36,12 @@ Use it as a short ascription of praise after a reading from Revelation 4, 5, or 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
 
-Rubric version v1. Grade date 2026-12-17.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +108,9 @@ The first stanza is Revelation 7:10, where the great multitude cries that salvat
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-The Lamb is named beside the enthroned God, which honors the Son as sharing in salvation. Under the church's reading, Lamb as a title with no stated death caps the score at 3. The song never names Jesus, His cross, or our sin.
+The Lamb is named beside the enthroned God, which honors the Son as sharing in salvation. The Lamb appears only as a title, with no stated death. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2. The song never names Jesus, His cross, or our sin.
 
 ---
 

@@ -36,12 +36,12 @@ Use it occasionally as a call to praise when the sermon is on creation's praise 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-12-17.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +108,9 @@ Fields, seas, and trees joining in praise and the call to sing a new song are Ps
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Jesus is named and called Lord of life and salvation and Savior. Those are titles; His death, resurrection, and work as Savior are not told. Under the church's CE rulings, titles without the cross stay at or below 3.
+Jesus is named and called Lord of life and salvation and Savior. Those are titles; His death, resurrection, and work as Savior are not told. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2.
 
 ---
 

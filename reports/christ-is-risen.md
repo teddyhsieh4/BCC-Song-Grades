@@ -31,7 +31,7 @@ Do not use it. Brian Johnson is a co-writer, and Bethel Music Publishing is on t
 
 The church has logged it 5 times across at least four years (2023, 2024, 2025, 2026). That history explains why the row is in the catalog. It is not a reason to keep the title in the rotation.
 
-The scores below grade the words on their own, so the lyric can be seen apart from the credit. Those scores are Theological Accuracy 4, Christ-Exalting 4, Objectivity 3, God’s Character 3, and Congregational Usefulness 4. The label is Avoid because of the Bethel credit.
+The scores below grade the words on their own, so the lyric can be seen apart from the credit. Those scores are Theological Accuracy 4, Christ-Exalting 5, Objectivity 3, God’s Character 3, and Congregational Usefulness 4. The label is Avoid because of the Bethel credit.
 
 ---
 

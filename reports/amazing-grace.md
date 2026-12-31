@@ -37,11 +37,11 @@ Sing it, and do not let it be the gospel song of the morning. The church has log
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
 | Christ-Exalting and Gospel-Saturated | 2 |
-| Objectivity vs. Subjectivity | 3 |
+| Objectivity vs. Subjectivity | 4 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 4 |
 
-Rubric version v1. Grade date 2026-11-26.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -122,9 +122,9 @@ The person of Christ is absent. The finished work is absent. “Saved a wretch,�
 
 ---
 
-## Objectivity vs. Subjectivity: 3
+## Objectivity vs. Subjectivity: 4
 
-The hymn is testimony. Almost every verb has “I” or “me” as its object or its subject: saved me, taught my heart, I believed, I have come, promised good to me, called me. What it testifies is what grace and the Lord have done. The room is not asked to produce a feeling on cue. “How sweet the sound” is affection in the opening line. “I will” never appears. There is no vow to be braver next week. The score stays at 3 because the song is one person's story, and the story is about God's grace.
+The hymn is testimony. Almost every verb has “I” or “me” as its object or its subject: saved me, taught my heart, I believed, I have come, promised good to me, called me. What it testifies is what grace and the Lord have done. The room is not asked to produce a feeling on cue. “How sweet the sound” is affection in the opening line. “I will” never appears. There is no vow to be braver next week. A song told as one person's story usually stops at 4, and this hymn stops there: the voice is Newton's own, and every line of it is about God's grace.
 
 ---
 

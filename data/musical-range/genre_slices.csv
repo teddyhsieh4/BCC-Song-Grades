@@ -5,7 +5,7 @@ position,title,artist,artistGroup,catalogId,countsTowardTimesSung,timesLogged,re
 4,The Love of God,SGLA,Sovereign Grace,the-love-of-god,True,17,Excellent / Prefer,Modern hymnody
 5,Speak O Lord,Keith & Kristyn Getty,Getty,speak-o-lord,True,18,Strong,Modern hymnody
 6,He Will Hold Me Fast,Norton Hall Band,Norton Hall Band,he-will-hold-me-fast,True,25,Excellent / Prefer,Modern hymnody
-7,How Great Is Our God,Chris Tomlin,Chris Tomlin,how-great-is-our-god,True,15,Acceptable with notes,Modern CCM
+7,How Great Is Our God,Chris Tomlin,Chris Tomlin,how-great-is-our-god,True,15,Weak,Modern CCM
 8,The Power Of The Cross,Keith & Kristyn Getty,Getty,the-power-of-the-cross,True,12,Excellent / Prefer,Modern hymnody
 9,Everlasting God,Lincoln Brewster,Lincoln Brewster,everlasting-god,True,22,Weak,Modern CCM
 10,At The Cross (Love Ran Red),Chris Tomlin,Chris Tomlin,at-the-cross-love-ran-red,True,12,Strong,Modern CCM
@@ -73,7 +73,7 @@ position,title,artist,artistGroup,catalogId,countsTowardTimesSung,timesLogged,re
 72,Not To Us,Chris Tomlin,Chris Tomlin,not-to-us,True,5,Weak,Modern CCM
 73,All I Have Is Christ,"Sovereign Grace Music, Paul Baloche",Sovereign Grace,all-i-have-is-christ,True,28,Excellent / Prefer,Modern hymnody
 74,How Firm A Foundation,Enfield,Enfield,how-firm-a-foundation,True,8,Strong,Modern hymnody
-75,You Are Holy (Prince Of Peace),Michael W. Smith,Michael W. Smith,you-are-holy-prince-of-peace,True,11,Strong,Classic praise chorus
+75,You Are Holy (Prince Of Peace),Michael W. Smith,Michael W. Smith,you-are-holy-prince-of-peace,True,11,Acceptable with notes,Classic praise chorus
 76,"Oh Lord, You're Beautiful",Keith Green,Keith Green,oh-lord-youre-beautiful,True,3,Weak,Classic praise chorus
 77,My Life Is an Offering,Sovereign Grace Music,Sovereign Grace,my-life-is-an-offering,True,14,Acceptable with notes,Modern hymnody
 78,How Great Is Your Love (How High And How Wide) - Reprise,Bob Kauflin,Sovereign Grace,how-high-and-how-wide,True,3,Strong,Classic praise chorus
@@ -101,7 +101,7 @@ position,title,artist,artistGroup,catalogId,countsTowardTimesSung,timesLogged,re
 100,Forever Grateful,"Marty Nystrom, Integrity's Hosanna! Music",Marty Nystrom,forever-grateful,True,7,Strong,Classic praise chorus
 101,God Is for Us,CityAlight,CityAlight,god-is-for-us,True,21,Strong,Modern hymnody
 102,Come Thou Fount (I Will Sing),Chris Tomlin,Chris Tomlin,come-thou-fount-of-every-blessing,True,25,Excellent / Prefer,Modern CCM
-103,King Of Glory,Chris Tomlin,Chris Tomlin,king-of-glory,True,4,Acceptable with notes,Modern CCM
+103,King Of Glory,Chris Tomlin,Chris Tomlin,king-of-glory,True,4,Weak,Modern CCM
 104,Humble King,Brenton Brown,Brenton Brown,humble-king,True,13,Acceptable with notes,Classic praise chorus
 105,Once Again,Matt Redman,Matt Redman,once-again,True,18,Acceptable with notes,Modern CCM
 106,As We Gather/The Steadfast Love Of The Lord - Medley,Maranatha! Music,Maranatha!,the-steadfast-love-of-the-lord-as-we-gather,True,15,Acceptable with notes,Classic praise chorus

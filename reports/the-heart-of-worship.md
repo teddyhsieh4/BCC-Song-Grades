@@ -36,12 +36,12 @@ Use it now and then, as a song of confession about worship itself, and never as 
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 2 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 4 |
 
-Rubric version v1. Grade date 2026-12-15.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +108,9 @@ The pre-chorus is Psalm 51:16–17 and 1 Samuel 16:7: God does not want sacrific
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Jesus is named, and He is called King and worthy. No work of His is told: no incarnation, cross, resurrection, or reign over His people. Under the CE ruling a song that names Christ only by name or title stays at 2 or 3, and the direct address to Jesus in the chorus earns the 3.
+Jesus is named, and He is called King and worthy. No work of His is told: no incarnation, cross, resurrection, or reign over His people. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2.
 
 ---
 

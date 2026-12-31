@@ -36,12 +36,12 @@ The church has logged it twice, in 2023 and 2025, both at Christmas. Keep it for
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 4 |
-| Christ-Exalting and Gospel-Saturated | 2 |
+| Christ-Exalting and Gospel-Saturated | 3 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 4 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-12-03.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +108,9 @@ The Watts stanzas carry Psalm 98 into the incarnation with care. "Joy to the wor
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 2
+## Christ-Exalting and Gospel-Saturated: 3
 
-The song is about the coming King, and that is to its credit. But with the curse stanza gone, it never says what He came to do about sin. There is no cross, blood, resurrection, or forgiveness. The congregation welcomes a King and rejoices, and is not told that the King came to save sinners. Titles and reign without the work score 2.
+The song is about the coming King, and that is to its credit. “Joy to the world, the Lord is come” announces His coming, and “the Savior reigns” and “He rules the world with truth and grace” tell His reign. That is Christ's work, told in the same way the other Christmas carols tell His birth and His rule. With the curse stanza gone, the song never says what He came to do about sin. There is no cross, blood, resurrection, or forgiveness. Under the standing ruling an incarnation-only text stays at 2 or 3, and the coming and reign of the Savior put it at 3.
 
 ---
 

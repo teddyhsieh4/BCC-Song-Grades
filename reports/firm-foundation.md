@@ -25,9 +25,25 @@ Jesus is the singer's firm foundation, so the singer can stand secure and puts h
 
 ## Overall recommendation
 
-Acceptable with notes
+Weak
 
-Use it occasionally when the sermon is on the trustworthiness of Scripture or on Christ as the believer's foundation, and pair it with a song that says why He can bear that weight. The church logged it twice, both in 2018. Its best line puts hope in God's Word, which this church cares about. It stays at Acceptable because the song never names the cross or the resurrection that make Jesus a foundation, and the line about God's plan for “me” is the kind of verse-lifting a Berean congregation is taught to test.
+Do not feature it. If it is sung, use it once, briefly, when the sermon is on the trustworthiness of Scripture or on Christ as the believer's foundation, and pair it with a song that says why He can bear that weight. The church logged it twice, both in 2018. Its best line puts hope in God's Word, which this church cares about. It is Weak because Jesus is named and nothing is said of what He did to become the foundation, and the line about God's plan for “me” is the kind of verse-lifting a Berean congregation is taught to test.
+
+---
+
+## Alternative song suggestions
+
+The lyric is reaching for Christ as the foundation the believer stands on, and for trust in God's Word. Two of these the church has already sung, and one is not in the catalog.
+
+**Already sung**
+
+**The Solid Rock (My Hope Is Built)** (Edward Mote / William Bradbury, hymn, CCLI 25417). Logged 20 times across at least nine years (2018 through 2026). “On Christ the solid rock I stand” rests the singer on Christ's blood and righteousness, so the foundation is named together with the cross that makes it firm.
+
+**In Christ Alone** (Keith Getty / Stuart Townend, Getty, CCLI 3350395). Logged 31 times across at least nine years (2018 through 2026). “Christ alone, cornerstone” keeps the foundation picture, and the verses go on to the cross, the wrath He bore, and the resurrection.
+
+**Not yet logged**
+
+**The Church's One Foundation** (Samuel J. Stone, hymn, CCLI 55377). Not in the catalog. The church is built on Jesus Christ, her Lord, and the hymn says He came and gave His life to make her His own. It fits a sermon on the church built on Christ.
 
 ---
 
@@ -36,12 +52,12 @@ Use it occasionally when the sermon is on the trustworthiness of Scripture or on
 | Category | Score |
 |---|---|
 | Theological Accuracy and Biblical Fidelity | 3 |
-| Christ-Exalting and Gospel-Saturated | 3 |
+| Christ-Exalting and Gospel-Saturated | 2 |
 | Objectivity vs. Subjectivity | 3 |
 | Description of God’s Character | 3 |
 | Congregational Usefulness and Clarity | 3 |
 
-Rubric version v1. Grade date 2026-12-17.
+Rubric version v1. Grade date 2026-12-31.
 
 ---
 
@@ -108,9 +124,9 @@ Christ as the foundation is 1 Corinthians 3:11, and the wise builder on the rock
 
 ---
 
-## Christ-Exalting and Gospel-Saturated: 3
+## Christ-Exalting and Gospel-Saturated: 2
 
-Jesus is named and called the foundation. The song never says why He is a foundation: no cross, death, sin, or resurrection is sung. Under the church's CE rulings, a song that names Christ without the cross stays at 3.
+Jesus is named and called the foundation. The song never says why He is a foundation: no cross, death, sin, or resurrection is sung. Under Teddy's ruling of 31 Dec 2026, a song that names Christ and tells none of His work defaults to 2.
 
 ---
 
@@ -161,4 +177,4 @@ This is one song. Catalog CCLI 1355753 and the two writers match PraiseCharts an
 
 ## Why this overall label
 
-The lyric names Jesus as the foundation and puts hope in God's Word, and every line is true in the ordinary sense. It never says why He is a foundation, and it lifts one promise out of its setting, so it needs a fuller song beside it.
+The lyric names Jesus as the foundation and puts hope in God's Word, and every line is true in the ordinary sense. It never says why He is a foundation, and it lifts one promise out of its setting. Jesus is named, and none of His work is told, so the song is Weak.

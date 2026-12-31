@@ -594,11 +594,11 @@
     "scores": {
       "theologicalAccuracy": 4,
       "christExalting": 2,
-      "objectivity": 3,
+      "objectivity": 4,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
     },
-    "gradeDate": "2026-11-26",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -2832,17 +2832,17 @@
     "variants": "How Great is Our God; How great is our God; How Great is our God (A)",
     "notes": "Project calibration example of Weak. Rubric calibration Weak. True fragments of majesty and the Trinity; the Lion and the Lamb named without His work.",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
     "report": "reports/how-great-is-our-god.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-11-28",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -3135,11 +3135,11 @@
     "recommendation": "Acceptable with notes",
     "era": "1990\u20131999",
     "report": "reports/i-will-offer-up-my-life.md",
-    "gradeDate": "2026-10-28",
+    "gradeDate": "2026-12-31",
     "scores": {
       "theologicalAccuracy": 3,
       "christExalting": 5,
-      "objectivity": 2,
+      "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     }
@@ -3585,12 +3585,12 @@
     "report": "reports/joy-to-the-world.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 2,
+      "christExalting": 3,
       "objectivity": 3,
       "godsCharacter": 4,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-03",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -4466,12 +4466,12 @@
     "report": "reports/salvation-belongs-to-our-god.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
     },
-    "gradeDate": "2026-12-17",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -4547,12 +4547,12 @@
     "report": "reports/the-heart-of-worship.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 2,
       "godsCharacter": 3,
       "congregationalUsefulness": 4
     },
-    "gradeDate": "2026-12-15",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -4964,12 +4964,12 @@
     "report": "reports/we-fall-down.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-17",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -5181,17 +5181,17 @@
     "variants": "You are Holy (Prince of Peace); You are Holy (Prince of peace); You are Holy (Prince of Peace) (F)",
     "notes": "",
     "status": "graded",
-    "recommendation": "Strong",
+    "recommendation": "Acceptable with notes",
     "era": "1990\u20131999",
     "report": "reports/you-are-holy-prince-of-peace.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 4,
       "congregationalUsefulness": 4
     },
-    "gradeDate": "2026-12-15",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -5464,17 +5464,17 @@
     "variants": "King of Glory (Chris Tomlin); The King of Glory (E)",
     "notes": "Tomlin song (sheet once says \"King of Glory (Chris Tomlin)\").",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Weak",
     "era": "2000\u20132009",
     "report": "reports/king-of-glory.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 4,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-16",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -5692,12 +5692,12 @@
     "report": "reports/all-the-earth.md",
     "scores": {
       "theologicalAccuracy": 4,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-17",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -5714,17 +5714,17 @@
     "variants": "",
     "notes": "",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Weak",
     "era": "1990\u20131999",
     "report": "reports/firm-foundation.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-17",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {
@@ -6257,17 +6257,17 @@
     "variants": "",
     "notes": "Original recording Waves Upon the Sand (1985); later on All Things New (2020). No CCLI number located. Teddy supplied the church chart.",
     "status": "graded",
-    "recommendation": "Acceptable with notes",
+    "recommendation": "Weak",
     "era": "1980\u20131989",
     "report": "reports/matthew-11.md",
     "scores": {
       "theologicalAccuracy": 3,
-      "christExalting": 3,
+      "christExalting": 2,
       "objectivity": 3,
       "godsCharacter": 3,
       "congregationalUsefulness": 3
     },
-    "gradeDate": "2026-12-17",
+    "gradeDate": "2026-12-31",
     "rubricVersion": "v1"
   },
   {

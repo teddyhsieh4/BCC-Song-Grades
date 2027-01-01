@@ -14,7 +14,8 @@ const JS_FILES = [
   "theme.js",
   "feedback.js",
   "tour.js",
-  "ccli.js"
+  "ccli.js",
+  "potential-songs.js"
 ];
 
 const amp = String.fromCharCode(38);

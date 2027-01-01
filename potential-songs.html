@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+try {
+  var r = JSON.parse(localStorage.getItem("bcc-song-grades-remember") || "null");
+  if (sessionStorage.getItem("bcc-song-grades-ok") || (r && r.until > Date.now())) document.documentElement.classList.add("unlocked");
+} catch (e) {}
+</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Potential Songs (Tentative) · BCC Song Grades</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&display=swap" rel="stylesheet">
+  <base href="/BCC-Song-Grades/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>
+try {
+  var t = localStorage.getItem("bcc-song-grades-theme");
+  if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+  </script>
+  <link rel="stylesheet" href="style.css?v=62">
+  <script src="theme.js?v=1" defer></script>
+</head>
+<body>
+<div id="gate">
+  <div class="card">
+    <p class="kicker">Staff access</p>
+    <h1>BCC Song <em>Grades</em></h1>
+    <p class="lede">For pastors and the musical worship team.</p>
+    <form id="gate-form">
+      <input id="pw" type="password" autocomplete="current-password" placeholder="Shared password" required>
+      <button type="submit">Enter</button>
+      <p class="err" id="gate-err"></p>
+    </form>
+  </div>
+</div>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html">BCC Song <span>Grades</span></a>
+    <nav>
+      <a href="index.html">Catalog</a>
+      <a href="rubric.html">Rubric</a>
+      <a href="insights.html">Insights</a>
+      <a href="ccli.html">CCLI</a>
+      <a class="active" href="potential-songs.html">Potential Songs</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <article class="page prose" id="potential"><p class="empty">Loading…</p></article>
+</main>
+<footer>Staff tool. Tentative grades for songs the team is considering. Full lyrics stay off these pages; reports quote short lines only.</footer>
+<script src="gate.js?v=12"></script>
+<script src="feedback.js?v=2"></script>
+<script src="tour.js?v=5"></script>
+<script src="lib/grades.js?v=16"></script>
+<script src="potential-songs.js?v=1"></script>
+</body>
+</html>

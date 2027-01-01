@@ -1,0 +1,790 @@
+{
+  "_about": "Songs from the worship team's Potential Songs list, pre-graded before the church sings them. Tentative: Teddy has not approved these grades. Kept apart from songs.json, setlists, Insights, and Musical Range. A song moves into the main catalog after it is first sung.",
+  "gradedOn": "2027-01-01",
+  "rubricVersion": "v1",
+  "songs": [
+    {
+      "listedTitle": "Blessed Assurance",
+      "listedArtist": "CityAlight",
+      "kind": "new",
+      "id": "blessed-assurance-cityalight",
+      "title": "Blessed Assurance (CityAlight)",
+      "writers": "Michael Farren / Jaywan Maxwell / Rhyan Shirley / Nate Singh (CityAlight)",
+      "year": "2016",
+      "ccli": "7073328",
+      "family": "CityAlight",
+      "era": "2010–2019",
+      "recommendation": "Weak",
+      "scores": {
+        "theologicalAccuracy": 3,
+        "christExalting": 2,
+        "objectivity": 3,
+        "godsCharacter": 3,
+        "congregationalUsefulness": 3
+      },
+      "report": "reports/potential/blessed-assurance-cityalight.md",
+      "tentative": true,
+      "note": "A different song from the Crosby hymn Blessed Assurance already in the catalog. SongSelect lists it as \"Blessed Assurance (All My Attempts To Be Satisfied).\""
+    },
+    {
+      "listedTitle": "You Will Make All Things New",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "new",
+      "id": "you-will-make-all-things-new",
+      "title": "You Will Make All Things New",
+      "writers": "Nathan Stiff / David Zimmer / Marc Willerton (Sovereign Grace)",
+      "year": "2026",
+      "ccli": "7276922",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/you-will-make-all-things-new.md",
+      "tentative": true,
+      "note": "Written in 2026, after the latest era label (2020–2025)."
+    },
+    {
+      "listedTitle": "Relentless Love",
+      "listedArtist": "Chris Anderson, Greg Habegger",
+      "kind": "new",
+      "id": "relentless-love",
+      "title": "Relentless Love",
+      "writers": "Chris Anderson / Greg Habegger (Church Works Media)",
+      "year": "2011",
+      "ccli": "7191726",
+      "family": "Modern hymn",
+      "era": "2010–2019",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/relentless-love.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Christ is Mine Forevermore",
+      "listedArtist": "City Alight",
+      "kind": "new",
+      "id": "christ-is-mine-forevermore",
+      "title": "Christ Is Mine Forevermore",
+      "writers": "Jonny Robinson / Rich Thompson (CityAlight)",
+      "year": "2016",
+      "ccli": "7036096",
+      "family": "CityAlight",
+      "era": "2010–2019",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/christ-is-mine-forevermore.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "In Christ Alone",
+      "listedArtist": "Brian Littrell",
+      "kind": "existing",
+      "catalogId": "in-christ-alone",
+      "title": "In Christ Alone",
+      "writers": "Keith Getty / Stuart Townend",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=in-christ-alone"
+    },
+    {
+      "listedTitle": "Be Still, Be Still, My Soul (Psalm 46)",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "new",
+      "id": "be-still-be-still-my-soul-psalm-46",
+      "title": "Be Still, Be Still, My Soul (Psalm 46)",
+      "writers": "Ryan Foglesong / Grace Nixon / Nathan Stiff (Sovereign Grace)",
+      "year": "2022",
+      "ccli": "7197792",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 2,
+        "objectivity": 4,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/be-still-be-still-my-soul-psalm-46.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Hymn of Heaven",
+      "listedArtist": "Phil Wickham",
+      "kind": "new",
+      "id": "hymn-of-heaven",
+      "title": "Hymn of Heaven",
+      "writers": "Phil Wickham / Brian Johnson / Bill Johnson / Chris Davenport",
+      "year": "2021",
+      "ccli": "",
+      "family": "Modern",
+      "era": "2020–2025",
+      "recommendation": "Avoid",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/hymn-of-heaven.md",
+      "tentative": true,
+      "note": "Essential Music Publishing lists Bethel Music Publishing among the publishers. Avoid on the banned-credit rule; the lyric scores are kept. Confirm on the SongSelect copyright line."
+    },
+    {
+      "listedTitle": "A Mighty Fortress is our God",
+      "listedArtist": "Tommy Bailey, Keith & Kristyn Getty",
+      "kind": "existing",
+      "catalogId": "a-mighty-fortress-is-our-god",
+      "title": "A Mighty Fortress Is Our God",
+      "writers": "Martin Luther; tr. Frederick H. Hedge",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 3,
+        "objectivity": 5,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=a-mighty-fortress-is-our-god",
+      "note": "The Getty recording keeps Luther's text; Tommy Bailey is credited with the arrangement."
+    },
+    {
+      "listedTitle": "Your Words Are Wonderful",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "new",
+      "id": "your-words-are-wonderful-psalm-119",
+      "title": "Your Words Are Wonderful (Psalm 119)",
+      "writers": "Nathan Stiff / David Zimmer / Ben Shive (Sovereign Grace)",
+      "year": "2022",
+      "ccli": "7190359",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 2,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/your-words-are-wonderful-psalm-119.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "On That Day",
+      "listedArtist": "City Alight",
+      "kind": "new",
+      "id": "on-that-day",
+      "title": "On That Day",
+      "writers": "Scott Lavender / Jonny Robinson / Rich Thompson / Nigel Hendroff / Michael Farren (CityAlight)",
+      "year": "2022",
+      "ccli": "7199818",
+      "family": "CityAlight",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 3,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/on-that-day.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "I Believe",
+      "listedArtist": "Phil Wickham",
+      "kind": "new",
+      "id": "i-believe-phil-wickham",
+      "title": "I Believe (Phil Wickham)",
+      "writers": "Phil Wickham / Jonathan Smith / Chris Davenport",
+      "year": "2023",
+      "ccli": "7218424",
+      "family": "Modern",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/i-believe-phil-wickham.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Help us see Christ",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "new",
+      "id": "help-us-see-christ",
+      "title": "Help Us See Christ",
+      "writers": "Matthew Carpenter / Bob Kauflin (Sovereign Grace)",
+      "year": "2024",
+      "ccli": "7240446",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 3,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/help-us-see-christ.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Rise My Soul The Lord is Risen",
+      "listedArtist": "Matt Boswell, Matt papa, Gettys",
+      "kind": "new",
+      "id": "rise-my-soul-the-lord-is-risen",
+      "title": "Rise My Soul, The Lord Is Risen",
+      "writers": "Rich Thompson / Jonny Robinson / Matt Boswell / Matt Papa (CityAlight / Getty)",
+      "year": "2024",
+      "ccli": "7240068",
+      "family": "Getty",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 3,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/rise-my-soul-the-lord-is-risen.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "God of Every Grace",
+      "listedArtist": "Gettys Papa Boswell",
+      "kind": "new",
+      "id": "god-of-every-grace",
+      "title": "God of Every Grace",
+      "writers": "Keith Getty / Kristyn Getty / Matt Boswell / Bryan Fowler",
+      "year": "2023",
+      "ccli": "7223235",
+      "family": "Getty",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/god-of-every-grace.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Completely Known, Completely Loved",
+      "listedArtist": "Matt Papa, Matt Boswell",
+      "kind": "new",
+      "id": "completely-known-completely-loved",
+      "title": "Completely Known, Completely Loved",
+      "writers": "Matt Boswell / Matt Papa",
+      "year": "2024",
+      "ccli": "7235587",
+      "family": "Modern hymn",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/completely-known-completely-loved.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Fairest Lord Jesus",
+      "listedArtist": "Worship Initiative",
+      "kind": "new",
+      "id": "fairest-lord-jesus",
+      "title": "Fairest Lord Jesus",
+      "writers": "German, Münster Gesangbuch (1677); tr. Joseph A. Seiss (1873); Worship Initiative arrangement",
+      "year": "1677",
+      "ccli": "",
+      "family": "Hymn",
+      "era": "Before 1900 (hymns)",
+      "recommendation": "Acceptable with notes",
+      "scores": {
+        "theologicalAccuracy": 4,
+        "christExalting": 2,
+        "objectivity": 4,
+        "godsCharacter": 3,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/fairest-lord-jesus.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Goodness of Jesus",
+      "listedArtist": "City Alight",
+      "kind": "new",
+      "id": "the-goodness-of-jesus",
+      "title": "The Goodness of Jesus",
+      "writers": "Fiona Aghajanian / Harrison Druery / Michael Farren / Jaywan Maxwell / Jonny Robinson / Rich Thompson (CityAlight)",
+      "year": "2018",
+      "ccli": "7121854",
+      "family": "CityAlight",
+      "era": "2010–2019",
+      "recommendation": "Acceptable with notes",
+      "scores": {
+        "theologicalAccuracy": 4,
+        "christExalting": 2,
+        "objectivity": 3,
+        "godsCharacter": 3,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/the-goodness-of-jesus.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Steadfast Love of Christ",
+      "listedArtist": "Sovereign Grace",
+      "kind": "new",
+      "id": "the-steadfast-love-of-christ",
+      "title": "The Steadfast Love of Christ",
+      "writers": "Ryan Foglesong / Bob Kauflin / David Zimmer (Sovereign Grace)",
+      "year": "2024",
+      "ccli": "7241705",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/the-steadfast-love-of-christ.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Run to Jesus",
+      "listedArtist": "Sovereign Grace",
+      "kind": "new",
+      "id": "run-to-jesus-sovereign-grace",
+      "title": "Run to Jesus",
+      "writers": "Nathan Stiff / David Zimmer (Sovereign Grace)",
+      "year": "2024",
+      "ccli": "",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/run-to-jesus-sovereign-grace.md",
+      "tentative": true,
+      "note": "Distinct from \"Run to Jesus\" by Francesca Battistelli and others (CCLI 7006164). CCLI number not confirmed."
+    },
+    {
+      "listedTitle": "Christ the True and Better",
+      "listedArtist": "Matt Boswell, Matt Papa",
+      "kind": "new",
+      "id": "christ-the-true-and-better",
+      "title": "Christ, the True and Better",
+      "writers": "Matt Boswell / Matt Papa / Keith Getty",
+      "year": "2020",
+      "ccli": "7160820",
+      "family": "Modern hymn",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 5,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/christ-the-true-and-better.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "O church arise",
+      "listedArtist": "Gettys",
+      "kind": "new",
+      "id": "o-church-arise",
+      "title": "O Church, Arise",
+      "writers": "Keith Getty / Stuart Townend",
+      "year": "2005",
+      "ccli": "4611992",
+      "family": "Getty",
+      "era": "2000–2009",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/o-church-arise.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "My Shepherd Will Supply My Need",
+      "listedArtist": "Isaac Watts",
+      "kind": "new",
+      "id": "my-shepherd-will-supply-my-need",
+      "title": "My Shepherd Will Supply My Need",
+      "writers": "Isaac Watts (1719)",
+      "year": "1719",
+      "ccli": "",
+      "family": "Hymn",
+      "era": "Before 1900 (hymns)",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 2,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/my-shepherd-will-supply-my-need.md",
+      "tentative": true,
+      "note": "Public domain text. Graded on the Watts text; the arrangement on the list was not checked."
+    },
+    {
+      "listedTitle": "His Robes for Mine",
+      "listedArtist": "Chris Anderson, Greg Habegger",
+      "kind": "new",
+      "id": "his-robes-for-mine",
+      "title": "His Robes for Mine",
+      "writers": "Chris Anderson / Greg Habegger (Church Works Media)",
+      "year": "2008",
+      "ccli": "7075450",
+      "family": "Modern hymn",
+      "era": "2000–2009",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/his-robes-for-mine.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "We Receive",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "new",
+      "id": "we-receive",
+      "title": "We Receive",
+      "writers": "Jon Althoff / Marc Willerton / Nathan Stiff (Sovereign Grace)",
+      "year": "2024",
+      "ccli": "7241709",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/we-receive.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Welcome Home",
+      "listedArtist": "City Alight",
+      "kind": "new",
+      "id": "welcome-home",
+      "title": "Welcome Home",
+      "writers": "Jonny Robinson / Rich Thompson / Sandra McCracken (CityAlight)",
+      "year": "2024",
+      "ccli": "7244947",
+      "family": "CityAlight",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 4,
+        "christExalting": 4,
+        "objectivity": 4,
+        "godsCharacter": 3,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/welcome-home.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "As for Me and My House",
+      "listedArtist": "Keith/Krysten Getty",
+      "kind": "new",
+      "id": "as-for-me-and-my-house",
+      "title": "As for Me and My House",
+      "writers": "Bryan Fowler / Keith Getty / Kristyn Getty / Michael Cochren",
+      "year": "2024",
+      "ccli": "7243510",
+      "family": "Getty",
+      "era": "2020–2025",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "reports/potential/as-for-me-and-my-house.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "Immortal, Invisible, God only wise Hymn",
+      "listedArtist": "Jaron & Katherine Kamin",
+      "kind": "new",
+      "id": "immortal-invisible-god-only-wise",
+      "title": "Immortal, Invisible, God Only Wise",
+      "writers": "Walter Chalmers Smith (1867)",
+      "year": "1867",
+      "ccli": "",
+      "family": "Hymn",
+      "era": "Before 1900 (hymns)",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 2,
+        "objectivity": 5,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/immortal-invisible-god-only-wise.md",
+      "tentative": true,
+      "note": "Public domain text. The Kamin recording follows the traditional text in the transcription checked."
+    },
+    {
+      "listedTitle": "His Glory and My Good",
+      "listedArtist": "CityAlight",
+      "kind": "existing",
+      "catalogId": "his-glory-and-my-good",
+      "title": "His Glory and My Good",
+      "writers": "Jonny Robinson / Rich Thompson / Ben Fielding (CityAlight)",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=his-glory-and-my-good"
+    },
+    {
+      "listedTitle": "Hope of the Ages",
+      "listedArtist": "Sovereign Grace",
+      "kind": "new",
+      "id": "hope-of-the-ages",
+      "title": "Hope of the Ages",
+      "writers": "George Romanacce / Dave Fournier / Jon Althoff (Sovereign Grace)",
+      "year": "2020",
+      "ccli": "7160123",
+      "family": "Sovereign Grace",
+      "era": "2020–2025",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "reports/potential/hope-of-the-ages.md",
+      "tentative": true
+    },
+    {
+      "listedTitle": "All Sufficient Merit",
+      "listedArtist": "The Worship Initiative",
+      "kind": "existing",
+      "catalogId": "all-sufficient-merit",
+      "title": "All Sufficient Merit",
+      "writers": "Bethany Barnard / Bryan Fowler / Shane Barnard",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=all-sufficient-merit"
+    },
+    {
+      "listedTitle": "Hallelujah, What A Savior",
+      "listedArtist": "",
+      "kind": "existing",
+      "catalogId": "hallelujah-what-a-savior",
+      "title": "Hallelujah, What a Savior",
+      "writers": "Philip P. Bliss",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=hallelujah-what-a-savior"
+    },
+    {
+      "listedTitle": "He Will Be",
+      "listedArtist": "City Alight",
+      "kind": "existing",
+      "catalogId": "he-will-be",
+      "title": "He Will Be",
+      "writers": "James Ferguson / Jaywan Maxwell (CityAlight)",
+      "recommendation": "Acceptable with notes",
+      "scores": {
+        "theologicalAccuracy": 4,
+        "christExalting": 2,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=he-will-be"
+    },
+    {
+      "listedTitle": "Behold Him",
+      "listedArtist": "Paul Baloche",
+      "kind": "existing",
+      "catalogId": "behold-him",
+      "title": "Behold Him",
+      "writers": "Paul Baloche / Mitch Wong",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 4,
+        "christExalting": 4,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "song.html?id=behold-him"
+    },
+    {
+      "listedTitle": "He is Worthy",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "existing",
+      "catalogId": "he-is-worthy",
+      "title": "He Is Worthy",
+      "writers": "Nathan Stiff / David Zimmer (Sovereign Grace)",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 5,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=he-is-worthy"
+    },
+    {
+      "listedTitle": "O For a Thousand Tongues to Sing",
+      "listedArtist": "Norton Hall Band",
+      "kind": "existing",
+      "catalogId": "o-for-a-thousand-tongues-to-sing",
+      "title": "O for a Thousand Tongues to Sing",
+      "writers": "Charles Wesley",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 5,
+        "objectivity": 4,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=o-for-a-thousand-tongues-to-sing"
+    },
+    {
+      "listedTitle": "He Will Keep You (Psalm 121)",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "existing",
+      "catalogId": "he-will-keep-you-psalm-121",
+      "title": "He Will Keep You (Psalm 121)",
+      "writers": "Bob Kauflin / David Zimmer (Sovereign Grace)",
+      "recommendation": "Strong",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 2,
+        "objectivity": 4,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 4
+      },
+      "report": "song.html?id=he-will-keep-you-psalm-121"
+    },
+    {
+      "listedTitle": "Christ Our Wisdom",
+      "listedArtist": "Sovereign Grace Music",
+      "kind": "existing",
+      "catalogId": "christ-our-wisdom",
+      "title": "Christ Our Wisdom",
+      "writers": "Bob Kauflin / Jon Althoff / Nathan Stiff (Sovereign Grace)",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 5,
+        "godsCharacter": 5,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=christ-our-wisdom"
+    },
+    {
+      "listedTitle": "Is he worthy",
+      "listedArtist": "Shane / Shane",
+      "kind": "existing",
+      "catalogId": "is-he-worthy",
+      "title": "Is He Worthy",
+      "writers": "Andrew Peterson / Ben Shive",
+      "recommendation": "Excellent / Prefer",
+      "scores": {
+        "theologicalAccuracy": 5,
+        "christExalting": 4,
+        "objectivity": 5,
+        "godsCharacter": 4,
+        "congregationalUsefulness": 5
+      },
+      "report": "song.html?id=is-he-worthy"
+    }
+  ]
+}
